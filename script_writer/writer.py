@@ -36,12 +36,15 @@ Turn it into ONE strong video idea that solves a real, current problem for a US 
 Return ONLY JSON:
 {{"case_title": "Why You ... (And How to ...)",
   "angle": "2 sentences: the angle nobody else tells",
-  "study_queries": ["5-6 short academic search queries (3-6 words) to find real research papers"],
+  "news_queries": ["3-4 short news search queries (2-5 words) for the latest US news on this (companies, people, numbers)"],
+  "study_queries": ["3-5 short academic search queries (3-6 words) for research on the money behavior/mechanism behind it"],
   "wiki_queries": ["2-3 Wikipedia search terms for the background mechanism or history"]}}"""
 
 BRIEF_PROMPT = """Case idea: {plan}
 
-Below are REAL sources (research papers and Wikipedia). Write a research brief using ONLY these sources.
+Today's date: {today}.
+Below are REAL sources: recent news HEADLINES (with outlet and date), research papers and Wikipedia. Write a research brief using ONLY these sources.
+News items are headlines only: use them for what happened and when, and say "according to <outlet>, <date>". Do not add numbers that are not in the source text.
 Cite every fact as [S#]. If no source supports something, leave it out. Never invent numbers, studies or quotes.
 Ignore sources that are off-topic.
 
@@ -62,11 +65,11 @@ def research(g: Gemini, topic: str) -> tuple[str, list[dict], dict]:
     plan = parse_json(g.generate(PLAN_PROMPT.format(topic=topic), system=style_guide(),
                                  json_mode=True, temperature=0.7))
     print(f"   case idea: {plan.get('case_title')}", flush=True)
-    srcs = sources.gather(plan.get("study_queries", []), plan.get("wiki_queries", []))
+    srcs = sources.gather(plan.get("study_queries", []), plan.get("wiki_queries", []), plan.get("news_queries", []))
     print(f"   found {len(srcs)} real sources", flush=True)
     if not srcs:
         raise SystemExit("No sources found for this topic. Try a clearer topic.")
-    brief = g.generate(BRIEF_PROMPT.format(plan=json.dumps(plan), sources=sources.as_text(srcs)),
+    brief = g.generate(BRIEF_PROMPT.format(plan=json.dumps(plan), sources=sources.as_text(srcs), today=dt.date.today().isoformat()),
                        system=style_guide(), temperature=0.3)
     brief += "\n\nSOURCE LIST:\n" + "\n".join(
         f"[{s['id']}] {s['title']} — {s['authors']} ({s['year']}) {s['url']}" for s in srcs)

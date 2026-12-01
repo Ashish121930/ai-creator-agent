@@ -2,6 +2,9 @@
 These give REAL studies with real links, so the script never has to invent a source."""
 from __future__ import annotations
 
+import email.utils
+import xml.etree.ElementTree as ET
+
 import requests
 
 UA = {"User-Agent": "ai-creator-agent/1.0 (https://github.com/Ashish121930/ai-creator-agent)"}
@@ -61,8 +64,38 @@ def wikipedia(query: str, n: int = 2) -> list[dict]:
              "text": (p.get("extract") or "")[:900]} for p in pages if p.get("extract")]
 
 
-def gather(study_queries: list[str], wiki_queries: list[str]) -> list[dict]:
+def google_news(query: str, n: int = 6, days: int = 14) -> list[dict]:
+    """Recent US news headlines (public Google News RSS). Headline + outlet + date + link only."""
+    try:
+        r = requests.get("https://news.google.com/rss/search", headers=UA, timeout=30, params={
+            "q": f"{query} when:{days}d", "hl": "en-US", "gl": "US", "ceid": "US:en"})
+        r.raise_for_status()
+        root = ET.fromstring(r.content)
+    except Exception as e:
+        print(f"   Google News failed for '{query}': {e}")
+        return []
+    out = []
+    for it in list(root.iter("item"))[:n]:
+        title = (it.findtext("title") or "").strip()
+        outlet = (it.findtext("source") or "").strip()
+        if outlet and title.endswith(" - " + outlet):
+            title = title[: -len(" - " + outlet)]
+        try:
+            date = email.utils.parsedate_to_datetime(it.findtext("pubDate") or "").date().isoformat()
+        except Exception:
+            date = ""
+        out.append({"kind": "news", "title": title, "authors": outlet or "news", "year": date,
+                    "venue": outlet, "cited_by": "", "url": (it.findtext("link") or "").strip(),
+                    "text": f"Headline ({date}, {outlet}): {title}"})
+    return out
+
+
+def gather(study_queries: list[str], wiki_queries: list[str], news_queries: list[str] | None = None) -> list[dict]:
     seen, out = set(), []
+    for q in (news_queries or [])[:4]:
+        for s in google_news(q):
+            if s["url"] not in seen and s["title"]:
+                seen.add(s["url"]); out.append(s)
     for q in study_queries[:6]:
         for s in openalex(q):
             if s["url"] not in seen and s["text"]:

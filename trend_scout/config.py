@@ -14,40 +14,43 @@ LANGUAGE = "en"
 #                     (used to filter YouTube "Trending" and Google Trends)
 # ---------------------------------------------------------------------------
 NICHES = {
-    "psychology": {
-        "youtube_queries": ["psychology of", "why you can't focus", "self improvement science"],
-        "subreddits": ["psychology", "socialskills", "selfimprovement", "productivity"],
+    # Money channel (The Detective Lex): 4 money sub-niches for a US audience
+    "markets": {
+        "youtube_queries": ["stock market news", "nvidia stock", "ai stocks"],
+        "subreddits": ["stocks", "investing", "StockMarket"],
         "keywords": [
-            "psycholog", "brain", "mindset", "narciss", "anxiety", "depress", "habit",
-            "behavior", "behaviour", "dopamine", "trauma", "personality", "adhd",
-            "introvert", "extrovert", "manipulat", "body language", "attachment",
-            "emotion", "mental health", "therapy", "therapist", "cognitive", "bias",
-            "relationship", "motivation", "stress", "loneli", "procrastinat",
-            "self-esteem", "confidence", "toxic", "gaslight", "memory", "sleep",
+            "stock", "stocks", "share price", "market", "nasdaq", "dow", "s&p", "earnings", "ipo",
+            "nvidia", "tesla", "apple", "microsoft", "amazon", "google", "alphabet", "meta", "openai",
+            "invest", "investor", "trading", "crypto", "bitcoin", "etf", "dividend", "valuation",
+            "trillion", "billion", "bubble", "crash", "rally", "chip", "semiconductor",
         ],
     },
-    "facts": {
-        "youtube_queries": ["how does it work explained", "why do we", "science explained"],
-        "subreddits": ["todayilearned", "Damnthatsinteresting", "interestingasfuck", "science"],
+    "billionaires": {
+        "youtube_queries": ["elon musk money", "billionaire net worth"],
+        "subreddits": ["Entrepreneur"],
         "keywords": [
-            "fact", "did you know", "history", "historic", "science", "scientist",
-            "space", "nasa", "planet", "asteroid", "comet", "ocean", "animal",
-            "species", "world record", "mystery", "discover", "ancient", "fossil",
-            "dinosaur", "archaeolog", "universe", "galaxy", "eclipse", "volcano",
-            "earthquake", "oldest", "largest", "smallest", "rarest", "weird",
+            "billionaire", "millionaire", "net worth", "richest", "wealth", "fortune",
+            "elon musk", "musk", "bezos", "zuckerberg", "jensen huang", "buffett", "warren buffett",
+            "bill gates", "sam altman", "ceo", "pay package", "salary", "rich",
         ],
     },
-    "finance": {
-        "youtube_queries": ["personal finance", "money mistakes", "credit card debt"],
-        "subreddits": ["personalfinance", "investing", "stocks", "Economics"],
+    "personal_finance": {
+        "youtube_queries": ["personal finance", "credit card debt", "money mistakes"],
+        "subreddits": ["personalfinance", "povertyfinance", "FinancialPlanning"],
         "keywords": [
-            "stock", "market", "invest", "money", "finance", "financial", "economy",
-            "economic", "inflation", "fed", "federal reserve", "interest rate",
-            "mortgage", "tax", "irs", "salary", "paycheck", "401k", "401(k)", "ira",
-            "retire", "crypto", "bitcoin", "dow", "s&p", "nasdaq", "recession",
-            "credit", "debt", "loan", "budget", "earnings", "rent", "housing",
-            "social security", "tariff", "savings", "wealth", "dividend", "bank",
-            "jobs report", "unemployment", "price", "gold", "millionaire", "billionaire",
+            "debt", "credit card", "credit score", "loan", "student loan", "mortgage", "rent",
+            "savings", "budget", "paycheck", "401k", "401(k)", "ira", "retire", "retirement",
+            "tax", "irs", "refund", "social security", "insurance", "bank", "fees", "scam",
+            "side hustle", "frugal", "emergency fund", "money",
+        ],
+    },
+    "economy": {
+        "youtube_queries": ["economy news", "fed interest rates"],
+        "subreddits": ["Economics"],
+        "keywords": [
+            "economy", "economic", "inflation", "recession", "federal reserve", "fed", "interest rate",
+            "rate cut", "tariff", "jobs report", "unemployment", "layoffs", "gdp", "prices",
+            "housing market", "gas prices", "grocery prices", "minimum wage", "dollar", "gold",
         ],
     },
 }

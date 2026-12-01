@@ -7,7 +7,21 @@ import hashlib
 from .scoring import Topic
 from .textutil import short_topic
 
+FIN = [
+    "This affects your money this week: {t}. Here's what it means in 30 seconds.",
+    "Everyone's talking about this — {t}. Here's what nobody is explaining.",
+    "If you have a paycheck, a 401(k), or any debt, watch this: {t}.",
+    "Follow the money: {t}.",
+    "Before you spend another dollar, look at this: {t}.",
+    "This headline sounds boring, but it could cost you: {t}.",
+]
+
 HOOKS = {
+    "markets": FIN + ["Wall Street doesn't want you to notice this: {t}."],
+    "billionaires": ["Where does the money actually come from? {t}.", "Follow the money: {t}.",
+                     "The number sounds fake, but it's real: {t}.", "Here's what the headlines leave out: {t}."],
+    "personal_finance": FIN,
+    "economy": FIN + ["This is why your bills keep going up: {t}."],
     "psychology": [
         "There's a psychological reason this is happening — {t}. And it says a lot about you.",
         "Your brain is tricking you right now. {t} — here's how.",
@@ -43,6 +57,10 @@ QUESTION_HOOKS = [
 QUESTION_WORDS = ("why", "how", "what")
 
 ANGLES = {
+    "markets": "What happened (with the real number) → why it happened → who it affects → what a normal person can learn. Add 'not financial advice'.",
+    "billionaires": "Follow the money: where the wealth really comes from, the number in context, the lesson for a normal person. No personal attacks.",
+    "personal_finance": "The trap → the real cost in dollars → the fix the viewer can do today. Add 'not financial advice'.",
+    "economy": "What changed → how it hits the viewer's wallet → what to do this month. Add 'not financial advice'.",
     "psychology": "Name the effect, show a relatable 3-second example, explain why the brain does it, end with one practical tip.",
     "facts": "Open on the most surprising claim, give the proof/source on screen, end with a 'bonus fact' to drive rewatches.",
     "finance": "What happened → who it affects (renters, savers, investors) → one action viewers can take today. Add 'not financial advice'.",
@@ -56,7 +74,7 @@ def _pick(options: list[str], seed: str, offset: int = 0) -> str:
 
 def add_hooks(topic: Topic) -> None:
     t = short_topic(topic.title)
-    pool = HOOKS.get(topic.niche, HOOKS["facts"])
+    pool = HOOKS.get(topic.niche, FIN)
     first = t.split()[0].lower() if t.split() else ""
     if first in QUESTION_WORDS:
         t_q = first + t[len(first):]          # "Why your brain…" -> "why your brain…"

@@ -1,8 +1,11 @@
 # Channel style guide — edit this file to change how every script is written
 
-CHANNEL: The Detective Lex (YouTube + Instagram, US audience)
+CHANNEL: The Detective Lex (YouTube + Instagram, US audience) — a MONEY channel.
+NICHE: money & finance for regular Americans: trending money stories (companies like Nvidia/Tesla, billionaires like Elon Musk, markets, AI money, tariffs, interest rates, the economy) and personal finance (debt, credit cards, saving, 401(k), taxes, scams).
+BRAND IDEA: "Follow the money." Every video is a money case Lex investigates: where the money comes from, where it goes, who pays, and what it means for the viewer's wallet.
+BUSINESS GOAL: YouTube AdSense + brand sponsorships. Content must be brand-safe, trustworthy and advertiser-friendly (finance sponsors care about accuracy and tone).
 HOST: Lex, a lynx detective. Lex is the ONLY narrator. Every video is a "Case" Lex investigates.
-SECOND CHARACTER: changes per topic (a girl, an old man, a boy, a worker...). Jake appears only when the topic needs him. Never two narrators — the second character does not narrate, Lex does.
+SECOND CHARACTER: changes per topic (a girl, an old man, a boy, a worker...). Jake appears only when the topic needs him (often as the everyday American whose wallet is affected). Never two narrators — the second character does not narrate, Lex does.
 
 LANGUAGE: American English only (US spelling, US words: "apartment", "vacation", "cell phone", "$"). Simple words a 12-year-old understands, but adult topics. Short sentences. Spoken, not written.
 
@@ -20,6 +23,14 @@ STRUCTURE (vary the order and the opening every video — never the same templat
 5. Mid-video re-hook ("but the strangest clue is still coming...").
 6. THE VERDICT: what's really going on + a simple 7-day plan or checklist.
 7. Reflective close tied to the viewer's life, then CTA: subscribe + "comment which case Lex should crack next".
+
+MONEY RULES (non-negotiable)
+- Lex is a detective, NOT a financial advisor. Never say "buy", "sell", "invest in", price targets, or "guaranteed". Explain, don't recommend specific stocks or crypto.
+- Say in the narration: "This isn't financial advice." (once near the start or the verdict).
+- Every number gets its source and date ("according to Reuters, November 2026"). News moves fast: never present old numbers as current.
+- Real people (Elon Musk, Jensen Huang...): report what they did/said with sources; no rumors, no insults, no fake quotes. Do not draw their real face as the main subject — use silhouettes, symbols, a generic CEO character, or their company HQ.
+- No real company logos as the main image subject; use generic buildings/products.
+- Turn every trending story into a lesson the viewer can use (the money mechanism + what it means for their paycheck, savings, debt, job or retirement).
 
 HEALTH / MONEY TOPICS
 - Lex is a detective, NOT a doctor or financial advisor. Present research with named sources. No treatment, dosage or investment advice.

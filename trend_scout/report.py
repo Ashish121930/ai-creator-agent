@@ -6,7 +6,8 @@ import datetime as dt
 from . import config
 from .scoring import Topic
 
-NICHE_EMOJI = {"psychology": "🧠", "facts": "🤯", "finance": "💰"}
+NICHE_EMOJI = {"markets": "📈", "billionaires": "🤑", "personal_finance": "💳", "economy": "🏦",
+               "psychology": "🧠", "facts": "🤯", "finance": "💰"}
 
 
 def _comp_label(t: Topic) -> str:
@@ -49,7 +50,7 @@ def render(topics: list[Topic], statuses: list[str], warnings: list[str],
             L.append("")
             L.append(f"## {i}. {t.title}")
             L.append("")
-            L.append(f"{NICHE_EMOJI.get(t.niche, '')} **{t.niche.title()}** · "
+            L.append(f"{NICHE_EMOJI.get(t.niche, '')} **{t.niche.replace('_', ' ').title()}** · "
                      f"**Score {round(t.score * 100)}/100**")
             L.append("")
             L.append(f"- **Growth:** {_growth_label(t.growth)}")
