@@ -242,6 +242,7 @@ def run(topic: str, minutes: int = 9, case_no: str = "") -> Path:
     script = write(g, brief, minutes, case_no or "next")
     review: dict = {}
     rounds = 0
+    best = None  # (rank, script, review, round)
     for rounds in range(MAX_REWRITES + 1):
         print("3/3 Editor review" + (f" (after rewrite {rounds})" if rounds else ""), flush=True)
         review = judge(g, brief, script, minutes)
@@ -250,7 +251,11 @@ def run(topic: str, minutes: int = 9, case_no: str = "") -> Path:
         target = minutes * 150
         print(f"   score {score}/10 · {words} words (target {target})", flush=True)
         long_enough = words >= 0.85 * target
-        good = score >= PASS_SCORE and not review.get("invented_claims") and long_enough
+        too_long = words > 1.35 * target
+        rank = (long_enough and not too_long, not review.get("invented_claims"), score)
+        if best is None or rank > best[0]:
+            best = (rank, script, review, rounds)
+        good = score >= PASS_SCORE and not review.get("invented_claims") and long_enough and not too_long
         if good or rounds == MAX_REWRITES:
             break
         fixes = "\n".join(f"- {f}" for f in review.get("fixes", []))
@@ -259,10 +264,13 @@ def run(topic: str, minutes: int = 9, case_no: str = "") -> Path:
                      f"add exhibits, second-character mini-stories, examples and try-it-now moments, "
                      f"all backed by the brief.\n") + fixes
         bad = "\n".join(f"- REMOVE or fix: {c}" for c in review.get("invented_claims", []))
+        if too_long:
+            fixes = f"- TOO LONG: {words} words. Tighten to about {target} words without losing facts or fixes.\n" + fixes
         prev = json.dumps(script)[:40000]
         script = write(g, brief, minutes, case_no or "next",
                        extra=f"Improve this previous draft:\n{prev}\n\nEditor fixes to apply:\n{fixes}\n{bad}")
 
+    _, script, review, rounds = best
     day = dt.date.today().isoformat()
     name = f"{day}-{slugify(script.get('case_title', topic))}"
     out_dir = ROOT / "scripts"
