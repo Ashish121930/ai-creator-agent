@@ -9,7 +9,7 @@ import time
 import requests
 
 BASE = "https://generativelanguage.googleapis.com/v1beta/"
-SKIP_WORDS = ("tts", "image", "embedding", "audio", "live", "vision", "aqa", "robotics", "computer-use", "nano")
+SKIP_WORDS = ("tts", "image", "embedding", "audio", "live", "vision", "aqa", "robotics", "computer-use", "nano", "customtools", "gemma")
 
 
 class GeminiError(Exception):
@@ -75,7 +75,7 @@ class Gemini:
         if json_mode:
             body["generationConfig"]["responseMimeType"] = "application/json"
 
-        order = [self.model] if self.model else self.models[:5]
+        order = ([self.model] + [m for m in self.models if m != self.model]) if self.model else self.models[:10]
         last = ""
         for model in order:
             for attempt in range(3):
@@ -107,7 +107,7 @@ class Gemini:
                     sources.append({"title": web.get("title", ""), "uri": web["uri"]})
             self.model = model
             return text, sources
-        raise GeminiError("All Gemini models failed. Last error: " + last)
+        raise GeminiError("All Gemini models failed:\n  " + "\n  ".join(l[:160].replace("\n", " ") for l in self.log[-10:]))
 
 
 def parse_json(text: str):

@@ -60,8 +60,7 @@ def research(g: Gemini, topic: str) -> tuple[str, list[dict], bool]:
                                    search=True, temperature=0.4)
         return text, sources, True
     except GeminiError as e:
-        if "SEARCH_UNSUPPORTED" not in str(e):
-            raise
+        print("   Search-grounded research failed, falling back to model knowledge:\n  " + str(e)[:800])
         text, _ = g.generate(RESEARCH_PROMPT.format(topic=topic) +
                              "\n(Search is unavailable: write from knowledge and mark every fact 'VERIFY'.)",
                              system=style_guide(), temperature=0.4)
@@ -226,7 +225,7 @@ def to_markdown(topic: str, s: dict, review: dict, sources: list[dict], searched
 
 def run(topic: str, minutes: int = 9, case_no: str = "") -> Path:
     g = Gemini()
-    print(f"Models to try: {', '.join(g.models[:5])}")
+    print(f"Models to try: {', '.join(g.models[:10])}")
     print(f"1/3 Researching: {topic}")
     brief, sources, searched = research(g, topic)
     print(f"   {len(sources)} web sources · model {g.model}")
