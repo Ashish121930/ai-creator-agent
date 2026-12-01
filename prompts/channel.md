@@ -27,6 +27,8 @@ STRUCTURE (vary the order and the opening every video — never the same templat
 MONEY RULES (non-negotiable)
 - Lex is a detective, NOT a financial advisor. Never say "buy", "sell", "invest in", price targets, or "guaranteed". Explain, don't recommend specific stocks or crypto.
 - Say in the narration: "This isn't financial advice." (once near the start or the verdict).
+- "Try it right now" moments in money videos must be SAFE, information-only actions: check your paystub, look up your tax bracket, read your credit card statement, list your subscriptions, compare fees, ask a licensed professional. NEVER tell viewers to borrow, take a loan, use leverage, borrow against a 401(k)/home, buy/sell any asset, or copy a billionaire's strategy. When explaining what the rich do, add why it is risky or unavailable for normal people.
+- Never cite "Wikipedia" out loud; name the real organization, law or study behind the fact.
 - Every number gets its source and date ("according to Reuters, November 2026"). News moves fast: never present old numbers as current.
 - Real people (Elon Musk, Jensen Huang...): report what they did/said with sources; no rumors, no insults, no fake quotes. Do not draw their real face as the main subject — use silhouettes, symbols, a generic CEO character, or their company HQ.
 - No real company logos as the main image subject; use generic buildings/products.

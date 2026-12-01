@@ -139,7 +139,7 @@ Score each 0-10:
 - originality: fresh angle and structure, not a generic listicle
 - retention: re-hooks, open loops, pacing
 - language: natural spoken American English, simple words
-- policy: YouTube-safe; health/money disclaimer in the narration when needed; Lex never acts as a doctor or advisor
+- policy: YouTube-safe; health/money disclaimer in the narration when needed; Lex never acts as a doctor or advisor. Score 0-4 if ANY line tells viewers to borrow, take a loan, use leverage, buy/sell an asset, or copy a risky strategy — list such lines in invented_claims so they are removed
 - visuals: scenes are clear, concrete, ~3-4s each, captions present
 - length: spoken words close to the target ({words})
 
