@@ -18,7 +18,7 @@ NICHES = {
         "youtube_queries": ["psychology facts", "dark psychology", "human behavior explained"],
         "subreddits": ["psychology", "socialskills", "selfimprovement", "productivity"],
         "keywords": [
-            "psycholog", "brain", "mind", "narciss", "anxiety", "depress", "habit",
+            "psycholog", "brain", "mindset", "narciss", "anxiety", "depress", "habit",
             "behavior", "behaviour", "dopamine", "trauma", "personality", "adhd",
             "introvert", "extrovert", "manipulat", "body language", "attachment",
             "emotion", "mental health", "therapy", "therapist", "cognitive", "bias",
@@ -77,3 +77,15 @@ WEIGHTS = {
 }
 TOP_N = 10
 MIN_PER_NICHE = 2              # guarantee each niche gets at least this many (if available)
+
+# ---------------------------------------------------------------------------
+# Filters: skip videos that are not for a US English audience, or off-niche
+# ---------------------------------------------------------------------------
+# Videos whose audio language is set and is NOT one of these are skipped
+ALLOWED_AUDIO_LANGS = ("en",)
+# Titles/channels containing any of these words are skipped (lowercase)
+BLOCK_WORDS = [
+    "hindi", "india", "indian", "telugu", "tamil", "bangla", "urdu", "marathi",
+    "zee", "awaaz", "nifty", "sensex", "rupee",
+    "gta", "fortnite", "minecraft", "roblox", "free fire", "bgmi",
+]

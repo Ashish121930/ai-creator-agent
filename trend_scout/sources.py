@@ -122,10 +122,20 @@ def _parse_iso(s: str) -> dt.datetime:
     return dt.datetime.fromisoformat(s.replace("Z", "+00:00"))
 
 
+def _blocked(text: str) -> bool:
+    t = text.lower()
+    return any(re.search(r"\b" + re.escape(w) + r"\b", t) for w in config.BLOCK_WORDS)
+
+
 def _video_to_candidate(v: dict, niche: str, source: str) -> Candidate | None:
     sn, st = v.get("snippet", {}), v.get("statistics", {})
     raw = sn.get("title", "")
     if not mostly_english(raw):
+        return None
+    lang = (sn.get("defaultAudioLanguage") or sn.get("defaultLanguage") or "").lower()
+    if lang and not lang.startswith(config.ALLOWED_AUDIO_LANGS):
+        return None
+    if _blocked(raw + " " + sn.get("channelTitle", "")):
         return None
     title = clean_title(raw)
     if len(tokens(title)) < 2:
@@ -232,7 +242,7 @@ def fetch_reddit(client_id: str, client_secret: str, user_agent: str) -> list[Ca
                 if d.get("stickied") or d.get("over_18"):
                     continue
                 title = clean_title(d.get("title", ""))
-                if len(tokens(title)) < 3 or not mostly_english(title):
+                if len(tokens(title)) < 3 or not mostly_english(title) or _blocked(title):
                     continue
                 created = dt.datetime.fromtimestamp(d.get("created_utc", 0), dt.timezone.utc)
                 hrs = hours_since(created)
