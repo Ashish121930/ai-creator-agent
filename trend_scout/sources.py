@@ -315,3 +315,30 @@ def fetch_google_trends() -> list[Candidate]:
             velocity=traffic / hrs, extra={"query": query},
         ))
     return cands
+
+
+# ---------------------------------------------------------------------------
+# Wikipedia most-viewed articles (official Wikimedia API, no key)
+# ---------------------------------------------------------------------------
+def fetch_wikipedia_top() -> list[Candidate]:
+    day = now_utc() - dt.timedelta(days=1)
+    url = (f"https://wikimedia.org/api/rest_v1/metrics/pageviews/top/en.wikipedia.org/all-access/"
+           f"{day:%Y/%m/%d}")
+    r = _request("GET", url, headers={"User-Agent": "trend-scout/1.0 (github.com/Ashish121930/ai-creator-agent)"})
+    r.raise_for_status()
+    arts = r.json()["items"][0]["articles"][:300]
+    cands = []
+    for a in arts:
+        title = a["article"].replace("_", " ")
+        if title.startswith(("Special:", "Main Page", "Wikipedia:", "File:", "Portal:")):
+            continue
+        niche = classify(title, config.NICHES)
+        if not niche or _blocked(title):
+            continue
+        cands.append(Candidate(
+            title=title, niche=niche, source="Wikipedia most-viewed", family="wiki",
+            url="https://en.wikipedia.org/wiki/" + a["article"],
+            metric=f"{fmt_num(a['views'])} Wikipedia views yesterday (#{a['rank']})",
+            velocity=a["views"] / 24,
+        ))
+    return cands

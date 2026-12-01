@@ -91,7 +91,8 @@ def classify(text: str, niches: dict, min_hits: int = 1) -> str | None:
     text_l = text.lower()
     best, best_hits = None, min_hits - 1
     for niche, cfg in niches.items():
-        hits = sum(1 for kw in cfg["keywords"] if re.search(r"\b" + re.escape(kw), text_l))
+        hits = sum(1 for kw in cfg["keywords"]
+                   if re.search(r"\b" + re.escape(kw) + (r"\b" if len(kw) <= 5 else ""), text_l))
         if hits > best_hits:
             best, best_hits = niche, hits
     return best

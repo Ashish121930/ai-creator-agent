@@ -104,6 +104,11 @@ def gather(study_queries: list[str], wiki_queries: list[str], news_queries: list
         for s in wikipedia(q):
             if s["url"] not in seen:
                 seen.add(s["url"]); out.append(s)
+    try:
+        from .econdata import snapshot
+        out += snapshot()
+    except Exception as e:
+        print(f"   official data skipped: {e}")
     for i, s in enumerate(out, 1):
         s["id"] = f"S{i}"
     return out

@@ -62,6 +62,13 @@ def gather() -> tuple[list, list[str], "sources.YouTube | None"]:
         statuses.append("⏭️ Reddit skipped (no REDDIT_CLIENT_ID / REDDIT_CLIENT_SECRET)")
 
     try:
+        got = sources.fetch_wikipedia_top()
+        cands += got
+        statuses.append(f"✅ Wikipedia most-viewed: {len(got)} money matches")
+    except Exception as e:
+        statuses.append(f"❌ Wikipedia failed: {e}")
+
+    try:
         got = sources.fetch_google_trends()
         cands += got
         statuses.append(f"✅ Google Trends: {len(got)} niche matches")
