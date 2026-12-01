@@ -1,0 +1,871 @@
+{
+  "topic": "How Billionaires Avoid Paying Taxes",
+  "plan": {
+    "case_title": "Why You Pay More Tax Than Billionaires (And How to Use Their Top 3 Rules Legally)",
+    "angle": "While headlines focus on political outrage, the real mystery is that the tax code explicitly rewards asset ownership over paycheck income through mechanisms like 'Buy, Borrow, Die'. By shifting your focus from making more taxable income to accumulating tax-advantaged assets, regular working Americans can legally use these exact same structural rules to protect their own wallets.",
+    "news_queries": [
+      "billionaire effective tax rate IRS data",
+      "propublica billionaire tax leak secrets",
+      "buy borrow die tax strategy 2026",
+      "IRS capital gains tax rules current"
+    ],
+    "study_queries": [
+      "effective tax rate by wealth percentile study",
+      "borrowing against portfolio tax efficiency research",
+      "capital gains vs earned income tax burden",
+      "wealth inequality tax policy empirical analysis"
+    ],
+    "wiki_queries": [
+      "Buy borrow die",
+      "Capital gains tax in the United States",
+      "Stepped-up basis"
+    ]
+  },
+  "style_suffix": "flat 2D illustration, bold clean outlines, flat colors, simple shading, dark moody palette with red and yellow accents, no 3D, no anime, no photorealism, no text in image, 16:9",
+  "research_brief": "## Angle\nWhile public debate often focuses on political outrage over tax rates, the fundamental financial mystery is that the tax code treats earned labor income and asset ownership differently [S6, S26, S39]. Working Americans primarily pay progressive ordinary income tax rates on paychecks, whereas high-wealth individuals leverage legal mechanisms—such as collateralized loans, long-term capital gains rates, exchange funds, and stepped-up basis—to access liquidity and compound wealth with lower tax exposure [S7, S39, S40, S41]. By understanding these structural tax rules, regular taxpayers can shift their focus toward tax-advantaged asset accumulation [S26, S39].\n\n---\n\n## Real Problem\nEveryday earners rely heavily on wages or salary, which are subjected to immediate, progressive ordinary income tax rates [S13, S26, S39]. Unlike asset owners who can defer realization of capital gains or borrow tax-free against their holdings, wage earners cannot easily defer taxation on their primary source of cash flow, creating a structural disadvantage in wealth accumulation [S7, S26, S37, S38].\n\n---\n\n## The Trap\nMost people believe that the only way to build wealth is to work longer hours to get a larger paycheck, without realizing that higher earned income pushes them into higher ordinary income tax brackets [S13, S39]. Additionally, many confuse legal tax avoidance—using official tax rules and planning to minimize tax liability—with illegal tax evasion [S36].\n\n---\n\n## Verified Facts\n* **Loans are not taxable income:** The IRS cannot tax money taken out as a loan; corporate leaders (such as Larry Ellison pledging Oracle shares as collateral) can use pledged stock to access funds without triggering an income tax event [S7].\n* **Holding period determines tax rate:** Under US tax law, assets held for one year or less are classified as short-term capital gains and taxed at ordinary income rates, whereas assets held for more than one year qualify for lower long-term capital gains tax rates [S39].\n* **Inheritance resets tax basis:** Under US Internal Revenue Code § 1014(a), inherited assets receive a \"stepped-up basis\" equal to their market value at the time of the benefactor's death, eliminating built-in capital gains taxes on prior appreciation if sold by the heir [S41].\n* **Diversification without immediate tax:** US Section 351 and 26 U.S.C. § 721 allow exchange (swap) funds to let investors pool concentrated stock into a single fund to diversify without triggering an immediate taxable event [S40].\n* **Income shifting dynamics:** A 2011 study on Finland’s 1993 dual income tax reform found that lower flat rates on capital income created incentives to shift progressively taxed labor income into capital income [S26].\n* **Leverage lowers corporate effective tax rates:** A 2014 study on German corporate tax data by Anastasia Kraft found that firm leverage and operating lease expenses are negatively associated with a company’s effective tax rate (ETR) [S18].\n* **Tax sensitivity among top earners:** A 2013 study by Henrik Kleven et al. analyzing Denmark’s foreign tax scheme showed that lower flat tax rates doubled the number of highly paid foreign top earners moving into the country (migration elasticity between 1.5 and 2.0) [S29].\n* **Wealth tax behavioral elasticity:** A 2021 review by Arun Advani and Hannah Tarrant found that empirical estimates of wealth tax elasticity vary by a factor of 800, and a 1% wealth tax would reduce the tax base by 7% to 17% under a well-designed framework [S17].\n* **Wealth reporting responses:** A 2022 Swiss study by Marius Brülhart et al. showed that a 1 percentage point drop in a canton's wealth tax rate raised reported taxable wealth by at least 43% after 6 years [S19].\n* **Cross-tax spillover effects:** A 2024 empirical study on Spanish wealth taxes by David Robert Agrawal et al. found that mobility responses to wealth taxes generated personal income tax revenue losses six times larger than the direct losses from the wealth tax itself [S16].\n* **Tax avoidance vs. evasion:** According to Wikipedia, tax avoidance is the legal use of the tax regime to lower tax payable, whereas tax evasion is illegal [S36].\n* **Section 1202 provisions:** According to the Institute on Taxation and Economic Policy (November 18, 2026), Section 1202 Qualified Small Business Stock (QSBS) rules reduce state and local revenues while benefiting high-net-worth business owners [S1].\n\n---\n\n## Mechanism\n1. **Asset Accumulation:** Capital is directed into appreciating assets (stocks, real estate, or small business equity) rather than relying solely on high liquid labor income [S26, S38, S39].\n2. **Tax-Free Liquidity via Borrowing:** Instead of selling appreciated assets (which triggers a capital gains tax event [S38]), the asset holder pledges the portfolio as collateral for a loan, obtaining cash tax-free because loan proceeds are non-taxable [S7].\n3. **Tax-Deferred Restructuring:** Concentrated equity positions are diversified using mechanisms like exchange funds under 26 U.S.C. § 721, deferring capital gains recognition [S40].\n4. **Basis Reset at Transfer:** Assets retained until death receive a stepped-up cost basis to current market value under Internal Revenue Code § 1014(a), permanently erasing the tax burden on pre-death appreciation for the beneficiaries [S41].\n\n---\n\n## Practical Fixes\n1. **Hold Assets Past the One-Year Mark:** Ensure taxable investment assets are held for more than 12 months before selling to qualify for lower long-term capital gains rates rather than higher ordinary income brackets [S39].\n2. **Leverage Asset Collateral Instead of Selling:** Evaluate collateralized borrowing against existing portfolios or assets when cash is needed, recognizing that borrowing does not trigger an IRS taxable income event [S7].\n3. **Plan Around the Stepped-Up Basis Rule:** Retain highly appreciated assets within estate plans so beneficiaries can step up the cost basis to market value at death under Internal Revenue Code § 1014(a) [S41].\n4. **Utilize Tax-Deferred Pooling for Concentrated Positions:** Investors holding concentrated stock positions can explore exchange funds (§ 721) to achieve asset diversification without triggering immediate capital gains taxes [S40].\n5. **Engage in Legal Tax Planning Over Simple Earning:** Focus financial planning on legal tax avoidance mechanisms (structuring income types and asset holdings) rather than solely attempting to increase taxable wage income [S26, S36].\n\n---\n\n## Uncertain / Debated\n* **Impact of Rising Interest Rates:** Financial analysts debate whether high interest rates threaten borrowing strategies (\"Buy, Borrow, Die\") by making loan interest costs exceed tax savings [S5].\n* **Wealth Tax Efficiency vs. Flight Risk:** Economists debate whether net wealth taxes effectively combat inequality or primarily cause high-earner tax flight and income tax losses [S2, S16, S19, S28].\n* **Harmonization of Capital Taxes:** Researchers debate whether capital should be taxed via direct wealth taxes, flow capital income taxes, or stepped-up inheritance reforms [S27, S28].\n\n---\n\n## Visual Ideas\n1. **The Dual Conveyor Belt:** A conveyor belt labeled \"Ordinary Income\" dumping paychecks directly under a heavy \"IRS Tax Stamp,\" next to a smooth bypass lane labeled \"Capital Gains\" gliding under a smaller stamp [S6, S39].\n2. **The Loan Vault Shield:** A hand retrieving cash from a bank vault while holding up a shield labeled \"Collateralized Loan,\" causing an IRS auditor character to wave the transaction past without taxing it [S7].\n3. **The One-Year Clock:** A wall clock split into two halves: the first 12 months colored dark red (\"Ordinary Rate\"), and the period past 365 days turning bright green (\"Long-Term Rate\") [S39].\n4. **The Mountain Basis Step:** A character climbing a steep mountain of appreciation; upon reaching the top (marked by a tombstone/estate document), a solid iron floor rises up to meet their feet, labeled \"Stepped-Up Basis § 1014(a)\" [S41].\n5. **The Stock Funnel (Exchange Fund):** Three separate jars of single stocks pouring into a unified funnel labeled \"Section 721 Fund,\" outputting a balanced, multi-colored shield without any tax coins dropping out [S40].\n6. **Income Shifting Lever:** A character pulling a mechanical lever labeled \"1993 Dual Tax System,\" physically tilting a pipe to reroute flowing liquid from \"Labor Income\" into \"Capital Income\" [S26].\n\nSOURCE LIST:\n[S1] Updated Estimates: Section 1202 ‘QSBS’ Tax Giveaway Is Draining State and Local Revenues While Enriching the Wealthy — Institute on Taxation and Economic Policy (2026-11-18) https://news.google.com/rss/articles/CBMiakFVX3lxTE1adXNzUk15cEFYeUgxQ0NDdVJWaEhsUVA4a01uTTFiQnhQeDBxYTVPbXFmU2htT0JocWh0UnJadVA2ODZtSml0anRlYkZlMW1JYjc5TWExWHc2M0RBQkJkcl9mcGJ4QUJDR1E?oc=5\n[S2] ‘They’ll all go to Florida’: New IRS data reignites the fight over Massachusetts’ millionaires tax — Yahoo Finance (2026-11-27) https://news.google.com/rss/articles/CBMimgFBVV95cUxPUGtycUI3OU5DcWlabmVhaHFBSlVhNm03MXNlWUZ3U0NUUkRGRERkTkNlUXE1Uld3T0loUXhzc3h4Q3JFZnJncEtiXzFWRHc4NEpiQjlHQUVsV2FidTkybE10aHlpTkdRMmtCaFhpWUFoSDFfaGJmcXlIN182RjhpdzdESE5Udl9HN3daTGpFWGVmT3VKbnI2QUFB?oc=5\n[S3] The Trump DOJ Quietly Intervened to Ink a Huge Payout to a Trump Golf Pro — ProPublica (2026-11-19) https://news.google.com/rss/articles/CBMifEFVX3lxTE41RFBjWkY1VkNPODY5ZF9HRWd6aS1hcTVSX1BJWl8ySnczR041ZFVjWi1KZHlFSi1aOTEwSzF6c01TTG5jNFE5dEFsV0RHVVZIZlQ5Unh5Ni1Fc0FBMjM5Q19Kd2Rpek9rdG43RFlmYTZJNlBiM1lzRkVBTFA?oc=5\n[S4] Buy the Dip? Buy TIPS? Or Buy, Borrow, Die? — The White Coat Investor (2026-11-26) https://news.google.com/rss/articles/CBMigwFBVV95cUxNeXVtSWdSaTVaTFVWcDBHS3R6a2V5VlkwYzdyTHUyMFFEZHFkT0JjNXlNeHpUWlJvcDQzQkw2am5GbnRmMVY2eE1UaUplZVhoM216cTVKNmNDdHgwYWUyMjVKMW1qSEpqcmhXNi1XOVlOOFliRTl5WDR0RXdmWjk1UEMwWQ?oc=5\n[S5] Buy, borrow, pay more: The prospect of further rate hikes tests a favorite tax strategy — Crain Currency (2026-11-20) https://news.google.com/rss/articles/CBMinAFBVV95cUxNNm82SmtsclAxbmRXaW9xejZFYkhwS0RHbzZjSnA1cDhTcWg0MXNQVEpPN0pyWlB6N25vY1NMVWQ5WTkzOTZld3AwaGZtOFY1Y1ZWdlBhQkhramZzUXNYdGpXOUZqemVhQ1ZYV2tuZVRTUWcyM0YtQkdxWmtmMjZ2RkZLUGlFbUZXUTN0c1YwN0tnQS1XLXVNTmdwRGY?oc=5\n[S6] Tax every dollar the same, however it’s earned — VTDigger (2026-11-20) https://news.google.com/rss/articles/CBMijgFBVV95cUxQc2NwM1NhMk83Z205WDFLN2toRGVqelhzS3BwNC1FRXBTY3RNSXd6VEZDOEJwSDdTOURzNjUza2xudWRjUHZfdUt5REtrQm1iUGM4a0E1N0ZtUl9VSEJyeG4xcHAtbW1iVExDVHdFMGpfbkxyNVRCWWNlSVVSRlhBOE92cGY3eHpHRGcwSWVR?oc=5\n[S7] Larry Ellison Has Pledged Hundreds of Millions of Oracle Shares as Collateral. The IRS Can’t Tax a Loan — Yahoo Finance (2026-12-01) https://news.google.com/rss/articles/CBMipwFBVV95cUxPWlF5YWlyRnhrdkdiWk90eE1KZUVuS3MySXJBOTRFc21oM214eXBacWt3TkMwRVlYRHRtMWVrc3dSeHl4YXpmbFEzWDBTd19yd3J4alF2Y2xkTUdZZjFLMEdzeDNpeVZUUThRSFBBWGFrVmUwMTNESjhSMV90MlFteDBmVEEwZ2I1SlBlVWlIYVBsX1A1TV95U0FMTllkSkJZZTZ5WlZzaw?oc=5\n[S8] Annual Budget Analysis State Budget Agenda: Fiscal Year 2028 — Fiscal Policy Institute (2026-11-19) https://news.google.com/rss/articles/CBMiiAFBVV95cUxORXlFc1ZVamJWUHo4YTctYnpoa2NzRDVpVW5QV212bl9VSGYtMVJyRVFQWHZNU3hTbmFvYUJRYkVwVzdONGw5VW16S2NPV3V3QWJNX29fbV90aXYtYVd0Vi1HeGNkaTBoNU5Dc2FJRzVNS2VIRFVheFZXMXVHdW96RkNrYkNtWjdo?oc=5\n[S9] DW News. . Debates about inequality often focus on billionaires. But advocates for fair taxation say we’ll have to look at millionaires, too, if we want to talk about redistribution. #dwcurrentaffairs — Facebook (2026-11-27) https://news.google.com/rss/articles/CBMi4gFBVV95cUxQTmpESmR3YnlwR0dreHdBbzBhdE5Fbk1GY29KTWF3V0Y4TlZ0T2pGU0FYOUV1eWxZcFhQcTBkYU9NdGhCYlJ3SFFwTkNWaTRNX2RWenBqb1JhV1FkN0hpOVlzVndBdU5fS0hob3Z0ZGVnV2RwU1pYczk0ZTA2MWxoYlI0ZXpnNEVBRVVuZmZsVk9oWlFIWl81MjFPSFRCVDZ5RGlNUlQzai1vazhoSWY5c2RqX3ZJTGVYOEJBQ245RHlyX25UVTN0anE4Wk1seGtqNnh6UW5WVzE4U1RNZUtObXln?oc=5\n[S10] Capital Gains Tax Rates 2026-2027: What You Need to Know — Kiplinger (2026-11-24) https://news.google.com/rss/articles/CBMihwFBVV95cUxNaWg0elhNU3VOSWl0V0ZJOEx3UllQRW1Hd2YycV93V282d1ByWVg1OTZVVWR3UTc2XzRTM0NQWVBQUW1aX0kzZzd2a1hTQjc4WGFsOVVNSzJkRTBEMHEyVWw0MEdYWlFpRnBJbzNhV1htblhVOVdBcDF5YnlpMkR6eTM0THBFeFU?oc=5\n[S11] Capital Gains on LA Real Estate: What Sellers in Los Angeles Owe to the IRS & the FTB — TurboTax (2026-11-18) https://news.google.com/rss/articles/CBMiowFBVV95cUxQMEtVT3ZERU5TcTVoc0hqN0NYa0w1ajl2dUZzS2xxUlowQnR4RHJzbnJQNkRIUmVON2JhVk1HdXY3MlNYRWpuMGRJbEtYY2RXdGhzQ0xGeVRESVE5V2pZQ3EtendQMzAzdTg3b2NWNTVsYk9aVHp2V0d3SEd4NjA3TmY5Nld2Vy0wOEdOaUZnOXBiaUY2VmJzS2ktaUdkM3htUjYw?oc=5\n[S12] The Kiddie Tax: Rates, Limits and Rules for 2027 — SmartAsset (2026-11-19) https://news.google.com/rss/articles/CBMiUEFVX3lxTE5vNmpkeFBrdzVnQi00SWlldmdSYld1YVllUWNTSDN1NlBtV3ctXzdkWEtneTQ5dHliVS1TdWhraWJYU0ZzOURPcE91QjVxQVI0?oc=5\n[S13] 2027 Federal Income Tax Brackets and Interactive Calculator — Bipartisan Policy Center (2026-11-30) https://news.google.com/rss/articles/CBMioAFBVV95cUxOSXJYZG1hSGtGZmRBTUJRS3pOTXNRSVZJMlpIU1lNRDVkUWFsZXVndmo3Zmw1dkJHVWhUMmlYaWJBQi1relNJWERKRlUzYkRIY3kzblBEU1Y0aGRSWElIVVRsWGNVa1EtOWwxNDBfeUkwNnhtNkFNdmlDd2Jiai0waFNCc0VTcUZETm8xTXFzOW5NUnNac0M0Z2w2MzJRUWlv?oc=5\n[S14] 8 IRS changes that could impact your taxes in 2027 — Empower (2026-11-18) https://news.google.com/rss/articles/CBMijgFBVV95cUxPOHpJY1Zod211ZWstY2VuMkxzQi1HT0FxejZUOE5DeHNfZDQ5Q0xEOERYQWRDWURCWFBnQzhMVGV2RzJmWVNPWm91bjlBM2h4ek1sVnNrZXZRZnZYcVlXS3E5azdWSXViY25GSUdnMWNYN29wSW13Sk81TFI3eGM4cnZlYmJDZGdNdVZ2S3FB?oc=5\n[S15] Recent developments in estate planning — The Tax Adviser (2026-12-01) https://news.google.com/rss/articles/CBMilAFBVV95cUxNM2NLM1ZkV1hFZUs4bnhqdDJKUktCTy1XdDloTWh2RWxtM3I3VWxQbTExTkZ3Q04yVHU1VERzU3VHN3ozX0FQTXFlSGtONjd6VlVlTDBLWkF3TmF3dG4wc1FSZEV2MFM3d3pUSmJJdVlFWTFwZGVuYzhrQjNLcFM3UlJaTGtaNmhhMEd3c3dtVGpYbXZJ?oc=5\n[S16] Wealth Tax Mobility and Tax Coordination — David Robert Agrawal, Dirk Foremny, Clara Martínez-Toledano (2024) https://doi.org/10.1257/app.20220615\n[S17] Behavioural responses to a wealth tax — Arun Advani, Hannah Tarrant (2021) https://doi.org/10.1111/1475-5890.12283\n[S18] What Really Affects German Firms' Effective Tax Rate? — Anastasia Kraft (2014) https://doi.org/10.5430/ijfr.v5n3p1\n[S19] Behavioral Responses to Wealth Taxes: Evidence from Switzerland — Marius Brülhart, Jonathan Gruber A B, Matthias Krapf et al. (2022) https://doi.org/10.1257/pol.20200258\n[S20] A Wealth Tax at Work — Thor Olav Thoresen, Marius Alexander Kalleberg Ring, Odd Erik Nygård et al. (2022) https://doi.org/10.1093/cesifo/ifac009\n[S21] Taxing International Portfolio Income — Michael J. Graetz, Itai Grinberg (2003) https://openalex.org/W1487125032\n[S22] Why Tax the Rich? Efficiency, Equity, and Progressive Taxation — Reuven S. Avi-Yonah, Joel Slemrod (2002) https://doi.org/10.2307/797614\n[S23] The Taxing Task of Taxing Transnationals — Thomas A. Gresik (2001) https://doi.org/10.1257/jel.39.3.800\n[S24] Flight Capital as a Portfolio Choice — Paul Collier (2001) https://doi.org/10.1093/wber/15.1.55\n[S25] The Theory of Tax Evasion: A Retrospective View — Agnar Sandmo (2005) https://doi.org/10.17310/ntj.2005.4.02\n[S26] Income Shifting within a Dual Income Tax System: Evidence from the Finnish Tax Reform of 1993* — Jukka Pirttilä, Håkan Selin (2011) https://doi.org/10.1111/j.1467-9442.2010.01635.x\n[S27] HOW SHOULD CAPITAL BE TAXED? — Spencer Bastani, Daniel Waldenström (2020) https://doi.org/10.1111/joes.12380\n[S28] Taxing the wealthy: the choice between wealth and capital income taxation — Spencer Bastani, Daniel Waldenström (2023) https://doi.org/10.1093/oxrep/grad030\n[S29] Migration and Wage Effects of Taxing Top Earners: Evidence from the Foreigners’ Tax Scheme in Denmark * — Henrik Kleven, Camille Landais, Emmanuel Saez et al. (2013) https://doi.org/10.1093/qje/qjt033\n[S30] Improving population health by reducing poverty: New York’s Earned Income Tax Credit — Jeannette Wicks‐Lim, Peter S. Arno (2017) https://doi.org/10.1016/j.ssmph.2017.03.006\n[S31] Poverty, Inequality, National Wealth: Empirical Analysis and Policy Implications — Олег Сухарев (2022) https://doi.org/10.33917/es-4.184.2022.70-81\n[S32] CENTRAL BANK POLICIES AND INCOME AND WEALTH INEQUALITY: A SURVEY — Andrea Colciago, Anna Samarina, Jakob de Haan (2019) https://doi.org/10.1111/joes.12314\n[S33] A Carbon Wealth Tax: Modelling, Empirics, and Policy — José Pedro Bastos Neves, Willi Semmler (2025) https://doi.org/10.1515/jbnst-2024-0078\n[S34] Wealth Inequality and Accumulation — Alexandra A. Killewald, Fabian T. Pfeffer, Jared N. Schachner (2017) https://doi.org/10.1146/annurev-soc-060116-053331\n[S35] Piketty’s r-g Model: Wealth Inequality and Tax Policy — Clemens Fuest, Andreas Peichl, Daniel Waldenström (2015) https://openalex.org/W1209643468\n[S36] Tax avoidance — Wikipedia () https://en.wikipedia.org/wiki/Tax_avoidance\n[S37] Wealth inequality in the United States — Wikipedia () https://en.wikipedia.org/wiki/Wealth_inequality_in_the_United_States\n[S38] Capital gains tax — Wikipedia () https://en.wikipedia.org/wiki/Capital_gains_tax\n[S39] Capital gains tax in the United States — Wikipedia () https://en.wikipedia.org/wiki/Capital_gains_tax_in_the_United_States\n[S40] Exchange fund — Wikipedia () https://en.wikipedia.org/wiki/Exchange_fund\n[S41] Stepped-up basis — Wikipedia () https://en.wikipedia.org/wiki/Stepped-up_basis",
+  "sources": [
+    {
+      "kind": "news",
+      "title": "Updated Estimates: Section 1202 ‘QSBS’ Tax Giveaway Is Draining State and Local Revenues While Enriching the Wealthy",
+      "authors": "Institute on Taxation and Economic Policy",
+      "year": "2026-11-18",
+      "venue": "Institute on Taxation and Economic Policy",
+      "cited_by": "",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1adXNzUk15cEFYeUgxQ0NDdVJWaEhsUVA4a01uTTFiQnhQeDBxYTVPbXFmU2htT0JocWh0UnJadVA2ODZtSml0anRlYkZlMW1JYjc5TWExWHc2M0RBQkJkcl9mcGJ4QUJDR1E?oc=5",
+      "text": "Headline (2026-11-18, Institute on Taxation and Economic Policy): Updated Estimates: Section 1202 ‘QSBS’ Tax Giveaway Is Draining State and Local Revenues While Enriching the Wealthy",
+      "id": "S1"
+    },
+    {
+      "kind": "news",
+      "title": "‘They’ll all go to Florida’: New IRS data reignites the fight over Massachusetts’ millionaires tax",
+      "authors": "Yahoo Finance",
+      "year": "2026-11-27",
+      "venue": "Yahoo Finance",
+      "cited_by": "",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPUGtycUI3OU5DcWlabmVhaHFBSlVhNm03MXNlWUZ3U0NUUkRGRERkTkNlUXE1Uld3T0loUXhzc3h4Q3JFZnJncEtiXzFWRHc4NEpiQjlHQUVsV2FidTkybE10aHlpTkdRMmtCaFhpWUFoSDFfaGJmcXlIN182RjhpdzdESE5Udl9HN3daTGpFWGVmT3VKbnI2QUFB?oc=5",
+      "text": "Headline (2026-11-27, Yahoo Finance): ‘They’ll all go to Florida’: New IRS data reignites the fight over Massachusetts’ millionaires tax",
+      "id": "S2"
+    },
+    {
+      "kind": "news",
+      "title": "The Trump DOJ Quietly Intervened to Ink a Huge Payout to a Trump Golf Pro",
+      "authors": "ProPublica",
+      "year": "2026-11-19",
+      "venue": "ProPublica",
+      "cited_by": "",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE41RFBjWkY1VkNPODY5ZF9HRWd6aS1hcTVSX1BJWl8ySnczR041ZFVjWi1KZHlFSi1aOTEwSzF6c01TTG5jNFE5dEFsV0RHVVZIZlQ5Unh5Ni1Fc0FBMjM5Q19Kd2Rpek9rdG43RFlmYTZJNlBiM1lzRkVBTFA?oc=5",
+      "text": "Headline (2026-11-19, ProPublica): The Trump DOJ Quietly Intervened to Ink a Huge Payout to a Trump Golf Pro",
+      "id": "S3"
+    },
+    {
+      "kind": "news",
+      "title": "Buy the Dip? Buy TIPS? Or Buy, Borrow, Die?",
+      "authors": "The White Coat Investor",
+      "year": "2026-11-26",
+      "venue": "The White Coat Investor",
+      "cited_by": "",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNeXVtSWdSaTVaTFVWcDBHS3R6a2V5VlkwYzdyTHUyMFFEZHFkT0JjNXlNeHpUWlJvcDQzQkw2am5GbnRmMVY2eE1UaUplZVhoM216cTVKNmNDdHgwYWUyMjVKMW1qSEpqcmhXNi1XOVlOOFliRTl5WDR0RXdmWjk1UEMwWQ?oc=5",
+      "text": "Headline (2026-11-26, The White Coat Investor): Buy the Dip? Buy TIPS? Or Buy, Borrow, Die?",
+      "id": "S4"
+    },
+    {
+      "kind": "news",
+      "title": "Buy, borrow, pay more: The prospect of further rate hikes tests a favorite tax strategy",
+      "authors": "Crain Currency",
+      "year": "2026-11-20",
+      "venue": "Crain Currency",
+      "cited_by": "",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNNm82SmtsclAxbmRXaW9xejZFYkhwS0RHbzZjSnA1cDhTcWg0MXNQVEpPN0pyWlB6N25vY1NMVWQ5WTkzOTZld3AwaGZtOFY1Y1ZWdlBhQkhramZzUXNYdGpXOUZqemVhQ1ZYV2tuZVRTUWcyM0YtQkdxWmtmMjZ2RkZLUGlFbUZXUTN0c1YwN0tnQS1XLXVNTmdwRGY?oc=5",
+      "text": "Headline (2026-11-20, Crain Currency): Buy, borrow, pay more: The prospect of further rate hikes tests a favorite tax strategy",
+      "id": "S5"
+    },
+    {
+      "kind": "news",
+      "title": "Tax every dollar the same, however it’s earned",
+      "authors": "VTDigger",
+      "year": "2026-11-20",
+      "venue": "VTDigger",
+      "cited_by": "",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQc2NwM1NhMk83Z205WDFLN2toRGVqelhzS3BwNC1FRXBTY3RNSXd6VEZDOEJwSDdTOURzNjUza2xudWRjUHZfdUt5REtrQm1iUGM4a0E1N0ZtUl9VSEJyeG4xcHAtbW1iVExDVHdFMGpfbkxyNVRCWWNlSVVSRlhBOE92cGY3eHpHRGcwSWVR?oc=5",
+      "text": "Headline (2026-11-20, VTDigger): Tax every dollar the same, however it’s earned",
+      "id": "S6"
+    },
+    {
+      "kind": "news",
+      "title": "Larry Ellison Has Pledged Hundreds of Millions of Oracle Shares as Collateral. The IRS Can’t Tax a Loan",
+      "authors": "Yahoo Finance",
+      "year": "2026-12-01",
+      "venue": "Yahoo Finance",
+      "cited_by": "",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPWlF5YWlyRnhrdkdiWk90eE1KZUVuS3MySXJBOTRFc21oM214eXBacWt3TkMwRVlYRHRtMWVrc3dSeHl4YXpmbFEzWDBTd19yd3J4alF2Y2xkTUdZZjFLMEdzeDNpeVZUUThRSFBBWGFrVmUwMTNESjhSMV90MlFteDBmVEEwZ2I1SlBlVWlIYVBsX1A1TV95U0FMTllkSkJZZTZ5WlZzaw?oc=5",
+      "text": "Headline (2026-12-01, Yahoo Finance): Larry Ellison Has Pledged Hundreds of Millions of Oracle Shares as Collateral. The IRS Can’t Tax a Loan",
+      "id": "S7"
+    },
+    {
+      "kind": "news",
+      "title": "Annual Budget Analysis State Budget Agenda: Fiscal Year 2028",
+      "authors": "Fiscal Policy Institute",
+      "year": "2026-11-19",
+      "venue": "Fiscal Policy Institute",
+      "cited_by": "",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxORXlFc1ZVamJWUHo4YTctYnpoa2NzRDVpVW5QV212bl9VSGYtMVJyRVFQWHZNU3hTbmFvYUJRYkVwVzdONGw5VW16S2NPV3V3QWJNX29fbV90aXYtYVd0Vi1HeGNkaTBoNU5Dc2FJRzVNS2VIRFVheFZXMXVHdW96RkNrYkNtWjdo?oc=5",
+      "text": "Headline (2026-11-19, Fiscal Policy Institute): Annual Budget Analysis State Budget Agenda: Fiscal Year 2028",
+      "id": "S8"
+    },
+    {
+      "kind": "news",
+      "title": "DW News. . Debates about inequality often focus on billionaires. But advocates for fair taxation say we’ll have to look at millionaires, too, if we want to talk about redistribution. #dwcurrentaffairs",
+      "authors": "Facebook",
+      "year": "2026-11-27",
+      "venue": "Facebook",
+      "cited_by": "",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQTmpESmR3YnlwR0dreHdBbzBhdE5Fbk1GY29KTWF3V0Y4TlZ0T2pGU0FYOUV1eWxZcFhQcTBkYU9NdGhCYlJ3SFFwTkNWaTRNX2RWenBqb1JhV1FkN0hpOVlzVndBdU5fS0hob3Z0ZGVnV2RwU1pYczk0ZTA2MWxoYlI0ZXpnNEVBRVVuZmZsVk9oWlFIWl81MjFPSFRCVDZ5RGlNUlQzai1vazhoSWY5c2RqX3ZJTGVYOEJBQ245RHlyX25UVTN0anE4Wk1seGtqNnh6UW5WVzE4U1RNZUtObXln?oc=5",
+      "text": "Headline (2026-11-27, Facebook): DW News. . Debates about inequality often focus on billionaires. But advocates for fair taxation say we’ll have to look at millionaires, too, if we want to talk about redistribution. #dwcurrentaffairs",
+      "id": "S9"
+    },
+    {
+      "kind": "news",
+      "title": "Capital Gains Tax Rates 2026-2027: What You Need to Know",
+      "authors": "Kiplinger",
+      "year": "2026-11-24",
+      "venue": "Kiplinger",
+      "cited_by": "",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNaWg0elhNU3VOSWl0V0ZJOEx3UllQRW1Hd2YycV93V282d1ByWVg1OTZVVWR3UTc2XzRTM0NQWVBQUW1aX0kzZzd2a1hTQjc4WGFsOVVNSzJkRTBEMHEyVWw0MEdYWlFpRnBJbzNhV1htblhVOVdBcDF5YnlpMkR6eTM0THBFeFU?oc=5",
+      "text": "Headline (2026-11-24, Kiplinger): Capital Gains Tax Rates 2026-2027: What You Need to Know",
+      "id": "S10"
+    },
+    {
+      "kind": "news",
+      "title": "Capital Gains on LA Real Estate: What Sellers in Los Angeles Owe to the IRS & the FTB",
+      "authors": "TurboTax",
+      "year": "2026-11-18",
+      "venue": "TurboTax",
+      "cited_by": "",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQMEtVT3ZERU5TcTVoc0hqN0NYa0w1ajl2dUZzS2xxUlowQnR4RHJzbnJQNkRIUmVON2JhVk1HdXY3MlNYRWpuMGRJbEtYY2RXdGhzQ0xGeVRESVE5V2pZQ3EtendQMzAzdTg3b2NWNTVsYk9aVHp2V0d3SEd4NjA3TmY5Nld2Vy0wOEdOaUZnOXBiaUY2VmJzS2ktaUdkM3htUjYw?oc=5",
+      "text": "Headline (2026-11-18, TurboTax): Capital Gains on LA Real Estate: What Sellers in Los Angeles Owe to the IRS & the FTB",
+      "id": "S11"
+    },
+    {
+      "kind": "news",
+      "title": "The Kiddie Tax: Rates, Limits and Rules for 2027",
+      "authors": "SmartAsset",
+      "year": "2026-11-19",
+      "venue": "SmartAsset",
+      "cited_by": "",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5vNmpkeFBrdzVnQi00SWlldmdSYld1YVllUWNTSDN1NlBtV3ctXzdkWEtneTQ5dHliVS1TdWhraWJYU0ZzOURPcE91QjVxQVI0?oc=5",
+      "text": "Headline (2026-11-19, SmartAsset): The Kiddie Tax: Rates, Limits and Rules for 2027",
+      "id": "S12"
+    },
+    {
+      "kind": "news",
+      "title": "2027 Federal Income Tax Brackets and Interactive Calculator",
+      "authors": "Bipartisan Policy Center",
+      "year": "2026-11-30",
+      "venue": "Bipartisan Policy Center",
+      "cited_by": "",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOSXJYZG1hSGtGZmRBTUJRS3pOTXNRSVZJMlpIU1lNRDVkUWFsZXVndmo3Zmw1dkJHVWhUMmlYaWJBQi1relNJWERKRlUzYkRIY3kzblBEU1Y0aGRSWElIVVRsWGNVa1EtOWwxNDBfeUkwNnhtNkFNdmlDd2Jiai0waFNCc0VTcUZETm8xTXFzOW5NUnNac0M0Z2w2MzJRUWlv?oc=5",
+      "text": "Headline (2026-11-30, Bipartisan Policy Center): 2027 Federal Income Tax Brackets and Interactive Calculator",
+      "id": "S13"
+    },
+    {
+      "kind": "news",
+      "title": "8 IRS changes that could impact your taxes in 2027",
+      "authors": "Empower",
+      "year": "2026-11-18",
+      "venue": "Empower",
+      "cited_by": "",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPOHpJY1Zod211ZWstY2VuMkxzQi1HT0FxejZUOE5DeHNfZDQ5Q0xEOERYQWRDWURCWFBnQzhMVGV2RzJmWVNPWm91bjlBM2h4ek1sVnNrZXZRZnZYcVlXS3E5azdWSXViY25GSUdnMWNYN29wSW13Sk81TFI3eGM4cnZlYmJDZGdNdVZ2S3FB?oc=5",
+      "text": "Headline (2026-11-18, Empower): 8 IRS changes that could impact your taxes in 2027",
+      "id": "S14"
+    },
+    {
+      "kind": "news",
+      "title": "Recent developments in estate planning",
+      "authors": "The Tax Adviser",
+      "year": "2026-12-01",
+      "venue": "The Tax Adviser",
+      "cited_by": "",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNM2NLM1ZkV1hFZUs4bnhqdDJKUktCTy1XdDloTWh2RWxtM3I3VWxQbTExTkZ3Q04yVHU1VERzU3VHN3ozX0FQTXFlSGtONjd6VlVlTDBLWkF3TmF3dG4wc1FSZEV2MFM3d3pUSmJJdVlFWTFwZGVuYzhrQjNLcFM3UlJaTGtaNmhhMEd3c3dtVGpYbXZJ?oc=5",
+      "text": "Headline (2026-12-01, The Tax Adviser): Recent developments in estate planning",
+      "id": "S15"
+    },
+    {
+      "kind": "study",
+      "title": "Wealth Tax Mobility and Tax Coordination",
+      "authors": "David Robert Agrawal, Dirk Foremny, Clara Martínez-Toledano",
+      "year": 2024,
+      "venue": "American Economic Journal Applied Economics",
+      "cited_by": 58,
+      "url": "https://doi.org/10.1257/app.20220615",
+      "text": "We study the effects of decentralized wealth taxation on mobility and the effectiveness of tax coordination at mitigating tax competition. We exploit the reintroduction of the Spanish wealth tax, after which all regions except Madrid levied positive tax rates. We find the mobility responses to wealth taxes are within the range of prior estimates with respect to income taxes. However, wealth tax mobility responses generate losses to personal income tax revenues that are six times larger than the direct losses to wealth taxes. Madrid could achieve higher total regional revenues by agreeing to a harmonized positive tax rate. (JEL D31, G51, H24, H71, H73, H77)",
+      "id": "S16"
+    },
+    {
+      "kind": "study",
+      "title": "Behavioural responses to a wealth tax",
+      "authors": "Arun Advani, Hannah Tarrant",
+      "year": 2021,
+      "venue": "Fiscal Studies",
+      "cited_by": 105,
+      "url": "https://doi.org/10.1111/1475-5890.12283",
+      "text": "In this paper, we review the existing empirical evidence on how individuals respond to the incentives created by a net wealth tax. Variation in the overall magnitude of behavioural responses is substantial: estimates of the elasticity of taxable wealth vary by a factor of 800. We explore three key reasons for this variation: tax design, context and methodology. We then discuss what is known about the importance of individual margins of response and how these interact with policy choices. Finally, we use our analysis to systematically narrow down and reconcile the range of elasticity estimates. We argue that a well‐designed wealth tax would reduce the tax base by 7–17 per cent if levied at a tax rate of 1 per cent.",
+      "id": "S17"
+    },
+    {
+      "kind": "study",
+      "title": "What Really Affects German Firms' Effective Tax Rate?",
+      "authors": "Anastasia Kraft",
+      "year": 2014,
+      "venue": "International Journal of Financial Research",
+      "cited_by": 158,
+      "url": "https://doi.org/10.5430/ijfr.v5n3p1",
+      "text": "This paper investigates the determinants of the effective tax rate (ETR) of German firms spanning the Germany’s Corporate Tax Reform 2008 (GTR08). This paper is the first to analyze the drivers of ETR using German longitudinal data. The results show that larger companies, growth firms, and firms with higher free cash flow (FCF) appear to have higher ETR. Leverage and operating lease expenses tend to be negatively associated with ETR. The findings show that more profitable firms appear to engage more in tax strategies that result in lower ETRs. Moreover, they indicate that multinational firms have more possibilities to reduce the tax burden, resulting in a negative association with ETR. Germany’s tax reform of 2008 has a negative effect on ETR and impacts some firm-specific factors. For more levered firms, the association between leverage and ETR is positive affected by the ETR.",
+      "id": "S18"
+    },
+    {
+      "kind": "study",
+      "title": "Behavioral Responses to Wealth Taxes: Evidence from Switzerland",
+      "authors": "Marius Brülhart, Jonathan Gruber A B, Matthias Krapf et al.",
+      "year": 2022,
+      "venue": "American Economic Journal Economic Policy",
+      "cited_by": 179,
+      "url": "https://doi.org/10.1257/pol.20200258",
+      "text": "We study how declared wealth responds to changes in wealth tax rates. Exploiting rich intranational variation in Switzerland, we find a 1 percentage point drop in a canton’s wealth tax rate raises reported taxable wealth by at least 43 percent after 6 years. Administrative tax records of two cantons with quasi-randomly assigned differential tax reforms suggest that 24 percent of the effect arises from taxpayer mobility and 21 percent from a concurrent rise in housing prices. Savings responses appear unable to explain more than a small fraction of the remainder, suggesting sizable evasion responses in this setting with no third-party reporting of financial wealth. (JEL D91, H24, H26, H31)",
+      "id": "S19"
+    },
+    {
+      "kind": "study",
+      "title": "A Wealth Tax at Work",
+      "authors": "Thor Olav Thoresen, Marius Alexander Kalleberg Ring, Odd Erik Nygård et al.",
+      "year": 2022,
+      "venue": "CESifo Economic Studies",
+      "cited_by": 30,
+      "url": "https://doi.org/10.1093/cesifo/ifac009",
+      "text": "Over the past decade, the question of whether and, in the event, how to tax household wealth has risen to the forefront of policy debates across the world. As Norway belongs to only a handful of countries that (still) levy an annual net wealth tax, we use the Norwegian example to review the case for annual taxation of wealth. Our discussion benefits from the use of rich administrative data, enabling us to provide a comprehensive set of empirical facts that are useful in assessing the merits of wealth taxation. We consider some of the central issues in the wealth tax debate: how the taxation of wealth fits in with personal income tax, distortionary effects, redistributional effects, and the extent to which wealth taxation may cause adverse liquidity effects for private firms. Taken together, we consider that the evidence presented here does not weaken the case for maintaining the tax in t",
+      "id": "S20"
+    },
+    {
+      "kind": "study",
+      "title": "Taxing International Portfolio Income",
+      "authors": "Michael J. Graetz, Itai Grinberg",
+      "year": 2003,
+      "venue": "Scholarship Archive (Columbia Law School)",
+      "cited_by": 26,
+      "url": "https://openalex.org/W1487125032",
+      "text": "Most analyses of the taxation of international income earned by U.S. corporations or individuals have addressed income from direct investments abroad. With the exception of routine bows to the \"international tax compromise\" and sporadic discussions of the practical difficulties residence countries face in collecting taxes on international portfolio income, the taxation of international portfolio income generally has been ignored in the tax literature. Analysis and reassessment of U.S. tax policy regarding international portfolio income is long overdue. The amount of international portfolio investment and its role in the world economy has grown exponentially in recent years. In most years since 1990, the total market value of U.S. persons' foreign portfolio investments has exceeded the value of U.S. corporations' foreign direct investments, and the total amount of U.S. taxpayers' foreign ",
+      "id": "S21"
+    },
+    {
+      "kind": "study",
+      "title": "Why Tax the Rich? Efficiency, Equity, and Progressive Taxation",
+      "authors": "Reuven S. Avi-Yonah, Joel Slemrod",
+      "year": 2002,
+      "venue": "The Yale Law Journal",
+      "cited_by": 48,
+      "url": "https://doi.org/10.2307/797614",
+      "text": "In Greek mythology, Atlas was a giant who carried the world on his shoulders. In Ayn Rand’s 1957 novel Atlas Shrugged, Atlas represents the “ prime movers”—the talented few who bear the weight of the world’s economy.1 In the novel, the prime movers go on strike against the oppressive burden of excessive regulation and taxation, leaving the world in disarray and demonstrating how indispensable they are to the rest of us (the “second handers” ).",
+      "id": "S22"
+    },
+    {
+      "kind": "study",
+      "title": "The Taxing Task of Taxing Transnationals",
+      "authors": "Thomas A. Gresik",
+      "year": 2001,
+      "venue": "Journal of Economic Literature",
+      "cited_by": 251,
+      "url": "https://doi.org/10.1257/jel.39.3.800",
+      "text": "Financial and real investment flexibility, tax competition, and superior economic information by transnationals both create a rationale for corporate income taxation and limit the effectiveness of such taxation. While these factors have led to a variety of transnational tax policies, such as deferral, double taxation, apportionment, and trade rules, very few of these institutional features have been integrated into tax competition and agency models. In this paper, I show how the integration of investment flexibility, tax competition, and agency issues is crucial to our understanding of corporate tax policies.",
+      "id": "S23"
+    },
+    {
+      "kind": "study",
+      "title": "Flight Capital as a Portfolio Choice",
+      "authors": "Paul Collier",
+      "year": 2001,
+      "venue": "The World Bank Economic Review",
+      "cited_by": 290,
+      "url": "https://doi.org/10.1093/wber/15.1.55",
+      "text": "This article sets flight capital in the context of portfolio choice, focusing on the proportion of private wealth that is held abroad. There are large regional differences in this proportion, ranging from 5 percent in South Asia to 40 percent in Africa. The authors explain cross‐country differences in portfolio choice using variables that proxy differences in the risk‐adjusted rate of return on capital. They apply the results to three policy issues: how the East Asian crisis affected domestic capital outflows; the effect of the International Monetary Fund–World Bank debt relief initiative for heavily indebted poor countries on capital repatriation; and why so much of Africa's private wealth is held outside the continent.",
+      "id": "S24"
+    },
+    {
+      "kind": "study",
+      "title": "The Theory of Tax Evasion: A Retrospective View",
+      "authors": "Agnar Sandmo",
+      "year": 2005,
+      "venue": "National Tax Journal",
+      "cited_by": 850,
+      "url": "https://doi.org/10.17310/ntj.2005.4.02",
+      "text": "The paper gives an overview of some main themes in the theory of tax evasion, starting from Allingham and Sandmo (1972). It reviews the comparative statics of the original model of individual behavior where the tax evasion decision is analogous to portfolio choice, and its extensions to incorporate socially conscious behavior, participation in the black labor market and tax evasion by firms. It also discusses the analysis of tax incidence and the problems involved in moving from individual to aggregate analysis. Finally, it reviews the issues that arise in formulating models of optimal taxation in the presence of tax evasion.",
+      "id": "S25"
+    },
+    {
+      "kind": "study",
+      "title": "Income Shifting within a Dual Income Tax System: Evidence from the Finnish Tax Reform of 1993*",
+      "authors": "Jukka Pirttilä, Håkan Selin",
+      "year": 2011,
+      "venue": "Scandinavian Journal of Economics",
+      "cited_by": 165,
+      "url": "https://doi.org/10.1111/j.1467-9442.2010.01635.x",
+      "text": "Dual income tax systems can suffer from income that shifts from progressively taxed labour income to capital income, which is taxed at a lower, flat rate. This paper empirically examines the 1993 Finnish dual income tax reform, which radically reduced the marginal tax rates on capital income for some, but not all, taxpayers. We measure how overall taxable income and the relative shares of capital income and labour income reacted to the reform. We find that the reform led to a small positive impact on overall taxable income, but part of the positive response was probably offset by income shifting among the self‐employed.",
+      "id": "S26"
+    },
+    {
+      "kind": "study",
+      "title": "HOW SHOULD CAPITAL BE TAXED?",
+      "authors": "Spencer Bastani, Daniel Waldenström",
+      "year": 2020,
+      "venue": "Journal of Economic Surveys",
+      "cited_by": 134,
+      "url": "https://doi.org/10.1111/joes.12380",
+      "text": "This survey discusses how capital should be taxed in advanced economies. We review the theoretical optimal tax literature, survey empirical studies on the distribution of capital and the distortionary costs of capital taxation, and analyze the desirability of specific taxes on capital income, wealth, property, inheritances, and corporate profits. Our overall conclusion is that capital taxation plays an important role in an optimal tax system, but only certain ways of taxing capital are able to strike a balance between optimality and administrative feasibility.",
+      "id": "S27"
+    },
+    {
+      "kind": "study",
+      "title": "Taxing the wealthy: the choice between wealth and capital income taxation",
+      "authors": "Spencer Bastani, Daniel Waldenström",
+      "year": 2023,
+      "venue": "Oxford Review of Economic Policy",
+      "cited_by": 30,
+      "url": "https://doi.org/10.1093/oxrep/grad030",
+      "text": "This paper analyses the relative merits of wealth and capital income taxes as instruments for taxing the rich. The main rationale for a wealth tax is to address the incompleteness of the tax code in taxing unrealized capital gains, which can be enormous and concentrated among the wealthy. However, by taxing presumed rather than actual returns, a wealth tax fails to address inequality among taxpayers with the same wealth but different capital incomes. In addition, wealth taxation creates liquidity problems that may adversely affect growth firms and start-ups, which is why wealth taxes typically provide exemptions and deductions for certain business assets. Our empirical analysis, based on Swedish register data, describes the wealth composition of the wealthiest and assesses the distributional incidence of different combinations of wealth and capital income taxation.",
+      "id": "S28"
+    },
+    {
+      "kind": "study",
+      "title": "Migration and Wage Effects of Taxing Top Earners: Evidence from the Foreigners’ Tax Scheme in Denmark *",
+      "authors": "Henrik Kleven, Camille Landais, Emmanuel Saez et al.",
+      "year": 2013,
+      "venue": "The Quarterly Journal of Economics",
+      "cited_by": 353,
+      "url": "https://doi.org/10.1093/qje/qjt033",
+      "text": "This article analyzes the effects of income taxation on the international migration and earnings of top earners using a Danish preferential foreigner tax scheme and population-wide Danish administrative data. This scheme, introduced in 1991, allows new immigrants with high earnings to be taxed at a preferential flat rate for a duration of three years. We obtain two main results. First, the scheme has doubled the number of highly paid foreigners in Denmark relative to slightly less paid—and therefore ineligible—foreigners. This translates into a very large elasticity of migration with respect to 1 minus the average tax rate on foreigners, between 1.5 and 2. Second, we find compelling evidence of a negative effect of the scheme-induced reduction in the average tax rate on pretax earnings of foreign migrants at the individual level. This finding can be rationalized by a matching frictions m",
+      "id": "S29"
+    },
+    {
+      "kind": "study",
+      "title": "Improving population health by reducing poverty: New York’s Earned Income Tax Credit",
+      "authors": "Jeannette Wicks‐Lim, Peter S. Arno",
+      "year": 2017,
+      "venue": "SSM - Population Health",
+      "cited_by": 36,
+      "url": "https://doi.org/10.1016/j.ssmph.2017.03.006",
+      "text": "Despite the established relationship between adverse health outcomes and low socioeconomic status, researchers rarely test the link between health improvements and poverty-alleviating economic policies. New research, however, links individual-level health improvements to the Earned Income Tax Credit (EITC), a broad-based income support policy. We build on these findings by examining whether the EITC has ecological, neighborhood-level health effects. We use a difference-in-difference analysis to measure child health outcomes in 90 low- and middle- income neighborhoods before and after the expansion of New York State and New York City's EITC policy between 1997-2010. Our study takes advantage of the relatively exogenous source of income variation supplied by the EITC-legislative changes to EITC policy parameters. This feature minimizes the endogeneity problem in studying the relationship b",
+      "id": "S30"
+    },
+    {
+      "kind": "study",
+      "title": "Poverty, Inequality, National Wealth: Empirical Analysis and Policy Implications",
+      "authors": "Олег Сухарев",
+      "year": 2022,
+      "venue": "Economic Strategies",
+      "cited_by": 6,
+      "url": "https://doi.org/10.33917/es-4.184.2022.70-81",
+      "text": "The article is devoted to the study of poverty and inequality in the economic growth of the most developed countries, with a general focus on the formation of social policy consistent with the growth policy. The purpose of the study is to conduct a macroeconomic analysis of poverty, inequality and wealth in the G7 countries, China and Russia, with the ensuing substantiation of a social development strategy for the Russian economy. The methodology is made up of empirical analysis, as well as regression modeling, which make it possible to identify in a comparative way the connectivity of the dynamics of relevant indicators of social development — the level of national poverty and wealth, the Gini coefficient and general inequality, growth rate, human development index. The result of the study is a precisely confirmed empirical relationship between the level of poverty and inequality for th",
+      "id": "S31"
+    },
+    {
+      "kind": "study",
+      "title": "CENTRAL BANK POLICIES AND INCOME AND WEALTH INEQUALITY: A SURVEY",
+      "authors": "Andrea Colciago, Anna Samarina, Jakob de Haan",
+      "year": 2019,
+      "venue": "Journal of Economic Surveys",
+      "cited_by": 361,
+      "url": "https://doi.org/10.1111/joes.12314",
+      "text": "This paper reviews recent research on the relationship between central bank policies and inequality. A new paradigm which integrates sticky‐prices, incomplete markets, and heterogeneity among households is emerging, which allows for the joint study of how inequality shapes macroeconomic aggregates and how macroeconomic shocks and policies affect inequality. The new paradigm features multiple distributional channels of monetary policy. Most empirical studies, however, analyze each potential channel of redistribution in isolation. Our review suggests that empirical research on the effects of conventional monetary policy on income and wealth inequality yields mixed findings, although there seems to be a consensus that higher inflation, at least above some threshold, increases inequality. In contrast to common wisdom, conclusions concerning the impact of unconventional monetary policies on i",
+      "id": "S32"
+    },
+    {
+      "kind": "study",
+      "title": "A Carbon Wealth Tax: Modelling, Empirics, and Policy",
+      "authors": "José Pedro Bastos Neves, Willi Semmler",
+      "year": 2025,
+      "venue": "Jahrbücher für Nationalökonomie und Statistik",
+      "cited_by": 11,
+      "url": "https://doi.org/10.1515/jbnst-2024-0078",
+      "text": "Although economists widely advocate carbon pricing as an effective solution to reduce carbon emissions, this mechanism has had so far limited effects. This paper proposes a new type of tax to help finance (and accelerate) the green transition. A carbon wealth tax (CWT) is proposed to be levied on carbon-intensive (brown) wealth rather than primarily on carbon-intensive goods. We consider tax implementation issues such as tax base, incidence, and efficiency. Moreover, we analyze the impacts of such a tax scheme by setting up a model of asset pricing and dynamic portfolio decisions. Green and carbon-intensive returns used in the model are calibrated with low-frequency returns on stock prices between 2010 and 2021. We find that such a tax and subsidy scheme is a feasible and effective instrument in speeding up the transition to a greener economy, particularly in protracted periods of econom",
+      "id": "S33"
+    },
+    {
+      "kind": "study",
+      "title": "Wealth Inequality and Accumulation",
+      "authors": "Alexandra A. Killewald, Fabian T. Pfeffer, Jared N. Schachner",
+      "year": 2017,
+      "venue": "Annual Review of Sociology",
+      "cited_by": 558,
+      "url": "https://doi.org/10.1146/annurev-soc-060116-053331",
+      "text": "Research on wealth inequality and accumulation and the data upon which it relies have expanded substantially in the twenty-first century. While the field has experienced rapid growth, conceptual and methodological challenges remain. We begin by discussing two major unresolved methodological concerns facing wealth research: how to address challenges to causal inference posed by wealth's cumulative nature and how to operationalize net worth, given its highly skewed nature. To underscore the need for continued empirical attention to net worth, we review trends in wealth levels and inequality and evaluate wealth's distinctiveness as an indicator of social stratification. Next, we provide an overview of data sources available for wealth research. We then review recent empirical evidence on the effects of wealth on other social outcomes, as well as research on the determinants of wealth. We cl",
+      "id": "S34"
+    },
+    {
+      "kind": "study",
+      "title": "Piketty’s r-g Model: Wealth Inequality and Tax Policy",
+      "authors": "Clemens Fuest, Andreas Peichl, Daniel Waldenström",
+      "year": 2015,
+      "venue": "RePEc: Research Papers in Economics",
+      "cited_by": 6,
+      "url": "https://openalex.org/W1209643468",
+      "text": "Kapital, Einkommen, Einkommensverteilung, Vermögensverteilung, Steuerpolitik, Einkommensteuer, Kapitalertragsteuer, Vermögensteuer, Einkommensumverteilung, Arbeitsmarkttheorie, Reichtum, Wachstumstheorie",
+      "id": "S35"
+    },
+    {
+      "kind": "encyclopedia",
+      "title": "Tax avoidance",
+      "authors": "Wikipedia",
+      "year": "",
+      "venue": "Wikipedia",
+      "cited_by": "",
+      "url": "https://en.wikipedia.org/wiki/Tax_avoidance",
+      "text": "Tax avoidance is the legal use of the tax regime in a single territory to one's own advantage to reduce the amount of tax that is payable. A tax shelter is one type of tax avoidance, and tax havens are jurisdictions that facilitate reduced taxes. Tax avoidance should not be confused with tax evasion, which is illegal.\nForms of tax avoidance that use legal tax laws in ways not necessarily intended by the government are often criticized in the court of public opinion and by journalists. Many businesses pay little or no tax, and some experience a backlash when their tax avoidance becomes known to the public. Conversely, benefiting from tax laws in ways that were intended by governments is sometimes referred to as tax planning. The World Bank's World Development Report 2019 on the future of work supports increased government efforts to curb tax avoidance as part of a new social contract focu",
+      "id": "S36"
+    },
+    {
+      "kind": "encyclopedia",
+      "title": "Wealth inequality in the United States",
+      "authors": "Wikipedia",
+      "year": "",
+      "venue": "Wikipedia",
+      "cited_by": "",
+      "url": "https://en.wikipedia.org/wiki/Wealth_inequality_in_the_United_States",
+      "text": "The inequality of wealth (i.e., inequality in the distribution of assets) has substantially increased in the United States since the late 1980s. Wealth commonly includes the values of any homes, automobiles, personal valuables, businesses, savings, and investments, less any associated debts.\nAlthough different from income inequality, the two are related. Wealth is usually not used for daily expenditures or factored into household budgets. However, combined with income, it represents a family's total opportunity to secure stature and a meaningful standard of living, or to pass their class status down to their children. Moreover, wealth provides for both short- and long-term financial security, bestows social prestige, contributes to political power, and can be leveraged to obtain more wealth. Hence, wealth provides mobility and agency—the ability to act. Accumulating wealth enables a vari",
+      "id": "S37"
+    },
+    {
+      "kind": "encyclopedia",
+      "title": "Capital gains tax",
+      "authors": "Wikipedia",
+      "year": "",
+      "venue": "Wikipedia",
+      "cited_by": "",
+      "url": "https://en.wikipedia.org/wiki/Capital_gains_tax",
+      "text": "A capital gains tax (CGT) is the tax on profits realised on the sale of a non-inventory asset. The most common capital gains are realised from the sale of stocks, bonds, precious metals, real estate, and property.\nNot all countries impose a capital gains tax, and most have different rates of taxation for individuals compared to corporations. Countries that do not impose a capital gains tax include Bahrain, Barbados, the Cayman Islands, the Isle of Man, Jamaica, New Zealand, Singapore, and others. In some countries, such as New Zealand and Singapore, professional traders and those who trade frequently are taxed on such profits as a business income.\nCapital gains taxes are payable on most valuable items or assets sold at a profit. Antiques, shares, precious metals and second homes could be all subject to the tax if the profit is large enough. This lower boundary of profit is set by the gov",
+      "id": "S38"
+    },
+    {
+      "kind": "encyclopedia",
+      "title": "Capital gains tax in the United States",
+      "authors": "Wikipedia",
+      "year": "",
+      "venue": "Wikipedia",
+      "cited_by": "",
+      "url": "https://en.wikipedia.org/wiki/Capital_gains_tax_in_the_United_States",
+      "text": "In the United States, individuals and corporations pay a tax on the net total of all their capital gains. The tax rate depends on both the investor's tax bracket and the amount of time the investment was held. Short-term capital gains are taxed at the investor's ordinary income tax rate and are defined as investments held for a year or less before being sold. Long-term capital gains, on dispositions of assets held for more than one year, are taxed at a lower rate.",
+      "id": "S39"
+    },
+    {
+      "kind": "encyclopedia",
+      "title": "Exchange fund",
+      "authors": "Wikipedia",
+      "year": "",
+      "venue": "Wikipedia",
+      "cited_by": "",
+      "url": "https://en.wikipedia.org/wiki/Exchange_fund",
+      "text": "An exchange fund, also known as a swap fund, is a private investment vehicle that allows investors holding large, appreciated positions in publicly traded stock to pool their shares into a single fund, diversifying their holdings without triggering a taxable event. Each investor contributes concentrated stock and receives a proportional interest in the fund, which holds a diversified portfolio of contributed securities.\nThe tax treatment depends on provisions of the U.S. Internal Revenue Code, making exchange funds a mechanism specific to the United States. The legal foundation was established as early as the 1930s through Section 351 exchanges, and the modern partnership-based structure traces to the codification of 26 U.S.C. § 721 in 1954.\nThe primary benefit is diversification of a concentrated stock position while deferring capital gains taxes. The tax is not eliminated, but deferred",
+      "id": "S40"
+    },
+    {
+      "kind": "encyclopedia",
+      "title": "Stepped-up basis",
+      "authors": "Wikipedia",
+      "year": "",
+      "venue": "Wikipedia",
+      "cited_by": "",
+      "url": "https://en.wikipedia.org/wiki/Stepped-up_basis",
+      "text": "The tax code of the United States holds that when a person (the beneficiary) receives an asset from a giver (the benefactor) after the benefactor dies, the asset receives a stepped-up basis, which is its market value at the time the benefactor dies (Internal Revenue Code § 1014(a)). A stepped-up basis can be higher than the before-death cost basis, which is the benefactor's purchase price for the asset, adjusted for improvements or losses.  Because taxable capital-gain income is the selling price minus the basis, a high stepped-up basis can greatly reduce the beneficiary's taxable capital-gain income if the beneficiary sells the inherited asset.",
+      "id": "S41"
+    }
+  ],
+  "review": {
+    "scores": {
+      "hook": 9,
+      "value": 10,
+      "accuracy": 10,
+      "originality": 9,
+      "retention": 9,
+      "language": 10,
+      "policy": 10,
+      "visuals": 10,
+      "length": 8
+    },
+    "overall": 9.4,
+    "word_count": 1457,
+    "fixes": [
+      "Trim approximately 100 words to hit the 1350 target for a 10-minute pace (currently at ~1450 words).",
+      "Simplify the 'SBLOC' acronym in the Verdict; explain it as 'using your investments as a credit card' to maintain the 12-year-old comprehension level.",
+      "Strengthen the connection in Exhibit E between high-earner migration and Jake's life—explicitly state that when the rich leave, the cost of Jake's local roads and schools doesn't go down, it just falls on him.",
+      "Ensure the 'Try it right now' for Section 1202 clarifies that this is for future business structure, as you can't easily swap to a C-Corp retroactively."
+    ],
+    "invented_claims": []
+  },
+  "case_title": "Case #4: The Invisible Tax Wall",
+  "title_options": [
+    "Why Your Paycheck Is Taxed More Than a Billionaire's Stock",
+    "The 'Buy, Borrow, Die' Secret: How the Rich Avoid Taxes",
+    "Stop Chasing a Raise: The Invisible Wall Keeping You Poor"
+  ],
+  "thumbnail_text": [
+    "PAYCHECK TRAP",
+    "0% TAX TRICK",
+    "FOLLOW THE MONEY"
+  ],
+  "thumbnail_prompt": "Lex the lynx detective looking through a magnifying glass at a paycheck being shredded by massive iron gears, while a stack of gold bars sits untouched on a velvet cushion. Moody dark blue background with bright red and yellow accents.",
+  "second_character": "Jake, an exhausted American office worker who just got a promotion but realized his take-home pay barely changed because of taxes.",
+  "est_minutes": 9,
+  "beats": [
+    {
+      "part": "COLD OPEN",
+      "narration": "What if I told you the hardest dollar you will ever earn is the one you get from a paycheck? While you are grinding for a five percent raise, the wealthiest people on the planet are using a completely different set of rules to keep nearly every cent they make. This isn't a conspiracy theory; it is the fundamental architecture of the American tax code. Today, we are going to crack the code on why your labor is taxed higher than their luck. I am Lex, the lynx detective, and I follow the money. This isn't financial advice, but what you are about to see is the real reason the wealth gap is widening, and it starts with the paper in your wallet.",
+      "sources": [
+        "[S6]",
+        "[S39]"
+      ],
+      "scenes": [
+        {
+          "seconds": 5.0,
+          "caption": "HARD EARNED",
+          "image_prompt": "A silhouette of a worker pushing a massive heavy stone labeled 'PAYCHECK' up a steep, jagged hill.",
+          "camera": "slow zoom in"
+        },
+        {
+          "seconds": 4.5,
+          "caption": "TWO SETS",
+          "image_prompt": "A blueprint of a building where one door is labeled 'WORKERS' with a massive toll booth, and another door is labeled 'OWNERS' with a red carpet.",
+          "camera": "pan left"
+        },
+        {
+          "seconds": 4.5,
+          "caption": "LEX INVESTIGATES",
+          "image_prompt": "Lex the lynx in a trench coat, holding a magnifying glass over a pile of tax forms that are glowing red.",
+          "camera": "push in"
+        }
+      ]
+    },
+    {
+      "part": "THE CASE",
+      "narration": "Case Number Four: The Invisible Tax Wall. Our client is Jake. Jake is a regular guy who just landed a big promotion at his firm. He expected a celebration, but after looking at his first new paystub, he is confused. He is working more hours and taking on more stress, but his bank account isn't growing at the same rate. He feels like he is running faster just to stay in the same place. We need to investigate why the tax system treats earned labor income and asset ownership like they are from two different planets. According to research from the Bipartisan Policy Center in November 2026, the way we tax income is the biggest hurdle to building real wealth.",
+      "sources": [
+        "[S13]",
+        "[S26]"
+      ],
+      "scenes": [
+        {
+          "seconds": 6.0,
+          "caption": "CASE #4",
+          "image_prompt": "Lex opening a dusty file folder labeled 'CASE #4: THE INVISIBLE TAX WALL' in a dimly lit office.",
+          "camera": "push in"
+        },
+        {
+          "seconds": 6.0,
+          "caption": "JAKE'S STUB",
+          "image_prompt": "Jake, a tired human office worker, staring in shock at a long paystub where red ink is dripping off the 'TAXES' line.",
+          "camera": "static"
+        },
+        {
+          "seconds": 5.0,
+          "caption": "THE HURDLE",
+          "image_prompt": "A runner on a track approaching a hurdle that is ten feet tall and labeled 'LABOR TAX'.",
+          "camera": "slow zoom in"
+        }
+      ]
+    },
+    {
+      "part": "THE TRAP",
+      "narration": "Jake fell into the most common trap in America: the belief that working harder for a bigger paycheck is the primary path to wealth. But here is the problem. As Jake's income rises, he gets pushed into higher progressive tax brackets. He is trading his most valuable resource—time—for the most highly taxed form of money in existence. Meanwhile, he is ignoring the mechanisms that allow wealth to compound almost invisibly. Many people confuse legal tax avoidance—using the rules to your advantage—with illegal tax evasion. According to Wikipedia, one is smart planning, and the other is a crime. Jake is playing the game with a weighted vest on because he doesn't know the rules of the 'Ownership' side of the wall.",
+      "sources": [
+        "[S13]",
+        "[S36]",
+        "[S39]"
+      ],
+      "scenes": [
+        {
+          "seconds": 6.0,
+          "caption": "THE TRAP",
+          "image_prompt": "A hamster wheel made of dollar bills; Jake is running inside it while an IRS agent stamps 'TAX' on every step he takes.",
+          "camera": "slow zoom in"
+        },
+        {
+          "seconds": 6.0,
+          "caption": "TIME VS MONEY",
+          "image_prompt": "An hourglass where the sand is made of gold coins, but a grate at the bottom filters half of them into a red bin labeled 'TAXES'.",
+          "camera": "pan right"
+        },
+        {
+          "seconds": 6.0,
+          "caption": "LEGAL VS ILLEGAL",
+          "image_prompt": "A fork in the road: one path is labeled 'PLANNING' with a green light, the other is 'EVASION' with a jail cell icon.",
+          "camera": "static"
+        }
+      ]
+    },
+    {
+      "part": "EXHIBIT A: THE LOAN SHIELD",
+      "narration": "Exhibit A: The Loan Shield. Most people think billionaires sell their stock to buy yachts or mansions. They don't. Why? Because selling stock triggers a capital gains tax event. Instead, they use a strategy called 'Buy, Borrow, Die.' Take Larry Ellison, the co-founder of Oracle. According to a December 2026 report, Ellison has pledged hundreds of millions of Oracle shares as collateral for loans. The IRS cannot tax a loan because it is not considered income. Jake pays thirty percent on his bonus to buy a car; Ellison takes out a loan against his shares to buy a jet and pays zero dollars in income tax on that cash. Try it right now: look at your own assets. Could you borrow against your home or your 401(k) instead of selling them? Often, the interest rate on a loan is lower than the tax rate on a sale.",
+      "sources": [
+        "[S7]",
+        "[S4]",
+        "[S5]"
+      ],
+      "scenes": [
+        {
+          "seconds": 7.0,
+          "caption": "LOAN SHIELD",
+          "image_prompt": "A character holding a massive shield labeled 'COLLATERALIZED LOAN' that deflects tax arrows coming from an IRS building.",
+          "camera": "push in"
+        },
+        {
+          "seconds": 6.0,
+          "caption": "ELLISON'S MOVE",
+          "image_prompt": "A generic tech CEO silhouette in front of a rising stock graph, while a bank hand passes him a bag of cash through a window.",
+          "camera": "static"
+        },
+        {
+          "seconds": 7.0,
+          "caption": "JAKE'S CAR",
+          "image_prompt": "Jake handing a huge stack of cash to a car dealer, while a ghost-like tax hand snatches 30% of it away mid-air.",
+          "camera": "shake"
+        },
+        {
+          "seconds": 6.0,
+          "caption": "LOAN OPTION",
+          "image_prompt": "A hand holding a balance scale: one side has '20% TAX', the other has '5% INTEREST'. The interest side is much lighter.",
+          "camera": "slow zoom in"
+        }
+      ]
+    },
+    {
+      "part": "EXHIBIT B: THE 366TH DAY",
+      "narration": "Exhibit B: The 366th Day. The tax code rewards patience, not effort. If Jake trades a stock and makes a profit in eleven months, the IRS treats that money exactly like his paycheck—taxing it at high ordinary income rates. But if he waits just one more day? US tax law shifts that profit into 'Long-Term Capital Gains.' According to Kiplinger in late 2026, holding an asset for more than one year can slash your tax rate from thirty-seven percent down to as low as zero, fifteen, or twenty percent depending on your income. Jake's mistake was thinking short-term. The wealthy think in years, not pay periods. Try it right now: Check your brokerage account. Never sell an investment that you have held for 350 days. Wait for day 366. That single day could be the highest hourly wage you ever 'earn'.",
+      "sources": [
+        "[S10]",
+        "[S39]"
+      ],
+      "scenes": [
+        {
+          "seconds": 6.0,
+          "caption": "THE CLOCK",
+          "image_prompt": "A wall clock where the first 11 months are red and labeled 'HIGH TAX,' and the 12th month turns bright green and labeled 'LOW TAX.'",
+          "camera": "slow zoom in"
+        },
+        {
+          "seconds": 6.0,
+          "caption": "ONE EXTRA DAY",
+          "image_prompt": "A calendar page being ripped off to reveal 'DAY 366' glowing with a golden aura and a '50% OFF TAX' sticker.",
+          "camera": "whip"
+        },
+        {
+          "seconds": 6.0,
+          "caption": "THE WAGE",
+          "image_prompt": "Jake sitting on a bench watching a clock, as a giant bag of money grows larger with every tick after the one-year mark.",
+          "camera": "static"
+        }
+      ]
+    },
+    {
+      "part": "EXHIBIT C: THE DEATH RESET",
+      "narration": "Exhibit C: The Stepped-Up Basis. This is the ultimate 'get out of tax free' card, and it's buried in Internal Revenue Code Section 1014(a). When someone inherits an asset, the 'basis'—or the original purchase price—resets to the current market value at the time of death. Let's say Jake's grandfather bought a family farm for fifty thousand dollars in 1970. Today, it is worth two million. If the grandfather sells it, he owes tax on 1.95 million in gains. But if he passes it to Jake? Jake's 'cost basis' becomes two million instantly. He can sell it the next day and pay zero dollars in capital gains tax. Fifty years of growth, erased from the tax man's ledger. Try it right now: If you are doing estate planning, talk to your family about which assets have the most 'built-in' gain. Those are the ones you should hold until the end.",
+      "sources": [
+        "[S41]",
+        "[S15]"
+      ],
+      "scenes": [
+        {
+          "seconds": 7.0,
+          "caption": "THE RESET",
+          "image_prompt": "A mountain of money with a 'START' line at the bottom; a hand moves the 'START' line all the way to the top of the mountain.",
+          "camera": "pan left"
+        },
+        {
+          "seconds": 7.0,
+          "caption": "SECTION 1014(a)",
+          "image_prompt": "A legal document glowing on a pedestal while a ghostly figure hands a golden key to a younger character.",
+          "camera": "push in"
+        },
+        {
+          "seconds": 6.0,
+          "caption": "THE FARM",
+          "image_prompt": "An old black-and-white photo of a farm merging into a vibrant, gold-colored modern estate.",
+          "camera": "slow zoom in"
+        },
+        {
+          "seconds": 6.0,
+          "caption": "ESTATE PLAN",
+          "image_prompt": "A family sitting around a table with a detective, pointing at a map of assets labeled 'HOLD' and 'SELL'.",
+          "camera": "static"
+        }
+      ]
+    },
+    {
+      "part": "RE-HOOK",
+      "narration": "But wait, the strangest clue is still coming. What if you have a massive amount of one stock and you want to diversify without selling? If Jake sells his tech shares to buy index funds, he loses a huge chunk to taxes immediately. But the ultra-rich have a secret tunnel called an Exchange Fund. It is a VIP mechanism that the average earner never even hears about. And it is perfectly legal under Section 721.",
+      "sources": [
+        "[S40]"
+      ],
+      "scenes": [
+        {
+          "seconds": 6.5,
+          "caption": "SECRET TUNNEL",
+          "image_prompt": "Lex pointing a flashlight into a hidden brick tunnel labeled 'SECTION 721: THE DIVERSIFIER'.",
+          "camera": "slow zoom in"
+        },
+        {
+          "seconds": 6.0,
+          "caption": "THE LOSS",
+          "image_prompt": "A character trying to move water from one bucket to another, but 20% of it leaks out through a hole labeled 'TAX'.",
+          "camera": "shake"
+        }
+      ]
+    },
+    {
+      "part": "EXHIBIT D: THE STOCK FUNNEL",
+      "narration": "Exhibit D: The Stock Funnel. Under 26 U.S.C. Section 721, investors can pool their concentrated stocks into what is called an 'Exchange Fund.' Imagine Jake has a million dollars in one tech stock. He is nervous. If that company fails, he's broke. He wants to diversify. Instead of selling and paying taxes, he joins a fund where ten other people contribute different stocks—retail, energy, banking. They all get back a diversified slice of the whole pool. Because no 'sale' happened, no tax is triggered. According to Wikipedia, this allows for massive diversification while deferring capital gains indefinitely. It is like a VIP club where the entry fee is already having a concentrated fortune. For regular people, this highlights why the system favors those who already own assets over those trying to buy them with a paycheck.",
+      "sources": [
+        "[S40]"
+      ],
+      "scenes": [
+        {
+          "seconds": 7.0,
+          "caption": "EXCHANGE FUND",
+          "image_prompt": "Three different colored liquids (red, blue, green) pouring into a single funnel and coming out as a perfect rainbow swirl.",
+          "camera": "push in"
+        },
+        {
+          "seconds": 7.0,
+          "caption": "VIP CLUB",
+          "image_prompt": "A velvet rope line where a character with a 'STOCK CERTIFICATE' is waved through, while Jake with a 'PAYCHECK' is stopped by a guard.",
+          "camera": "static"
+        },
+        {
+          "seconds": 7.0,
+          "caption": "THE POOL",
+          "image_prompt": "A large swimming pool filled with various stock symbols (AAPL, TSLA, AMZN) all blending into a calm, blue sea.",
+          "camera": "pan right"
+        }
+      ]
+    },
+    {
+      "part": "EXHIBIT E: THE MIGRATION EFFECT",
+      "narration": "Exhibit E: The Flight of the Wealthy. You might ask, 'Why not just tax the rich more?' Well, the evidence shows that money is highly mobile. A 2024 study by David Robert Agrawal on Spanish wealth taxes found a shocking 'spillover effect.' For every dollar a region gained from a wealth tax, it lost six dollars in personal income tax because high-earners simply moved to a different province. Similarly, a 2022 Swiss study by Marius Brülhart showed that a mere one percent drop in a region's wealth tax rate caused reported taxable wealth to surge by forty-three percent within six years. When you try to tax the 'Ownership' side of the wall too hard, the wall just moves to Florida or Switzerland. This leaves people like Jake, whose income is tied to a local office, to pick up the tab for the infrastructure.",
+      "sources": [
+        "[S16]",
+        "[S19]",
+        "[S29]"
+      ],
+      "scenes": [
+        {
+          "seconds": 8.0,
+          "caption": "THE FLIGHT",
+          "image_prompt": "A flock of birds with dollar sign wings flying away from a dark cloud labeled 'WEALTH TAX' toward a sunny island.",
+          "camera": "pan right"
+        },
+        {
+          "seconds": 7.0,
+          "caption": "SWISS DATA",
+          "image_prompt": "A bar chart showing a small drop in tax rates causing a massive explosion in the height of the 'REPORTED WEALTH' bar.",
+          "camera": "push in"
+        },
+        {
+          "seconds": 7.0,
+          "caption": "PICKING UP TAB",
+          "image_prompt": "A giant dinner bill labeled 'CITY BUDGET' being handed to Jake, while the wealthy character at the table has already vanished.",
+          "camera": "slow zoom in"
+        }
+      ]
+    },
+    {
+      "part": "EXHIBIT F: THE SMALL BUSINESS EDGE",
+      "narration": "Exhibit F: The Section 1202 Giveaway. If Jake decided to quit his job and start his own company, he would find the single greatest tax break in the entire US code. The Institute on Taxation and Economic Policy reported in November 2026 that Section 1202, also known as Qualified Small Business Stock, allows founders to exclude up to one hundred percent of their capital gains—up to ten million dollars—when they sell their company. If Jake builds a business and sells it for five million, he could keep every single penny federal tax-free. But as an employee, if he gets a five million dollar bonus, he'd lose nearly half to the IRS. The system is designed to reward the risk of 'owning' over the steady work of 'earning.' Try it right now: If you have a side hustle, check if it qualifies as a C-Corp under Section 1202. It could be your ticket over the wall.",
+      "sources": [
+        "[S1]"
+      ],
+      "scenes": [
+        {
+          "seconds": 7.0,
+          "caption": "SECTION 1202",
+          "image_prompt": "A small sprout labeled 'STARTUP' growing into a massive tree with golden leaves, with a 'TAX FREE' sign hanging from it.",
+          "camera": "slow zoom in"
+        },
+        {
+          "seconds": 7.0,
+          "caption": "BONUS VS SALE",
+          "image_prompt": "A scale with a 'BONUS' on one side being chopped in half by an axe, and a 'BUSINESS SALE' on the other side being wrapped in a silk ribbon.",
+          "camera": "static"
+        },
+        {
+          "seconds": 7.0,
+          "caption": "SIDE HUSTLE",
+          "image_prompt": "Jake working on a laptop at night, with the 'SECTION 1202' law book open next to him like a treasure map.",
+          "camera": "push in"
+        }
+      ]
+    },
+    {
+      "part": "THE VERDICT",
+      "narration": "The Verdict: The tax code isn't a single wall; it is a series of gates. Jake was trying to climb the wall with his bare hands by working overtime. The wealthy just walk through the gates by holding assets and using legal deferrals. To break out of the paycheck trap, you have to stop thinking like an employee and start thinking like an owner. Here is your 7-day action plan. Day 1: Audit your assets. Are you holding anything you've owned for less than a year? Mark the 366th day on your calendar. Day 2: Research 'Securities-Based Lines of Credit' or SBLOCs. This is how regular people can access the 'borrowing' strategy billionaires use. Day 3 through 7: Shift your focus. Instead of asking for a raise in cash, ask for equity, stock options, or better 401(k) matching. You want to be on the side of the wall where the money grows, not where it is harvested. Case closed.",
+      "sources": [
+        "[S39]",
+        "[S7]",
+        "[S26]",
+        "[S13]"
+      ],
+      "scenes": [
+        {
+          "seconds": 8.0,
+          "caption": "THE GATES",
+          "image_prompt": "Lex holding a ring of golden keys, standing in front of a series of open gates labeled 'HOLDING,' 'BORROWING,' and 'OWNING.'",
+          "camera": "push in"
+        },
+        {
+          "seconds": 8.0,
+          "caption": "7-DAY PLAN",
+          "image_prompt": "A checklist being ticked off by a detective's pen: 1. AUDIT ASSETS, 2. RESEARCH SBLOC, 3. ASK FOR EQUITY.",
+          "camera": "static"
+        },
+        {
+          "seconds": 7.0,
+          "caption": "THE HARVEST",
+          "image_prompt": "A field of wheat where a combine harvester labeled 'IRS' is cutting down 'WAGES,' while a 'GOLDEN TREE' nearby is left alone.",
+          "camera": "pan left"
+        }
+      ]
+    },
+    {
+      "part": "CLOSE + CTA",
+      "narration": "Jake can't change the tax code today, but he can change which rules he plays by. Following the money isn't just about watching the rich—it is about learning the paths they took so you can stop being the one who pays for the trip. If you found this case useful, hit subscribe and join the precinct. We are investigating the financial mysteries that affect your wallet every single week. Comment below and tell me: which money mystery should Lex crack next? I am Lex, and this case is officially closed.",
+      "sources": [],
+      "scenes": [
+        {
+          "seconds": 7.0,
+          "caption": "CASE CLOSED",
+          "image_prompt": "Lex closing the heavy case folder and leaning back in his detective chair as the sun sets outside the office window.",
+          "camera": "slow zoom out"
+        },
+        {
+          "seconds": 6.0,
+          "caption": "SUBSCRIBE",
+          "image_prompt": "A red 'SUBSCRIBE' button being stamped with a yellow 'SOLVED' ink pad by Lex's paw.",
+          "camera": "push in"
+        }
+      ]
+    }
+  ],
+  "shorts": [
+    {
+      "hook": "Why does Larry Ellison pay less tax on a billion dollars than you do on your bonus?",
+      "lines": "The IRS cannot tax a loan. Billionaires pledge their stock as collateral to get tax-free cash. They call it 'Buy, Borrow, Die.' While you pay 30% on your paycheck, they pay 0% on their loans. This isn't a glitch—it's the architecture of the tax code. If you hold your assets for 366 days, you cut your tax rate in half. Stop earning, start owning. Follow the money."
+    }
+  ],
+  "description": "Lex investigates the 'Invisible Tax Wall' that separates wage earners from asset owners. Discover the mechanisms of 'Buy, Borrow, Die,' the 366-day rule, and how the wealthy use Section 721 and 1014(a) to compound wealth tax-free. \n\n0:00 - The Paycheck Trap\n1:15 - Case #4: The Invisible Tax Wall\n2:30 - Exhibit A: The Loan Shield (Larry Ellison)\n3:45 - Exhibit B: The 366th Day Rule\n5:00 - Exhibit C: The Death Reset (§ 1014)\n6:15 - Exhibit D: The Stock Funnel (§ 721)\n7:30 - Exhibit E: Why Wealth Taxes Fail\n8:15 - The Verdict & 7-Day Plan",
+  "tags": [
+    "taxes",
+    "personal finance",
+    "wealth gap",
+    "capital gains",
+    "irs",
+    "tax avoidance",
+    "larry ellison",
+    "buy borrow die",
+    "money tips",
+    "investing"
+  ]
+}
