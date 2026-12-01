@@ -1,0 +1,71 @@
+name: Daily Trend Scout
+
+on:
+  schedule:
+    # Every day at 11:17 UTC = 6:17 AM US Eastern (7:17 AM during daylight time).
+    # Change it with https://crontab.guru  (GitHub may start it a few minutes late.)
+    - cron: "17 11 * * *"
+  workflow_dispatch: {}   # adds a "Run workflow" button so you can run it any time
+
+permissions:
+  contents: write   # to save report.md back into the repo
+  issues: write     # only used if you turn on phone notifications (NOTIFY_ISSUE)
+
+concurrency:
+  group: trend-scout
+  cancel-in-progress: false
+
+jobs:
+  scout:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install
+        run: pip install -r requirements.txt
+
+      - name: Run Trend Scout
+        env:
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+          REDDIT_CLIENT_ID: ${{ secrets.REDDIT_CLIENT_ID }}
+          REDDIT_CLIENT_SECRET: ${{ secrets.REDDIT_CLIENT_SECRET }}
+          REDDIT_USER_AGENT: ${{ secrets.REDDIT_USER_AGENT }}
+        run: python scout.py
+
+      - name: Show report on the run page
+        if: always()
+        run: '[ -f report.md ] && cat report.md >> "$GITHUB_STEP_SUMMARY" || true'
+
+      - name: Save report to the repo
+        if: always()
+        run: |
+          git config user.name "trend-scout-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add report.md reports/ || true
+          if git diff --cached --quiet; then
+            echo "Nothing new to commit"
+          else
+            git commit -m "Trend report $(date -u +%F)"
+            git push
+          fi
+
+      # Optional: open a GitHub Issue each day so the GitHub phone app pings you.
+      # Turn on: repo Settings -> Secrets and variables -> Actions -> Variables -> NOTIFY_ISSUE = true
+      - name: Phone notification (GitHub Issue)
+        if: success() && vars.NOTIFY_ISSUE == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh label create trend-scout --color 5319e7 --force >/dev/null
+          for n in $(gh issue list --label trend-scout --state open --json number -q '.[].number'); do
+            gh issue close "$n" --reason completed >/dev/null
+          done
+          gh issue create --title "🔭 Trend Scout — $(date -u '+%a %b %d')" \
+            --body-file report.md --label trend-scout \
+            --assignee "${{ github.repository_owner }}"
