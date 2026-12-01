@@ -1,0 +1,86 @@
+"""Free, keyless research sources: OpenAlex (250M+ research papers) and Wikipedia.
+These give REAL studies with real links, so the script never has to invent a source."""
+from __future__ import annotations
+
+import requests
+
+UA = {"User-Agent": "ai-creator-agent/1.0 (https://github.com/Ashish121930/ai-creator-agent)"}
+
+
+def _abstract(inv: dict | None, limit: int = 900) -> str:
+    if not inv:
+        return ""
+    pos = sorted((p, w) for w, ps in inv.items() for p in ps)
+    return " ".join(w for _, w in pos)[:limit]
+
+
+def openalex(query: str, n: int = 5) -> list[dict]:
+    try:
+        r = requests.get("https://api.openalex.org/works", headers=UA, timeout=30, params={
+            "search": query, "per-page": n, "sort": "relevance_score:desc",
+            "filter": "has_abstract:true,from_publication_date:2000-01-01,type:article|review",
+        })
+        r.raise_for_status()
+    except Exception as e:
+        print(f"   OpenAlex failed for '{query}': {e}")
+        return []
+    out = []
+    for w in r.json().get("results", []):
+        authors = [a["author"]["display_name"] for a in w.get("authorships", [])[:3] if a.get("author")]
+        venue = ((w.get("primary_location") or {}).get("source") or {}).get("display_name", "")
+        out.append({
+            "kind": "study",
+            "title": w.get("title") or "",
+            "authors": ", ".join(authors) + (" et al." if len(w.get("authorships", [])) > 3 else ""),
+            "year": w.get("publication_year"),
+            "venue": venue,
+            "cited_by": w.get("cited_by_count", 0),
+            "url": w.get("doi") or w.get("id"),
+            "text": _abstract(w.get("abstract_inverted_index")),
+        })
+    return out
+
+
+def wikipedia(query: str, n: int = 2) -> list[dict]:
+    try:
+        r = requests.get("https://en.wikipedia.org/w/api.php", headers=UA, timeout=30, params={
+            "action": "query", "list": "search", "srsearch": query, "srlimit": n, "format": "json"})
+        titles = [h["title"] for h in r.json().get("query", {}).get("search", [])]
+        if not titles:
+            return []
+        r = requests.get("https://en.wikipedia.org/w/api.php", headers=UA, timeout=30, params={
+            "action": "query", "prop": "extracts", "exintro": 1, "explaintext": 1,
+            "titles": "|".join(titles), "format": "json"})
+        pages = r.json().get("query", {}).get("pages", {}).values()
+    except Exception as e:
+        print(f"   Wikipedia failed for '{query}': {e}")
+        return []
+    return [{"kind": "encyclopedia", "title": p.get("title", ""), "authors": "Wikipedia", "year": "",
+             "venue": "Wikipedia", "cited_by": "",
+             "url": "https://en.wikipedia.org/wiki/" + p.get("title", "").replace(" ", "_"),
+             "text": (p.get("extract") or "")[:900]} for p in pages if p.get("extract")]
+
+
+def gather(study_queries: list[str], wiki_queries: list[str]) -> list[dict]:
+    seen, out = set(), []
+    for q in study_queries[:6]:
+        for s in openalex(q):
+            if s["url"] not in seen and s["text"]:
+                seen.add(s["url"]); out.append(s)
+    for q in wiki_queries[:3]:
+        for s in wikipedia(q):
+            if s["url"] not in seen:
+                seen.add(s["url"]); out.append(s)
+    for i, s in enumerate(out, 1):
+        s["id"] = f"S{i}"
+    return out
+
+
+def as_text(sources: list[dict]) -> str:
+    lines = []
+    for s in sources:
+        head = f"[{s['id']}] {s['title']} — {s['authors']} ({s['year']}), {s['venue']}"
+        if s.get("cited_by"):
+            head += f", cited {s['cited_by']}x"
+        lines.append(f"{head}\nURL: {s['url']}\n{s['text']}\n")
+    return "\n".join(lines)

@@ -1,4 +1,4 @@
-"""Topic -> researched, fact-checked, judged script + shot list for The Detective Lex."""
+"""Topic -> researched (real sources), judged script + shot list for The Detective Lex."""
 from __future__ import annotations
 
 import datetime as dt
@@ -6,7 +6,8 @@ import json
 import re
 from pathlib import Path
 
-from .gemini import Gemini, GeminiError, parse_json
+from . import sources
+from .gemini import Gemini, parse_json
 
 ROOT = Path(__file__).resolve().parent.parent
 PASS_SCORE = 8.0
@@ -28,43 +29,48 @@ def topic_from_report(n: int) -> str:
 
 
 # ---------------------------------------------------------------------------
-# Step 1: research with Google Search
+# Step 1: plan the case, then research with FREE real sources (OpenAlex + Wikipedia)
 # ---------------------------------------------------------------------------
-RESEARCH_PROMPT = """You are the research desk for a YouTube channel. Starting point (may be a trending video title): "{topic}"
-
+PLAN_PROMPT = """Starting point (may be a trending video title): "{topic}"
 Turn it into ONE strong video idea that solves a real, current problem for a US adult audience, in the channel's style.
-Use Google Search. Then write a research brief with these headings:
+Return ONLY JSON:
+{{"case_title": "Why You ... (And How to ...)",
+  "angle": "2 sentences: the angle nobody else tells",
+  "study_queries": ["5-6 short academic search queries (3-6 words) to find real research papers"],
+  "wiki_queries": ["2-3 Wikipedia search terms for the background mechanism or history"]}}"""
+
+BRIEF_PROMPT = """Case idea: {plan}
+
+Below are REAL sources (research papers and Wikipedia). Write a research brief using ONLY these sources.
+Cite every fact as [S#]. If no source supports something, leave it out. Never invent numbers, studies or quotes.
+Ignore sources that are off-topic.
 
 ## Angle
-The case title (curiosity + benefit, e.g. "Why You ... (And How to ...)"), and in 2 sentences the angle nobody else tells.
-## Real problem
-What people actually struggle with right now (cite where you saw it: forums, surveys, news).
-## The trap
-What most people believe or do that doesn't work, and why.
-## Verified facts
-8-12 bullet points. Each: the fact, the exact source (study authors/organization, year), and its URL. ONLY facts you found in search results. No invented numbers.
-## Mechanism
-How it really works, step by step, in plain words.
-## Practical fixes
-4-6 things a viewer can do, each tied to a fact above.
+## Real problem (who struggles with this and how it shows up in daily life)
+## The trap (what most people believe or do that doesn't work)
+## Verified facts (8-12 bullets: fact in plain words + who found it, year + [S#])
+## Mechanism (step by step, plain words)
+## Practical fixes (4-6, each tied to [S#])
 ## Uncertain / debated
-What science is not sure about (so the script stays honest).
-## Visual ideas
-6-10 physical metaphors that would make this easy to show in flat 2D drawings.
-"""
+## Visual ideas (6-10 physical metaphors for flat 2D drawings)
+
+SOURCES:
+{sources}"""
 
 
-def research(g: Gemini, topic: str) -> tuple[str, list[dict], bool]:
-    try:
-        text, sources = g.generate(RESEARCH_PROMPT.format(topic=topic), system=style_guide(),
-                                   search=True, temperature=0.4)
-        return text, sources, True
-    except GeminiError as e:
-        print("   Search-grounded research failed, falling back to model knowledge:\n  " + str(e)[:800])
-        text, _ = g.generate(RESEARCH_PROMPT.format(topic=topic) +
-                             "\n(Search is unavailable: write from knowledge and mark every fact 'VERIFY'.)",
-                             system=style_guide(), temperature=0.4)
-        return text, [], False
+def research(g: Gemini, topic: str) -> tuple[str, list[dict], dict]:
+    plan = parse_json(g.generate(PLAN_PROMPT.format(topic=topic), system=style_guide(),
+                                 json_mode=True, temperature=0.7))
+    print(f"   case idea: {plan.get('case_title')}", flush=True)
+    srcs = sources.gather(plan.get("study_queries", []), plan.get("wiki_queries", []))
+    print(f"   found {len(srcs)} real sources", flush=True)
+    if not srcs:
+        raise SystemExit("No sources found for this topic. Try a clearer topic.")
+    brief = g.generate(BRIEF_PROMPT.format(plan=json.dumps(plan), sources=sources.as_text(srcs)),
+                       system=style_guide(), temperature=0.3)
+    brief += "\n\nSOURCE LIST:\n" + "\n".join(
+        f"[{s['id']}] {s['title']} — {s['authors']} ({s['year']}) {s['url']}" for s in srcs)
+    return brief, srcs, plan
 
 
 # ---------------------------------------------------------------------------
@@ -75,30 +81,31 @@ SCRIPT_SCHEMA = """Return ONLY JSON with this shape:
   "case_title": "...",
   "title_options": ["3 YouTube titles, under 60 chars, curiosity + benefit"],
   "thumbnail_text": ["3 options, 2-4 words each"],
-  "thumbnail_prompt": "flat 2D image prompt for the thumbnail (dark, red+yellow, one strong emotion)",
+  "thumbnail_prompt": "image prompt for the thumbnail (one strong emotion, contrast)",
   "second_character": "who appears with Lex in this case and why",
   "est_minutes": 9,
   "beats": [
     {
       "part": "COLD OPEN | THE CASE | THE TRAP | EXHIBIT A | ... | RE-HOOK | THE VERDICT | CLOSE + CTA",
       "narration": "what Lex says (1-4 sentences, spoken American English)",
-      "sources": ["source names this beat relies on, if any"],
+      "sources": ["[S#] ids this beat relies on"],
       "scenes": [
-        {"seconds": 3.5, "caption": "2-3 WORD LABEL", "image_prompt": "what to draw (subject, action, setting, emotion)", "camera": "slow zoom in | pan left | push in | shake | static | whip"}
+        {"seconds": 3.5, "caption": "2-3 WORD LABEL", "image_prompt": "what to draw: subject, action, setting, emotion", "camera": "slow zoom in | pan left | push in | shake | static | whip"}
       ]
     }
   ],
   "shorts": [
-    {"hook": "first line of a 30-45s short", "lines": "the beats/lines from the long video to cut into this short"}
+    {"hook": "first line of a 30-45s short", "lines": "which lines from the long video to cut into this short"}
   ],
-  "description": "YouTube description: 2-line summary, chapters with timestamps estimate, then 'Sources:' list with name + URL",
+  "description": "YouTube description: 2-line summary + chapter list with estimated timestamps (sources are added automatically)",
   "tags": ["10 tags"]
 }
-Rules: scene seconds of a beat should add up to roughly how long the narration takes to say (~2.6 words per second).
-One scene every ~3-4 seconds. Image prompts describe ONLY content; the global style is added later.
+Rules: the scene seconds in a beat add up to how long its narration takes to say (~2.6 words per second).
+One scene every ~3-4 seconds. Image prompts describe ONLY content; the global art style is added later.
 """
 
-WRITE_PROMPT = """Write a {minutes}-minute video script for this case, using ONLY the facts in the research brief.
+WRITE_PROMPT = """Write a {minutes}-minute video script (about {words} spoken words) for this case.
+Use ONLY facts from the research brief. When Lex mentions research, name it naturally ("a 2019 study from ...").
 Case number: {case_no}
 
 RESEARCH BRIEF:
@@ -109,28 +116,29 @@ RESEARCH BRIEF:
 
 
 def write(g: Gemini, brief: str, minutes: int, case_no: str, extra: str = "") -> dict:
-    text, _ = g.generate(WRITE_PROMPT.format(minutes=minutes, case_no=case_no, brief=brief,
-                                             extra=extra, schema=SCRIPT_SCHEMA),
-                         system=style_guide(), json_mode=True, temperature=0.9)
+    text = g.generate(WRITE_PROMPT.format(minutes=minutes, words=minutes * 150, case_no=case_no, brief=brief,
+                                          extra=extra, schema=SCRIPT_SCHEMA),
+                      system=style_guide(), json_mode=True, temperature=0.9)
     return parse_json(text)
 
 
 # ---------------------------------------------------------------------------
-# Step 3: quality judge
+# Step 3: strict editor
 # ---------------------------------------------------------------------------
 JUDGE_PROMPT = """You are a strict YouTube script editor. Score this script against the channel style guide and the research brief.
 
 Score each 0-10:
 - hook: first 3 seconds make a US viewer stop scrolling
 - value: solves a real problem with practical, non-obvious fixes
-- accuracy: every claim is backed by the brief; no invented studies/numbers; honest about uncertainty
-- originality: angle and structure feel fresh, not a generic listicle
+- accuracy: every claim is backed by the brief; no invented studies or numbers; honest about uncertainty
+- originality: fresh angle and structure, not a generic listicle
 - retention: re-hooks, open loops, pacing
 - language: natural spoken American English, simple words
-- policy: YouTube-safe; health/money disclaimer in narration if needed; Lex never acts as doctor/advisor
+- policy: YouTube-safe; health/money disclaimer in the narration when needed; Lex never acts as a doctor or advisor
 - visuals: scenes are clear, concrete, ~3-4s each, captions present
+- length: spoken words close to the target ({words})
 
-Return ONLY JSON: {{"scores": {{...}}, "overall": 0-10, "fixes": ["specific, actionable fixes, most important first"], "invented_claims": ["claims not supported by the brief"]}}
+Return ONLY JSON: {{"scores": {{...}}, "overall": 0-10, "word_count": 0, "fixes": ["specific, actionable fixes, most important first"], "invented_claims": ["claims not supported by the brief"]}}
 
 RESEARCH BRIEF:
 {brief}
@@ -139,9 +147,9 @@ SCRIPT JSON:
 {script}"""
 
 
-def judge(g: Gemini, brief: str, script: dict) -> dict:
-    text, _ = g.generate(JUDGE_PROMPT.format(brief=brief, script=json.dumps(script)[:60000]),
-                         system=style_guide(), json_mode=True, temperature=0.2)
+def judge(g: Gemini, brief: str, script: dict, minutes: int) -> dict:
+    text = g.generate(JUDGE_PROMPT.format(brief=brief, script=json.dumps(script)[:60000], words=minutes * 150),
+                      system=style_guide(), json_mode=True, temperature=0.2)
     return parse_json(text)
 
 
@@ -156,14 +164,12 @@ def slugify(s: str) -> str:
     return re.sub(r"[^a-z0-9]+", "-", s.lower()).strip("-")[:60] or "script"
 
 
-def to_markdown(topic: str, s: dict, review: dict, sources: list[dict], searched: bool, model: str,
-                rounds: int) -> str:
+def to_markdown(topic: str, s: dict, review: dict, srcs: list[dict], model: str, rounds: int) -> str:
+    words = sum(len(b.get("narration", "").split()) for b in s.get("beats", []))
     L = [f"# 🕵️ {s.get('case_title', topic)}", ""]
-    L.append(f"_Starting topic: {topic} · model: {model} · quality score: {review.get('overall', '?')}/10 "
-             f"after {rounds} rewrite(s) · ~{s.get('est_minutes', '?')} min_")
-    if not searched:
-        L.append("\n> ⚠️ Google Search was not available — every fact is marked VERIFY. Check them before recording.")
-    L.append("\n> ✅ Before recording: open each source link and confirm the numbers. AI can still make mistakes.\n")
+    L.append(f"_Starting topic: {topic} · model: {model} · editor score: {review.get('overall', '?')}/10 "
+             f"after {rounds} rewrite(s) · {words} words ≈ {words / 150:.1f} min_")
+    L.append("\n> ✅ Before recording: open the ✅ used sources and confirm each number. AI can still make mistakes.\n")
 
     L.append("## Titles")
     L += [f"- {t}" for t in s.get("title_options", [])]
@@ -175,10 +181,8 @@ def to_markdown(topic: str, s: dict, review: dict, sources: list[dict], searched
         L.append(f"\n**Second character:** {s['second_character']}")
 
     L.append("\n## Script (Lex voice — paste into ElevenLabs)\n")
-    voice = []
     for b in s.get("beats", []):
         L.append(f"**[{b.get('part', '')}]** {b.get('narration', '')}\n")
-        voice.append(b.get("narration", ""))
 
     L.append("## Scenes & image prompts\n")
     n, t = 0, 0.0
@@ -186,7 +190,10 @@ def to_markdown(topic: str, s: dict, review: dict, sources: list[dict], searched
         L.append(f"### {b.get('part', '')}")
         for sc in b.get("scenes", []):
             n += 1
-            sec = float(sc.get("seconds", 3.5) or 3.5)
+            try:
+                sec = float(sc.get("seconds", 3.5) or 3.5)
+            except (TypeError, ValueError):
+                sec = 3.5
             L.append(f"{n}. `{t:5.1f}s` **{sc.get('caption', '')}** · _{sc.get('camera', '')}_  \n"
                      f"   {sc.get('image_prompt', '')}, {STYLE_SUFFIX}")
             t += sec
@@ -197,19 +204,19 @@ def to_markdown(topic: str, s: dict, review: dict, sources: list[dict], searched
         for i, sh in enumerate(s["shorts"], 1):
             L.append(f"{i}. **Hook:** {sh.get('hook', '')}  \n   {sh.get('lines', '')}")
 
+    used = {i for b in s.get("beats", []) for x in b.get("sources", []) for i in re.findall(r"S\d+", str(x))}
     L.append("\n## YouTube description\n")
     L.append(s.get("description", ""))
+    L.append("\nSources:")
+    L += [f"{src['title']} ({src['year']}) — {src['url']}" for src in srcs if src["id"] in used]
     if s.get("tags"):
         L.append("\n**Tags:** " + ", ".join(s["tags"]))
 
-    if sources:
-        L.append("\n## Sources found by Google Search (check these)")
-        seen = set()
-        for src in sources:
-            if src["uri"] in seen:
-                continue
-            seen.add(src["uri"])
-            L.append(f"- [{src.get('title') or 'source'}]({src['uri']})")
+    if srcs:
+        L.append("\n## All sources found (real papers/pages)")
+        for src in srcs:
+            mark = "✅ used" if src["id"] in used else "·"
+            L.append(f"- {mark} [{src['id']}] [{src['title']}]({src['url']}) — {src['authors']} {src['year']}")
 
     L.append("\n## Editor review")
     for k, v in (review.get("scores") or {}).items():
@@ -225,21 +232,21 @@ def to_markdown(topic: str, s: dict, review: dict, sources: list[dict], searched
 
 def run(topic: str, minutes: int = 9, case_no: str = "") -> Path:
     g = Gemini()
-    print(f"Models to try: {', '.join(g.models[:10])}")
-    print(f"1/3 Researching: {topic}")
-    brief, sources, searched = research(g, topic)
-    print(f"   {len(sources)} web sources · model {g.model}")
+    print(f"Models (in order): {', '.join(g.models[:8])}", flush=True)
+    print(f"1/3 Research: {topic}", flush=True)
+    brief, srcs, plan = research(g, topic)
 
-    print("2/3 Writing script")
+    print("2/3 Writing script", flush=True)
     script = write(g, brief, minutes, case_no or "next")
     review: dict = {}
     rounds = 0
     for rounds in range(MAX_REWRITES + 1):
-        print("3/3 Editor review" + (f" (rewrite {rounds})" if rounds else ""))
-        review = judge(g, brief, script)
+        print("3/3 Editor review" + (f" (after rewrite {rounds})" if rounds else ""), flush=True)
+        review = judge(g, brief, script, minutes)
         score = float(review.get("overall", 0) or 0)
-        print(f"   score {score}/10")
-        if score >= PASS_SCORE and not review.get("invented_claims") or rounds == MAX_REWRITES:
+        print(f"   score {score}/10", flush=True)
+        good = score >= PASS_SCORE and not review.get("invented_claims")
+        if good or rounds == MAX_REWRITES:
             break
         fixes = "\n".join(f"- {f}" for f in review.get("fixes", []))
         bad = "\n".join(f"- REMOVE or fix: {c}" for c in review.get("invented_claims", []))
@@ -251,13 +258,12 @@ def run(topic: str, minutes: int = 9, case_no: str = "") -> Path:
     name = f"{day}-{slugify(script.get('case_title', topic))}"
     out_dir = ROOT / "scripts"
     out_dir.mkdir(exist_ok=True)
+    md_text = to_markdown(topic, script, review, srcs, g.model or "?", rounds)
     md = out_dir / f"{name}.md"
-    md.write_text(to_markdown(topic, script, review, sources, searched, g.model or "?", rounds), encoding="utf-8")
-    shot = {"topic": topic, "style_suffix": STYLE_SUFFIX, "research_brief": brief, "sources": sources,
-            "review": review, **script}
+    md.write_text(md_text, encoding="utf-8")
+    shot = {"topic": topic, "plan": plan, "style_suffix": STYLE_SUFFIX, "research_brief": brief,
+            "sources": srcs, "review": review, **script}
     (out_dir / f"{name}.json").write_text(json.dumps(shot, indent=2, ensure_ascii=False), encoding="utf-8")
-    (ROOT / "latest_script.md").write_text(md.read_text(encoding="utf-8"), encoding="utf-8")
-    if g.log:
-        print("Notes:\n  " + "\n  ".join(g.log[-5:]))
-    print(f"Done -> {md.relative_to(ROOT)}")
+    (ROOT / "latest_script.md").write_text(md_text, encoding="utf-8")
+    print(f"Done -> {md.relative_to(ROOT)}", flush=True)
     return md
