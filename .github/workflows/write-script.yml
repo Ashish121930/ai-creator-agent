@@ -48,6 +48,7 @@ jobs:
           CASE_NO: ${{ inputs.case }}
         run: |
           if [ "$TOPIC" = "CHECK" ]; then python -u -m script_writer.check; exit 0; fi
+          if [ "$TOPIC" = "CHECKDATA" ]; then python -u -c "from script_writer import econdata, sources; [print(x['title']) for x in econdata.snapshot()]; print(len(sources.google_news('nvidia')), 'news')"; exit 0; fi
           if [ "$TOPIC" = "CHECKIMG" ]; then python -u -m script_writer.check_images; mkdir -p scripts/tests; mv test_image_*.png scripts/tests/ 2>/dev/null || true; exit 0; fi
           python -u write_script.py --topic "$TOPIC" --pick "${PICK:-1}" --minutes "${MINUTES:-9}" --case "$CASE_NO"
       - name: Show script on the run page
