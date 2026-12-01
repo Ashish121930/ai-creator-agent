@@ -157,7 +157,7 @@ def fetch_youtube(yt: YouTube) -> list[Candidate]:
             if v["id"] in seen:
                 continue
             text = v["snippet"].get("title", "") + " " + " ".join(v["snippet"].get("tags", [])[:15])
-            niche = classify(text, config.NICHES)
+            niche = classify(text, config.NICHES, min_hits=2)
             if not niche:
                 continue
             c = _video_to_candidate(v, niche, "YouTube Trending")
@@ -287,7 +287,7 @@ def fetch_google_trends() -> list[Candidate]:
         query = fields.get("title", "")
         if not query:
             continue
-        niche = classify(query + " " + " ".join(n for n, _ in news), config.NICHES)
+        niche = classify(query + " " + " ".join(n for n, _ in news), config.NICHES, min_hits=2)
         if not niche:
             continue
         traffic = _parse_traffic(fields.get("approx_traffic", ""))

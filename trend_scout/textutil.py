@@ -85,10 +85,11 @@ def mostly_english(text: str) -> bool:
     return sum(c.isascii() for c in letters) / len(letters) >= 0.85
 
 
-def classify(text: str, niches: dict) -> str | None:
-    """Return the niche whose keywords match the text best, or None."""
+def classify(text: str, niches: dict, min_hits: int = 1) -> str | None:
+    """Return the niche whose keywords match the text best, or None.
+    min_hits: how many niche keywords must match (use 2 for general news feeds)."""
     text_l = text.lower()
-    best, best_hits = None, 0
+    best, best_hits = None, min_hits - 1
     for niche, cfg in niches.items():
         hits = sum(1 for kw in cfg["keywords"] if re.search(r"\b" + re.escape(kw), text_l))
         if hits > best_hits:
