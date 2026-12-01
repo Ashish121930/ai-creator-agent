@@ -18,7 +18,7 @@ def openalex(query: str, n: int = 5) -> list[dict]:
     try:
         r = requests.get("https://api.openalex.org/works", headers=UA, timeout=30, params={
             "search": query, "per-page": n, "sort": "relevance_score:desc",
-            "filter": "has_abstract:true,from_publication_date:2000-01-01,type:article|review",
+            "filter": "has_abstract:true,language:en,cited_by_count:>4,from_publication_date:2000-01-01,type:article|review",
         })
         r.raise_for_status()
     except Exception as e:

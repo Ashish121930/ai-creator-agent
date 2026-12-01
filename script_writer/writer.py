@@ -104,7 +104,9 @@ Rules: the scene seconds in a beat add up to how long its narration takes to say
 One scene every ~3-4 seconds. Image prompts describe ONLY content; the global art style is added later.
 """
 
-WRITE_PROMPT = """Write a {minutes}-minute video script (about {words} spoken words) for this case.
+WRITE_PROMPT = """Write a {minutes}-minute video script for this case.
+LENGTH IS CRITICAL: the narration must total AT LEAST {words} spoken words (about 20-30 beats). A short script fails.
+Fill the time with value, not padding: 4-6 exhibits, each with a mini-story of the second character, the mechanism, the named study, an everyday example and a "try it right now" moment.
 Use ONLY facts from the research brief. When Lex mentions research, name it naturally ("a 2019 study from ...").
 Case number: {case_no}
 
@@ -244,11 +246,18 @@ def run(topic: str, minutes: int = 9, case_no: str = "") -> Path:
         print("3/3 Editor review" + (f" (after rewrite {rounds})" if rounds else ""), flush=True)
         review = judge(g, brief, script, minutes)
         score = float(review.get("overall", 0) or 0)
-        print(f"   score {score}/10", flush=True)
-        good = score >= PASS_SCORE and not review.get("invented_claims")
+        words = sum(len(b.get("narration", "").split()) for b in script.get("beats", []))
+        target = minutes * 150
+        print(f"   score {score}/10 · {words} words (target {target})", flush=True)
+        long_enough = words >= 0.85 * target
+        good = score >= PASS_SCORE and not review.get("invented_claims") and long_enough
         if good or rounds == MAX_REWRITES:
             break
         fixes = "\n".join(f"- {f}" for f in review.get("fixes", []))
+        if not long_enough:
+            fixes = (f"- TOO SHORT: only {words} words. Rewrite the FULL script to at least {target} words: "
+                     f"add exhibits, second-character mini-stories, examples and try-it-now moments, "
+                     f"all backed by the brief.\n") + fixes
         bad = "\n".join(f"- REMOVE or fix: {c}" for c in review.get("invented_claims", []))
         prev = json.dumps(script)[:40000]
         script = write(g, brief, minutes, case_no or "next",
