@@ -80,11 +80,12 @@ class Gemini:
         for model in order:
             for attempt in range(3):
                 r = requests.post(BASE + f"models/{model}:generateContent",
-                                  params={"key": _key()}, json=body, timeout=300)
+                                  params={"key": _key()}, json=body, timeout=240)
                 if r.status_code == 200:
                     break
                 last = f"{model}: HTTP {r.status_code} {r.text[:300]}"
                 if r.status_code in (500, 502, 503, 504) or (r.status_code == 429 and "PerMinute" in r.text):
+                    print(f"   {model}: HTTP {r.status_code}, waiting and retrying", flush=True)
                     time.sleep(20 * (attempt + 1))
                     continue
                 break  # 400/403/404/daily-quota -> try next model

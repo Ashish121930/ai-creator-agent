@@ -30,7 +30,7 @@ concurrency:
 jobs:
   write:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 40
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -46,7 +46,9 @@ jobs:
           PICK: ${{ inputs.pick }}
           MINUTES: ${{ inputs.minutes }}
           CASE_NO: ${{ inputs.case }}
-        run: python write_script.py --topic "$TOPIC" --pick "${PICK:-1}" --minutes "${MINUTES:-9}" --case "$CASE_NO"
+        run: |
+          if [ "$TOPIC" = "CHECK" ]; then python -u -m script_writer.check; exit 0; fi
+          python -u write_script.py --topic "$TOPIC" --pick "${PICK:-1}" --minutes "${MINUTES:-9}" --case "$CASE_NO"
       - name: Show script on the run page
         if: always()
         run: '[ -f latest_script.md ] && cat latest_script.md >> "$GITHUB_STEP_SUMMARY" || true'
