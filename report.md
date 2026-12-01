@@ -1,210 +1,209 @@
 # 🔭 Trend Scout — Tue, Dec 01 2026
 
-_US audience · niches: psychology, facts, finance · generated 19:29 UTC_
+_US audience · niches: markets, billionaires, personal_finance, economy · generated 21:11 UTC_
 
 ## Top picks
 
-1. 🤯 **Travel to Italy and See the World’s Leaning Tower!** — 77/100
-2. 🤯 **This Device Can Detect Invisible Sounds** — 76/100
-3. 💰 **Cop Seized the Waiter's Tips** — 75/100
-4. 🤯 **The Country That Spends the Most Time in the Sun** — 71/100
-5. 💰 **20% Market Drop? Buy This Cheap Asset Now** — 70/100
-6. 🤯 **17 Monks Are Needed to Ring This 70-Ton Bell!** — 69/100
-7. 🤯 **North Korea's New Flag** — 69/100
-8. 💰 **Korean market commentators break down in tears over steep stock losses** — 68/100
-9. 🧠 **6 Psychology Facts That Reveal How Intelligent You Really Are** — 58/100
-10. 🧠 **THE 48 LAWS OF Power by Robert Greene Law 1: Never Outshine the Master** — 54/100
+1. 💳 **Iran's top security official issues stark warning to US** — 84/100
+2. 🏦 **This is why starting a family feels impossible** — 79/100
+3. 📈 **Trump official claims inflation is DOWN on air it Backfires Instantly** — 76/100
+4. 📈 **How Billionaires Avoid Paying Taxes** — 76/100
+5. 📈 **'Absolutely Crazy!': Joe Blasts Trump family's $80M Nvidia stock ties** — 75/100
+6. 📈 **Santa Green & Marvell Earnings** — 75/100
+7. 🤑 **The Elon Musk Starlink Scandal Could Change Everything** — 73/100
+8. 🏦 **We are in a recession’: David Koch’s blunt verdict on Australia’s economic reality** — 72/100
+9. 💳 **Iran Erupts! Thousands Rise Against Regime as Trump Turns Up Pressure!** — 71/100
+10. 🤑 **Is Jensen Huang Too Big to Fail?** — 51/100
 
 ---
 
-## 1. Travel to Italy and See the World’s Leaning Tower!
+## 1. Iran's top security official issues stark warning to US
 
-🤯 **Facts** · **Score 77/100**
+💳 **Personal Finance** · **Score 84/100**
 
 - **Growth:** 🚀 Very high
-- **Competition:** 🟢 Low (3 similar videos in last 7d, median 3.4K views)
+- **Competition:** 🟢 Low (3 similar videos in last 7d, median 5 views)
 
-🎣 **Hook:** “I bet you didn't know: Travel to Italy and See the World’s Leaning Tower.”
+🎣 **Hook:** “This headline sounds boring, but it could cost you: Iran's top security official issues stark warning to US.”
 
-🔁 **Alt hook:** “This sounds fake, but it's 100% true: Travel to Italy and See the World’s Leaning Tower.”
+🔁 **Alt hook:** “If you have a paycheck, a 401(k), or any debt, watch this: Iran's top security official issues stark warning to US.”
 
-🎬 **Angle:** Open on the most surprising claim, give the proof/source on screen, end with a 'bonus fact' to drive rewatches.
+🎬 **Angle:** The trap → the real cost in dollars → the fix the viewer can do today. Add 'not financial advice'.
 
 **Why it's trending:**
-- [YouTube search "history facts"](https://www.youtube.com/watch?v=3DK_Skjpbfs) — 136.3K views in 39h (Fact7x)
+- [YouTube search "economy news"](https://www.youtube.com/watch?v=xfq4mg6qwko) — 1.3M views in 31h (CNN)
+- [YouTube search "economy news"](https://www.youtube.com/watch?v=gT-XdhTXtVc) — 159.4K views in 28h (Forbes Breaking News)
 
 ---
 
-## 2. This Device Can Detect Invisible Sounds
+## 2. This is why starting a family feels impossible
 
-🤯 **Facts** · **Score 76/100**
+🏦 **Economy** · **Score 79/100**
 
 - **Growth:** 🚀 Very high
-- **Competition:** 🟡 Medium (2 similar videos in last 7d, median 253.8K views)
+- **Competition:** 🟢 Low (4 similar videos in last 7d, median 212 views)
 
-🎣 **Hook:** “I bet you didn't know: This Device Can Detect Invisible Sounds.”
+🎣 **Hook:** “This is why your bills keep going up: This is why starting a family feels impossible.”
 
-🔁 **Alt hook:** “This sounds fake, but it's 100% true: This Device Can Detect Invisible Sounds.”
+🔁 **Alt hook:** “If you have a paycheck, a 401(k), or any debt, watch this: This is why starting a family feels impossible.”
 
-🎬 **Angle:** Open on the most surprising claim, give the proof/source on screen, end with a 'bonus fact' to drive rewatches.
+🎬 **Angle:** What changed → how it hits the viewer's wallet → what to do this month. Add 'not financial advice'.
 
 **Why it's trending:**
-- [YouTube Trending](https://www.youtube.com/watch?v=uRcrpDOTRDY) — 507.5K views in 46h (Daily Curiously)
+- [YouTube search "economy news"](https://www.youtube.com/watch?v=8WYjx2S_qUU) — 507.9K views in 45h (Ohh that's RICH)
 
 ---
 
-## 3. Cop Seized the Waiter's Tips
+## 3. Trump official claims inflation is DOWN on air it Backfires Instantly
 
-💰 **Finance** · **Score 75/100**
+📈 **Markets** · **Score 76/100**
 
 - **Growth:** 🚀 Very high
-- **Competition:** 🟢 Low (1 similar video in last 7d, median 106.5K views)
+- **Competition:** 🟡 Medium (2 similar videos in last 7d, median 142.8K views)
 
-🎣 **Hook:** “This affects your money this week: Cop Seized the Waiter's Tips. Here's what it means in 30 seconds.”
+🎣 **Hook:** “Follow the money: Trump official claims inflation is DOWN on air it Backfires Instantly.”
 
-🔁 **Alt hook:** “Rich people already know this: Cop Seized the Waiter's Tips.”
+🔁 **Alt hook:** “Wall Street doesn't want you to notice this: Trump official claims inflation is DOWN on air it Backfires Instantly.”
 
-🎬 **Angle:** What happened → who it affects (renters, savers, investors) → one action viewers can take today. Add 'not financial advice'.
+🎬 **Angle:** What happened (with the real number) → why it happened → who it affects → what a normal person can learn. Add 'not financial advice'.
 
 **Why it's trending:**
-- [YouTube search "money tips"](https://www.youtube.com/watch?v=vn8Nsk3LJWc) — 106.5K views in 24h (HumanDVD)
+- [YouTube search "economy news"](https://www.youtube.com/watch?v=uVWAnhvQJ-Q) — 285.7K views in 4h (Brian Tyler Cohen)
 
 ---
 
-## 4. The Country That Spends the Most Time in the Sun
+## 4. How Billionaires Avoid Paying Taxes
 
-🤯 **Facts** · **Score 71/100**
+📈 **Markets** · **Score 76/100**
 
 - **Growth:** 🚀 Very high
-- **Competition:** 🟡 Medium (2 similar videos in last 7d, median 76.6K views)
+- **Competition:** 🟢 Low (8 similar videos in last 7d, median 86 views)
 
-🎣 **Hook:** “This sounds fake, but it's 100% true: The Country That Spends the Most Time in the Sun.”
+🎣 **Hook:** “Here's how Billionaires Avoid Paying Taxes, and it's not what most people think.”
 
-🔁 **Alt hook:** “I bet you didn't know: The Country That Spends the Most Time in the Sun.”
+🔁 **Alt hook:** “If you have a paycheck, a 401(k), or any debt, watch this: How Billionaires Avoid Paying Taxes.”
 
-🎬 **Angle:** Open on the most surprising claim, give the proof/source on screen, end with a 'bonus fact' to drive rewatches.
+🎬 **Angle:** What happened (with the real number) → why it happened → who it affects → what a normal person can learn. Add 'not financial advice'.
 
 **Why it's trending:**
-- [YouTube search "did you know facts"](https://www.youtube.com/watch?v=dd2ricRUK4s) — 153.1K views in 44h (Coco Explains)
+- [YouTube search "billionaire net worth"](https://www.youtube.com/watch?v=2uwkY8FEdac) — 570.8K views in 21h (Trevor Noah)
 
 ---
 
-## 5. 20% Market Drop? Buy This Cheap Asset Now
+## 5. 'Absolutely Crazy!': Joe Blasts Trump family's $80M Nvidia stock ties
 
-💰 **Finance** · **Score 70/100**
+📈 **Markets** · **Score 75/100**
 
 - **Growth:** 🚀 Very high
-- **Competition:** 🟡 Medium (2 similar videos in last 7d, median 301.6K views)
+- **Competition:** 🟢 Low (2 similar videos in last 7d, median 48.8K views)
 
-🎣 **Hook:** “Everyone's talking about this — 20% Market Drop? Buy This Cheap Asset Now. Here's what nobody is explaining.”
+🎣 **Hook:** “If you have a paycheck, a 401(k), or any debt, watch this: 'Absolutely Crazy!': Joe Blasts Trump family's $80M Nvidia stock ties.”
 
-🔁 **Alt hook:** “Before you spend another dollar, look at this: 20% Market Drop? Buy This Cheap Asset Now.”
+🔁 **Alt hook:** “This headline sounds boring, but it could cost you: 'Absolutely Crazy!': Joe Blasts Trump family's $80M Nvidia stock ties.”
 
-🎬 **Angle:** What happened → who it affects (renters, savers, investors) → one action viewers can take today. Add 'not financial advice'.
+🎬 **Angle:** What happened (with the real number) → why it happened → who it affects → what a normal person can learn. Add 'not financial advice'.
 
 **Why it's trending:**
-- [YouTube search "stock market news"](https://www.youtube.com/watch?v=s3r6566ChWA) — 96.5K views in 24h (TheStreet)
+- [YouTube search "nvidia stock"](https://www.youtube.com/watch?v=HHie_qPPZks) — 78.4K views in 5h (MS NOW)
 
 ---
 
-## 6. 17 Monks Are Needed to Ring This 70-Ton Bell!
+## 6. Santa Green & Marvell Earnings
 
-🤯 **Facts** · **Score 69/100**
+📈 **Markets** · **Score 75/100**
 
 - **Growth:** 📈 High
-- **Competition:** 🟢 Low (1 similar video in last 7d, median 93.6K views)
+- **Competition:** 🟢 Low (1 similar video in last 7d, median 6K views)
 
-🎣 **Hook:** “I bet you didn't know: 17 Monks Are Needed to Ring This 70-Ton Bell.”
+🎣 **Hook:** “This headline sounds boring, but it could cost you: Santa Green & Marvell Earnings.”
 
-🔁 **Alt hook:** “This sounds fake, but it's 100% true: 17 Monks Are Needed to Ring This 70-Ton Bell.”
+🔁 **Alt hook:** “Everyone's talking about this — Santa Green & Marvell Earnings. Here's what nobody is explaining.”
 
-🎬 **Angle:** Open on the most surprising claim, give the proof/source on screen, end with a 'bonus fact' to drive rewatches.
+🎬 **Angle:** What happened (with the real number) → why it happened → who it affects → what a normal person can learn. Add 'not financial advice'.
 
 **Why it's trending:**
-- [YouTube search "history facts"](https://www.youtube.com/watch?v=tqA81IMJsXU) — 93.6K views in 29h (IronVeil)
+- [YouTube search "personal finance"](https://www.youtube.com/watch?v=BWfcEVgggfc) — 6K views in 1h (Meet Kevin)
 
 ---
 
-## 7. North Korea's New Flag
+## 7. The Elon Musk Starlink Scandal Could Change Everything
 
-🤯 **Facts** · **Score 69/100**
+🤑 **Billionaires** · **Score 73/100**
 
 - **Growth:** 🚀 Very high
-- **Competition:** 🟡 Medium (10 similar videos in last 7d, median 5.9K views)
+- **Competition:** 🟡 Medium (1 similar video in last 7d, median 788.3K views)
 
-🎣 **Hook:** “I bet you didn't know: North Korea's New Flag.”
+🎣 **Hook:** “The number sounds fake, but it's real: The Elon Musk Starlink Scandal Could Change Everything.”
 
-🔁 **Alt hook:** “This sounds fake, but it's 100% true: North Korea's New Flag.”
+🔁 **Alt hook:** “Follow the money: The Elon Musk Starlink Scandal Could Change Everything.”
 
-🎬 **Angle:** Open on the most surprising claim, give the proof/source on screen, end with a 'bonus fact' to drive rewatches.
+🎬 **Angle:** Follow the money: where the wealth really comes from, the number in context, the lesson for a normal person. No personal attacks.
 
 **Why it's trending:**
-- [YouTube search "history facts"](https://www.youtube.com/watch?v=obWAAN-m7tI) — 187.1K views in 41h (FlagandBanner.com)
+- [YouTube Trending](https://www.youtube.com/watch?v=Gcom18HQ1nM) — 788.3K views in 23h (Philip DeFranco)
 
 ---
 
-## 8. Korean market commentators break down in tears over steep stock losses
+## 8. We are in a recession’: David Koch’s blunt verdict on Australia’s economic reality
 
-💰 **Finance** · **Score 68/100**
+🏦 **Economy** · **Score 72/100**
 
-- **Growth:** 📈 High
-- **Competition:** 🟢 Low (1 similar video in last 7d, median 103K views)
+- **Growth:** 🚀 Very high
+- **Competition:** 🟢 Low (1 similar video in last 7d, median 94.7K views)
 
-🎣 **Hook:** “If you have a paycheck, a 401(k), or any debt, watch this: Korean market commentators break down in tears over steep stock losses.”
+🎣 **Hook:** “This headline sounds boring, but it could cost you: We are in a recession’: David Koch’s blunt verdict on Australia’s economic….”
 
-🔁 **Alt hook:** “This headline sounds boring, but it could cost you: Korean market commentators break down in tears over steep stock losses.”
+🔁 **Alt hook:** “Everyone's talking about this — We are in a recession’: David Koch’s blunt verdict on Australia’s economic…. Here's what nobody is explaining.”
 
-🎬 **Angle:** What happened → who it affects (renters, savers, investors) → one action viewers can take today. Add 'not financial advice'.
+🎬 **Angle:** What changed → how it hits the viewer's wallet → what to do this month. Add 'not financial advice'.
 
 **Why it's trending:**
-- [YouTube search "stock market news"](https://www.youtube.com/watch?v=qtedMJM6qwo) — 103K views in 33h (KOREA NOW)
+- [YouTube search "economy news"](https://www.youtube.com/watch?v=F3nORKx1DPc) — 94.7K views in 13h (News24)
 
 ---
 
-## 9. 6 Psychology Facts That Reveal How Intelligent You Really Are
+## 9. Iran Erupts! Thousands Rise Against Regime as Trump Turns Up Pressure!
 
-🧠 **Psychology** · **Score 58/100**
+💳 **Personal Finance** · **Score 71/100**
 
-- **Growth:** 📈 High
-- **Competition:** 🔴 High (12 similar videos in last 7d, median 27.5K views)
+- **Growth:** 🚀 Very high
+- **Competition:** 🟡 Medium (2 similar videos in last 7d, median 299.9K views)
 
-🎣 **Hook:** “There's a psychological reason this is happening — 6 Psychology Facts That Reveal How Intelligent You Really Are. And it says a lot about you.”
+🎣 **Hook:** “Before you spend another dollar, look at this: Iran Erupts! Thousands Rise Against Regime as Trump Turns Up Pressure.”
 
-🔁 **Alt hook:** “If this sounds like you, you need to hear this: 6 Psychology Facts That Reveal How Intelligent You Really Are.”
+🔁 **Alt hook:** “Everyone's talking about this — Iran Erupts! Thousands Rise Against Regime as Trump Turns Up Pressure. Here's what nobody is explaining.”
 
-🎬 **Angle:** Name the effect, show a relatable 3-second example, explain why the brain does it, end with one practical tip.
+🎬 **Angle:** The trap → the real cost in dollars → the fix the viewer can do today. Add 'not financial advice'.
 
 **Why it's trending:**
-- [YouTube search "psychology facts"](https://www.youtube.com/watch?v=oGeYJziGXGc) — 98.5K views in 31h (Peak_Mindset_)
-- [YouTube search "psychology facts"](https://www.youtube.com/watch?v=Fb2BsSy0QS0) — 67.4K views in 26h (Daily Reminder 904)
-- [YouTube search "psychology facts"](https://www.youtube.com/watch?v=YFQHwOIhmdw) — 60.3K views in 31h (Daily Reminderr2)
+- [YouTube search "economy news"](https://www.youtube.com/watch?v=6fMXy7WxeJM) — 419.4K views in 33h (The Daily Jagran)
 
 ---
 
-## 10. THE 48 LAWS OF Power by Robert Greene Law 1: Never Outshine the Master
+## 10. Is Jensen Huang Too Big to Fail?
 
-🧠 **Psychology** · **Score 54/100**
+🤑 **Billionaires** · **Score 51/100**
 
 - **Growth:** 📈 High
-- **Competition:** 🟡 Medium (22 similar videos in last 7d, median 1.2K views)
+- **Competition:** 🟡 Medium (23 similar videos in last 7d, median 1.2K views)
 
-🎣 **Hook:** “Psychologists noticed something strange: THE 48 LAWS OF Power by Robert Greene Law 1: Never Outshine….”
+🎣 **Hook:** “Is Jensen Huang Too Big to Fail? Most people get this wrong.”
 
-🔁 **Alt hook:** “This is why you can't stop doing it — THE 48 LAWS OF Power by Robert Greene Law 1: Never Outshine….”
+🔁 **Alt hook:** “Here's what the headlines leave out: Is Jensen Huang Too Big to Fail.”
 
-🎬 **Angle:** Name the effect, show a relatable 3-second example, explain why the brain does it, end with one practical tip.
+🎬 **Angle:** Follow the money: where the wealth really comes from, the number in context, the lesson for a normal person. No personal attacks.
 
 **Why it's trending:**
-- [YouTube search "dark psychology"](https://www.youtube.com/watch?v=Shj3w_xz-Mo) — 74.7K views in 29h (Stories for the Soul)
+- [YouTube search "economy news"](https://www.youtube.com/watch?v=RAczWkJmgZs) — 126.2K views in 46h (Kyla Scanlon)
 
 ---
 
 ## Source status
 
-- ✅ YouTube: 49 niche videos
+- ✅ YouTube: 79 niche videos
 - ⏭️ Reddit skipped (no REDDIT_CLIENT_ID / REDDIT_CLIENT_SECRET)
 - ✅ Google Trends: 0 niche matches
-- YouTube quota used: ~2,731 / 10,000 units
+- YouTube quota used: ~2,832 / 10,000 units
 
 <details><summary>How the score works</summary>
 
