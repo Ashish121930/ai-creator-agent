@@ -66,7 +66,8 @@ def fred_series(sid: str) -> dict | None:
         rows = [(d, float(v)) for d, v in rows if v not in (".", "")]
         d, v = rows[-1]
         if yoy:
-            prev = dict(rows).get(str(int(d[:4]) - 1) + d[4:])
+            key = str(int(d[:4]) - 1) + d[4:7]
+            prev = next((val for day, val in rows if day.startswith(key)), None)
             text = f"{label} were up {(v / prev - 1) * 100:.1f}% year over year as of {d}." if prev else f"{label}: {v} on {d}."
         else:
             text = f"{label} was {v}{unit} as of {d}."

@@ -90,10 +90,31 @@ def google_news(query: str, n: int = 6, days: int = 14) -> list[dict]:
     return out
 
 
+def gdelt_news(query: str, n: int = 6) -> list[dict]:
+    """GDELT DOC API (free, no key): recent English-language news articles worldwide."""
+    try:
+        r = requests.get("https://api.gdeltproject.org/api/v2/doc/doc", headers=UA, timeout=30, params={
+            "query": f"{query} sourcelang:english", "mode": "ArtList", "format": "json",
+            "maxrecords": n, "timespan": "14d", "sort": "HybridRel"})
+        arts = r.json().get("articles", [])
+    except Exception as e:
+        print(f"   GDELT failed for '{query}': {e}")
+        return []
+    out = []
+    for a in arts:
+        d = a.get("seendate", "")[:8]
+        date = f"{d[:4]}-{d[4:6]}-{d[6:]}" if len(d) == 8 else ""
+        out.append({"kind": "news", "title": a.get("title", ""), "authors": a.get("domain", "news"),
+                    "year": date, "venue": a.get("domain", ""), "cited_by": "", "url": a.get("url", ""),
+                    "text": f"Headline ({date}, {a.get('domain', '')}): {a.get('title', '')}"})
+    return out
+
+
 def gather(study_queries: list[str], wiki_queries: list[str], news_queries: list[str] | None = None) -> list[dict]:
     seen, out = set(), []
     for q in (news_queries or [])[:4]:
-        for s in google_news(q):
+        found = google_news(q) or gdelt_news(q)
+        for s in found:
             if s["url"] not in seen and s["title"]:
                 seen.add(s["url"]); out.append(s)
     for q in study_queries[:6]:
