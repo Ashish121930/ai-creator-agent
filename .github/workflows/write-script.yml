@@ -48,6 +48,7 @@ jobs:
           CASE_NO: ${{ inputs.case }}
         run: |
           if [ "$TOPIC" = "CHECK" ]; then python -u -m script_writer.check; exit 0; fi
+          if [ "$TOPIC" = "CHECKIMG" ]; then python -u -m script_writer.check_images; mkdir -p scripts/tests; mv test_image_*.png scripts/tests/ 2>/dev/null || true; exit 0; fi
           python -u write_script.py --topic "$TOPIC" --pick "${PICK:-1}" --minutes "${MINUTES:-9}" --case "$CASE_NO"
       - name: Show script on the run page
         if: always()
@@ -56,7 +57,7 @@ jobs:
         run: |
           git config user.name "ai-creator-agent-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add scripts/ latest_script.md
+          git add scripts/ latest_script.md || true
           git diff --cached --quiet && exit 0
           git commit -m "Script: $(ls -t scripts/*.md | head -1 | xargs basename)"
           git pull --rebase -q && git push
