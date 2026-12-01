@@ -91,4 +91,10 @@ BLOCK_WORDS = [
     "hindi", "india", "indian", "telugu", "tamil", "bangla", "urdu", "marathi",
     "zee", "awaaz", "nifty", "sensex", "rupee",
     "gta", "fortnite", "minecraft", "roblox", "free fire", "bgmi",
+    # war / geopolitics / not-US (not brand-safe, not our audience)
+    "iran", "israel", "gaza", "ukraine", "russia", "war", "missile", "regime", "military",
+    "australia", "australian", "canada", "canadian", "uk", "britain", "pakistan",
+    # partisan rage-bait words (advertisers avoid these)
+    "blasts", "slams", "destroys", "backfires", "erupts", "meltdown", "humiliates", "owned",
+    "democrat", "democrats", "republican", "republicans", "maga", "liberal", "liberals",
 ]
