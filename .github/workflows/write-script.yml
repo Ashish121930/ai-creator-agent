@@ -1,0 +1,60 @@
+name: Write Script
+
+on:
+  workflow_dispatch:
+    inputs:
+      topic:
+        description: "Your topic (leave empty to use a topic from today's report)"
+        required: false
+        default: ""
+      pick:
+        description: "If topic is empty: which number from report.md (1-10)"
+        required: false
+        default: "1"
+      minutes:
+        description: "Video length in minutes"
+        required: false
+        default: "9"
+      case:
+        description: "Case number (e.g. 4)"
+        required: false
+        default: ""
+
+permissions:
+  contents: write
+
+concurrency:
+  group: write-script
+  cancel-in-progress: false
+
+jobs:
+  write:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Write script
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
+          TOPIC: ${{ inputs.topic }}
+          PICK: ${{ inputs.pick }}
+          MINUTES: ${{ inputs.minutes }}
+          CASE_NO: ${{ inputs.case }}
+        run: python write_script.py --topic "$TOPIC" --pick "${PICK:-1}" --minutes "${MINUTES:-9}" --case "$CASE_NO"
+      - name: Show script on the run page
+        if: always()
+        run: '[ -f latest_script.md ] && cat latest_script.md >> "$GITHUB_STEP_SUMMARY" || true'
+      - name: Save script to the repo
+        run: |
+          git config user.name "ai-creator-agent-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add scripts/ latest_script.md
+          git diff --cached --quiet && exit 0
+          git commit -m "Script: $(ls -t scripts/*.md | head -1 | xargs basename)"
+          git pull --rebase -q && git push

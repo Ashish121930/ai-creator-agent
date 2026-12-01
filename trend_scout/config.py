@@ -15,7 +15,7 @@ LANGUAGE = "en"
 # ---------------------------------------------------------------------------
 NICHES = {
     "psychology": {
-        "youtube_queries": ["psychology facts", "dark psychology", "human behavior explained"],
+        "youtube_queries": ["psychology of", "why you can't focus", "self improvement science"],
         "subreddits": ["psychology", "socialskills", "selfimprovement", "productivity"],
         "keywords": [
             "psycholog", "brain", "mindset", "narciss", "anxiety", "depress", "habit",
@@ -27,7 +27,7 @@ NICHES = {
         ],
     },
     "facts": {
-        "youtube_queries": ["did you know facts", "mind blowing facts", "history facts"],
+        "youtube_queries": ["how does it work explained", "why do we", "science explained"],
         "subreddits": ["todayilearned", "Damnthatsinteresting", "interestingasfuck", "science"],
         "keywords": [
             "fact", "did you know", "history", "historic", "science", "scientist",
@@ -38,7 +38,7 @@ NICHES = {
         ],
     },
     "finance": {
-        "youtube_queries": ["personal finance", "stock market news", "money tips"],
+        "youtube_queries": ["personal finance", "money mistakes", "credit card debt"],
         "subreddits": ["personalfinance", "investing", "stocks", "Economics"],
         "keywords": [
             "stock", "market", "invest", "money", "finance", "financial", "economy",

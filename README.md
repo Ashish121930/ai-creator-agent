@@ -1,6 +1,12 @@
 # 🤖 AI Creator Agent
 
-**Part 1: Trend Scout** (working now). Part 2: Script Writer (coming next).
+**Part 1: Trend Scout** — daily trending topics (runs every morning).
+**Part 2: Script Writer** — topic → researched, fact-checked, editor-scored script with scene-by-scene image prompts, shorts hooks and YouTube description.
+
+### Write a script from your phone
+Repo → **Actions** → **Write Script** → **Run workflow** → type a topic (or leave empty to use today's #1 trend) → **Run**.
+After ~3–6 minutes, open **latest_script.md** (all scripts are saved in `scripts/`). Needs the `GEMINI_API_KEY` secret (free key from aistudio.google.com).
+Edit **prompts/channel.md** to change the channel style.
 
 
 Each day it finds what's trending in **psychology, facts and finance** for a US audience. It scores every topic by **growth vs. competition** and writes your **top 10, each with hook ideas**, to `report.md`. GitHub runs it every morning, and you read the report on your phone.

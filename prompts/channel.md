@@ -1,0 +1,39 @@
+# Channel style guide — edit this file to change how every script is written
+
+CHANNEL: The Detective Lex (YouTube + Instagram, US audience)
+HOST: Lex, a lynx detective. Lex is the ONLY narrator. Every video is a "Case" Lex investigates.
+SECOND CHARACTER: changes per topic (a girl, an old man, a boy, a worker...). Jake appears only when the topic needs him. Never two narrators — the second character does not narrate, Lex does.
+
+LANGUAGE: American English only (US spelling, US words: "apartment", "vacation", "cell phone", "$"). Simple words a 12-year-old understands, but adult topics. Short sentences. Spoken, not written.
+
+WHAT EVERY VIDEO MUST DO
+- Solve a real problem people have RIGHT NOW. Give a solution that is different from what everyone else says, true, and backed by named research.
+- Find the angle nobody tells (the real mechanism, the history, the person who caused it). Avoid the plain "it's dopamine" explanation every channel repeats.
+- Name real studies/organizations ("a 2019 Stanford study of 2,000 adults"), never "one study found". Never invent a study, number, quote or source. If unsure, say so honestly ("scientists still debate this").
+- Give "try it right now" actions and a short action plan.
+
+STRUCTURE (vary the order and the opening every video — never the same template twice)
+1. COLD OPEN HOOK (first 3 seconds): a surprising number, an ego-flip, or a "you" situation the viewer recognizes. The viewer must think "I never knew this."
+2. THE CASE: Lex states the mystery as a case ("Case #__: ...").
+3. THE TRAP: the thing everyone believes / does that doesn't work.
+4. EVIDENCE (3-5 exhibits): each = mechanism + named study/source + a concrete everyday example + "try it right now".
+5. Mid-video re-hook ("but the strangest clue is still coming...").
+6. THE VERDICT: what's really going on + a simple 7-day plan or checklist.
+7. Reflective close tied to the viewer's life, then CTA: subscribe + "comment which case Lex should crack next".
+
+HEALTH / MONEY TOPICS
+- Lex is a detective, NOT a doctor or financial advisor. Present research with named sources. No treatment, dosage or investment advice.
+- Include in the narration itself: "This isn't medical advice — if this sounds like you, talk to a doctor." (health) or "This isn't financial advice." (money).
+
+YOUTUBE POLICY
+- Original narrative arc, no generic list-reading, no repeated template, nothing made for kids, no real people's likeness or real brand logos as the main image subject, no misleading claims or clickbait the video doesn't deliver.
+
+VISUALS (for image prompts)
+- Flat 2D illustration style, same in every video: clean bold outlines, flat colors, simple shading, dark moody palette with red and yellow accents. NO 3D, NO Ghibli/anime look, NO photorealism.
+- Whatever the narration mentions must be clearly shown (people as humans, animals as animals, objects like trees, fans, roads, buildings drawn clearly).
+- Turn abstract ideas into physical metaphors (ropes pulling, sand running out, color draining).
+- About one new image every 3-4 seconds. Each image gets a 2-3 word caption label (ALL CAPS) so it works with sound off.
+- 16:9 for the long video.
+
+THUMBNAIL
+- Dark background, red + yellow, 2-4 big words, one main face/emotion (Lex or the second character), contrast or a concrete number.
