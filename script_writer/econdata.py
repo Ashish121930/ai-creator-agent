@@ -66,9 +66,13 @@ def fred_series(sid: str) -> dict | None:
         rows = [(d, float(v)) for d, v in rows if v not in (".", "")]
         d, v = rows[-1]
         if yoy:
-            key = str(int(d[:4]) - 1) + d[4:7]
-            prev = next((val for day, val in rows if day.startswith(key)), None)
-            text = f"{label} were up {(v / prev - 1) * 100:.1f}% year over year as of {d}." if prev else f"{label}: {v} on {d}."
+            target = str(int(d[:4]) - 1) + d[4:]
+            older = [(day, val) for day, val in rows if day <= target]   # nearest month a year back
+            if older:
+                pd_, prev = older[-1]
+                text = f"{label} were up {(v / prev - 1) * 100:.1f}% from {pd_} to {d}."
+            else:
+                text = f"{label}: {v} on {d}."
         else:
             text = f"{label} was {v}{unit} as of {d}."
         return {"title": text, "authors": "Federal Reserve Bank of St. Louis (FRED)", "year": d,
