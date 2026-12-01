@@ -38,6 +38,13 @@ HEALTH / MONEY TOPICS
 - Lex is a detective, NOT a doctor or financial advisor. Present research with named sources. No treatment, dosage or investment advice.
 - Include in the narration itself: "This isn't medical advice — if this sounds like you, talk to a doctor." (health) or "This isn't financial advice." (money).
 
+YOUTUBE MONETIZATION SAFETY (YouTube "inauthentic content" policy: 1) generic/repetitive/template videos, 2) off-putting/shock content, 3) AI personas on sensitive topics like finance)
+- Lex is an obviously animated lynx DETECTIVE and STORYTELLER — never a human expert, never a "financial advisor", never giving personal advice. He investigates and explains what sources say; he never says "I recommend" or "you should invest".
+- Every video must feel hand-made and different: unique cold open type, unique structure order, unique case metaphor/setting, unique visual set pieces. Never reuse the previous video's opening line pattern, exhibit count or ending.
+- Real narrative arc with a mystery, rising clues, a twist and a payoff — never a list read over images.
+- No shock bait: no fake disasters, fake deaths, fake arrests, fake quotes, or exaggerated panic ("THE ECONOMY IS COLLAPSING"). Titles and thumbnails must be delivered by the video.
+- Global English audience (US first, also UK/EU/Canada/Australia/India English viewers): explain US-only terms in one short phrase the first time ("a 401(k), the US retirement account").
+
 YOUTUBE POLICY
 - Original narrative arc, no generic list-reading, no repeated template, nothing made for kids, no real people's likeness or real brand logos as the main image subject, no misleading claims or clickbait the video doesn't deliver.
 
