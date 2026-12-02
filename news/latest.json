@@ -1,0 +1,795 @@
+{
+ "generated": "2026-12-02T20:49:29.477900+00:00",
+ "stories": [
+  {
+   "rank": 1,
+   "score": 41.2,
+   "type": "company_story",
+   "outlets": [
+    "BBC Business",
+    "Beloit Daily News",
+    "Business Insider Africa",
+    "CFO Dive",
+    "DD News",
+    "Forbes",
+    "MarketWatch",
+    "People.com",
+    "TechCrunch",
+    "Western Standard",
+    "Wisevoter"
+   ],
+   "trend": false,
+   "headlines": [
+    {
+     "title": "What\u2019s at stake as Nvidia CEO Jensen Huang faces public Senate grilling on Thursday",
+     "link": "https://www.marketwatch.com/story/whats-at-stake-as-nvidia-ceo-jensen-huang-faces-public-senate-grilling-on-thursday-fa83a16e?mod=mw_rss_topstories",
+     "outlet": "MarketWatch",
+     "date": "2026-12-02T20:33:00+00:00"
+    },
+    {
+     "title": "Jensen Huang makes a surprise appearance on an Nvidia panel in a display of confidence",
+     "link": "https://www.marketwatch.com/story/jensen-huang-makes-a-surprise-appearance-on-an-nvidia-panel-in-a-display-of-confidence-3d8b10e9?mod=mw_rss_topstories",
+     "outlet": "MarketWatch",
+     "date": "2026-12-02T19:02:00+00:00"
+    },
+    {
+     "title": "Nvidia Reinstates Jensen Huang as CEO",
+     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQV0VzcTVmLWw2elphelF3N2Z5ejg1SE12RDY3X3ZvaXk5SC0yWDNmMWZQNmxuUmNxN1hzNTF0dl91cWkwM01VampxVE00a2tEX0ZZV3ZYalktT2Rfd25WSG9XOUZ1Ny1yY2xxU2t4SmNReTZMcDA2b1ZoWUd4LWp1QmgtZjk1dw?oc=5",
+     "outlet": "Wisevoter",
+     "date": "2026-12-02T18:22:56+00:00"
+    },
+    {
+     "title": "Jensen Huang Returns: Timeline Of The Scandal That Led To Resignation And Comeback",
+     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxORjZrLXJKcDZrdXhZcW1LYWoydkUwUFlKa3VLYWlseWd1STlOTFFCd2FQTEVXNzNUNFNNTThvNnRFaU1rQVNmMkxjOEJjZ3h1X3dBVlVkTEJtelV6N3VSSEJteGtlR0prcHo4eWFjRDU1R1VhMGJFUzc1R3NJUzRDYm9NSjNnY3NBVEJ3T3NMQ01mUGNEN0dNdDVXQWpCX2JYYURqazhRZXNLODVaS0JMQTRocndZUkRCUnc1N2g5MDJiM2xadTUyQzZDYTdaUQ?oc=5",
+     "outlet": "Forbes",
+     "date": "2026-12-02T17:36:00+00:00"
+    },
+    {
+     "title": "Jensen Huang says JD Vance pushed for his return as Nvidia CEO",
+     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOdFV1WXNJXzMzak00dGVXbDhISUpURnJLcW9MZ212MEVrOFE0RXJjUDlLbVJLTWdKRkdiS2pSQWVaVm0tQ2dscGxuWk41RkRSV0FhdGIwUHVNYkpuOGJKelROWVlrSWkzUkZ1MGFvUXVYNEtZWHdQbmxpTnJ3WWdwbFBWbVFlNjlZRmFIdkN3Y1VZLXNyQVpOOVBjMFVlWlo5MnZwQWctVUt2Zw?oc=5",
+     "outlet": "Western Standard",
+     "date": "2026-12-02T16:43:39+00:00"
+    },
+    {
+     "title": "Dangote outranks Elon Musk, Jensen Huang, Jeff Bezos, Mark Zuckerberg, and every other billionaire in the world as his net worth jumps by 75%",
+     "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOWnMxa0p3ZGhCb0VFdEI0SWJ5em5yTTFLOGtzbXloeFdsRXJKblBOTmJZT25nZklSYzBOenF1YnpJbl8yYUJ2Qm9zNFBMM1BnZ0FVTlp2ZnVQcGJWYjFma0VPMUIxbm5DanFJaEZBSjZ4X2pRLW9adFpoOFp4WTByckhfSWxCZ2h6WTEzQ2RCa05aWGJMOHhWWks5R2xFbzVjdkQyNG1KVTZnYlJDRXpocjVaLTZSUDc4bWlmbmV2bUtTUDVHNFpxdDdwVHpGaDk2V2wxQ3JB?oc=5",
+     "outlet": "Business Insider Africa",
+     "date": "2026-12-02T12:25:14+00:00"
+    },
+    {
+     "title": "Nvidia CEO Jensen Huang Resigns Amid Allegations of Links Between Former Associate and Chinese Intelligence",
+     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOUW5HR2liNmk1bF9idU5KWFBfMTBIWFZQY3l1cUVNMXA5bWRLelJlcWppblJEUm8zZFB3WEotbklnMFVaZG00Z180NUw4UUg0OHRsZ0dpZmxxWm5iZVpnQjNaZENXand3ZGdiQjUxamhLV0J1bno2dnRrN2RtUjN1REdUZlRid2NldDBqdHRTcjJxd1FTU2kyTC1wc2NlLXlKSDYzc21DQW9NZ21DUWVzMFAta2RjbkxhMFc2V3RFRTh5TXJoUFlhOTYtbkc3dw?oc=5",
+     "outlet": "DD News",
+     "date": "2026-12-02T11:40:02+00:00"
+    },
+    {
+     "title": "Nvidia's Jensen Huang wraps marathon 12-hour interview, but leaves lawmakers frustrated",
+     "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxPTHdKQVA1cUxRQXdfdWJzMm5DakU3RXhUVFk5SUNGYW8xQlo3SG4wY1J6YXFndTNiVlcycnFqaV9xZzJnWk9EaEttcFlMNDBjWl82V0VTNDJfbkpoOE1RSmRqZ081VnpWdnQ2aUo3ZHJQUmE3MVNlSFlHRjFha25aMFo4a1Zvb0x4OXI4eGlNbWstSXR5WFhFdml5R2JHanYzdV9PNGNEYndjSFV6bFl2X182eEZqQmtTQ05FRk55YlJpNW5SNWtGUUpnTHh4TUJQRjRzbVJuTXBlR0R1SkpoOXJjVzNhdFcwNGRTbDN4eTBrR3RSZWozc0FTWmZoaVN3dUxQb1M0aEJ4RkpIOW9XRncySDE?oc=5",
+     "outlet": "Beloit Daily News",
+     "date": "2026-12-02T05:05:05+00:00"
+    }
+   ],
+   "angle": {
+    "n": 1,
+    "case_title": "The Billionaire Who Outranked Elon Musk",
+    "hook": "Aliko Dangote's fortune just jumped 75 percent, beating every billionaire on Earth.",
+    "why_viewers_care": "Understanding how massive refinery IPOs shift global wealth helps you spot where emerging market money is actually moving.",
+    "format": "long 12-18 min",
+    "evergreen": false,
+    "verify": [
+     "Did Aliko Dangote's net worth jump by 75% recently?",
+     "What are the factual details regarding Jensen Huang's reported resignation and comeback?",
+     "Did JD Vance make any public statements about Nvidia?"
+    ],
+    "risk": "Ensure rumors regarding Jensen Huang and political figures are handled strictly according to factual reporting without speculation."
+   }
+  },
+  {
+   "rank": 2,
+   "score": 38.9,
+   "type": "markets",
+   "outlets": [
+    "Demokratis.co.id",
+    "Limapagi",
+    "Peradaban.id",
+    "Realtor.com",
+    "SuaraGarut.ID",
+    "bsinews.id",
+    "cwibc.co.id"
+   ],
+   "trend": false,
+   "headlines": [
+    {
+     "title": "Mortgage Rates Near 7% Will Challenge US Housing Market in 2027",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE15Y0JKeHVhRkhRSGFEQzk5VWQ0QXQxV1VoMUFJMjdrR0oyMDB4Q0x3SThlNC12STBpbUR4N1F4bkJ6cHVEZzdVcTlXRVlWbzJqLWc3eTB2bXNzd2dqcDhEMmFTbGJLZHc?oc=5",
+     "outlet": "bsinews.id",
+     "date": "2026-12-02T16:31:03+00:00"
+    },
+    {
+     "title": "Mortgage Rates Near 7% Will Challenge US Buyers in 2027",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5fLVR2V01scV8wamJFdzRueWpWT29QeGhTaGZnTDJzR0tVT3hxNEhGSFFFZTkzZ0dwY1BmdTlQdXFveWk0QzBydmlxZFUyTEVfbmVYRm05eVliTTFlMm9FWmtDa3hPNDNpNUktQw?oc=5",
+     "outlet": "Peradaban.id",
+     "date": "2026-12-02T16:17:55+00:00"
+    },
+    {
+     "title": "Mortgage Rates Near 7% Reshape US Housing Market in 2027",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE04VlYtS0hPbVhLZzllemgyOWRsZFMyRVJCZDBBVjZsQ05wZW8zVHg3alJWaXRBeUd5ZnFEbWxUSDg5aUVGQXBOOTdOUzhKQjNqZzlpNVBPdnpycWRoODRTblFUMUxwZ0FWNURMTF9B?oc=5",
+     "outlet": "Limapagi",
+     "date": "2026-12-02T16:17:02+00:00"
+    },
+    {
+     "title": "Mortgage Rates Near 7% Challenge US Housing Market in 2027",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBqWk1WT0xrYkowMUMyRVh2bkVJRk5hU1RUS19HRndvUGZMT0xUSHAxQ3V5OExONlBtQ0RnVl9hUjR3VktYekFZRy03MEp1LVVjMGo0SFBkYjRaOGhBVTBza0MtRWRUYVFEcVE?oc=5",
+     "outlet": "Demokratis.co.id",
+     "date": "2026-12-02T16:13:56+00:00"
+    },
+    {
+     "title": "Mortgage Rates Near 7% Will Challenge US Homebuyers in 2027",
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5Wb3dwSi01cjhhWlpUbEJqQVpUS1BEV2tkQ0wwQUs3YWNfNUdxRDBjQzZmdEdKWDlqYkN5QzYyQ3daT2M3cHFETWREX1lsRzQ3RkNQWHJ3QUhBMzVpRXhOWjR1OF9Gc1VlZ1RZ?oc=5",
+     "outlet": "cwibc.co.id",
+     "date": "2026-12-02T16:13:38+00:00"
+    },
+    {
+     "title": "Mortgage Rates Near 7% Challenge US Homebuyers in 2027",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE02REZXNkozXzN3UGRwazZwSlhmbzYybmJjWFRQNDRFVm40S1lOWFNsT1lFMXVqT0JrYThwbUlNYjFxTUlqeXVwYThKWXF5ek5IcW5qVWlZbFN1Q09IemJrTjNNM3pXaVVaMThONFFn?oc=5",
+     "outlet": "SuaraGarut.ID",
+     "date": "2026-12-02T16:11:05+00:00"
+    },
+    {
+     "title": "Housing Forecast 2027: Mortgage Rates Near 7% Will Strain Affordability, but Buyers Gain Negotiating Power",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOUnFQNi0yT0NJUm9lQ3hZbDdKamV4eG9LcHc4VUNPa185QWtDR1ZtM3djSFRLTnVmWDRiVTc5SUJOY1RBRk9ydG9xa21wMzFYWDdHd1Z2eG12WHJ5VERnUWNjX1locFcwcWZYYV81QU5oSm1rMm0xTEt3MUtPRlI4WVI4ODNkZnB5Rk02dXpveTJZQkhua1hVOFB5dU0yOVU?oc=5",
+     "outlet": "Realtor.com",
+     "date": "2026-12-02T10:00:00+00:00"
+    }
+   ],
+   "angle": {
+    "n": 2,
+    "case_title": "Why 2027 Mortgage Rates Won't Break Buyers",
+    "hook": "With mortgage rates near 7 percent, buyers are finally getting their negotiating power back.",
+    "why_viewers_care": "If you plan to buy a home, sticky 7 percent rates change how much house you can actually afford.",
+    "format": "both",
+    "evergreen": false,
+    "verify": [
+     "Are 2027 mortgage rate forecasts officially projected near 7%?",
+     "How are housing inventory levels responding to these rates?",
+     "What specific negotiating leverage do buyers currently hold in the market?"
+    ],
+    "risk": ""
+   }
+  },
+  {
+   "rank": 3,
+   "score": 37.3,
+   "type": "billionaire",
+   "outlets": [
+    "CNBC",
+    "CNBC Top",
+    "Money Talks News"
+   ],
+   "trend": false,
+   "headlines": [
+    {
+     "title": "Remembering Warren Buffett: Kevin Warsh, Jamie Dimon and other leaders mourn investing legend: Live updates",
+     "link": "https://www.cnbc.com/2026/12/01/warren-buffett-death-live-updates.html",
+     "outlet": "CNBC Top",
+     "date": "2026-12-02T20:24:33+00:00"
+    },
+    {
+     "title": "Fed Chair Kevin Warsh Vows Price Stability With \u2018No Ifs, Ands, or Buts.\u2019 4 Ways to Keep Your Savings From Falling Behind",
+     "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNRjctd2tyNGJKOFRNSjdGMnlUeV8xMnk1dzliRnZ3Q0hBbzNKT0xhUFNrODlKczVJcS1BRGFndFNHRm56cnU2ZDEzajhPTlZoZnFmMUsyNzhFeVdNSEFJOEhYWmtXZjM4N1QxVk5KQ0hQVjV4T0drZG02YzB6UVRPV1N4WUV2LXc4MGJNdGZDSC0ySkktNllXaVlUR0RWYVNWT0RWUG1faWxpSTc5Slh5RVdtamtnSmhZWTAxWEU1M193TlBRVGhrMGNVZHZFVE13NGt4OHJaOWVMX21DMnc?oc=5",
+     "outlet": "Money Talks News",
+     "date": "2026-12-02T11:30:26+00:00"
+    },
+    {
+     "title": "JPMorgan Chase CEO Jamie Dimon comments on death of billionaire investor Warren Buffett",
+     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQRmI2QjNwaHIzMDQzSmlKOGQ2cklKOW5PWk5BN0ViRkJWeEl1MDdDRFJPTWlOODN5WVlZdGRqNUZlRVJtMjYyX0FsTmJ2WjlsY0FyMEh1Z2dBdU9fQmRGeEJvQTNnZ202ZTdaSFZOX2laZ2dITWVVbGhqdWNiSTVtVWtzTkt5bGk0SHZGc2VNRUd1d2s3QkhVbEpMSGNWMFpIYXJnTTFOOFV1OVJPNU5fSkg0dzFzc0FPejZPY3NsWlNwbWJESkdOenVn?oc=5",
+     "outlet": "CNBC",
+     "date": "2026-12-02T00:37:00+00:00"
+    }
+   ],
+   "angle": {
+    "n": 3,
+    "case_title": "Kevin Warsh's Vow and the End of an Era",
+    "hook": "As Fed leaders promise strict price stability, the financial world mourns the loss of Warren Buffett.",
+    "why_viewers_care": "Shifts in Federal Reserve leadership and interest rate policies directly impact the return you get on your personal savings.",
+    "format": "long 12-18 min",
+    "evergreen": false,
+    "verify": [
+     "Has Kevin Warsh made recent statements regarding price stability?",
+     "What were Jamie Dimon's exact comments following Warren Buffett's death?",
+     "How do Fed policy changes historically affect high-yield savings accounts?"
+    ],
+    "risk": ""
+   }
+  },
+  {
+   "rank": 4,
+   "score": 36.4,
+   "type": "family_money",
+   "outlets": [
+    "24/7 Wall St.",
+    "FinanceBuzz",
+    "Money Crashers",
+    "NewsBreak: Local News & Alerts"
+   ],
+   "trend": false,
+   "headlines": [
+    {
+     "title": "He Lost His Wife, Then Builds a Death Box Listing Every Account. It Skips the Survivor Rule That Lets Him Collect Her $3,100 Check in Place of His Own $1,900, a $14,400 Yearly Raise",
+     "link": "https://news.google.com/rss/articles/CBMi2wJBVV95cUxQOEFsNXNSbTlwbDhfd0JwUVEyYnJxSnVobWpNTDYwTDBPN3o3eDBybFY2cnBXYlppa0ZxMWdsU0pLNi1QLVJuelZkeHhqV2ZPU2c3T3ZFOG1tNVlkYmpMSFNVc1k0eUMwajdnUkM3SzA1UklMeTYzbzAtc2dsWmcxLXA4aW43NWFvVGVnaEZqbXpzeERwVHlScktQcWp5YUZUUDMyV2JhRFo0NnRpTTNuT25Hckd3OHlmUmZYaS1XejB2QnV2YUt0S1c0UTRSbWIxTlp4MFg0YVVISm1OOUptbVNrY1cxYlF3ZnItdHdwZE1jeE04MTJ2YW02YkRjVDdlUFpyclBNYWNPUUZ1anhkRTE4OEZCakUtQmlyR2lxZmJqYWxNOHl2NkhrT3NFaDY0TXdHZkhlaUVmTVprRlI1dFRoUHlxdmFVR3pxZmpaMlVfdmFwck90eXgtVQ?oc=5",
+     "outlet": "24/7 Wall St.",
+     "date": "2026-12-02T19:07:00+00:00"
+    },
+    {
+     "title": "Retire in July After Earning $90,000 and Social Security Can Still Pay Every Check From August On. A First-Year Rule Counts Months, Not the Year",
+     "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxPNnhwV0dyZ3NsaVk1R3JIWDVtWUpSSHd2MXpjZ0NRX2s3UE94VFlHMFAzc0JDRGJDUWtyMXJqZ3ZnVS03MzNwUTBxOElUUTlPVzBneXpSUzE1Y08tZENNdnhpQ3VEdkNnaWl6Wl9kdVpkYzJGaUlwSHpPS3B1Rm9samJGeUs5S1FRRnFNNm5zcDU2WFhodU1uUGdzdTRDcGxNOUJSNGxlYzhDREVSU0h3UHk5YldVSmJsVnJFMHRndzNSQ25oRXhMMmhGTjVXSi11Mm5SSTNyTVJoQ0Y3dHQxc3RZX09EenJEUmRYWk53SlNyQXBGUURrSFFkY0dOd01fN2t6NWhadUdNT2hQT0dvVnRNN3hfZnZNUWpN?oc=5",
+     "outlet": "24/7 Wall St.",
+     "date": "2026-12-02T17:14:00+00:00"
+    },
+    {
+     "title": "Here Is What I'll Tell a 62-Year-Old Who Will Retire With $70,000 Saved, a $1,900 Social Security Check and Rent Due Every Month",
+     "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNYkY2M2J0dllNeDktSXRHdmlpVE5IYXYzWjh3QllSWUdaR2NOck9SLXg3aV9rdlJfc2V6YXpqYl9hcUdhbTFCSmFlQTdObE5DQXlnTDZmbUxQZHhJNFNuNEZ3bC1mZklPa1hWbWNSVWhXWHVyTVd5akRNNXlxNUlUTmo0eDY4QmFuNHRLLXlQZU90XzlIYkFpQkxyOG5HaTJ6QkdVRHpMM3o0QjFudUNBS1pRSnNlSXF1NjB6MGZsMXJaOEJqWFV2eUJGV1dDdlRENE55VWFnWHFranNISmxYa1hIOHZiVzV2SnJaa0JTWDNkWnBZY3RCQUNvdy1wQXh4TGU4?oc=5",
+     "outlet": "24/7 Wall St.",
+     "date": "2026-12-02T16:11:00+00:00"
+    },
+    {
+     "title": "Congress Is Weighing a Social Security Bill That Would Hand Retirees a Raise Bigger Than the Yearly COLA",
+     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1uRVpMZzBXQ3p2MVB5TTBCU0kyOUNiMWo0VDc5dlQyMGFKTmdybGcxVkNpWkNYNDFRbDVwNmV3TU9ZVzZ0MEJjbVVnZy1WRW03SWw2enl5S2gxTnFmN1NsQzE0X3NPSFBlTEpTRXdtYjY5Y2ZPcjR3?oc=5",
+     "outlet": "FinanceBuzz",
+     "date": "2026-12-02T16:00:00+00:00"
+    },
+    {
+     "title": "Sky-High Pickup Prices Push Him to File for Social Security at 69\u00bd and Take the Six-Month Lump Sum, $20,880, Toward a $67,912 Truck. Social Security Rolls Back His Start Date, Shaving $120 Off Every Check for Life",
+     "link": "https://news.google.com/rss/articles/CBMi9AJBVV95cUxPWWJxQ2lybXRWVmdNQmJORTUzbEFRa0RpSjZCQTlpcEcwU2ZTNjNuRGo2ZWVTVERuXzNoUTBmWDNuY01GRW5wR2NhbUN5MnhjaTRCMnR2VHBJZFJXa3JCa19VMmYycDVlcGJYQnF1Um4yY016a21sdWVfSVI0ZXNZS1hTMWNUVE9YbDFZVF9ZQ05HdTFBRFdkYzU2M25HNTZsaEhpRnBmXzNDQXV0UERISk5rTS0xdzlrTWNtdnhYTDFRTGljWm1aVVFVR0s5U21IOFF4OGt4YUMyb2l6dGdkdGZwdHNaWldGZVpzWlRJQmJEU2p3V2dwTXpfNGoxeEh3bjZFVEplSXB6OXZmNUNsTjVHc0pxN0JDVVhadmlLcnNzX3lvV2M0blBaT29BSlN6a1dsb294Y2hUUjZfTE42ZzNlZ1ZMYk12X0tGTUp2WWlzNU1DbmFBaTJDMGdLSTZNTWVqRVYtLU5xQS1JRTQ0Q2oybFA?oc=5",
+     "outlet": "24/7 Wall St.",
+     "date": "2026-12-02T02:04:00+00:00"
+    },
+    {
+     "title": "The CPI Sets Your Social Security Raise \u2013 but Your Own Inflation Can Run Higher",
+     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE42cnd1OG5URUFTdlhUcHV5aUhKZnJXdDFpU3Q5N3ROVFBsaTJRQmRJVzN0eEJ2X3NwRlFNeXpuejJmQ2ZmRHh3NFF3YVZxcnZ1LWQ5YWVSMDV4QXpzdVhQMFh3TQ?oc=5",
+     "outlet": "Money Crashers",
+     "date": "2026-12-02T00:00:00+00:00"
+    },
+    {
+     "title": "California Estate Lawyer Allegedly Beats His 84-Year-Old Mom to Death Over an Inheritance. Then Investigators Uncover His To-Do List",
+     "link": "https://news.google.com/rss/articles/CBMioAJBVV95cUxNOTdjODlfUTN4ejBOQ2xHS1huNGR2UjFOSVd1eXlnZW14Z2Z6dzVNamp4Wm9KMmpITGlwcWtNSV9ZZ2hmVHV3cjNKcFJJNFFHUFRVTDg0SXNKRWx2QVRGNlNiQjM1V1Y4cmlhWWpoU0hzZk1NMlNrVF81VXRMSDA0eUs4MldvUi1vUjdzWkZ4b3hWcDFDQm5VbXN1OGVwVWdzR2lOalJibGhPV0drZXdpV0RHZlhjcGtzeEVXQ01zTlpuNV9fMW9EczBhcUVQekU3MEN1eHFOUlNRM3lSckctNkQ4V0JZakxTOFE0NlgwZVoxb0VMZlpETGdRV01RMUQtSnR6c1FhMGI5TTFQQ1hnNWlSNjZUejVQUVMzSlIyYTY?oc=5",
+     "outlet": "NewsBreak: Local News & Alerts",
+     "date": "2026-12-01T20:31:25+00:00"
+    }
+   ],
+   "angle": {
+    "n": 4,
+    "case_title": "The $14,400 Social Security Rule",
+    "hook": "A simple survival rule lets one spouse collect a larger Social Security check instead of their own.",
+    "why_viewers_care": "Knowing these specific Social Security rules could net your household thousands of dollars more in retirement income.",
+    "format": "long 12-18 min",
+    "evergreen": true,
+    "verify": [
+     "What are the precise mechanics of claiming a deceased spouse's Social Security benefit versus one's own?",
+     "What does the proposed Social Security bill detailing a raise larger than the COLA entail?",
+     "How does the first-year retirement month-counting rule work?"
+    ],
+    "risk": "Avoid any crime scene or tragedy details regarding the California estate lawyer case; focus purely on the financial mechanics."
+   }
+  },
+  {
+   "rank": 5,
+   "score": 35.6,
+   "type": "billionaire",
+   "outlets": [
+    "Deadline",
+    "INDIA New England News",
+    "LAmag",
+    "Pasadena Now",
+    "Program Business",
+    "TODAY.com",
+    "The Daily Beast",
+    "The New York Times",
+    "Variety"
+   ],
+   "trend": false,
+   "headlines": [
+    {
+     "title": "Warren Buffett, Billionaire Investor and Philanthropist, Dies at 96",
+     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQNjlXSU5NLWRmbVNYY1BSNDQzVDM4bzJJSG90TGlPaXFVTUxSbWtPUGhjX3A3c25LSHAyNEtsNmwwWGMzUnVHOEVZNmpTTUItXzNyWHI2aUtVdkcxYVV4bUxvT3RZNjNZRmN6VHRfdHozM3FieUZDT3pkTWhwbjQ2MFZSSVAxdDB6QlVuTm9BOFBIb2c?oc=5",
+     "outlet": "LAmag",
+     "date": "2026-12-02T19:12:31+00:00"
+    },
+    {
+     "title": "Warren Buffett, Legendary Investor and Berkshire Hathaway Billionaire, Dies at 96",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNN3B4YkQ3STN3aFRrcWJuLWJONjFEUnRNWVFnenRmTGlKSjBSTTNVdUpJSEZZclpqUFBGb2xfRlpaY3BxOG1aMXk3V1BkZERzVVZWejBpOXg5MFZjQVZnWXdDODh3V2RHTkZ1YmRZRVdQOGxjR1poZVlEMU1ZWXUwcWZCR0RRa3BhemFGQkdnUlR3bWp2V25fR25JS3hrdXdJckJscWpPS2tUa1Bt?oc=5",
+     "outlet": "INDIA New England News",
+     "date": "2026-12-02T16:42:21+00:00"
+    },
+    {
+     "title": "Warren Buffett, Billionaire Investor of Berkshire Hathaway, Dies at 96",
+     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB3eWl5OUl4RmNmbjlMOUlDUS1qeGhTWFUwQW5FZVVkRlJrMG5STVk5SlkwZHZrRjl1ZXpLSFFVbWJvci1TZVJKMVpXRnpkbDNRS3czMl9OalpwaTA5akt0dFVVbXNGNHB2anVCcVlPcjc3dHU4OEM0?oc=5",
+     "outlet": "The New York Times",
+     "date": "2026-12-02T15:28:00+00:00"
+    },
+    {
+     "title": "Warren Buffett, Billionaire Investor With Deep Pasadena Business Ties, Dies at 96",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQeTJJMGZlM0d2Q0Y5NGV3ZGpXR01VMXo5bjJqSVJnZXZ6UjQyMjdFclNNMkowNGY1cW9NZ1hqTlRtcXBiUmdIZ0g1bmpONi11NzI4NlNwZnppMjRJeExtWXVjMTFRQi1lWi10UHFxZGxZRmFRX1dCNHJqaC1xNk5rSXFSZ19hMnRlcDBSMHlXTEhST2M2LWNiTHMxcUN6WVZBZFNfWjZTVUwtdmNR?oc=5",
+     "outlet": "Pasadena Now",
+     "date": "2026-12-02T14:30:42+00:00"
+    },
+    {
+     "title": "Warren Buffett, Billionaire Investor and Berkshire Hathaway Leader, Dies at 96",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNUzFpR3l6ZWR4TV9QaXd0U3NGenhWMHhRejcxSC1KQVdPVk5fWmkxS0xvM0MxbHJ4bGY0SUlRVzdybF9QSmE3Uzl2QjlEdHhCZFg5dzR4WFVTRUpxUXc1ZlVpZFZaV2pWMWdvR3dGUlZOTmp5blpoT01OTzBFUWJCTllYX0hKZ0ZRU0duZWZDQm1RRXBuNklweWFQdWQzcnhZbHhobFM5NGJ4TFE0Z3Nr?oc=5",
+     "outlet": "Program Business",
+     "date": "2026-12-02T14:01:53+00:00"
+    },
+    {
+     "title": "Warren Buffett, Legendary Billionaire Investor, Dies at 96",
+     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQQnlSSXNhTUNYV2djRUlEVkN2dF9HRWt1cTJBTnl6OVdQcVJPQ3RyMzdObktncm5WZFptZVlPdW9rdG9ESFozdjd6enRxckhZZ3lVYzEzNEJRaVBrRFR0QnRUQW9yY19CcGFsWng1RS1YS2lKcHE5c2taTDJtSU81bTZzSXNNS1RGLVZrcmxNblRrby1ndGR5UTZONmgwQQ?oc=5",
+     "outlet": "TODAY.com",
+     "date": "2026-12-02T12:24:47+00:00"
+    },
+    {
+     "title": "Legendary Billionaire Investor Warren Buffett Dies at 96",
+     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNV2ZOZmlIemw2WEoydGY4YmtBTEdjVDZ6MmtmYk1QX2VvVEx0LUxBLS1MWDNqSGtkYld1cXJ0OFdvbGpQSzcyTnM5aTNzcTRobnlBZFlwMG9FUlo0YnBINGh5T3hpLUk3S29sY1NwSVRNcHdLS0UzLVRIdUFZV3pLMThfUFpGT1FuS2lhcGV1bw?oc=5",
+     "outlet": "The Daily Beast",
+     "date": "2026-12-02T00:56:00+00:00"
+    },
+    {
+     "title": "Warren Buffett Dies: Billionaire Investor, Philanthropist, Former Berkshire Hathaway CEO Was 96",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5qcjZqWUhwa1EwODJFTW8zVVd5Qk9QUlh0SWd3UGF4SDY5Zml3amZJb2RZZWNPUW0yN1k1TVhGQUJHYUVBWXdUcTRmaWJ4YjZIU3VyM3loX2k0LW9PVDhRbmpKVnBWVFBiLV85Mg?oc=5",
+     "outlet": "Deadline",
+     "date": "2026-12-01T23:50:00+00:00"
+    }
+   ],
+   "angle": {
+    "n": 5,
+    "case_title": "The Oracle of Omaha Leaves No Replacement",
+    "hook": "Warren Buffett, the legendary investor who built Berkshire Hathaway, has died at 96.",
+    "why_viewers_care": "Buffett's long-term value investing principles remain the gold standard for protecting a family's wealth across generations.",
+    "format": "both",
+    "evergreen": true,
+    "verify": [
+     "Did Warren Buffett pass away at age 96?",
+     "What official statements did Berkshire Hathaway release?",
+     "What was his exact tenure as CEO and Chairman?"
+    ],
+    "risk": ""
+   }
+  },
+  {
+   "rank": 6,
+   "score": 34.7,
+   "type": "company_story",
+   "outlets": [
+    "Bloomberg.com",
+    "Finimize",
+    "Semafor",
+    "WSJ",
+    "https://internationalfinance.com/"
+   ],
+   "trend": false,
+   "headlines": [
+    {
+     "title": "Dangote Refinery\u2019s IPO Pop Faded On Day Two",
+     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQZDdnOVJVT1JHckM5U3BVOGdLeXZ0X0N2OVE5NEx3OTNSb0hnUlBELW9Wb3lrUDZ2dWtBeGhRVmlIMlBINzBTNGtqaG1IMTdxczFrTW0tTjJ5MHRXbDNKSUl6RnAyNHJuQXNkNDVEMVk4RjFEUFJSUVVVcG5zWXAwVXhkYUxsQQ?oc=5",
+     "outlet": "Finimize",
+     "date": "2026-12-02T17:02:12+00:00"
+    },
+    {
+     "title": "Dangote Refinery bullish about high margins post-IPO",
+     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOVTE4Q21ybWhodVNtaW1TTUNwNmgzYzVGUUpsaHZKVFpUa25FanhqZTVIaHBkNXRxRUZPYTFxckdqYjA3SGgwLW15blVGYUdZeldJM01tVGc3RFJWSzVrZXdrUHZTeThnM0FFdlF5MTFsTmJ6XzdIWjBiRUktMndmWDI1MmdZYmZqb2NGYmJSZ2xuaWtIdTV1R3BhMA?oc=5",
+     "outlet": "Semafor",
+     "date": "2026-12-02T12:24:00+00:00"
+    },
+    {
+     "title": "Exclusive | Dangote Oil Refinery Would Mull International Listing After Nigeria IPO Raises $2 Billion",
+     "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQN3lEbFU2Vkl3MjA5MjNmOTEyOXlXMXo2OHpHS3VTdHFIUXg1LV9yTDFUWWVTRUxwM3FyaERNdTQ2UnpBU3lyZHpEVWw2bGlsSFg2X3hjYXI2bTU3UzhWWGdDU0FjOTMwRWp2aE5ZNEJpWTVGeGVpYzVEcDVfNXJGUnU1MllKMmdrSlZnR1VONkNkcERrcEZTY29yMWZQeWE3bkozTThaak1yRFg2cjByQ3p3NVh5SkpMZzBGNUpIcHcwSDhSejZEajhWVE54ZXhaTGpz?oc=5",
+     "outlet": "WSJ",
+     "date": "2026-12-02T11:45:00+00:00"
+    },
+    {
+     "title": "Dangote Refinery shares surge 30% on Nigerian stock market debut after USD 2.05 billion IPO",
+     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQM0MtZjFkTGdvMDU4ZHRzRW0wVG10NGE2eFBJenZJMjJ4MmQ5RUlDNkxWQU1md2VrQmV6azlrcFdSakdpQXpjQ1BqQ3pkbVdHTmdpQUdmdGRmUk9ZUFRRS2tDdXRtWWZkV1NiNE9hcHpOWUVRUWs3cWx1Z0Fyc3VyOFU4ZUdoV3hmZEM0RUtUZFROaWJqRXR4VFI1R0Q1blhvQnNpcF9XWjJqQ3lZUFlkb0h2amNwSXNkeTg1TUFHV1VHZm5VdURoRmxvOHBxUQ?oc=5",
+     "outlet": "https://internationalfinance.com/",
+     "date": "2026-12-02T09:16:48+00:00"
+    },
+    {
+     "title": "Aliko Dangote\u2019s Fortune Soars to $68.3 Billion on Giant Refinery IPO",
+     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOWnBqZHAwckRLMm42cU9pSnV6d2Voc3FBbkk1V3pIVjczWDFrUTFxd1RrV3hmVWNMTFNnMlUwOGpPZnZUVlBmdVZrNDdvdzh1MHRJSTR5dzFELUpta1NZVDZPMWRnb09jYVh4ZHhuZGhYTk1FU3ZTd1RtYjdKckV1UnhGWS1wUkdPQWtxRjBqR05BdlZPeTM1b2JCRVo5dEQ5WHZXMHE3aWg1SEdHVEh4OV9R?oc=5",
+     "outlet": "Bloomberg.com",
+     "date": "2026-12-01T13:13:15+00:00"
+    },
+    {
+     "title": "Dangote Weighs US Cross-Listing of Refinery After IPO",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOM3ZDSnAwNXBSUnBrVzM5WE5FTGlaUXlzNjlNWEpsUnhreTRoRW42RGVUMWhqbGp3SjU2SFF1UnRXckR5WWxBV3JyclZyZ3JJdHllMFlmakRteFgzMWxiWEdEM01kdHA4WTNPUGk5N0N5WFRqNnhocjQ1WFVseFRsb0FtTFlESWwycmpPdVJGVzV0OWtUUGtTWTFBaVVSeWNxMEpnZ2E3OThEZ0xjYlRaeS04bw?oc=5",
+     "outlet": "Bloomberg.com",
+     "date": "2026-12-01T06:58:00+00:00"
+    }
+   ],
+   "angle": {
+    "n": 6,
+    "case_title": "Inside Dangote's $68 Billion Refinery Pop",
+    "hook": "Dangote's refinery shares surged 30 percent on debut after a massive $2.05 billion IPO.",
+    "why_viewers_care": "Cross-listing and massive international IPOs affect global energy supplies and market valuations.",
+    "format": "short",
+    "evergreen": false,
+    "verify": [
+     "Did the Dangote Refinery IPO raise $2.05 billion?",
+     "Did shares surge 30% on the Nigerian stock market debut?",
+     "Is a US cross-listing officially being considered?"
+    ],
+    "risk": ""
+   }
+  },
+  {
+   "rank": 7,
+   "score": 33.5,
+   "type": "family_money",
+   "outlets": [
+    "Benzinga",
+    "CPA Practice Advisor",
+    "Inc.com",
+    "Yahoo",
+    "news8000.com",
+    "the Electrical Distributor magazine"
+   ],
+   "trend": false,
+   "headlines": [
+    {
+     "title": "The U.S. Has 7.7 Million Job Openings. That Doesn\u2019t Mean Getting Hired Is Easier",
+     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQZ3RUMU9POG1zQWJvZUstRWF0YUtMdGc2cmlqRC1qalN6X05xWUJRQTRLYzZSSzdqZW82ZTV2eGtSZFVVV0M3MnZmTEx4b1ItWWVXZTQwUlNsU2pRenFEbjVUY3BrdUJMc3ZxMklNVktGa2dKb0k4QmN5WV91eWt2NFdQU2EwTnMzTDhYeHl1R0RQUU13cmt5aXJSVV9FWklTeWtoV2N6aXRoRk5TbURMVDRITlg5a2VCdktZaWln?oc=5",
+     "outlet": "Inc.com",
+     "date": "2026-12-02T16:50:08+00:00"
+    },
+    {
+     "title": "October Construction Hiring and Layoffs Rise as Job Openings Fall",
+     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNNnFnQjlZQm13US1aQ1hvRUJobU9YZjJUeWV6LWFIb1BIbjlVMjBvV0RqUW5tUG1LRGZpdmk0NUVqQkJ5YW5QWkhBUWFXY0VaMDU3c00tTk1Lakl0RmFJN1k1UkN2Q2FhN3QxYk9PZjYwNTI0UTJCRTBJejRDcXpIWFVsQktnSEV1ZFA2TWRn?oc=5",
+     "outlet": "the Electrical Distributor magazine",
+     "date": "2026-12-02T16:39:46+00:00"
+    },
+    {
+     "title": "He Has $1 Million In His 401(k) But Has One Retirement Fear He Can't Shake: What If The Market Crashes?",
+     "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPcnJhdDFHTjhxV0NVdHp3alZQZVprUHFtUG5saDZkUEdNTURqQ2I3STlYU2lJb1hDRnE4MTlSVk1YTGMwbWZ6LUQ5MmdmZWdvOTRGQVVvZ2hHS3NKQWh2allCdFRybURjZDRiUGdzbVZTSlBkVG9lUExNZEFYUWlucFJoeGxtTjVjRlFTNEtFWU9SaHRLNTJQQldMTUxTOG9XLWU3elpvU3lsRl85RlBhSXdkcjhZdm1TYmZHVkRQY1pOMnFSTmRvT1JpNHEwcjNHUFk3bXlydGxUQ3ZZRzdoMWhvdkxMNlM5?oc=5",
+     "outlet": "Benzinga",
+     "date": "2026-12-02T15:07:35+00:00"
+    },
+    {
+     "title": "Billionaire Philanthropist MacKenzie Scott Has Donated $20 Million to a Phoenix Museum",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQcnBTVFJOT1ppZ0Myd0NndzFwVWVyMWl2TzNhbTB6bWQzeWU0Y3NFYjFnd2tER1VxbHpLa21RMkhhRDBIQVo4dzZZTlIwSzZvUG4xOWcyaVhUeEQwVGtsY0lGVWR6X3dWaW92WndOenc3VGRsUXUtWFpIRFg2bUxBSkYySGF2aUEzUkJzYld6RF84bGc1TWNTR1Y3d05iZzRsYTc2U2psYw?oc=5",
+     "outlet": "Yahoo",
+     "date": "2026-12-02T15:00:00+00:00"
+    },
+    {
+     "title": "Job Openings Surge as Layoffs Fall",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQQ2hMeThHLUpDak1COUp3SDBHSWJhUDBGWDJRRm9WdXhYLW9RN0w5emx3U1YtNGtJTTdWSFZ4LUstRWJFTFBxTGFkRERnMmw5T08yQU5sb2tLTl9FQmlDWmJiLXh3MmJJakh5bkVieFZyQlNUYXl0ZS1PWGxGX0cxd3BpM19tdTExZHRTTGs2cGdsb3UxZ25WRUFFQ2s2UlhNQWxXbXZocWJmUS1QTldBWC1kQQ?oc=5",
+     "outlet": "news8000.com",
+     "date": "2026-12-02T12:20:39+00:00"
+    },
+    {
+     "title": "U.S. Job Openings Rise to Highest Since 2024, While Layoffs Drop",
+     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQdTRVY05NYjN5TEtQZVM5b0R3OVg1Qi1rRmNacnJjYWQ0UGFTc1kwYzNDbmRDd3J6S3VfUmVvc281RzlvUVFqWmRrekZGcl9sd3Q1d2t1dVN1ZGpkelduSDRibXVOVVdkSFo5S0RaRWsxMEVnVXFCZVZ3NGhHUllKTzF1dzRPYUVoSmVXSmdKbHJrZjBMSDJfLXp1a0NkUld6Zzd6OTl6OEVsQ0dmSGJzaVVYNmlMQzg?oc=5",
+     "outlet": "CPA Practice Advisor",
+     "date": "2026-12-01T23:46:45+00:00"
+    }
+   ],
+   "angle": {
+    "n": 7,
+    "case_title": "The $1 Million Retirement Fear",
+    "hook": "He has $1 million saved, but one terrifying market crash fear keeps him awake at night.",
+    "why_viewers_care": "Even high-balance savers struggle with sequence-of-returns risk when transitioning from working to retirement.",
+    "format": "long 12-18 min",
+    "evergreen": true,
+    "verify": [
+     "What are the current statistics for U.S. job openings and layoffs according to recent labor reports?",
+     "How much has MacKenzie Scott donated to the Phoenix museum?",
+     "What strategies mitigate sequence-of-returns risk for a $1 million 401(k)?"
+    ],
+    "risk": ""
+   }
+  },
+  {
+   "rank": 8,
+   "score": 33.4,
+   "type": "billionaire",
+   "outlets": [
+    "AP News",
+    "CBS News",
+    "FOX 5 DC",
+    "Fox Business",
+    "MarketWatch",
+    "WABI"
+   ],
+   "trend": false,
+   "headlines": [
+    {
+     "title": "Why Warren Buffett thought Berkshire Hathaway\u2019s stock would rise when he died",
+     "link": "https://www.marketwatch.com/story/berkshire-hathaways-stock-falls-why-buffett-thought-it-would-actually-rise-after-his-passing-567864cf?mod=mw_rss_topstories",
+     "outlet": "MarketWatch",
+     "date": "2026-12-02T20:27:00+00:00"
+    },
+    {
+     "title": "Warren Buffett, Berkshire Hathaway\u2019s billionaire philanthropist, dies at 96",
+     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE93OENGc3N4SG1RRkx1N3gydDNzejBNbEdpa0RUTmxyc19NRENYUU9xQVAtX3VtUTVyM0R4UzVhQ3ZmeVBzS1dGVHdSWGxEbFBWN0xPVENRY3lVNVVvQ3fSAWNBVV95cUxQU1Mzd3ZHR1NTU21JRWJHdnNFaEdraF9rNnhGV0RndzhJVTJIREtOZC12ZjN4U01DbVhqRy10dldUM2hwZXFvbnJoWlhRNWtwdTlyalc5VEtqRzR4RjRFQzUyWXc?oc=5",
+     "outlet": "FOX 5 DC",
+     "date": "2026-12-02T12:49:29+00:00"
+    },
+    {
+     "title": "Warren Buffett, Berkshire Hathaway\u2019s 'Oracle of Omaha' and billionaire philanthropist, dies at 96",
+     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQQlhFV1ltakM5OWtsNW5SVVV1LXlaMXhmN25wczl2SlFtVU5oeDVtaFA1azlYYi11emk4SnB1MkhJTlBUem5ubkJveXYxVDlKd0lqZGwyNFVIQVgtbXhKOHpqTGFoQ3AtbGFobV9GMzlqeHZIZFhfT0ZPUlcyZDJ5TG9LVmxMMk4zR1ZmNWxDOHdrMTI4VDFZVnpQd09BRUFfMUFEYzNlWl81LWtYVHByUDFWLVhUZldU?oc=5",
+     "outlet": "AP News",
+     "date": "2026-12-02T03:08:00+00:00"
+    },
+    {
+     "title": "Warren Buffett, billionaire investor who built Berkshire Hathaway, dies at 96",
+     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNMlpQTURSZ3hZY3dlekludXYxM29aUGJPUlRiZ2RJdm5sM1dxU09zZWdhQXFqQWtVZU9yR3dqc3h4bDh4TXR0SXd4eUZnS19qSnVUZWI1Um5ydXE4UTgxclBmazR2TGExVER6S3FNVWEwMFZGODRZanRUX1ZzQ2FyYWJ5b0MwMjBmWW1OX2Jqal9iRXhnRGNGbEFJWUVHczJ5bjJNNEZXRjJ0amJ2TVlpQWpkY1ZYdjhr0gG-AUFVX3lxTE1RTUxtYlVna1VzZVlfeDZWUnhPU2Y2eWJ6blNUVk9BdndyRzU5MDhQX1lkWWlMa0F3SlRMMWtobXpRMGFYUWVvWkt5N1JEeHZxbk4yelhUaEYwbWFXVDVjbzBmdTkzNjllWmctZ3duck5UVUd2cUdYWlBiZl90WjZmeW5IN3RETTlKUU43VDAyUTN4YXdScEdVUS1namFERUI5a0RLM1ZhYnVJV05uenNWNlJnajc0VnQteldQMGc?oc=5",
+     "outlet": "Fox Business",
+     "date": "2026-12-02T02:35:00+00:00"
+    },
+    {
+     "title": "Warren Buffett, Berkshire Hathaway\u2019s CEO and billionaire philanthropist, dies at 96",
+     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPd20yNTlLM1BXZ0dUTDNVZzlmWWJ6NjNWdFhQMEc0Q29BaWVnY1hGdlZ6Y1Q4UV9sS2lYbGlCTE16X1ppMVNzY0c1S2FfUFV1WU5LMGYzWlZRclJPcGNTaVJRamlyaS1PQmJzQUZSQUt5dTc2YkVhZ3ZsWGYzLWt3MA?oc=5",
+     "outlet": "WABI",
+     "date": "2026-12-01T23:15:00+00:00"
+    },
+    {
+     "title": "Warren Buffett, legendary investor who made billions running Berkshire Hathaway, dies at age 96",
+     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPdlhlcFh5dFJXY2V5ZGc5YnJIU2NaRDY3MUc3S0lVS1RmQUtfQklPNW5neEdLcm1RWEN1d1JEWTVZUDdMSWlwV2hQeHhzV1pzZGlXWnR1MnBrVWNlUXZzRVktTWxWVG5mU0kyR3FvY190eklTdzZTQ2Q0R2RHOTZ2dA?oc=5",
+     "outlet": "CBS News",
+     "date": "2026-12-01T23:08:00+00:00"
+    }
+   ],
+   "angle": {
+    "n": 8,
+    "case_title": "Remembering Warren Buffett: The Final Ledger",
+    "hook": "The billionaire philanthropist who defined modern investing leaves behind a multi-billion dollar blueprint.",
+    "why_viewers_care": "Studying Buffett's philanthropic and investment choices helps everyday investors avoid emotional market mistakes.",
+    "format": "skip",
+    "evergreen": true,
+    "verify": [
+     "What were Buffett's primary philanthropic commitments prior to his passing?",
+     "How is Berkshire Hathaway structured to handle leadership succession?",
+     "What are the key tenets of Buffett's shareholder letters?"
+    ],
+    "risk": ""
+   }
+  },
+  {
+   "rank": 9,
+   "score": 33.4,
+   "type": "family_money",
+   "outlets": [
+    "Benzinga",
+    "Cowboy State Daily",
+    "LongIsland.com",
+    "Time Magazine",
+    "Wolf Street"
+   ],
+   "trend": false,
+   "headlines": [
+    {
+     "title": "$15 Billion Increase in Credit Card Debt Projected: Study",
+     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOZzN4aEp4cE1uemlfTmF1N0s5ejBNUVEyZ2dqVmQySDdSeHlLMjVCY2pHbzhXMFBzRW9lajhNZjNscVAxbFM3NlJrWFU3SWM4OXNUcU9oODZBX3FWeExuZnZIMExaN2xrb25NN1I0eEdWMFpoQVgyNHdtY1hhaHVoQVpVd1VkZXp0TDNGYXVZd3h1V3JuUGtCTGVUcms1MlhwQV8w?oc=5",
+     "outlet": "LongIsland.com",
+     "date": "2026-12-02T11:02:48+00:00"
+    },
+    {
+     "title": "Credit Card Delinquencies, Balances, Debt-to-Income, Payment Volume, Credit Limits in Q3 2026: Americans and their Plastic",
+     "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPMzlvenlWX2w3c1V4MzhEX3FkZ3JwbTFzSTNZRXItRmtMU0hPQmJYMFJSZmtNWW9ZblVScGNRNjhMVTdXWXpsbmxDNl9zVlhlNnEzbWd0RTRxM1E0ckNMZ3R0TzIzNE9PUXF4bXRCZGMwUzNWLVhiRG5ESWhXT0tqTmZheE9ucjZ6NUZxMXV0bkoyNEVfQXhmbzFLOGN3NExUV1I4YmxjNlJWNThibW5vSk5IYzZuSWhkSHl5V1Y4aVBWdE1kV1A0bEpCY3lKcWFUelBVZEFCSm5xY0ozSDVtcXRDT1JDVk0?oc=5",
+     "outlet": "Wolf Street",
+     "date": "2026-12-02T01:17:56+00:00"
+    },
+    {
+     "title": "What Trump's Proposed Credit Card Interest Rate Cap Could Mean for Ballooning Debt",
+     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNMmZTOVl4WWxEUjR0d0VNQjRoR2h6QXl4WHpJSk5ueTJwVGlSVmxPWlZWWm82bHFEV2hXVFI0UmVjbzVUN2twdmpyUnpPRkY5ZTJTbko3bnpBWHZzWkJLd2VGRVFpaXUtMDh0YzkwblpWb1lVd2R1YU9ZYnNJbTVtMVdxX0s5YkNJUFJ3ODZ5cEVIWFE?oc=5",
+     "outlet": "Time Magazine",
+     "date": "2026-12-01T21:51:31+00:00"
+    },
+    {
+     "title": "'I Was Waiting for the 10% Cap': My Wife Hid $23,000 in Credit Card Debt and Says Washington Will Fix the",
+     "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxNeko0S21GY2VrbV9zNnVYSHQ4WGEwSl9JVl9zazZES2paZnZsMkx5LVlQLU5IazBWbWZfZW5jcTA5TVdsTmFEQzRtQkhBazk2VVpKT0loZ0tFMVdBTEh3X0ktc2lBME5IZHdITHpSbUN3Q0VZcDRNcUF5eUJfRXRTU3NJZnZyUzdCSmdfbl9CeDI3NHRNc09ZOTRzcUVuMnVDc3RGU3YtNkd2bVNqSTJXM3cyb2Rsa1k1NU5nR1djS1h1TXBRSTh2ZHBmWVF2Uzg3OFQtQVYyclZUbFFFc25oQWVUVXBOR2xLalphaXh3Rmg4TjhXQUtUU0EwOUhwR284RWRHVGtTNE01eDloSmNuOTM3d1pkUQ?oc=5",
+     "outlet": "Benzinga",
+     "date": "2026-12-01T20:52:54+00:00"
+    },
+    {
+     "title": "Wyoming State Employee Accused Of Charging $30K On Amazon With State Credit Card",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPdEZrNnp2eTg2UnRodVV0bVJ4eXg0SngyNmZ5TFpDWHRmTHdDcnQxMkZQN3l0aVFiNkVDRTI5NUh4a0dZUDI0YjJ4UDRydnRrcVpKT1dNWkZtTW5mMlAwZGZwUUo4UzlmZjlPZ2ZQb2tXME9PZ090MVhUVGFGSDlDMmtheHkyRnJWM1E4QnF3c016b3l2c1dNbmhtNGhBVGNnRkNjVGZieFZrSWVlNzVOaTBvcTM?oc=5",
+     "outlet": "Cowboy State Daily",
+     "date": "2026-11-30T23:50:00+00:00"
+    }
+   ],
+   "angle": {
+    "n": 9,
+    "case_title": "The $23,000 Hidden Credit Card Trap",
+    "hook": "She hid thousands in credit card debt while waiting for a government interest rate cap.",
+    "why_viewers_care": "Proposed credit card interest rate caps could drastically alter how ballooning household debt is paid off.",
+    "format": "long 12-18 min",
+    "evergreen": false,
+    "verify": [
+     "What are the details of the projected $15 billion increase in credit card debt?",
+     "What are the specific parameters of Trump's proposed credit card interest rate cap?",
+     "What do Q3 credit card delinquency metrics show for U.S. consumers?"
+    ],
+    "risk": ""
+   }
+  },
+  {
+   "rank": 10,
+   "score": 31.7,
+   "type": "markets",
+   "outlets": [
+    "Breaking News, Latest News and Videos",
+    "Yahoo Finance UK",
+    "bsinews.id",
+    "\u5bcc\u9014\u725b\u725b"
+   ],
+   "trend": false,
+   "headlines": [
+    {
+     "title": "Mortgage Rates Rise Ahead of Federal Reserve Meeting",
+     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5OWDd2d3ZIcnI3VG9ubnpOWldKcEtwdGNIZmdSdnhNOUNfdE04clBSQmsxZzhnMFJpM3pLTDZGM09KMDJ6QUlvYmNEQ05TMERrZ0VCSE9Hakx6R2tFZkloc0F1cw?oc=5",
+     "outlet": "bsinews.id",
+     "date": "2026-12-02T12:10:39+00:00"
+    },
+    {
+     "title": "Hawkish expectations for the Federal Reserve are intensifying, potentially forcing the Bank of Japan to accelerate interest rate hikes!",
+     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNODRIaUV3V0JRdnJadW4wZFpkak9scjNuMVVYekxCNU5VTE1MWFFhOFFZWjdSLUNYdWNMSk9Zalc1NEg3VlNUNkJxTVdweFVpNFEtcHAyMFl4RFplWTRQcnZGV05jSnlKT1F1VXRJQjQzcXExdE41OTk1UlV0OTE4VVE5SkUyZVo2SUVjNEg4eU9MMEVVSmh1NF8xd29BMXNWTTUybUhoT0N0aEZ5YkhOMkJfM1ZCYlRoeWRnY2ZlNzVjZw?oc=5",
+     "outlet": "\u5bcc\u9014\u725b\u725b",
+     "date": "2026-12-02T10:33:17+00:00"
+    },
+    {
+     "title": "Gold Recovers from Early Losses as Markets Price In Further Federal Reserve Rate Increases",
+     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOVnR2NHBLU1Ezdk5Oc1NtUExURWh0RUlWUU1idnRCejdlREhfRU9HT0VGZkxqaEE2Sk0zckFpUG1NVDIyZmNTbVZXSXlIeUdJZThQV0pZQ3dpMnAwZzBPWGZWR1ZRUkhaUjBaVndSYjZ0WWw5Z0pfMWR4dXUwTGFlQWF2ZTBhNktmRWpB?oc=5",
+     "outlet": "Yahoo Finance UK",
+     "date": "2026-12-02T10:18:43+00:00"
+    },
+    {
+     "title": "Federal Reserve raises interest rates for the 1st time since 2023 - ABC News",
+     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOYktxZlJxRVNrdUZFRWViQjVMLUh3OGJwNGhrVFpJY2E5QTAyajNfcnFSb09rZUVkSnVMUHd4WkpsYktvZGczX05nRzVhSTdKNWtfU2hWb09IYnNQQ01tTlMwMV95YzJkbWVDMklwZ19XMC1RNmVsckpGS3FpNUpiRlUxZkVtNXk5NE5YRnpBSTI4eEhVOWxaUlBzZDlxb3p1ZVBFeHFR0gGrAUFVX3lxTFBrZzU3UXhjRlBBblFYNzJZZ3dINVFwMnpIOFQwRlJ1NmRTa3JNUGlkamJyS08wRjM5UlFuMkRJcHAtUEQxYjF3b2Yyc2E2V1hOOEhQRHRPckpidllEOHpLRG9VUTFxSUwyaE95SzNNZ0pkemQwQkNBYkZPbTBpN0ZMYTBWU25nT3FrUVNNal9Eb0lCNnJwZTVFUVVhM0dDRlMzQ1pQTF8xRTV6bw?oc=5",
+     "outlet": "Breaking News, Latest News and Videos",
+     "date": "2026-12-02T08:39:38+00:00"
+    },
+    {
+     "title": "Will the Federal Reserve begin cutting interest rates by the end of next year? Traders are placing heavy bets.",
+     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOX1VpU2V4R1Q3Q29XY0NELXk3bFJrR05hOF9Ia3VpeGNScllhZlFRWXZtV0UxNWlOdEhxd0gxU2pRN2dBWGowVXZIUm9ZX2FmV1VtWE0wYkl0SWVFQlZxRDkxaW9wRW4talluMVMzOXdmOGs3dVVMV2VXMWdlSFVNUzNTVUNxTmtWOEg4Tk53OGlSTTd6MnFVX3JuVnlrakMyVXVkNkJn?oc=5",
+     "outlet": "\u5bcc\u9014\u725b\u725b",
+     "date": "2026-12-02T04:47:31+00:00"
+    }
+   ],
+   "angle": {
+    "n": 10,
+    "case_title": "Why Traders Are Betting on Fed Rate Cuts",
+    "hook": "As markets price in aggressive central bank moves, mortgage rates react before the meeting even starts.",
+    "why_viewers_care": "Federal Reserve rate expectations directly dictate borrowing costs for car loans, credit cards, and mortgages.",
+    "format": "both",
+    "evergreen": false,
+    "verify": [
+     "What are current trader bets regarding the timing of Federal Reserve rate cuts?",
+     "How have gold prices and treasury yields responded to recent Fed statements?",
+     "What is the Bank of Japan's current policy stance relative to the Federal Reserve?"
+    ],
+    "risk": ""
+   }
+  },
+  {
+   "rank": 11,
+   "score": 31.3,
+   "type": "company_story",
+   "outlets": [
+    "Aviation.Direct",
+    "Legal 500",
+    "Parikiaki",
+    "WSJ",
+    "Wisevoter",
+    "ch-aviation",
+    "https://internationalfinance.com/"
+   ],
+   "trend": false,
+   "headlines": [
+    {
+     "title": "Norwegian Budget Airline Norse Atlantic Files For Bankruptcy",
+     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPVG5PUExma2IzRnFWSlpqY3ZRVEhkZXQ0dXdwZVBsTnpaUmNPNHl2eDdmQ2NaNTdaWkRQV0g5UUFfbktxdVYzcmpBbUR0S1VKLXFMYnpoWlVtREd0SUFzaC12Q3d1cFU4a29nVzV2amdwYm1zVUxsZlZGR1pWbHY0OU9QTldXNzAtb08xY29qUEsxY1NLczFRYmo4cHpHQU1meUJHbHpfWVdJZVk?oc=5",
+     "outlet": "WSJ",
+     "date": "2026-12-02T20:29:55+00:00"
+    },
+    {
+     "title": "Santa Monica Beach Bar Files for Bankruptcy",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQTG5URk5CUG9VRF9NM2NlTkQ2UFgyTnBSdXB5OXFUWFRHTmcwUmtjWkVMNGxjbDlCblZnNGh4WU51LU9mbndmbXlsTmxWZERCdjBlVHZzTmxBdlQ5ZU5zdk9vbXVTZkdIRTI2SFhxWTZSQzI2cDZuS01lblNzbEotMnFPS0s4VTg4UWhjb3p0SlBvXzBwWFczTUUwOGNhQTQ3TC1OQ1NXbHNvV0hf?oc=5",
+     "outlet": "Wisevoter",
+     "date": "2026-12-02T19:13:21+00:00"
+    },
+    {
+     "title": "Norse Atlantic cancels all flights as parent company files for bankruptcy",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNQURJSXlZSFUzRlBocHZQYkhiRkFMbGs0V0FnWnRvU3dkeE9WRTZHZTVIRVR4X0w1YTJnbGlnellFRjZZOHRGRVlNdFN2NThRXzhyU1VybE9peWJhQkRoenljdU1nTDIzbkhCckZnZ3hCVEI2WlhxUXBsbXFLbml5TUZsVzJWX3lWLXAwU3JtTzBWREFKMnVPUy1nU2o0T2x4?oc=5",
+     "outlet": "Parikiaki",
+     "date": "2026-12-02T17:27:58+00:00"
+    },
+    {
+     "title": "Dish Mexico Files for Bankruptcy Protection",
+     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQZ19qdmpxQXc4b2lGcVNBVEliajZoNW9WQ2RGYURTV2RyUXhKY05iaXR5X2tPY0JWWlEtaldiUmpLaDJWanRqTEdqM2I4amNNT2luVWpQLU9yNmRoZDF4X3IzenNOZW5CNHo4czhZZHNIdWtBa1R0WFJMbmtCZnBDTXQ1Zk8?oc=5",
+     "outlet": "Wisevoter",
+     "date": "2026-12-02T12:09:21+00:00"
+    },
+    {
+     "title": "Ormet Corporation Files For Bankruptcy In Order To Facilitate Sale Of Assets",
+     "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxONW5pTGRxbXFIVjh2MUh3RmF3MzY3WnFqVkY3M2haRUJLRExIVUVnbWpDVWlJdkV0TXVfWExyTnVwejFoLWNYcHh3VnBvaGF3VmtkWDY2dGF3WDVUWERHXzBGVEpUV2NLZ3lZU3dkeV9sMUJabXZIelAtRXFYS2FnTFJwRW5GLVN1eEs5OGw1TjJfOWFJOThJWmM1dm5UNmxBUm1rWHpiSTR6a3J3cFZZa3lheW5mY1MzVUdJRVNmcy1aWDU2WlpkVHZYUEcxaGxQVmo4WXZ3Nng4S0JIVTNBTld3RmExZ2QwbWdEWi1OTTVpaUhHakJ2Rw?oc=5",
+     "outlet": "Legal 500",
+     "date": "2026-12-02T09:28:22+00:00"
+    },
+    {
+     "title": "Norse Atlantic parent files for bankruptcy as fuel costs deepen global aviation crisis",
+     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNeDJSQUlfZXlKN3ZoRWJLcU1rUWNEc0VCZjlGc3BIRGgwWi00N05IOEV1clZPN3ZKNnRqNG0tUjNsb3NYaW96RTA3M1h5TkNYQjZFOWRyUXJZRHlPMTNTbEhjdWdSTG5DUWZlX1lwOG9MeUxpWC1UaEIyc00zNnFBd1lJR254OGxMczNGWnFjNnowSHZCOU5uS1lndmJwNE1IbHZKLWR1Z2N4OXFGWEtrMDBXTDFuNnBqd2QwV0x2R1ZBZkEzOGFkOA?oc=5",
+     "outlet": "https://internationalfinance.com/",
+     "date": "2026-12-02T09:25:07+00:00"
+    },
+    {
+     "title": "Norse Atlantic Airways parent files for bankruptcy",
+     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQemlIZkZSdFVQTWZjVDFkOXI0U2dSUEhJVHRscmtwcmRxX1R3UUtMVnUwbm4wWFBxd1dCdGEyaXlublphSlZuVWUtbXVIaWtOakoycFdBd2lPYTVleFgwUHp0RlVRMzB3MnM3MFZQNE1uNlRTNEdORkJycTVwWXVOcmRsMy1QZUg1dW1rWml3TDFnNmli?oc=5",
+     "outlet": "ch-aviation",
+     "date": "2026-12-02T07:46:11+00:00"
+    },
+    {
+     "title": "Following the collapse of flight operations, the parent company Norse Atlantic has now also gone bankrupt",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZElETjV1Vl9ZY0lVbU9kakNWa0NuaHZCWENaZTFHeVRkQWJIajM2Q2lhbE1tMEppQXo0OG9qbmM4U1g3bWhyM2htOUo4ek9EVHRicVJQUXp0bmktQmo0SnRaaGg3SXQ2OHVJLVkzYjZzbUl3Y0xBUWQxMENBcEM3UDlWTUhzbWdKVlF3aWEyWnB1blJlR3hGVkVwYV9zdG15?oc=5",
+     "outlet": "Aviation.Direct",
+     "date": "2026-12-02T06:53:44+00:00"
+    }
+   ],
+   "angle": {
+    "n": 11,
+    "case_title": "The Global Aviation Crisis Claims Another",
+    "hook": "As fuel costs deepen the global aviation crisis, Norse Atlantic's parent company files for bankruptcy.",
+    "why_viewers_care": "Airline bankruptcies remind travelers to check their consumer protections when booking flights far in advance.",
+    "format": "short",
+    "evergreen": false,
+    "verify": [
+     "Did Norse Atlantic's parent company file for bankruptcy protection?",
+     "Did Dish Mexico file for bankruptcy protection concurrently?",
+     "What specific fuel cost factors are cited in the aviation filings?"
+    ],
+    "risk": ""
+   }
+  },
+  {
+   "rank": 12,
+   "score": 31.1,
+   "type": "billionaire",
+   "outlets": [
+    "BigGo Finance",
+    "Memphis Flyer",
+    "Money Crashers"
+   ],
+   "trend": false,
+   "headlines": [
+    {
+     "title": "What\u2019s Ahead in 2027: Tax Laws, Retirement, Social Security, Estate Tax, and More",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQM0RKaWN0VFZtNFVWWHB1R3hmOFZpMjRhVDU3SGFYa3FRc1VpV0lnbzZTV2J2SFpmZnlqakRWNDE0cXRxSG1PaUlSZXBJYXQ2SURSblJCck1ERmpGTElpSjJNcGxmNEhTSTU3cllnZ3Q0SlFnaHpmbld6THFSeEFQd1dzblZ3andRdkdwRHZNTTZPSGdxSkxMeVMzZ29aZ0hreGlsSzltQVg?oc=5",
+     "outlet": "Memphis Flyer",
+     "date": "2026-12-02T10:00:00+00:00"
+    },
+    {
+     "title": "Most Families Owe No Federal Estate Tax \u2013 Check Your State\u2019s Lower Limit",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9fUGRRQXVQR29sMjBFR29WV1VwUUNWT3cyc2hlYkY4YjJGWEJxY0VvcGZQTnBya2RKbTlPaXktM1ktOXdSb05DdEZheUFub1hldkVnZG0xeV84Vl8yZnlSZkVOVUtxT3Vxb2FfbGl3?oc=5",
+     "outlet": "Money Crashers",
+     "date": "2026-12-02T02:56:00+00:00"
+    },
+    {
+     "title": "Taiwan Raises Estate Tax Exemption to NT$14.92 Million and Gift Tax Exemption to NT$2.73 Million for 2027 as Consumer Prices Cross Threshold",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE01NkI1UnVmQllIeFd4djFtM0JJcndaWm16TVpvQ3VDYURwMTh0ZzVKQzNRZjVwQWowMEFjaUlhUjRaaElrY3VDd3NNdFBIWTNHaFlsRVdmZm5WbjMzREUzMi1Famw0MDQ0b001U3J0bmw3Z3dLU3c?oc=5",
+     "outlet": "BigGo Finance",
+     "date": "2026-12-01T11:55:00+00:00"
+    }
+   ],
+   "angle": {
+    "n": 12,
+    "case_title": "Check Your State's Lower Estate Tax Limit",
+    "hook": "Most families owe zero federal estate tax, but state-level limits might catch you off guard.",
+    "why_viewers_care": "Knowing your local estate and gift tax limits prevents your family from losing a chunk of their inheritance to taxes.",
+    "format": "long 12-18 min",
+    "evergreen": true,
+    "verify": [
+     "What are the current federal estate tax exemption limits?",
+     "Which states enforce lower estate tax exemptions than the federal government?",
+     "What are the details of Taiwan's 2027 estate and gift tax exemption adjustments?"
+    ],
+    "risk": "Do not give formal tax advice; frame everything around checking local laws with a certified professional."
+   }
+  }
+ ]
+}
