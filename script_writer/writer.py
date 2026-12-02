@@ -93,7 +93,7 @@ SCRIPT_SCHEMA = """Return ONLY JSON with this shape:
       "narration": "what Lex says (1-4 sentences, spoken American English)",
       "sources": ["[S#] ids this beat relies on"],
       "scenes": [
-        {"seconds": 3.5, "caption": "2-3 WORD LABEL", "image_prompt": "what to draw: subject, action, setting, emotion", "camera": "slow zoom in | pan left | push in | shake | static | whip"}
+        {"seconds": 3.5, "caption": "2-3 WORD LABEL", "image_prompt": "what to draw: subject, action, setting, emotion, and time of day/lighting (daylight for hope/solutions/everyday life, night/lamp light for problems/mystery)", "camera": "slow zoom in | pan left | push in | shake | static | whip"}
       ]
     }
   ],
@@ -161,8 +161,8 @@ def judge(g: Gemini, brief: str, script: dict, minutes: int) -> dict:
 # ---------------------------------------------------------------------------
 # Output
 # ---------------------------------------------------------------------------
-STYLE_SUFFIX = ("flat 2D illustration, bold clean outlines, flat colors, simple shading, dark moody palette "
-                "with red and yellow accents, no 3D, no anime, no photorealism, no text in image, 16:9")
+STYLE_SUFFIX = ("detailed 2D comic illustration, bold black outlines, rich colors with red, orange and yellow accents, "
+                "main subject clearly lit, no 3D, no anime, no photorealism, no text in image, 16:9")
 
 
 def slugify(s: str) -> str:

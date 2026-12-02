@@ -54,7 +54,8 @@ YOUTUBE POLICY
 - Original narrative arc, no generic list-reading, no repeated template, nothing made for kids, no real people's likeness or real brand logos as the main image subject, no misleading claims or clickbait the video doesn't deliver.
 
 VISUALS (for image prompts)
-- Flat 2D illustration style, same in every video: clean bold outlines, flat colors, simple shading, dark moody palette with red and yellow accents. NO 3D, NO Ghibli/anime look, NO photorealism.
+- 2D comic illustration style, same in every video: bold black outlines, warm lamp light, cozy noir feel with red/orange/yellow accents. NO 3D, NO Ghibli/anime look, NO photorealism.
+- LIGHT TELLS THE STORY (mix day and night in every video, never all dark): problem/mystery/danger scenes = night or lamp light; hope/solution/success/everyday-life scenes = bright warm DAYLIGHT; real places (Capitol, Wall Street, HQs) = golden hour or clear day. Roughly half the scenes should be daylight. Each image needs a clearly lit main subject that reads on a phone screen. Every image_prompt must state its time of day/lighting.
 - Whatever the narration mentions must be clearly shown (people as humans, animals as animals, objects like trees, fans, roads, buildings drawn clearly).
 - Turn abstract ideas into physical metaphors (ropes pulling, sand running out, color draining).
 - About one new image every 3-4 seconds. Each image gets a 2-3 word caption label (ALL CAPS) so it works with sound off.
