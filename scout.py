@@ -13,7 +13,7 @@ import os
 import sys
 from pathlib import Path
 
-from trend_scout import sources
+from trend_scout import config, sources
 from trend_scout.demo import demo_candidates, demo_competition
 from trend_scout.hooks import add_hooks
 from trend_scout.report import render
