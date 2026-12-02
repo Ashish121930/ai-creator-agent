@@ -21,13 +21,18 @@ prompt = ("Slow cinematic push-in on an old wooden filing cabinet in a dark dete
           "comic noir illustration style, smooth camera motion")
 neg = "worst quality, inconsistent motion, blurry, jittery, distorted, text, watermark"
 res = {}
-for steps, frames in [(30, 97), (40, 121)]:
+# T4 has ~15 GB: keep (width x height x frames) modest. Each config is tried; OOM is recorded, not fatal.
+for w, h, frames, steps in [(640, 352, 73, 30), (768, 448, 49, 30), (704, 384, 97, 25)]:
     t2 = time.time()
-    out = pipe(image=img, prompt=prompt, negative_prompt=neg, width=768, height=448, num_frames=frames,
-               num_inference_steps=steps, guidance_scale=3.0, generator=torch.Generator("cuda").manual_seed(7)).frames[0]
-    name = f"ltx_{steps}steps_{frames}f.mp4"
-    export_to_video(out, name, fps=24)
-    res[name] = round(time.time() - t2, 1)
-    print(name, res[name], "s", flush=True)
+    name = f"ltx_{w}x{h}_{frames}f_{steps}s.mp4"
+    try:
+        out = pipe(image=img.resize((w, h)), prompt=prompt, negative_prompt=neg, width=w, height=h, num_frames=frames,
+                   num_inference_steps=steps, guidance_scale=3.0, generator=torch.Generator("cuda").manual_seed(7)).frames[0]
+        export_to_video(out, name, fps=24)
+        res[name] = round(time.time() - t2, 1)
+    except torch.OutOfMemoryError:
+        res[name] = "OOM"
+    torch.cuda.empty_cache()
+    print(name, res[name], flush=True)
 json.dump(dict(gpu=torch.cuda.get_device_name(0), timings_s=res, total_s=round(time.time() - t0)), open("timings.json", "w"))
 print(open("timings.json").read())
