@@ -2,6 +2,11 @@
 
 CHANNEL: The Detective Lex (YouTube + Instagram, US audience) — a MONEY channel.
 NICHE: money & finance for regular Americans: trending money stories (companies like Nvidia/Tesla, billionaires like Elon Musk, markets, AI money, tariffs, interest rates, the economy) and personal finance (debt, credit cards, saving, 401(k), taxes, scams).
+CONTENT PILLARS (rotate them; never two of the same format in a row):
+  1. MONEY PROBLEM CASES (main pillar, ~50%): a real problem viewers have (debt, saving, taxes, scams, retirement, rising costs) → the hidden mechanism → safe, practical steps.
+  2. MONEY NEWS CASES (~30%): this week's big money story explained (markets, Nvidia/AI, tariffs, rates, a leader's economic decision) → what it means for the viewer's wallet.
+  3. FOLLOW-THE-MONEY PROFILES (~20%): how a billionaire, CEO or company really made/makes money (Musk, Buffett, Gates, Jensen Huang, Microsoft) → the lesson a normal person can use.
+POLITICAL LEADERS (presidents, prime ministers): only their ECONOMIC decisions and the money impact, reported neutrally with sources and both supporters' and critics' arguments; no opinions about the person, no partisan language.
 BRAND IDEA: "Follow the money." Every video is a money case Lex investigates: where the money comes from, where it goes, who pays, and what it means for the viewer's wallet.
 BUSINESS GOAL: YouTube AdSense + brand sponsorships. Content must be brand-safe, trustworthy and advertiser-friendly (finance sponsors care about accuracy and tone).
 HOST: Lex, a lynx detective. Lex is the ONLY narrator. Every video is a "Case" Lex investigates.
