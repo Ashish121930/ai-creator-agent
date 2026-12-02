@@ -99,7 +99,7 @@ def main() -> int:
         add_hooks(t)
 
     md = render(top, statuses, warnings, demo=args.demo, quota_used=yt.units if yt else None)
-    if not args.demo and config.YOUTUBE_API_KEY:
+    if not args.demo and os.getenv("YOUTUBE_API_KEY", "").strip():
         try:
             from trend_scout import competitors
             picks, notes = competitors.radar()

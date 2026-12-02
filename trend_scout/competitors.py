@@ -4,6 +4,7 @@ titles and angles the audience wants right now. Costs ~3 quota units per channel
 from __future__ import annotations
 
 import datetime as dt
+import os
 import statistics
 
 from . import config
@@ -25,7 +26,7 @@ CHANNELS = [
 
 
 def _get(path, **params):
-    params["key"] = config.YOUTUBE_API_KEY
+    params["key"] = os.getenv("YOUTUBE_API_KEY", "").strip()
     r = _request("GET", API + path, params=params)
     r.raise_for_status()
     return r.json()
