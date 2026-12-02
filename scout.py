@@ -99,6 +99,13 @@ def main() -> int:
         add_hooks(t)
 
     md = render(top, statuses, warnings, demo=args.demo, quota_used=yt.units if yt else None)
+    if not args.demo and config.YOUTUBE_API_KEY:
+        try:
+            from trend_scout import competitors
+            picks, notes = competitors.radar()
+            md += "\n" + competitors.to_markdown(picks, notes)
+        except Exception as e:
+            md += f"\n_Competitor radar failed: {e}_\n"
 
     out = ROOT / args.out
     out.write_text(md, encoding="utf-8")
