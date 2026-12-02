@@ -69,10 +69,24 @@ def _parse_dur(iso: str) -> int:
 def collect(yt: YT, hours: int = 48) -> list[dict]:
     since = (dt.datetime.now(dt.timezone.utc) - dt.timedelta(hours=hours)).strftime("%Y-%m-%dT%H:%M:%SZ")
     ids = []
-    for q in SEED_QUERIES:
-        d = yt.get("search", 100, part="id", q=q, type="video", order="viewCount", publishedAfter=since,
-                   relevanceLanguage="en", regionCode="US", maxResults=50)
-        ids += [it["id"]["videoId"] for it in d.get("items", [])]
+    try:
+        for q in SEED_QUERIES:
+            d = yt.get("search", 100, part="id", q=q, type="video", order="viewCount", publishedAfter=since,
+                       relevanceLanguage="en", regionCode="US", maxResults=50)
+            ids += [it["id"]["videoId"] for it in d.get("items", [])]
+    except requests.HTTPError as e:
+        # search quota used up today -> fall back to the competitor channels' latest uploads (cheap calls)
+        print(f"   search unavailable ({e.response.status_code}); using competitor uploads instead")
+        from .competitors import CHANNELS
+        for h in CHANNELS:
+            try:
+                c = yt.get("channels", 1, part="contentDetails", forHandle=h.lstrip("@"))
+                up = c["items"][0]["contentDetails"]["relatedPlaylists"]["uploads"]
+                pl = yt.get("playlistItems", 1, part="contentDetails", playlistId=up, maxResults=10)
+                ids += [x["contentDetails"]["videoId"] for x in pl.get("items", [])
+                        if x["contentDetails"].get("videoPublishedAt", "") >= since]
+            except Exception:
+                continue
     ids = list(dict.fromkeys(ids))
     vids = []
     for i in range(0, len(ids), 50):
