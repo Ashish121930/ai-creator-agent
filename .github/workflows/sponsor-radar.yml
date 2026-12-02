@@ -1,0 +1,38 @@
+name: Sponsor Radar (weekly)
+
+on:
+  schedule:
+    - cron: "7 10 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sponsor-radar
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -q requests pillow
+      - name: Run
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+        run: python -u -m lex_tools.sponsor_radar --out sponsors
+      - name: Save results
+        run: |
+          git config user.name "lex-bot"
+          git config user.email "lex-bot@users.noreply.github.com"
+          git add sponsors
+          git commit -m "sponsors: $(date -u +%F)" || echo "nothing new"
+          git pull --rebase -q || true
+          git push

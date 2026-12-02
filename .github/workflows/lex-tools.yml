@@ -1,0 +1,79 @@
+name: Lex Tools (run any tool)
+
+# Phone: Actions -> "Lex Tools" -> Run workflow -> pick a tool, fill the boxes you need -> Run.
+# Results are saved in the repo folder named in the list below (open the .md file to read).
+on:
+  workflow_dispatch:
+    inputs:
+      tool:
+        description: "Which tool"
+        required: true
+        type: choice
+        options:
+          - packaging-lab      # titles + hooks + thumbnail ideas  -> packaging/
+          - fact-check         # check a script                    -> factcheck/
+          - retention-lint     # find boring parts in a script     -> lint/
+          - upload-pack        # description, tags, chapters, IG    -> upload/
+          - carousel           # Instagram carousel from a spec     -> carousels/
+          - news-hunter        # money stories right now            -> news/
+          - comments           # comment replies + topic requests   -> comments/
+          - sponsors           # sponsor radar + media kit          -> sponsors/
+      topic:
+        description: "Topic (packaging-lab) or case number (upload-pack)"
+        required: false
+        default: ""
+      file:
+        description: "Path in repo: script .md (fact-check/lint/upload) or carousel spec .json"
+        required: false
+        default: ""
+      title:
+        description: "Your title(s) to score, separated by |  (packaging-lab)"
+        required: false
+        default: ""
+
+permissions:
+  contents: write
+
+concurrency:
+  group: lex-tools
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -q requests pillow
+      - name: Run tool
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+          TOOL: ${{ inputs.tool }}
+          TOPIC: ${{ inputs.topic }}
+          FILE: ${{ inputs.file }}
+          TITLE: ${{ inputs.title }}
+        run: |
+          set -e
+          case "$TOOL" in
+            packaging-lab)  python -u -m lex_tools.packaging_lab --topic "$TOPIC" --title "$TITLE" --out packaging ;;
+            fact-check)     python -u -m lex_tools.fact_checker --script "$FILE" --out factcheck ;;
+            retention-lint) python -u -m lex_tools.script_linter --script "$FILE" --out lint ;;
+            upload-pack)    python -u -m lex_tools.seo_pack --script "$FILE" --case "$TOPIC" --out upload ;;
+            carousel)       python -u -m lex_tools.carousel_factory "$FILE" --out "carousels/$(basename "$FILE" .json)" ;;
+            news-hunter)    python -u -m lex_tools.news_hunter --out news ;;
+            comments)       python -u -m lex_tools.comment_assistant --out comments ;;
+            sponsors)       python -u -m lex_tools.sponsor_radar --out sponsors ;;
+          esac
+      - name: Save results
+        run: |
+          git config user.name "lex-bot"
+          git config user.email "lex-bot@users.noreply.github.com"
+          for d in packaging factcheck lint upload carousels news comments sponsors; do [ -e "$d" ] && git add "$d"; done; true
+          git commit -m "lex-tools: ${{ inputs.tool }} $(date -u +%F)" || echo "nothing new"
+          git pull --rebase -q || true
+          git push

@@ -1,0 +1,13 @@
+{
+ "case": 5, "handle": "@thedetectivelex",
+ "cover": {"kicker": "CASE #5", "title": "Who gets Buffett's $157 billion?", "image": "/path/to/your/images/19_f.jpg"},
+ "slides": [
+  {"big": "$31,500", "line": "What Buffett paid for his Omaha house in 1958. He never moved out.", "image": "/path/to/your/images/N07_f.jpg"},
+  {"big": "$47B+", "line": "Given to the Gates Foundation since 2006", "image": "/path/to/your/images/17_f.jpg", "note": "Reuters / AP"},
+  {"big": "$0", "line": "To Gates in his July 2026 annual gift. The money moved to his family's 4 foundations.", "image": "/path/to/your/images/N09_f.jpg"},
+  {"big": "$156M · NO WILL", "line": "Prince left no plan. A court picked the heirs and the case ran 6+ years.", "image": "/path/to/your/images/28_f.jpg"},
+  {"big": "THE LESSON", "line": "A written plan decides where your money goes. No plan means a court decides."}
+ ],
+ "sources": ["Reuters & AP, July and December 2026", "The Wall Street Journal, June 2024", "NBC News, Star Tribune (Prince estate)"],
+ "cta": "Does your family have a plan? Comment PLAN or NO PLAN."
+}
