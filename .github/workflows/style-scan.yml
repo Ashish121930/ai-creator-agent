@@ -1,0 +1,32 @@
+name: Style Scan (YouTube visuals)
+
+on:
+  workflow_dispatch:
+    inputs:
+      queries:
+        description: "Search queries separated by |"
+        required: true
+      since:
+        description: "Published on/after (YYYY-MM-DD)"
+        required: true
+        default: "2025-12-01"
+
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install -q requests
+      - name: Scan
+        env:
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+        run: python -m trend_scout.style_scan --queries "${{ inputs.queries }}" --since "${{ inputs.since }}" --out style_out
+      - uses: actions/upload-artifact@v4
+        with:
+          name: style_out
+          path: style_out
+          retention-days: 7
