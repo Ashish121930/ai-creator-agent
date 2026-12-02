@@ -1,0 +1,64 @@
+name: AI Clip Factory (Kaggle free GPU)
+
+# Sends clip_factory/<kernel>.py to Kaggle's free GPU, waits, and saves the clips as a run artifact.
+on:
+  workflow_dispatch:
+    inputs:
+      kernel:
+        description: "kernel file in clip_factory/ (without .py)"
+        required: false
+        default: "kernel_ltx"
+
+permissions:
+  contents: read
+
+jobs:
+  kaggle:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -q "kaggle>=1.7.4"
+      - name: Push kernel to Kaggle
+        env:
+          KAGGLE_API_TOKEN: ${{ secrets.KAGGLE_API_TOKEN }}
+          KAGGLE_USERNAME: thedetectivelex
+          KERNEL: ${{ inputs.kernel || 'kernel_ltx' }}
+        run: |
+          mkdir -p k && cp clip_factory/$KERNEL.py k/
+          SLUG=$(echo "lex-$KERNEL" | tr '_' '-')
+          cat > k/kernel-metadata.json <<EOF
+          {"id": "thedetectivelex/$SLUG", "title": "$SLUG", "code_file": "$KERNEL.py", "language": "python",
+           "kernel_type": "script", "is_private": true, "enable_gpu": true, "enable_internet": true,
+           "dataset_sources": [], "competition_sources": [], "kernel_sources": []}
+          EOF
+          cat k/kernel-metadata.json
+          kaggle kernels push -p k
+          echo "SLUG=$SLUG" >> $GITHUB_ENV
+      - name: Wait for Kaggle (max ~100 min)
+        env:
+          KAGGLE_API_TOKEN: ${{ secrets.KAGGLE_API_TOKEN }}
+          KAGGLE_USERNAME: thedetectivelex
+        run: |
+          for i in $(seq 1 100); do
+            s=$(kaggle kernels status thedetectivelex/$SLUG 2>&1 | tail -1); echo "$(date -u +%T) $s"
+            case "$s" in *COMPLETE*|*complete*) break;; *ERROR*|*error*|*CANCEL*) break;; esac
+            sleep 60
+          done
+      - name: Download output
+        if: always()
+        env:
+          KAGGLE_API_TOKEN: ${{ secrets.KAGGLE_API_TOKEN }}
+          KAGGLE_USERNAME: thedetectivelex
+        run: |
+          mkdir -p out && kaggle kernels output thedetectivelex/$SLUG -p out || true
+          ls -la out; cat out/timings.json 2>/dev/null || true; tail -c 4000 out/*.log 2>/dev/null || true
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: ai-clips
+          path: out
+          retention-days: 7
