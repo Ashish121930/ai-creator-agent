@@ -1,98 +1,116 @@
 # 🔎 YouTube Research — Wed, Dec 02 2026
-_English money videos from the last 96 hours · 44 videos analysed · ~69 quota units_
+_English money videos from the last 96 hours · 241 videos analysed · ~889 quota units_
 
 ## What's winning right now
 
-* **Bank Failures & Macro Panics:** High-urgency, apocalyptic framing around banking system failures and market crashes (e.g., Andrei Jikh’s *"The Crash Is The Plan"* pulling a 35.8x outlier and Meet Kevin dominating with titles like *"Major Bank \*JUST\* Collapsed"* and *"The First Domino \*JUST\* Fell"*).
-* **Extreme Personal Financial Audits:** Caleb Hammer continues to dominate high-VPH metrics (up to 57.2k VPH) using sensational human-interest hooks focused on behavioral extremes (*"Financial Audit's Highest IQ"*, *"Unhinged Woman Loses Her Sh\*t"*).
-* **Systemic "Secret" Money Shifts:** Titles claiming hidden economic mechanics or imminent wealth transfers (*"They’re About To Make A Lot Of Regular People Rich"*, *"Central Banks Chose Gold Over Treasuries"*).
-* **Search-Driven "Why" Curiosity:** High search volumes focus on fundamental economic questions: tax loopholes (*"how do billionaires avoid paying taxes"*), inflation (*"why are prices so high"*), and stock market safety (*"is the stock market crashing"*).
+*   **Billionaire Playbooks & Wealth Dynamics:** The keyword `billionaire` dominates performance (32 videos, averaging 7,573 VPH). Viewers are captivated by behind-the-scenes mechanics—both dramatized stories and search queries like *"how do billionaires avoid paying taxes"* and *"how do billionaires spend their money"*.
+*   **Geopolitical Currency Shocks:** Content covering currency collapses, global trade tensions, and economic leverage (e.g., Iran's currency hitting record lows at 5.6k+ VPH, economic warnings trending above 13k+ VPH) is driving high engagement. Viewers want to understand the ripple effects of macro-level financial moves.
+*   **Estate & Empire Shifts:** Major breaking headlines like Warren Buffett's passing (31.9k VPH) create a massive appetite for analysis around legacy fortunes, corporate cash hoards, and the future of Berkshire Hathaway.
+*   **"Why Is Everything So Expensive?" Systemic Explanations:** Search volume is surging around inflation and cost-of-living mechanics (*"why is everything so expensive"*, *"why are prices going up"*). Audiences prefer clear, structural breakdowns over panic-driven commentary.
 
 ---
 
 ## 5 video ideas for Lex
 
-### 1. Where Does Money Go When a Bank Fails?
-* **Why it will work:** Capitalizes on massive interest in bank collapses (Meet Kevin’s multiple trending videos on bank failures holding up to 8.3x outliers) while providing a calm, educational breakdown suitable for Lex.
-* **Angle competitors missed:** Instead of fear-baiting or predicting apocalyptic doom, Lex acts as a forensic investigator tracing the physical and digital path of deposits, FDIC insurance payouts, and asset liquidation.
-* **Hook line:** "A major bank just collapsed, but billions of dollars didn't vanish into thin air—so where did that money actually go?"
-* **Thumbnail text:** VANISHED MONEY TRAIL
+### 1. How Billionaires Pay 0% Tax Legally
+*   **Why it will work:** Capitalizes on the top hot topic `billionaire` (7,573 avg VPH) and high search demand for *"how do billionaires avoid paying taxes"*.
+*   **Angle competitors missed:** Instead of political outrage or financial advice, Lex conducts a step-by-step forensic investigation tracing the "Buy, Borrow, Die" strategy using animated flowcharts and paper trails.
+*   **Hook line (first 5s):** "A CEO buys a $100 million yacht, but reports $0 in income tax. How? Lex follows the paper trail."
+*   **Thumbnail text (2-4 words):** TRACING 0% TAX
 
-### 2. How Billionaires Pay $0 in Taxes (Legally)
-* **Why it will work:** Direct hit on top search demand (*"how do billionaires avoid paying taxes"* and *"how do billionaires think"*).
-* **Angle competitors missed:** Replaces dry tax-code lectures or political rants with an animated "heist-style" case file breaking down the legal "Buy, Borrow, Die" strategy using simple visual assets.
-* **Hook line:** "How can someone buy a $100 million superyacht and pay less tax than a barista? Let's crack the case."
-* **Thumbnail text:** THE $0 TAX TRICK
+### 2. Where Does Buffett’s $325B Cash Go?
+*   **Why it will work:** Hits the top VPH gap (`berkshire hathaway` / Warren Buffett legacy topics at 31,904 VPH).
+*   **Angle competitors missed:** News outlets focus on obituaries; Lex investigates the actual treasure chest—tracing why Berkshire built a historic cash pile and where that money flows next.
+*   **Hook line (first 5s):** "Berkshire Hathaway is sitting on over $300 billion in cash. Where does the money move now?"
+*   **Thumbnail text (2-4 words):** THE $325B CASH TRAIL
 
-### 3. Case File: The Anatomy of a Dumb Spending Trap
-* **Why it will work:** Taps into the high engagement of Caleb Hammer’s financial audit format (top gap terms like *"audit's highest"* at 57k VPH), tailored for an animated audience.
-* **Angle competitors missed:** Instead of bringing on real guests to yell at them, Lex investigates a fictionalized "financial crime scene" of invisible subscriptions, micro-transactions, and Buy-Now-Pay-Later traps.
-* **Hook line:** "Welcome to Case File #42: a financial crime scene where $50,000 vanished through micro-transactions."
-* **Thumbnail text:** FINANCIAL CRIME SCENE
+### 3. Why Is Everything So Expensive Now?
+*   **Why it will work:** Directly answers popular search queries (*"why is everything so expensive"*, *"why are prices going up"*) and leverages the `economy` hot topic.
+*   **Angle competitors missed:** Avoids generic partisan blame. Lex breaks down the supply chain "markup crime scene," following a single item from factory floor to retail shelf to uncover hidden corporate cut-takes.
+*   **Hook line (first 5s):** "Your coffee costs 30% more than it did three years ago. Let's trace every middleman taking a cut."
+*   **Thumbnail text (2-4 words):** TRACING HIGH PRICES
 
-### 4. Why Central Banks Are Buying All the Gold
-* **Why it will work:** Builds on Andrei Jikh’s trending video *"Central Banks Chose Gold Over Treasuries"* and high search interest around market instability.
-* **Angle competitors missed:** Focuses on the detective mystery of global reserve banks shifting balance sheets away from foreign debt, explaining geopolitical strategy without selling gold coins or pushing conspiracy theories.
-* **Hook line:** "Central banks around the globe are quietly buying gold at record speeds—what do they know that we don't?"
-* **Thumbnail text:** SECRET GOLD VAULTS
+### 4. How a Currency Dies: Money Paper Trail
+*   **Why it will work:** Capitalizes on high-VPH geopolitical economic trends (Iran currency crash at 5.6k+ VPH, `iran` search at 13.2k avg VPH).
+*   **Angle competitors missed:** Skips sensationalized war talk to explain the underlying mechanics of hyperinflation, sanction workarounds, and how real wealth flees a crashing currency.
+*   **Hook line (first 5s):** "When a nation's currency loses 90% of its value, the money doesn't disappear. So where did it go?"
+*   **Thumbnail text (2-4 words):** INSIDE CURRENCY CRASH
 
-### 5. Tracing the Hidden Markups on Grocery Prices
-* **Why it will work:** Solves high-intent search queries (*"why are prices so high"*, *"why is everything so expensive"*).
-* **Angle competitors missed:** Skips political blame-games to deliver a step-by-step supply chain investigation tracing a single item from farm to checkout, exposing middleman margins and shrinkflation tactics.
-* **Hook line:** "Your grocery bill is up 30%, but the ingredients didn't change. Let's trace where that extra money is going."
-* **Thumbnail text:** TRACING THE MARKUP
+### 5. The Truth Behind Property Price Plunges
+*   **Why it will work:** Aligns with high-performing real estate news (ABC News property plunge outlier: 34.1 outlier score) and user queries like *"is the stock market crashing/in a bubble"*.
+*   **Angle competitors missed:** Replaces real estate fear-mongering with a detective breakdown of interest rate mechanics, bank liquidity balance sheets, and institutional buying behavior.
+*   **Hook line (first 5s):** "Property prices are taking their biggest hit in decades. Lex opens the bank ledgers to see who profits."
+*   **Thumbnail text (2-4 words):** HOUSING CRASH TRACKER
 
 ---
 
 ## Avoid
 
-* **Fear-Baiting & Market Crash Warnings:** Titles like *"SELL STOCKS NOW"* or *"The Crash Is The Plan"* work for commentary channels, but harm Lex’s brand-safe, objective detective persona and risk turning off mainstream audiences looking for clear solutions.
-* **Screaming/Shock-Value Reaction Formats:** Trying to clone Caleb Hammer's high-conflict, interpersonal yelling doesn't translate well into an animated character driven by logic and problem-solving.
-* **Direct Stock/Crypto Picks:** Providing specific investment advice or promoting speculative assets damages brand trust and breaks the core "detective investigation" format.
+*   **Sensationalist War/Apocalypse Fear-Bait:** Avoid titles like *"US Economy Will COLLAPSE Tomorrow!"* or clickbait doom-mongering around Iran/global conflict. It degrades Lex's brand-safe, analytical detective authority and risks demonetization.
+*   **Dramatized Soap-Opera Billionaire Content:** Avoid copying high-outlier fictional titles like *"Billionaire Found A Girl Sleeping Outside His Hotel"*. While VPH is high for drama channels, it doesn't fit Lex's forensic money-investigation niche.
+*   **Giving Direct Investment Advice or Stock Picks:** Avoid framing videos around *"Which stocks to buy before the crash"*. Keep Lex strictly on historical analysis, money mechanics, and follow-the-money breakdowns to remain brand-safe and compliance-friendly.
 
 ## 🚀 Viral right now (views per hour)
-1. **Financial Audit's Highest IQ** — Caleb Hammer · 1.9M views in 33h (57.3K/h) · 4.4× their usual · [watch](https://www.youtube.com/watch?v=rX_CsB6IGUA)
-2. **The Saddest Moment In Financial Audit History 😢** — Caleb Hammer · 415.2K views in 9h (47.9K/h) · 1.0× their usual · [watch](https://www.youtube.com/watch?v=RHYLbUSvQKE)
-3. **Unhinged Woman Loses Her Sh*t On Financial Audit** — Caleb Hammer · 1.6M views in 37h (44.3K/h) · 3.8× their usual · [watch](https://www.youtube.com/watch?v=uiNXWLiX8aM)
-4. **The Crash Is The Plan** — Andrei Jikh · 1.0M views in 33h (31.4K/h) · 35.9× their usual · [watch](https://www.youtube.com/watch?v=zzKlEGCLXvc)
-5. **Financial Audit's Most Violent Guest** — Caleb Hammer · 190.5K views in 12h (16.3K/h) · 0.4× their usual · [watch](https://www.youtube.com/watch?v=DOOOGfZn_rw)
-6. **They’re About To Make A Lot Of Regular People Rich** — Minority Mindset · 452.6K views in 40h (11.3K/h) · 2.0× their usual · [watch](https://www.youtube.com/watch?v=YvGI2-QPDqc)
-7. **I’m Selling My $3M House…What Happened** — Graham Stephan · 352.6K views in 32h (11.1K/h) · 9.3× their usual · [watch](https://www.youtube.com/watch?v=mEjs368IjXE)
-8. **AL FACING FALSE ALLEGATIONS?** — Caleb Hammer · 61.8K views in 6h (10.9K/h) · 0.1× their usual · [watch](https://www.youtube.com/watch?v=7mkCvMK0360)
-9. **The Only Economic Variable That Matters (to most people)** — How Money Works · 398.9K views in 39h (10.3K/h) · 0.4× their usual · [watch](https://www.youtube.com/watch?v=-3FrLOvXHY8)
-10. **ANOTHER GUEST WHO REFUSES TO BRUSH TEETH** — Caleb Hammer · 568.6K views in 60h (9.5K/h) · 1.3× their usual · [watch](https://www.youtube.com/watch?v=i0bVWFCXzWU)
-11. **The First Domino *JUST* Fell.** — Meet Kevin · 123.3K views in 15h (8.2K/h) · 2.2× their usual · [watch](https://www.youtube.com/watch?v=UCoZt1sCgjA)
-12. **Elon Musk Is Spiralling As SpaceX Risks Mount** — Wall Street Millennial · 56.9K views in 7h (7.9K/h) · 0.3× their usual · [watch](https://www.youtube.com/watch?v=IoInnOrrvbo)
+1. **Warren Buffett, Berkshire Hathaway’s 'Oracle of Omaha' and billionaire philanthropist, dies at 96** — Eyewitness News ABC7NY · 319.5K views in 10h (31.9K/h) · 126.5× their usual · [watch](https://www.youtube.com/watch?v=QJBAMcmo_sk)
+2. **Iran's top security official issues stark warning to US** — CNN · 1.4M views in 44h (31.7K/h) · 121.0× their usual · [watch](https://www.youtube.com/watch?v=xfq4mg6qwko)
+3. **How Billionaires Avoid Paying Taxes 😳** — Trevor Noah · 998.8K views in 33h (29.9K/h) · 6.3× their usual · [watch](https://www.youtube.com/watch?v=2uwkY8FEdac)
+4. **Remembering the life and legacy of billionaire investor Warren Buffett** — CNBC Television · 273.4K views in 10h (28.7K/h) · 17.6× their usual · [watch](https://www.youtube.com/watch?v=vO7ed_rcWZ8)
+5. **The billionaire's son who chose to go home #story #storytime #shorts #stories** — LifeStories · 2.0M views in 71h (28.5K/h) · 13.2× their usual · [watch](https://www.youtube.com/watch?v=Az0U5T8ZBuI)
+6. **'MASSIVE COLLAPSE': Iran threatens America's economy with SWEEPING retaliation** — Fox Business · 396.1K views in 15h (27.1K/h) · 29.7× their usual · [watch](https://www.youtube.com/watch?v=DsmLrSufMXg)
+7. **Billionaire Husband Told His Wife to Stay in the Background… Then the CEO Reveal Shocked Everyone! 😱** — Us Good Stories · 426.7K views in 22h (19.4K/h) · 79.8× their usual · [watch](https://www.youtube.com/watch?v=S60JDSENPZk)
+8. ****His Mother Was Secretly a Billionaire, But He Never Knew the Truth!**** — CineNusa · 1.3M views in 71h (17.6K/h) · 2.6× their usual · [watch](https://www.youtube.com/watch?v=mN_qpmmkcZw)
+9. **Iran Erupts! Thousands Rise Against Regime as Trump Turns Up Pressure!** — The Daily Jagran · 622.4K views in 46h (13.6K/h) · 481.9× their usual · [watch](https://www.youtube.com/watch?v=6fMXy7WxeJM)
+10. **YOU CAN'T BUY MY LOVE | EPISODE 1 – Billionaire vs. Poor Vendor #aigenerated #billionaire #vendor** — GREMIVERSE AI · 689.9K views in 52h (13.3K/h) · 2.0× their usual · [watch](https://www.youtube.com/watch?v=W0ivmgkFuwU)
+11. **Poor Sonic Got Rejected by Amy… Then Became a BILLIONAIRE! 😭💰 | Sonic Story** — PrimeX USA · 812.8K views in 69h (11.8K/h) · 6.9× their usual · [watch](https://www.youtube.com/watch?v=2lthpCcpFsQ)
+12. **9 Nannies Could Not Calm The Billionaire s Baby—Then He Slept On The Maid s Back Full Movie** — Lagos Lanterns · 793.6K views in 67h (11.8K/h) · 25.1× their usual · [watch](https://www.youtube.com/watch?v=7OCo8xPbS5A)
 
 ## 🎯 Breakout videos (beat their own channel's normal)
-1. **The Crash Is The Plan** — Andrei Jikh (3.4M subs) · **35.9×** · 1.0M views · [watch](https://www.youtube.com/watch?v=zzKlEGCLXvc)
-2. **I’m Selling My $3M House…What Happened** — Graham Stephan (5.2M subs) · **9.3×** · 352.6K views · [watch](https://www.youtube.com/watch?v=mEjs368IjXE)
-3. **Major Bank *JUST* Collapsed** — Meet Kevin (2.1M subs) · **8.3×** · 476.9K views · [watch](https://www.youtube.com/watch?v=suA21sZrItg)
-4. **Financial Audit's Highest IQ** — Caleb Hammer (4.2M subs) · **4.4×** · 1.9M views · [watch](https://www.youtube.com/watch?v=rX_CsB6IGUA)
-5. **Unhinged Woman Loses Her Sh*t On Financial Audit** — Caleb Hammer (4.2M subs) · **3.8×** · 1.6M views · [watch](https://www.youtube.com/watch?v=uiNXWLiX8aM)
-6. **Friday's Major Bank Failure was WORSE than Thought.** — Meet Kevin (2.1M subs) · **3.3×** · 187.6K views · [watch](https://www.youtube.com/watch?v=nrCgxDSiNLc)
-7. **The First Domino *JUST* Fell.** — Meet Kevin (2.1M subs) · **2.2×** · 123.3K views · [watch](https://www.youtube.com/watch?v=UCoZt1sCgjA)
-8. **They’re About To Make A Lot Of Regular People Rich** — Minority Mindset (2.5M subs) · **2.0×** · 452.6K views · [watch](https://www.youtube.com/watch?v=YvGI2-QPDqc)
-9. **SELL STOCKS NOW or buy** — Meet Kevin (2.1M subs) · **1.8×** · 102.8K views · [watch](https://www.youtube.com/watch?v=IlTHGU-zoj8)
-10. **ANOTHER GUEST WHO REFUSES TO BRUSH TEETH** — Caleb Hammer (4.2M subs) · **1.3×** · 568.6K views · [watch](https://www.youtube.com/watch?v=i0bVWFCXzWU)
+1. **A Billionaire Found A Girl Sleeping Outside His Hotel In The Snow. Then He Saw The Photo She Dropped** — Fablegate Films (1.4K subs) · **1238.0×** · 234.6K views · [watch](https://www.youtube.com/watch?v=RH2wpDpXifY)
+2. **Iran Erupts! Thousands Rise Against Regime as Trump Turns Up Pressure!** — The Daily Jagran (231.0K subs) · **481.9×** · 622.4K views · [watch](https://www.youtube.com/watch?v=6fMXy7WxeJM)
+3. **France is COLLAPSING & Will Take Europe With it!** — Finance Bureau (156.0K subs) · **141.9×** · 370.7K views · [watch](https://www.youtube.com/watch?v=KgaASVRkSxk)
+4. **Iran's Top Security Official Threatens To Trigger An 'Economic Crisis' In The United States** — Forbes Breaking News (5.6M subs) · **128.4×** · 165.2K views · [watch](https://www.youtube.com/watch?v=gT-XdhTXtVc)
+5. **Warren Buffett, Berkshire Hathaway’s 'Oracle of Omaha' and billionaire philanthropist, dies at 96** — Eyewitness News ABC7NY (2.8M subs) · **126.5×** · 319.5K views · [watch](https://www.youtube.com/watch?v=QJBAMcmo_sk)
+6. **Iran's top security official issues stark warning to US** — CNN (20.1M subs) · **121.0×** · 1.4M views · [watch](https://www.youtube.com/watch?v=xfq4mg6qwko)
+7. **Billionaire's Sister Picked the Wrong House Help to Bully...Regrets It Instantly #africanmovies** — Chrristar Tales  (7.6K subs) · **119.2×** · 288.4K views · [watch](https://www.youtube.com/watch?v=kUejAZhT1Y8)
+8. **‘We are in a recession’: David Koch’s blunt verdict on Australia’s economic reality** — News24 (6.3M subs) · **91.2×** · 148.2K views · [watch](https://www.youtube.com/watch?v=F3nORKx1DPc)
+9. **Billionaire Husband Told His Wife to Stay in the Background… Then the CEO Reveal Shocked Everyone! 😱** — Us Good Stories (10.2K subs) · **79.8×** · 426.7K views · [watch](https://www.youtube.com/watch?v=S60JDSENPZk)
+10. **Iran’s currency hits record low as millions struggle to afford food** — Al Jazeera English (18.4M subs) · **72.6×** · 217.8K views · [watch](https://www.youtube.com/watch?v=h_1T1saVF00)
 
 ## 🔥 Hot topics (many creators + big views)
-- **financial** — 8 videos, avg 21.8K views/h · e.g. _The 2008 financial Crisis Wasn't That Bad_
-- **money** — 4 videos, avg 1.9K views/h · e.g. _Why No One Is Saving Money Anymore_
+- **billionaire** — 32 videos, avg 7.6K views/h · e.g. _MrBeast Is a Billionaire... With Negative Money?_
+- **iran** — 4 videos, avg 13.3K views/h · e.g. _Iran Erupts! Thousands Rise Against Regime as Trump Turns Up Pressure!_
+- **movie** — 7 videos, avg 6.9K views/h · e.g. _9 Nannies Could Not Calm The Billionaire s Baby—Then He Slept On The Maid s Back Full Movie_
+- **economy** — 6 videos, avg 6.7K views/h · e.g. _This is why starting a family feels impossible #economy #news #affordability_
+- **poor** — 4 videos, avg 7.5K views/h · e.g. _Rich vs Poor: car kaise BUY Kerte hain? #finance #shorts_
+- **paying** — 5 videos, avg 6.2K views/h · e.g. _How Billionaires Avoid Paying Taxes 😳_
+- **ceo** — 4 videos, avg 5.6K views/h · e.g. _Billionaire Grocery CEO Responds To Mamdani - THREATENS To Shut Down NYC Stores!_
+- **next** — 5 videos, avg 4.6K views/h · e.g. _IndiGo Wants to Destroy Itself! | The Genius Strategy Behind Its Next Big Bet_
+- **trump** — 5 videos, avg 4.4K views/h · e.g. _Iran Erupts! Thousands Rise Against Regime as Trump Turns Up Pressure!_
+- **stay** — 4 videos, avg 4.9K views/h · e.g. _The Psychology of Money: Why Smart People Stay Broke_
+- **news** — 5 videos, avg 4.3K views/h · e.g. _This is why starting a family feels impossible #economy #news #affordability_
+- **economic** — 4 videos, avg 3.4K views/h · e.g. _‘We are in a recession’: David Koch’s blunt verdict on Australia’s economic reality_
 
 ## 💎 Gaps (big views, few videos → best openings)
-- **audit's highest** — 1 video(s), avg 57.3K views/h · _Financial Audit's Highest IQ_
-- **saddest moment** — 1 video(s), avg 47.9K views/h · _The Saddest Moment In Financial Audit History 😢_
-- **moment financial** — 1 video(s), avg 47.9K views/h · _The Saddest Moment In Financial Audit History 😢_
-- **audit history** — 1 video(s), avg 47.9K views/h · _The Saddest Moment In Financial Audit History 😢_
-- **woman loses** — 1 video(s), avg 44.3K views/h · _Unhinged Woman Loses Her Sh*t On Financial Audit_
-- **unhinged woman** — 1 video(s), avg 44.3K views/h · _Unhinged Woman Loses Her Sh*t On Financial Audit_
-- **loses financial** — 1 video(s), avg 44.3K views/h · _Unhinged Woman Loses Her Sh*t On Financial Audit_
-- **crash plan** — 1 video(s), avg 31.4K views/h · _The Crash Is The Plan_
-- **audit's violent** — 1 video(s), avg 16.3K views/h · _Financial Audit's Most Violent Guest_
-- **violent guest** — 1 video(s), avg 16.3K views/h · _Financial Audit's Most Violent Guest_
+- **hathaway 'oracle** — 1 video(s), avg 31.9K views/h · _Warren Buffett, Berkshire Hathaway’s 'Oracle of Omaha' and billionaire philanthropist, dies at 96_
+- **buffett berkshire** — 1 video(s), avg 31.9K views/h · _Warren Buffett, Berkshire Hathaway’s 'Oracle of Omaha' and billionaire philanthropist, dies at 96_
+- **berkshire hathaway** — 1 video(s), avg 31.9K views/h · _Warren Buffett, Berkshire Hathaway’s 'Oracle of Omaha' and billionaire philanthropist, dies at 96_
+- **'oracle omaha'** — 1 video(s), avg 31.9K views/h · _Warren Buffett, Berkshire Hathaway’s 'Oracle of Omaha' and billionaire philanthropist, dies at 96_
+- **omaha' billionaire** — 1 video(s), avg 31.9K views/h · _Warren Buffett, Berkshire Hathaway’s 'Oracle of Omaha' and billionaire philanthropist, dies at 96_
+- **billionaire philanthropist** — 1 video(s), avg 31.9K views/h · _Warren Buffett, Berkshire Hathaway’s 'Oracle of Omaha' and billionaire philanthropist, dies at 96_
+- **philanthropist dies** — 1 video(s), avg 31.9K views/h · _Warren Buffett, Berkshire Hathaway’s 'Oracle of Omaha' and billionaire philanthropist, dies at 96_
+- **security issues** — 1 video(s), avg 31.7K views/h · _Iran's top security official issues stark warning to US_
+- **issues stark** — 1 video(s), avg 31.7K views/h · _Iran's top security official issues stark warning to US_
+- **stark warning** — 1 video(s), avg 31.7K views/h · _Iran's top security official issues stark warning to US_
 
 ## 🌱 Small channels punching above their weight (study the format)
+- **9 Nannies Could Not Calm The Billionaire s Baby—Then He Slept On The Maid s Back Full Movie** — Lagos Lanterns (2.3K subs) · 793.6K views · [watch](https://www.youtube.com/watch?v=7OCo8xPbS5A)
+- **Billionaire PRETENDS To Be Broke At His Birthday Dinner To See Who Stays With Him Full Movie** — Golden Hour Hearts (1.6K subs) · 424.6K views · [watch](https://www.youtube.com/watch?v=9mGfAzWc3-o)
+- **A Billionaire Found A Girl Sleeping Outside His Hotel In The Snow. Then He Saw The Photo She Dropped** — Fablegate Films (1.4K subs) · 234.6K views · [watch](https://www.youtube.com/watch?v=RH2wpDpXifY)
+- **Billionaire s Little Girl PRETENDS To Be Hungry At Three Doors To Choose Her New Mother Full Movie** — HeartZelle (3.3K subs) · 356.8K views · [watch](https://www.youtube.com/watch?v=fckF9_nzQLo)
+- **YOU CAN'T BUY MY LOVE | EPISODE 1 – Billionaire vs. Poor Vendor #aigenerated #billionaire #vendor** — GREMIVERSE AI (6.7K subs) · 689.9K views · [watch](https://www.youtube.com/watch?v=W0ivmgkFuwU)
+- **His Fiancée Thought the Billionaire Was at Work… Until He Saw Her True Colors | FULL MOVIE** — Everline Cinema Studio (6.1K subs) · 624.4K views · [watch](https://www.youtube.com/watch?v=49qR5MI07v0)
+- **Cr7 BILLIONAIRE DAY 0 TO 9999 JOURNEY ? 💲 #sigma #aura #ronaldo #football** — Toon Reveal  (2.9K subs) · 290.7K views · [watch](https://www.youtube.com/watch?v=tVyvHqDDWmU)
+- **The billionaire's son who chose to go home #story #storytime #shorts #stories** — LifeStories (23.5K subs) · 2.0M views · [watch](https://www.youtube.com/watch?v=Az0U5T8ZBuI)
 
 ## 🔍 What people type into YouTube search
 - _why is money…_ → why is money so important · why is money important · why is money so hard to get · why is money worthless · why is moneyball so good · why is money valuable
@@ -102,6 +120,6 @@ _English money videos from the last 96 hours · 44 videos analysed · ~69 quota 
 - _should i pay off…_ → should i pay off my mortgage early · should i pay off my car loan early · should i pay off my mortgage or invest · should i pay off my house · should i pay off my student loans early · should i pay off debt or invest
 - _how to save money…_ → how to save money · how to save money as a teenager · how to save money fast · how to save money on groceries · how to save money as a kid · how to save money for a house
 - _why is everything…_ → why is everything phonk · why is everything chrome · why is everything so heavy · why is everything so expensive · why is everything in america orange · why is everything made in china
-- _what happens if…_ → what happens if you participate in safe word gta 6 · what happens if · what happens if you delete the app store · what happens if you kill halifax · what happens if you abuse a robot · what happens if you drink too much water
+- _what happens if…_ → what happens if you participate in safe word gta 6 · what happens if you delete the app store · what happens if · what happens if you kill halifax · what happens if you abuse a robot · what happens if you drink too much water
 
 _Use this to pick the topic; then make it better: real sources, a sharper angle, Lex's case format. Never copy titles or scripts._
