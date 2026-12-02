@@ -118,9 +118,9 @@ def _write(path, x):
 
 def mix(voice, out, duration, events, whooshes=()):
     """events: list of (time, kind) with kind in pop/tick/riser/scribble. Music ducks under the voice."""
-    from sound import whoosh
+    from sound import whoosh, thud
     sfx = np.zeros(int(duration * SR) + 2 * SR)
-    lib = {"pop": pop, "tick": tick, "scribble": scribble}
+    lib = {"pop": pop, "tick": tick, "scribble": scribble, "thud": lambda: thud() * 0.9}
     for t, kind in events:
         if kind == "riser":
             w = riser(); i = max(int(t * SR) - len(w), 0)
