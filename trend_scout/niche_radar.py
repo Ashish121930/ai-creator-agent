@@ -57,7 +57,8 @@ CATS = {
     "scams_fraud": r"\b(scam|fraud|ponzi|exposed|lie|lied|fake|scheme)\b",
     "crypto": r"\b(crypto|bitcoin|btc|ethereum|coin)\b",
 }
-SPONSOR_RX = re.compile(r"(?i)(?:sponsored by|thanks to|thank you to|brought to you by|partnered with|use (?:my )?code|promo code|sign up (?:at|with)|try)\s+([A-Z][\w.&'-]{2,}(?:\s[A-Z][\w&'-]+)?)")
+SPONSOR_RX = re.compile(r"(?:[Ss]ponsored by|[Tt]hanks to|[Tt]hank you to|[Bb]rought to you by|[Pp]artnered with|[Cc]heck out|[Ss]ign up for|[Tt]ry)\s+((?:[A-Z][A-Za-z0-9.&'-]+)(?:\s[A-Z][A-Za-z0-9&'-]+){0,2})")
+FIN_RX = re.compile(r"(?i)(money|\$|billion|million|rich|wealth|financ|invest|stock|market|econom|bank|debt|credit|tax|retire|income|salary|price|cost|company|business|brand|ceo|fortune|crash|inflation|dollar|fed\b|housing|budget|save|saving|scam|fraud|bankrupt|empire|profit|trade|tariff|crypto|bitcoin|gold|401k|ira|social security)")
 SPONSOR_STOP = {"The", "This", "Our", "My", "You", "Your", "Patreon", "Twitter", "Instagram", "Tiktok", "TikTok", "Discord", "Spotify", "Apple", "Google", "YouTube", "Youtube", "Facebook", "Linkedin", "LinkedIn", "Subscribe", "Watch", "Check"}
 
 
@@ -152,6 +153,7 @@ def main():
                 print("search stopped:", e.response.status_code); break
             for it in r.get("items", []):
                 found[it["snippet"]["channelId"]] += 1
+            time.sleep(2.5)
         pool |= set(found)
     print("pool", len(pool), "units", yt.units)
 
@@ -174,7 +176,6 @@ def main():
                                   videos=int(st.get("videoCount", 0) or 0), views=int(st.get("viewCount", 0) or 0),
                                   created=sn.get("publishedAt", "")[:10], handle=sn.get("customUrl", ""))
     chans = dict(sorted(chans.items(), key=lambda kv: -kv[1]["subs"])[: a.max_channels])
-    open(f"{a.out}/channel_ids.txt", "w").write("\n".join(chans))
     print("channels kept", len(chans), "units", yt.units)
 
     # ---------------- latest uploads via RSS (no quota)
@@ -207,9 +208,24 @@ def main():
                                views=int(st.get("viewCount", 0) or 0), likes=int(st.get("likeCount", 0) or 0),
                                comments=int(st.get("commentCount", 0) or 0),
                                cats="|".join(classify(sn["title"], desc)), chapters=json.dumps(chapters(desc)),
-                               sponsors="|".join(sorted({m.group(1).strip(" .") for m in SPONSOR_RX.finditer(desc)} - SPONSOR_STOP)),
+                               sponsors="|".join(sorted({m.group(1).strip(" .") for m in SPONSOR_RX.finditer(desc)} - SPONSOR_STOP - {sn["channelTitle"]})),
                                **title_feats(sn["title"])))
     print("videos", len(videos), "units", yt.units)
+    # ---------------- keep only channels that are really in the money niche and in English
+    keep = set()
+    for cid in list(chans):
+        ts = [v["title"] for v in videos if v["cid"] == cid]
+        if not ts:
+            continue
+        fin = sum(bool(FIN_RX.search(t)) for t in ts) / len(ts)
+        nonascii = sum(sum(ord(ch) > 591 for ch in t) / max(len(t), 1) > 0.15 for t in ts) / len(ts)
+        chans[cid]["niche_score"] = round(fin, 2)
+        if fin >= 0.4 and nonascii < 0.2:
+            keep.add(cid)
+    chans = {k: v for k, v in chans.items() if k in keep}
+    videos = [v for v in videos if v["cid"] in keep]
+    open(f"{a.out}/channel_ids.txt", "w").write("\n".join(chans))
+    print("niche channels", len(chans), "niche videos", len(videos))
 
     # ---------------- outlier scores (vs channel median of its other long videos older than 3 days)
     by = defaultdict(list)
