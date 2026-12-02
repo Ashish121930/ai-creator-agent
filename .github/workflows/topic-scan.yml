@@ -1,0 +1,45 @@
+name: Topic Scan (YouTube)
+
+on:
+  workflow_dispatch:
+    inputs:
+      queries:
+        description: "Search queries separated by | "
+        required: true
+        default: "Warren Buffett|Warren Buffett death|Buffett fortune|Buffett will estate|Berkshire Hathaway Buffett"
+      since:
+        description: "Only videos published on/after this date (YYYY-MM-DD)"
+        required: true
+        default: "2026-12-01"
+      slug:
+        description: "File name for the report"
+        required: true
+        default: "buffett"
+
+permissions:
+  contents: write
+
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install -q requests
+      - name: Scan
+        env:
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+        run: |
+          mkdir -p research
+          python -m trend_scout.topic_scan --queries "${{ inputs.queries }}" --since "${{ inputs.since }}" \
+            --out "research/topic_${{ inputs.slug }}.md"
+      - name: Save
+        run: |
+          git config user.name "lex-agent"
+          git config user.email "lex-agent@users.noreply.github.com"
+          git add research/
+          git commit -m "Topic scan: ${{ inputs.slug }}" || echo "nothing to commit"
+          git pull --rebase -q && git push
