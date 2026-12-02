@@ -1,0 +1,25 @@
+name: Video Info (one competitor video)
+on:
+  workflow_dispatch:
+    inputs:
+      video:
+        description: "YouTube video id"
+        required: true
+jobs:
+  info:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install -q requests
+      - env:
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+        run: python -m trend_scout.video_info --video "${{ inputs.video }}" --out out/info.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: video-info
+          path: out
+          retention-days: 3
