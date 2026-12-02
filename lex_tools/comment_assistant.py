@@ -59,6 +59,8 @@ def comments(vid, cap=200):
             top = it["snippet"]["topLevelComment"]["snippet"]
             replied = any(r["snippet"].get("authorChannelId", {}).get("value") == top.get("channelId")
                           for r in it.get("replies", {}).get("comments", [])) if it.get("replies") else False
+            if top.get("authorChannelId", {}).get("value") == top.get("channelId"):
+                continue                      # our own comments (pinned questions etc.)
             out.append(dict(id=it["id"], author=top.get("authorDisplayName", ""), text=top.get("textDisplay", ""),
                             likes=top.get("likeCount", 0), date=top.get("publishedAt", ""),
                             replies=it["snippet"].get("totalReplyCount", 0), we_replied=replied))
