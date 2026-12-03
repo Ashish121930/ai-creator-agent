@@ -119,6 +119,7 @@ def ask_image(jpeg_bytes: bytes, prompt: str, temperature: float = 0.1):
     body = {"contents": [{"role": "user", "parts": [
         {"inline_data": {"mime_type": mime, "data": base64.b64encode(jpeg_bytes).decode()}}, {"text": prompt}]}],
         "generationConfig": {"temperature": temperature}}
+    models = sorted(models, key=lambda m: 0 if 'lite' in m else 1)
     for m in models[:2] * 2:  # second pass = retry after a pause (503 overload is common)
         try:
             r = requests.post(BASE + f"models/{m}:generateContent", params={"key": _key()}, json=body, timeout=45)
