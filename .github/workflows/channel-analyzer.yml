@@ -1,0 +1,41 @@
+name: Channel Analyzer (compare competitors)
+
+on:
+  workflow_dispatch:
+    inputs:
+      handles:
+        description: "Channel handles, comma separated (without @)"
+        required: true
+
+permissions:
+  contents: write
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -q requests pillow youtube-transcript-api
+      - name: Analyze
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+        run: python -u -m lex_tools.channel_analyzer --handles "${{ inputs.handles }}" --out compare
+      - uses: actions/upload-artifact@v4
+        with:
+          name: compare
+          path: compare
+          retention-days: 5
+      - name: Save report (numbers + analysis only)
+        run: |
+          git config user.name "lex-bot"
+          git config user.email "lex-bot@users.noreply.github.com"
+          git add compare/report.md
+          git commit -m "compare: $(date -u +%F)" || echo "nothing new"
+          git pull --rebase -q || true
+          git push
