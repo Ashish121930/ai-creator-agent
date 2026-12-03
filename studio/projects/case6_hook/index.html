@@ -1,0 +1,158 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<style>
+@font-face{font-family:Slab;src:url(node_modules/@fontsource/alfa-slab-one/files/alfa-slab-one-latin-400-normal.woff2);font-display:block}
+@font-face{font-family:Bagel;src:url(node_modules/@fontsource/bagel-fat-one/files/bagel-fat-one-latin-400-normal.woff2);font-display:block}
+@font-face{font-family:Mono;font-weight:800;src:url(node_modules/@fontsource/jetbrains-mono/files/jetbrains-mono-latin-800-normal.woff2);font-display:block}
+@font-face{font-family:Blk;src:url(node_modules/@fontsource/archivo-black/files/archivo-black-latin-400-normal.woff2);font-display:block}
+html,body{margin:0;background:#000}canvas{display:block}
+</style></head><body>
+<canvas id="c" width="1920" height="1080"></canvas>
+<script>
+// The Detective Lex — Case #6 hook, Halftone Dossier grammar (own code; style guide by Lemo-Opuscar, followed for our film)
+const W=1920,H=1080,c=document.getElementById('c'),g=c.getContext('2d');
+const PAPER='#EFE3C8',INK='#1F2A44',OVER='#2F6FBF',HI='#F4C430',RED='#D7372F';
+window.DUR=17.0;
+const V=0.6; // voice starts here
+// ---------- helpers ----------
+const clamp=(x,a,b)=>Math.max(a,Math.min(b,x)), seg=(t,a,b)=>clamp((t-a)/(b-a),0,1);
+const back=(x,s=1.7)=>{x=clamp(x,0,1);return 1+(s+1)*Math.pow(x-1,3)+s*Math.pow(x-1,2)};
+const eo=x=>1-Math.pow(1-clamp(x,0,1),3), ei=x=>Math.pow(clamp(x,0,1),3);
+function mul(a){let s=a>>>0;return()=>{s=(s+0x6D2B79F5)>>>0;let t=Math.imul(s^s>>>15,1|s);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296}}
+// ---------- paper (built once) ----------
+const paper=document.createElement('canvas');paper.width=W;paper.height=H;
+(function(){const p=paper.getContext('2d');p.fillStyle=PAPER;p.fillRect(0,0,W,H);
+ const r=mul(7),tile=document.createElement('canvas');tile.width=48;tile.height=27;const tc=tile.getContext('2d');
+ for(let y=0;y<27;y++)for(let x=0;x<48;x++){const v=r();tc.fillStyle=`rgba(120,90,40,${v*0.06})`;tc.fillRect(x,y,1,1)}
+ p.imageSmoothingEnabled=true;p.drawImage(tile,0,0,W,H);
+ const id=p.getImageData(0,0,W,H),d=id.data;for(let i=0;i<d.length;i+=4){const n=(r()-0.5)*16;d[i]+=n+2;d[i+1]+=n;d[i+2]+=n-3}p.putImageData(id,0,0);
+ const vg=p.createRadialGradient(W/2,H/2,H*0.35,W/2,H/2,H*0.95);vg.addColorStop(0,'rgba(0,0,0,0)');vg.addColorStop(1,'rgba(70,45,10,0.2)');p.fillStyle=vg;p.fillRect(0,0,W,H);
+ p.fillStyle='rgba(90,60,20,0.07)';p.fillRect(W/2-2,0,4,H);})();
+function grain(t){const f=Math.floor(t*15),r=mul(1000+f);for(let i=0;i<260;i++){g.fillStyle=r()<0.75?'rgba(250,240,220,0.7)':'rgba(31,42,68,0.45)';const s=1+r()*2.2;g.fillRect(r()*W,r()*H,s,s)}}
+// ---------- halftone ----------
+function halftone(col,step,ang,dens,alpha=1,box=[0,0,W,H]){g.save();g.globalAlpha=alpha;g.fillStyle=col;g.globalCompositeOperation='multiply';
+ const ca=Math.cos(ang),sa=Math.sin(ang),R=Math.hypot(W,H);g.beginPath();
+ for(let v=-R;v<R;v+=step)for(let u=-R;u<R;u+=step){const x=W/2+u*ca-v*sa,y=H/2+u*sa+v*ca;
+  if(x<box[0]-step||y<box[1]-step||x>box[2]+step||y>box[3]+step)continue;const d=dens(x,y);if(d<=0.02)continue;
+  const rr=Math.min(d,1)*step*0.7;g.moveTo(x+rr,y);g.arc(x,y,rr,0,7)}g.fill();g.restore()}
+const radial=(cx,cy,r0,r1,k=1)=>(x,y)=>k*(1-seg(Math.hypot(x-cx,y-cy),r0,r1));
+const edge=(m,k=1)=>(x,y)=>k*(1-seg(Math.min(x,y,W-x,H-y),0,m));
+// ---------- text ----------
+function txt(s,x,y,font,fill,o={}){g.save();g.font=font;g.textBaseline='alphabetic';g.textAlign=o.align||'left';
+ if(o.shadow){g.globalCompositeOperation='multiply';g.fillStyle=o.shadow;g.fillText(s,x+(o.sd||8),y+(o.sd||8));g.globalCompositeOperation='source-over'}
+ if(o.stroke){g.lineJoin='round';g.lineWidth=o.sw||10;g.strokeStyle=o.stroke;g.strokeText(s,x,y)}g.fillStyle=fill;g.fillText(s,x,y);g.restore()}
+// per-character pop: glyphs drop & squash in, staggered
+function pop(s,x,y,font,fill,t,t0,o={}){g.save();g.font=font;let cx=x;const st=o.stagger||0.05;
+ for(let i=0;i<s.length;i++){const ch=s[i],w=g.measureText(ch).width,k=seg(t,t0+i*st,t0+i*st+0.32);
+  if(k>0&&ch!==' '){const dy=(1-eo(k))*-70,sq=1+0.25*Math.sin(Math.PI*k)*(1-k);g.save();g.translate(cx+w/2,y+dy);g.scale(1/sq,sq);
+   if(o.shadow){g.globalCompositeOperation='multiply';g.fillStyle=o.shadow;g.fillText(ch,-w/2+8,8);g.globalCompositeOperation='source-over'}
+   if(o.stroke){g.lineJoin='round';g.lineWidth=o.sw||10;g.strokeStyle=o.stroke;g.strokeText(ch,-w/2,0)}
+   g.fillStyle=fill;g.fillText(ch,-w/2,0);g.restore()}cx+=w}g.restore();return cx}
+function caption(s,key,t,t0,t1){const k=back(seg(t,t0,t0+0.35)),out=seg(t,t1-0.2,t1);if(t<t0||t>t1)return;
+ g.save();g.font='54px Blk';const w=g.measureText(s).width+90,x=W/2-w/2,y=930+ (1-k)*160 + out*160;
+ g.fillStyle=OVER;rr(x+10,y+10,w,104,52);g.fill();g.fillStyle=INK;rr(x,y,w,104,52);g.fill();
+ let cx=x+45;for(const part of s.split(/(\[[^\]]+\])/)){if(!part)continue;const isK=part[0]==='[',p=isK?part.slice(1,-1):part;
+  g.fillStyle=isK?HI:PAPER;g.fillText(p,cx,y+72);cx+=g.measureText(p).width}g.restore()}
+function rr(x,y,w,h,r){g.beginPath();g.moveTo(x+r,y);g.arcTo(x+w,y,x+w,y+h,r);g.arcTo(x+w,y+h,x,y+h,r);g.arcTo(x,y+h,x,y,r);g.arcTo(x,y,x+w,y,r);g.closePath()}
+// rough stamp: slam from 2.6x, damped bounce
+const stampCache={};
+function stampImg(word,col){const key=word+col;if(stampCache[key])return stampCache[key];
+ const cv=document.createElement('canvas');const s=cv.getContext('2d');s.font='170px Blk';const w=s.measureText(word).width+120;
+ cv.width=w;cv.height=250;s.font='170px Blk';s.strokeStyle=col;s.fillStyle=col;s.lineWidth=18;
+ s.beginPath();s.roundRect(10,10,w-20,230,26);s.stroke();s.lineWidth=6;s.beginPath();s.roundRect(34,34,w-68,182,16);s.stroke();
+ s.textAlign='center';s.fillText(word,w/2,188);
+ const id=s.getImageData(0,0,cv.width,cv.height),d=id.data,r=mul(word.length*31);
+ for(let i=0;i<d.length;i+=4){if(d[i+3]>0){const v=r();if(v<0.09)d[i+3]=0;else d[i+3]=Math.min(d[i+3],235*(0.75+0.25*v))}}
+ s.putImageData(id,0,0);return stampCache[key]=cv}
+function stamp(word,col,x,y,rot,t,t0,sz=1){if(t<t0)return 0;const k=seg(t,t0,t0+0.09);let sc=2.6-1.6*ei(k);
+ if(k>=1){const u=t-t0-0.09;sc=1+0.06*Math.exp(-u*9)*Math.cos(u*30)}const im=stampImg(word,col);
+ g.save();g.translate(x,y);g.rotate(rot);g.scale(sc*sz,sc*sz);g.globalAlpha=0.93*Math.min(1,k*3);g.drawImage(im,-im.width/2,-im.height/2);g.restore();
+ return t-t0}
+// ---------- scenes ----------
+const STAMPS=[7.35,10.0,14.55]; // RETURNED, THE RULE, CASE OPEN
+function hud(t,chap,dark){const fg=dark?PAPER:INK;
+ g.save();g.fillStyle=fg;g.font='800 30px Mono';g.fillText('CASE FILE No. LEX-006',70,78);
+ g.fillStyle=HI;rr(70,96,g.measureText(chap).width+30,44,10);g.font='800 26px Mono';g.fill();g.fillStyle=INK;g.fillText(chap,85,127);
+ g.font='800 30px Mono';g.fillStyle=fg;g.textAlign='right';g.fillText('U.S.A. · SOCIAL SECURITY',W-70,78);
+ if(Math.floor(t*2)%2===0){g.fillStyle=RED;g.beginPath();g.arc(W-70-385,68,10,0,7);g.fill()}g.restore()}
+function sceneCalendar(t){ // 0 - 4.5
+ halftone(OVER,22,0.26,edge(230,0.55),0.6);
+ const push=1+0.05*seg(t,0,4.5);g.save();g.translate(W*0.66,H*0.52);g.scale(push,push);g.translate(-W*0.66,-H*0.52);
+ // calendar sheet rising with overshoot
+ const k=back(seg(t,0.1,0.55)),x0=980,y0=200+(1-k)*900,cw=118,ch=104;
+ g.fillStyle=OVER;g.globalCompositeOperation='multiply';g.fillRect(x0+14,y0+14,cw*7+40,ch*5+150);g.globalCompositeOperation='source-over';
+ g.fillStyle='#FBF4E2';g.strokeStyle=INK;g.lineWidth=7;g.fillRect(x0,y0,cw*7+40,ch*5+150);g.strokeRect(x0,y0,cw*7+40,ch*5+150);
+ g.fillStyle=INK;g.fillRect(x0,y0,cw*7+40,110);txt('DECEMBER',x0+(cw*7+40)/2,y0+82,'62px Slab',PAPER,{align:'center'});
+ // Dec 2026 starts Tuesday
+ for(let d=1;d<=31;d++){const idx=d+1,col=idx%7,row=Math.floor(idx/7),x=x0+20+col*cw,y=y0+130+row*ch;
+  const fill=seg(t,2.6+d*0.022,2.75+d*0.022); // days "lived" fill with dots
+  if(fill>0&&d<=30){halftone(d===30?RED:OVER,14,0.78,()=>0.62*fill,0.85,[x+4,y+4,x+cw-8,y+ch-8])}
+  txt(String(d),x+cw-18,y+42,'800 34px Mono',INK,{align:'right'});
+  g.strokeStyle='rgba(31,42,68,0.35)';g.lineWidth=2;g.strokeRect(x,y,cw,ch);
+  if(d===31){const k31=seg(t,3.3,3.6);if(k31>0){g.save();g.setLineDash([14,10]);g.strokeStyle=RED;g.lineWidth=6;g.globalAlpha=k31;g.strokeRect(x+6,y+6,cw-12,ch-12);g.restore()}}}
+ // red ring drawn around 30 on "thirtieth"
+ const ring=seg(t,1.75,2.35);if(ring>0){const idx=31,col=idx%7,row=Math.floor(idx/7),x=x0+20+col*cw+cw/2,y=y0+130+row*ch+ch/2;
+  g.save();g.strokeStyle=RED;g.lineWidth=10;g.lineCap='round';g.beginPath();g.ellipse(x,y,78,64,-0.2,-1.2,-1.2+ring*2*Math.PI*1.05);g.stroke();g.restore()}
+ g.restore();
+ // headline
+ pop('DIED:',90,380,'150px Slab',INK,t,0.55,{shadow:OVER});
+ pop('DEC 30',90,560,'190px Slab',RED,t,1.5,{shadow:OVER,stagger:0.06});
+ const k2=seg(t,2.75,3.1);if(k2>0){txt('1 DAY',95,720,'110px Bagel',PAPER,{stroke:INK,sw:12,shadow:OVER});txt('SHORT',95,840,'110px Bagel',HI,{stroke:INK,sw:12,shadow:OVER})}
+ caption('He died on [December 30].','',t,0.7,2.6);
+ caption('One day short of a [full month].','',t,2.7,4.45);
+}
+function checkScene(t){ // 4.5 - 10.6
+ halftone(OVER,22,0.26,radial(W*0.6,H*0.5,150,900,0.5),0.55);
+ const sh=STAMPS.filter(s=>t>=s).map(s=>t-s).map(u=>u<0.5?26*Math.pow(1-u/0.5,2):0).reduce((a,b)=>a+b,0),r=mul(Math.floor(t*30));
+ g.save();g.translate((r()-0.5)*sh,(r()-0.5)*sh);
+ // check exhibit slides in from right
+ const k=back(seg(t,4.7,5.2)),x=820+(1-k)*1200,y=330,w=960,h=430;
+ g.fillStyle=OVER;g.globalCompositeOperation='multiply';g.fillRect(x+16,y+16,w,h);g.globalCompositeOperation='source-over';
+ g.fillStyle='#E7F0E6';g.fillRect(x,y,w,h);halftone('#7FB38B',16,0.5,()=>0.35,0.6,[x,y,x+w,y+h]);g.strokeStyle=INK;g.lineWidth=7;g.strokeRect(x,y,w,h);
+ txt('U.S. BENEFIT PAYMENT',x+40,y+70,'800 40px Mono',INK);txt('DECEMBER BENEFIT · PAID IN JANUARY',x+40,y+118,'800 26px Mono',INK);
+ txt('PAY TO THE ORDER OF',x+40,y+200,'800 24px Mono',INK);g.fillStyle=INK;g.fillRect(x+40,y+260,w-360,5);
+ txt('THE BENEFICIARY',x+60,y+248,'48px Slab',INK);
+ g.fillStyle='#FBF4E2';g.strokeStyle=INK;g.lineWidth=5;g.fillRect(x+w-290,y+190,240,90);g.strokeRect(x+w-290,y+190,240,90);
+ txt('$ FULL',x+w-170,y+252,'46px Bagel',INK,{align:'center'});
+ txt('EXHIBIT A',x+40,y+h-40,'800 26px Mono',RED);
+ // headline
+ pop('TAKEN',90,420,'150px Slab',INK,t,5.1,{shadow:OVER});pop('BACK.',90,590,'150px Slab',RED,t,5.6,{shadow:OVER});
+ stamp('RETURNED',RED,x+w/2+40,y+h/2+20,-0.16,t,STAMPS[0],0.85);
+ // NOT A MISTAKE / THE RULE
+ if(t>8.25){g.save();g.fillStyle=INK;g.globalAlpha=0.9;const kk=back(seg(t,8.25,8.6));g.fillRect(0,860+(1-kk)*240,W,220);g.restore();
+  pop('NOT A MISTAKE.',90,1010,'120px Slab',PAPER,t,8.3,{shadow:OVER,stagger:0.035})}
+ stamp('THE RULE',INK,470,745,0.08,t,STAMPS[1],0.62);
+ g.restore();
+ if(t<8.2){caption('Social Security took back his [entire] check.','',t,4.6,7.9)}
+}
+function caseScene(t){ // 10.6 - 17
+ g.fillStyle=INK;g.fillRect(0,0,W,H);halftone('#3B5C9E',24,0.4,radial(W*0.80,H*0.45,60,700,0.9),1);
+ const kn=back(seg(t,10.75,11.3));g.save();g.translate(W*0.80,H*0.50);g.scale(kn,kn);
+ txt('#6',0,190,'520px Bagel',HI,{align:'center',stroke:'#0E1424',sw:22});g.restore();
+ halftone('#C99A16',18,0.9,radial(W*0.80,H*0.45,0,380,0.7),0.55*kn,[W*0.58,0,W,H]);
+ txt('CASE',90,330,'800 64px Mono',HI);
+ pop('THE CHECK',90,500,'124px Slab',PAPER,t,12.2,{shadow:'#3B5C9E',stagger:0.04});
+ pop('SOCIAL SECURITY',90,640,'100px Slab',HI,t,12.65,{shadow:'#3B5C9E',stagger:0.035});
+ pop('TAKES BACK',90,790,'124px Slab',PAPER,t,13.3,{shadow:'#3B5C9E',stagger:0.04});
+ stamp('CASE OPEN',RED,1430,915,-0.1,t,STAMPS[2],0.72);
+}
+// dot wipe: grid of circles grows to cover then shrinks
+function wipe(t,tc,col){const a=tc-0.22,b=tc+0.22;if(t<a||t>b)return;const p=t<tc?seg(t,a,tc):1-seg(t,tc,b),step=120;g.fillStyle=col;g.beginPath();
+ for(let y=0;y<H+step;y+=step)for(let x=0;x<W+step;x+=step){const del=(x+y)/(W+H)*0.5,q=clamp(p*1.5-del*(1-p),0,1),r=q*step*0.75;if(r>0){g.moveTo(x+r,y);g.arc(x,y,r,0,7)}}g.fill()}
+function flash(t){let f=0;for(const s of STAMPS){if(t>=s&&t<s+0.25)f=Math.max(f,0.5*(1-(t-s)/0.25))}if(f>0){g.fillStyle=`rgba(255,250,235,${f})`;g.fillRect(0,0,W,H)}}
+window.render=function(t){
+ g.setTransform(1,0,0,1,0,0);g.globalCompositeOperation='source-over';g.globalAlpha=1;g.drawImage(paper,0,0);
+ const beat=1+0.006*Math.sin(t*Math.PI*2*(96/60));
+ g.save();g.translate(W/2,H/2);g.scale(beat,beat);g.translate(-W/2,-H/2);
+ if(t<4.5){sceneCalendar(t);hud(t,'EXHIBIT 01 · THE DATE',false)}
+ else if(t<10.6){checkScene(t);hud(t,'EXHIBIT 02 · THE CHECK',false)}
+ else{caseScene(t);hud(t,'NEW CASE',true)}
+ g.restore();
+ wipe(t,4.5,OVER);wipe(t,10.6,RED);flash(t);
+ g.globalCompositeOperation='multiply';g.globalAlpha=t>=10.6?0.35:1;g.drawImage(paper,0,0);g.globalAlpha=1;g.globalCompositeOperation='source-over';grain(t);
+ // fade out last 0.5 s to ink
+ const fo=seg(t,16.5,17);if(fo>0){g.fillStyle=`rgba(31,42,68,${fo})`;g.fillRect(0,0,W,H)}
+};
+document.fonts.load('150px Slab');document.fonts.load('110px Bagel');document.fonts.load('800 30px Mono');document.fonts.load('54px Blk');
+Promise.all([...document.fonts].map(f=>f.load())).then(()=>document.fonts.ready).then(()=>{window.render(0);window.READY=true});
+</script></body></html>
