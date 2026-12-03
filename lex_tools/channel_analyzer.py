@@ -69,6 +69,13 @@ def captions(vid, seconds=90):
         return "", "", 0
 
 
+WATCH_TOP = int(os.getenv("WATCH_TOP", "1"))
+WATCH_PROMPT = ("You are a YouTube retention analyst. For this video, answer in English, max 250 words: "
+                "1) HOOK: what happens in the first 30 seconds (paraphrase, quote at most 12 words), and why it works; "
+                "2) BEATS: the story beats with rough timestamps; 3) VISUALS: style, shot length, motion, text on screen; "
+                "4) RE-HOOKS: how it keeps people watching; 5) ENDING/CTA.")
+
+
 def analyze(handle, n_uploads=150, n_caps=3, thumbs_dir=None):
     d = yt("channels", part="snippet,statistics,contentDetails", forHandle="@" + handle.lstrip("@"))
     if not d.get("items"):
@@ -103,9 +110,13 @@ def analyze(handle, n_uploads=150, n_caps=3, thumbs_dir=None):
     for a, b in zip(srt, srt[1:]):
         gaps.append((dt.date.fromisoformat(b["pub"]) - dt.date.fromisoformat(a["pub"])).days)
     caps = []
-    for v in (top[:n_caps] + [x for x in newest[:1] if x not in top[:n_caps]]):
+    for i, v in enumerate(top[:n_caps] + [x for x in newest[:1] if x not in top[:n_caps]]):
         txt, lang, nseg = captions(v["id"])
-        caps.append(dict(id=v["id"], title=v["title"], views=v["views"], lang=lang, hook=txt[:1800]))
+        watched = ""
+        if i < WATCH_TOP:   # Gemini watches the public video (official API) for the hook + structure
+            watched = ai.ask_youtube(f"https://www.youtube.com/watch?v={v['id']}", WATCH_PROMPT) or ""
+            ai.pace(8)
+        caps.append(dict(id=v["id"], title=v["title"], views=v["views"], lang=lang, hook=txt[:1800], watched=watched))
     if thumbs_dir:
         os.makedirs(thumbs_dir, exist_ok=True)
         for v in top[:4] + newest[:2]:
@@ -130,7 +141,8 @@ Be concrete and specific; quote at most 12 words from any caption. Never suggest
 
 
 def ai_channel(c):
-    caps = "\n".join(f"- [{x['views']:,} views] {x['title']}\n  FIRST 90s: {x['hook'][:1500]}" for x in c["caps"] if x["hook"])
+    caps = "\n".join(f"- [{x['views']:,} views] {x['title']}\n  FIRST 90s: {x['hook'][:1500]}\n  WATCHED: {x.get('watched', '')[:1500]}"
+                      for x in c["caps"] if x["hook"] or x.get("watched"))
     tops = "\n".join(f"- {t['title']} | {t['views']:,} views | {t['secs'] // 60} min | {t['outlier']}x | chapters: "
                      + "; ".join(h for _, h in t["chapters"][:12]) for t in c["top"])
     return ai.ask(
@@ -167,7 +179,9 @@ def main():
         for t in c["top"][:6]:
             L.append(f"- {t['title']} — {t['views']:,} views · {t['secs'] // 60}:{t['secs'] % 60:02d} · {t['outlier']}x"
                      + (f"  \n  _chapters: {' → '.join(h for _, h in t['chapters'][:10])}_" if t["chapters"] else ""))
-        L.append("**Captions read for hooks:** " + ", ".join(f"{x['title'][:40]} ({x['lang'] or 'none'})" for x in c["caps"]))
+        for x in c["caps"]:
+            if x.get("watched"):
+                L += [f"**🎬 Watched by Gemini: {x['title'][:70]}**", x["watched"], ""]
         if c.get("ai"):
             L += ["", c["ai"]]
     synth = ai.ask("Here are analyses of competitor channels:\n\n" + "\n\n".join(f"{c['title']}: {c.get('ai') or ''}" for c in res)

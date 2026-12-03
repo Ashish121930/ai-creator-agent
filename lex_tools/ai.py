@@ -81,6 +81,31 @@ def ask_with_search(prompt: str, system: str = "", temperature: float = 0.2):
     return None, []
 
 
+def ask_youtube(url: str, prompt: str, temperature: float = 0.3):
+    """Gemini watches a PUBLIC YouTube video by URL (official API feature) and answers. None if unavailable."""
+    if not available():
+        return None
+    try:
+        models = _client().models
+    except GeminiError:
+        return None
+    body = {"contents": [{"role": "user", "parts": [{"file_data": {"file_uri": url}}, {"text": prompt}]}],
+            "generationConfig": {"temperature": temperature}}
+    for m in models[:5]:
+        try:
+            r = requests.post(BASE + f"models/{m}:generateContent", params={"key": _key()}, json=body, timeout=300)
+        except requests.RequestException:
+            continue
+        if r.status_code != 200:
+            print(f"   yt {m}: {r.status_code} {r.text[:120]}", flush=True)
+            continue
+        c = (r.json().get("candidates") or [{}])[0]
+        text = "".join(p.get("text", "") for p in c.get("content", {}).get("parts", []) if not p.get("thought"))
+        if text.strip():
+            return text
+    return None
+
+
 def pace(sec: float = 4.5):
     """Free tier is ~10-15 requests/minute: sleep between calls."""
     time.sleep(sec)
