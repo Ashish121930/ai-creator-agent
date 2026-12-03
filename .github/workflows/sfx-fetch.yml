@@ -13,6 +13,10 @@ on:
         description: "cc0 (safest) or cc0+by (needs credit)"
         required: false
         default: "cc0"
+      max_sec:
+        description: "Longest sound in seconds"
+        required: false
+        default: "12"
       per_query:
         description: "How many per sound"
         required: false
@@ -32,6 +36,7 @@ jobs:
           FREESOUND_API_KEY: ${{ secrets.FREESOUND_API_KEY }}
           LICENSE: ${{ inputs.license }}
           PER_QUERY: ${{ inputs.per_query }}
+          MAX_SEC: ${{ inputs.max_sec }}
         run: python -m lex_tools.sfx_fetch "${{ inputs.queries }}"
       - uses: actions/upload-artifact@v4
         with:
