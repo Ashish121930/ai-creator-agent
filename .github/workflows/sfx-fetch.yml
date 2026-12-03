@@ -1,0 +1,40 @@
+name: SFX Fetch (Freesound)
+
+# Phone: Actions -> "SFX Fetch" -> Run workflow -> type sounds separated by |  (blank = default pack)
+# Download the zip from the run page (Artifacts -> sfx-pack). CC0 only by default = no credit needed.
+on:
+  workflow_dispatch:
+    inputs:
+      queries:
+        description: "Sounds to find, separated by |  (blank = Lex default pack)"
+        required: false
+        default: ""
+      license:
+        description: "cc0 (safest) or cc0+by (needs credit)"
+        required: false
+        default: "cc0"
+      per_query:
+        description: "How many per sound"
+        required: false
+        default: "3"
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Fetch sounds
+        env:
+          FREESOUND_API_KEY: ${{ secrets.FREESOUND_API_KEY }}
+          LICENSE: ${{ inputs.license }}
+          PER_QUERY: ${{ inputs.per_query }}
+        run: python -m lex_tools.sfx_fetch "${{ inputs.queries }}"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: sfx-pack
+          path: sfx/
+          retention-days: 30
