@@ -1,19 +1,14 @@
-# Lex Image Factory - Kaggle free GPU test: FLUX.1-schnell (Apache-2.0), 4-bit, 16:9 images.
+# Lex Image Factory - Kaggle free GPU test: Z-Image-Turbo (Apache-2.0, ungated), 16:9 images.
 import os, time, subprocess, sys, json
 t0 = time.time()
 subprocess.run([sys.executable, "-m", "pip", "install", "-q", "-U", "diffusers>=0.33", "transformers", "accelerate",
-                "sentencepiece", "bitsandbytes", "protobuf"], check=True)
+                "sentencepiece", "protobuf"], check=True)
 import torch
-from diffusers import FluxPipeline, FluxTransformer2DModel, BitsAndBytesConfig as DBnB
-from transformers import T5EncoderModel, BitsAndBytesConfig as TBnB
+from diffusers import ZImagePipeline
 print("GPU:", torch.cuda.get_device_name(0), "| setup", round(time.time() - t0), "s", flush=True)
-M = "black-forest-labs/FLUX.1-schnell"
+M = "Tongyi-MAI/Z-Image-Turbo"     # Apache-2.0, not gated
 t1 = time.time()
-tr = FluxTransformer2DModel.from_pretrained(M, subfolder="transformer", torch_dtype=torch.float16,
-        quantization_config=DBnB(load_in_4bit=True, bnb_4bit_quant_type="nf4", bnb_4bit_compute_dtype=torch.float16))
-te = T5EncoderModel.from_pretrained(M, subfolder="text_encoder_2", torch_dtype=torch.float16,
-        quantization_config=TBnB(load_in_8bit=True))
-pipe = FluxPipeline.from_pretrained(M, transformer=tr, text_encoder_2=te, torch_dtype=torch.float16)
+pipe = ZImagePipeline.from_pretrained(M, torch_dtype=torch.bfloat16)
 pipe.enable_model_cpu_offload()
 print("model load", round(time.time() - t1), "s", flush=True)
 STYLE = ("comic noir graphic novel illustration, bold ink outlines, cel shading, cinematic lighting, rich warm and teal "
@@ -29,8 +24,8 @@ P = {
 res = {}
 for name, p in P.items():
     t2 = time.time()
-    img = pipe(p + ", " + STYLE, width=1344, height=768, num_inference_steps=4, guidance_scale=0.0,
-               max_sequence_length=256, generator=torch.Generator("cpu").manual_seed(11)).images[0]
+    img = pipe(prompt=p + ", " + STYLE, width=1344, height=768, num_inference_steps=9, guidance_scale=0.0,
+               generator=torch.Generator("cuda").manual_seed(11)).images[0]
     img.save(name + ".png")
     res[name] = round(time.time() - t2, 1)
     print(name, res[name], "s", flush=True)
