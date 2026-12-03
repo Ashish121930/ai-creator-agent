@@ -1,0 +1,37 @@
+name: Flow Studio
+on:
+  workflow_dispatch:
+    inputs:
+      job:
+        description: "Folder in lex-assets/flow/ with clips named 01.mp4, 02.mp4 ... (story order)"
+        required: true
+      music:
+        description: "Optional music file path inside lex-assets"
+        default: ""
+      maxshot:
+        default: "4.5"
+jobs:
+  studio:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          repository: Ashish121930/lex-assets
+          token: ${{ secrets.LEX_ASSETS_TOKEN }}
+          path: lex-assets
+          sparse-checkout: flow
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.11" }
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg && pip install -q requests
+      - name: Build
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: |
+          mkdir -p out; M=""; [ -n "${{ inputs.music }}" ] && M="--music lex-assets/${{ inputs.music }}"
+          python3 lex_tools/flow_studio.py out/final.mp4 lex-assets/flow/${{ inputs.job }}/*.mp4 --maxshot ${{ inputs.maxshot }} $M
+      - uses: actions/upload-artifact@v4
+        with:
+          name: flow-studio-${{ inputs.job }}
+          path: out/
