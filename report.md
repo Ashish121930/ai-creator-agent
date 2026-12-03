@@ -1,18 +1,19 @@
-# 🔭 Trend Scout — Wed, Dec 02 2026
+# 🔭 Trend Scout — Thu, Dec 03 2026
 
-_US audience · niches: markets, billionaires, personal_finance, economy · generated 04:30 UTC_
+_US audience · niches: markets, billionaires, personal_finance, economy · generated 13:33 UTC_
 
 ## Top picks
 
 1. 🤑 **Warren Buffett** — 73/100
-2. 💳 **Trump signs new Social Security law: What it means for your benefits** — 73/100
-3. 🤑 **Jeff Bezos** — 67/100
-4. 🤑 **Jensen Huang** — 62/100
-5. 🤑 **Susan Buffett** — 56/100
-6. 🤑 **Howard Graham Buffett** — 50/100
-7. 📈 **Google** — 40/100
-8. 🤑 **Elon Musk** — 34/100
-9. 🤑 **Peter Buffett** — 29/100
+2. 🤑 **Huang’s Washington trip made the Nvidia scandal worse and there’s more to come** — 73/100
+3. 🤑 **Susan Buffett** — 69/100
+4. 🤑 **Howard Graham Buffett** — 66/100
+5. 🤑 **Peter Buffett** — 60/100
+6. 🤑 **Jeff Bezos** — 50/100
+7. 🤑 **Jensen Huang** — 47/100
+8. 🤑 **Warren Buffett Invested Little in India, But Inspired Many** — 45/100
+9. 📈 **Google News** — 40/100
+10. 📈 **The World's Billionaires** — 21/100
 
 ---
 
@@ -30,69 +31,34 @@ _US audience · niches: markets, billionaires, personal_finance, economy · gene
 🎬 **Angle:** Follow the money: where the wealth really comes from, the number in context, the lesson for a normal person. No personal attacks.
 
 **Why it's trending:**
-- [Wikipedia most-viewed](https://en.wikipedia.org/wiki/Warren_Buffett) — 339.4K Wikipedia views yesterday (#7)
+- [Wikipedia most-viewed](https://en.wikipedia.org/wiki/Warren_Buffett) — 1.9M Wikipedia views yesterday (#2)
+- [Wikipedia most-viewed](https://en.wikipedia.org/wiki/Howard_Warren_Buffett) — 93.5K Wikipedia views yesterday (#19)
 
 ---
 
-## 2. Trump signs new Social Security law: What it means for your benefits
+## 2. Huang’s Washington trip made the Nvidia scandal worse and there’s more to come
 
-💳 **Personal Finance** · **Score 73/100**
+🤑 **Billionaires** · **Score 73/100**
 
 - **Growth:** 🚀 Very high
 - **Competition:** Unknown (not checked)
 
-🎣 **Hook:** “Follow the money: Trump signs new Social Security law: What it means for your benefits.”
+🎣 **Hook:** “Where does the money actually come from? Huang’s Washington trip made the Nvidia scandal worse and there’s more to….”
 
-🔁 **Alt hook:** “This affects your money this week: Trump signs new Social Security law: What it means for your benefits. Here's what it means in 30 seconds.”
+🔁 **Alt hook:** “Here's what the headlines leave out: Huang’s Washington trip made the Nvidia scandal worse and there’s more to….”
 
-🎬 **Angle:** The trap → the real cost in dollars → the fix the viewer can do today. Add 'not financial advice'.
+🎬 **Angle:** Follow the money: where the wealth really comes from, the number in context, the lesson for a normal person. No personal attacks.
 
 **Why it's trending:**
-- [Google Trends](https://finance.yahoo.com/personal-finance/investing/article/trump-signs-new-social-security-law-what-it-means-for-your-benefits-170940753.html) — "social security retirement age law" — 200+ US searches, trending for 1h
+- [Google Trends](https://www.cnn.com/2026/12/03/politics/huang-scandal-trump-republicans) — "jensen huang testimony" — 500+ US searches, trending for 1h
 
 ---
 
-## 3. Jeff Bezos
+## 3. Susan Buffett
 
-🤑 **Billionaires** · **Score 67/100**
+🤑 **Billionaires** · **Score 69/100**
 
 - **Growth:** 🚀 Very high
-- **Competition:** Unknown (not checked)
-
-🎣 **Hook:** “Follow the money: Jeff Bezos.”
-
-🔁 **Alt hook:** “Where does the money actually come from? Jeff Bezos.”
-
-🎬 **Angle:** Follow the money: where the wealth really comes from, the number in context, the lesson for a normal person. No personal attacks.
-
-**Why it's trending:**
-- [Wikipedia most-viewed](https://en.wikipedia.org/wiki/Jeff_Bezos) — 57.2K Wikipedia views yesterday (#34)
-
----
-
-## 4. Jensen Huang
-
-🤑 **Billionaires** · **Score 62/100**
-
-- **Growth:** 📈 High
-- **Competition:** Unknown (not checked)
-
-🎣 **Hook:** “Follow the money: Jensen Huang.”
-
-🔁 **Alt hook:** “Where does the money actually come from? Jensen Huang.”
-
-🎬 **Angle:** Follow the money: where the wealth really comes from, the number in context, the lesson for a normal person. No personal attacks.
-
-**Why it's trending:**
-- [Wikipedia most-viewed](https://en.wikipedia.org/wiki/Jensen_Huang) — 46.3K Wikipedia views yesterday (#49)
-
----
-
-## 5. Susan Buffett
-
-🤑 **Billionaires** · **Score 56/100**
-
-- **Growth:** 📈 High
 - **Competition:** Unknown (not checked)
 
 🎣 **Hook:** “Follow the money: Susan Buffett.”
@@ -102,16 +68,16 @@ _US audience · niches: markets, billionaires, personal_finance, economy · gene
 🎬 **Angle:** Follow the money: where the wealth really comes from, the number in context, the lesson for a normal person. No personal attacks.
 
 **Why it's trending:**
-- [Wikipedia most-viewed](https://en.wikipedia.org/wiki/Susan_Buffett) — 30.1K Wikipedia views yesterday (#95)
-- [Wikipedia most-viewed](https://en.wikipedia.org/wiki/Susan_Alice_Buffett) — 21K Wikipedia views yesterday (#174)
+- [Wikipedia most-viewed](https://en.wikipedia.org/wiki/Susan_Buffett) — 244.4K Wikipedia views yesterday (#9)
+- [Wikipedia most-viewed](https://en.wikipedia.org/wiki/Susan_Alice_Buffett) — 162.3K Wikipedia views yesterday (#14)
 
 ---
 
-## 6. Howard Graham Buffett
+## 4. Howard Graham Buffett
 
-🤑 **Billionaires** · **Score 50/100**
+🤑 **Billionaires** · **Score 66/100**
 
-- **Growth:** 📈 High
+- **Growth:** 🚀 Very high
 - **Competition:** Unknown (not checked)
 
 🎣 **Hook:** “The number sounds fake, but it's real: Howard Graham Buffett.”
@@ -121,52 +87,16 @@ _US audience · niches: markets, billionaires, personal_finance, economy · gene
 🎬 **Angle:** Follow the money: where the wealth really comes from, the number in context, the lesson for a normal person. No personal attacks.
 
 **Why it's trending:**
-- [Wikipedia most-viewed](https://en.wikipedia.org/wiki/Howard_Graham_Buffett) — 26.8K Wikipedia views yesterday (#122)
+- [Wikipedia most-viewed](https://en.wikipedia.org/wiki/Howard_Graham_Buffett) — 198.5K Wikipedia views yesterday (#11)
+- [Wikipedia most-viewed](https://en.wikipedia.org/wiki/Howard_Buffett) — 86.4K Wikipedia views yesterday (#22)
 
 ---
 
-## 7. Google
+## 5. Peter Buffett
 
-📈 **Markets** · **Score 40/100**
+🤑 **Billionaires** · **Score 60/100**
 
-- **Growth:** ↗️ Moderate
-- **Competition:** Unknown (not checked)
-
-🎣 **Hook:** “Before you spend another dollar, look at this: Google.”
-
-🔁 **Alt hook:** “This affects your money this week: Google. Here's what it means in 30 seconds.”
-
-🎬 **Angle:** What happened (with the real number) → why it happened → who it affects → what a normal person can learn. Add 'not financial advice'.
-
-**Why it's trending:**
-- [Wikipedia most-viewed](https://en.wikipedia.org/wiki/Google) — 20.3K Wikipedia views yesterday (#182)
-- [Wikipedia most-viewed](https://en.wikipedia.org/wiki/Google_News) — 16.6K Wikipedia views yesterday (#265)
-
----
-
-## 8. Elon Musk
-
-🤑 **Billionaires** · **Score 34/100**
-
-- **Growth:** ↗️ Moderate
-- **Competition:** Unknown (not checked)
-
-🎣 **Hook:** “Where does the money actually come from? Elon Musk.”
-
-🔁 **Alt hook:** “Here's what the headlines leave out: Elon Musk.”
-
-🎬 **Angle:** Follow the money: where the wealth really comes from, the number in context, the lesson for a normal person. No personal attacks.
-
-**Why it's trending:**
-- [Wikipedia most-viewed](https://en.wikipedia.org/wiki/Elon_Musk) — 19.1K Wikipedia views yesterday (#207)
-
----
-
-## 9. Peter Buffett
-
-🤑 **Billionaires** · **Score 29/100**
-
-- **Growth:** ↗️ Moderate
+- **Growth:** 📈 High
 - **Competition:** Unknown (not checked)
 
 🎣 **Hook:** “Follow the money: Peter Buffett.”
@@ -176,7 +106,98 @@ _US audience · niches: markets, billionaires, personal_finance, economy · gene
 🎬 **Angle:** Follow the money: where the wealth really comes from, the number in context, the lesson for a normal person. No personal attacks.
 
 **Why it's trending:**
-- [Wikipedia most-viewed](https://en.wikipedia.org/wiki/Peter_Buffett) — 17.9K Wikipedia views yesterday (#228)
+- [Wikipedia most-viewed](https://en.wikipedia.org/wiki/Peter_Buffett) — 141.9K Wikipedia views yesterday (#15)
+
+---
+
+## 6. Jeff Bezos
+
+🤑 **Billionaires** · **Score 50/100**
+
+- **Growth:** ↗️ Moderate
+- **Competition:** Unknown (not checked)
+
+🎣 **Hook:** “Follow the money: Jeff Bezos.”
+
+🔁 **Alt hook:** “Where does the money actually come from? Jeff Bezos.”
+
+🎬 **Angle:** Follow the money: where the wealth really comes from, the number in context, the lesson for a normal person. No personal attacks.
+
+**Why it's trending:**
+- [Wikipedia most-viewed](https://en.wikipedia.org/wiki/Jeff_Bezos) — 78.2K Wikipedia views yesterday (#26)
+
+---
+
+## 7. Jensen Huang
+
+🤑 **Billionaires** · **Score 47/100**
+
+- **Growth:** ↗️ Moderate
+- **Competition:** Unknown (not checked)
+
+🎣 **Hook:** “Follow the money: Jensen Huang.”
+
+🔁 **Alt hook:** “Where does the money actually come from? Jensen Huang.”
+
+🎬 **Angle:** Follow the money: where the wealth really comes from, the number in context, the lesson for a normal person. No personal attacks.
+
+**Why it's trending:**
+- [Wikipedia most-viewed](https://en.wikipedia.org/wiki/Jensen_Huang) — 48.9K Wikipedia views yesterday (#48)
+
+---
+
+## 8. Warren Buffett Invested Little in India, But Inspired Many
+
+🤑 **Billionaires** · **Score 45/100**
+
+- **Growth:** ↗️ Moderate
+- **Competition:** Unknown (not checked)
+
+🎣 **Hook:** “Here's what the headlines leave out: Warren Buffett Invested Little in India, But Inspired Many.”
+
+🔁 **Alt hook:** “The number sounds fake, but it's real: Warren Buffett Invested Little in India, But Inspired Many.”
+
+🎬 **Angle:** Follow the money: where the wealth really comes from, the number in context, the lesson for a normal person. No personal attacks.
+
+**Why it's trending:**
+- [Google Trends](https://www.bloomberg.com/news/articles/2026-12-02/warren-buffett-invested-little-in-india-but-inspired-many) — "ajit jain" — 200+ US searches, trending for 1h
+
+---
+
+## 9. Google News
+
+📈 **Markets** · **Score 40/100**
+
+- **Growth:** ↗️ Moderate
+- **Competition:** Unknown (not checked)
+
+🎣 **Hook:** “Everyone's talking about this — Google News. Here's what nobody is explaining.”
+
+🔁 **Alt hook:** “Before you spend another dollar, look at this: Google News.”
+
+🎬 **Angle:** What happened (with the real number) → why it happened → who it affects → what a normal person can learn. Add 'not financial advice'.
+
+**Why it's trending:**
+- [Wikipedia most-viewed](https://en.wikipedia.org/wiki/Google_News) — 26.4K Wikipedia views yesterday (#107)
+- [Wikipedia most-viewed](https://en.wikipedia.org/wiki/Google) — 19.7K Wikipedia views yesterday (#179)
+
+---
+
+## 10. The World's Billionaires
+
+📈 **Markets** · **Score 21/100**
+
+- **Growth:** ↗️ Moderate
+- **Competition:** Unknown (not checked)
+
+🎣 **Hook:** “Before you spend another dollar, look at this: The World's Billionaires.”
+
+🔁 **Alt hook:** “This affects your money this week: The World's Billionaires. Here's what it means in 30 seconds.”
+
+🎬 **Angle:** What happened (with the real number) → why it happened → who it affects → what a normal person can learn. Add 'not financial advice'.
+
+**Why it's trending:**
+- [Wikipedia most-viewed](https://en.wikipedia.org/wiki/The_World's_Billionaires) — 15.8K Wikipedia views yesterday (#255)
 
 ---
 
@@ -184,8 +205,8 @@ _US audience · niches: markets, billionaires, personal_finance, economy · gene
 
 - ❌ YouTube failed: YouTube search HTTP 429: Quota exceeded for quota metric 'Search Queries' and limit 'Search Queries per day' of service 'youtube.googleapis.com' for consumer 'project_number:552395516140'.
 - ⏭️ Reddit skipped (no REDDIT_CLIENT_ID / REDDIT_CLIENT_SECRET)
-- ✅ Wikipedia most-viewed: 10 money matches
-- ✅ Google Trends: 1 niche matches
+- ✅ Wikipedia most-viewed: 17 money matches
+- ✅ Google Trends: 2 niche matches
 - ⚠️ Competition check stopped early: YouTube search HTTP 429: Quota exceeded for quota metric 'Search Queries' and limit 'Search Queries per day' of service 'youtube.googleapis.com' for consumer 'project_number:552395516140'.
 - YouTube quota used: ~204 / 10,000 units
 
@@ -200,21 +221,21 @@ _US audience · niches: markets, billionaires, personal_finance, economy · gene
 ## 🕵️ Competitor radar (last 30 days)
 _Videos that beat their own channel's typical views = topics the audience wants. Study the angle, don't copy._
 
-1. **I’m A Dumpster Diver – And I Bring In $140K/Year** — CNBC Make It · 200.4× their median · 982,792 views (40,012/day) · [watch](https://www.youtube.com/watch?v=ao-BzLbFObI)
-2. **I Make $323K/Year In DC – And Spend Less Than $20K/Year** — CNBC Make It · 85.1× their median · 417,477 views (64,434/day) · [watch](https://www.youtube.com/watch?v=z9Cd0WqlFwQ)
-3. **It's Not Just You: Why Everything You Buy Sucks Now** — CNBC Make It · 79.8× their median · 391,315 views (85,772/day) · [watch](https://www.youtube.com/watch?v=LIQXGtPzxBA)
-4. **Why Tech Workers Are Flocking To NYC** — CNBC Make It · 57.2× their median · 280,444 views (12,476/day) · [watch](https://www.youtube.com/watch?v=C89c0fsHYIQ)
-5. **The Crash Is The Plan** — Andrei Jikh · 29.1× their median · 1,021,714 views (754,481/day) · [watch](https://www.youtube.com/watch?v=zzKlEGCLXvc)
-6. **How People Are Bringing In Millions In California’s Gold Country** — CNBC Make It · 23.3× their median · 114,360 views (10,827/day) · [watch](https://www.youtube.com/watch?v=Ko-rV1vj-Tk)
-7. **Major Bank *JUST* Collapsed** — Meet Kevin · 8.3× their median · 476,934 views (121,395/day) · [watch](https://www.youtube.com/watch?v=suA21sZrItg)
-8. **oh sh*t... i might be wrong.** — Meet Kevin · 5.4× their median · 310,219 views (59,339/day) · [watch](https://www.youtube.com/watch?v=h3K7JwY_za4)
-9. **ACCOUNTANT WARNS: Do This NOW Before the Nvidia Crash** — Nischa · 5.2× their median · 1,702,813 views (116,850/day) · [watch](https://www.youtube.com/watch?v=CYiyZqp0jPA)
-10. **THE F**KING BOTTOM** — Meet Kevin · 5.1× their median · 292,564 views (48,465/day) · [watch](https://www.youtube.com/watch?v=JpC9T7K9NYI)
-11. **Trump’s 2027 Plan To Wipe Out The $40 Trillion Debt** — Minority Mindset · 3.8× their median · 878,419 views (49,722/day) · [watch](https://www.youtube.com/watch?v=eSkRta5aldE)
-12. **She's Ready To Be Done** — The Ramsey Show · 3.8× their median · 195,723 views (30,015/day) · [watch](https://www.youtube.com/watch?v=_-7lA_sCyT4)
-13. **Friday's Major Bank Failure was WORSE than Thought.** — Meet Kevin · 3.3× their median · 187,618 views (83,331/day) · [watch](https://www.youtube.com/watch?v=nrCgxDSiNLc)
-14. **Why China's AI Bubble Popped... And Ours Hasn't...** — How Money Works · 3.0× their median · 2,760,562 views (127,266/day) · [watch](https://www.youtube.com/watch?v=WXV9emaUeo0)
-15. **They’re About To Reset The Price Of Gold, Silver, And Bitcoin** — Minority Mindset · 2.9× their median · 677,648 views (78,193/day) · [watch](https://www.youtube.com/watch?v=ZFeXrGgUXx8)
+1. **I’m A Dumpster Diver – And I Bring In $140K/Year** — CNBC Make It · 173.2× their median · 985,798 views (38,003/day) · [watch](https://www.youtube.com/watch?v=ao-BzLbFObI)
+2. **I Make $323K/Year In DC – And Spend Less Than $20K/Year** — CNBC Make It · 76.2× their median · 433,586 views (55,186/day) · [watch](https://www.youtube.com/watch?v=z9Cd0WqlFwQ)
+3. **It's Not Just You: Why Everything You Buy Sucks Now** — CNBC Make It · 72.9× their median · 415,087 views (69,881/day) · [watch](https://www.youtube.com/watch?v=LIQXGtPzxBA)
+4. **Why Tech Workers Are Flocking To NYC** — CNBC Make It · 49.5× their median · 281,804 views (11,812/day) · [watch](https://www.youtube.com/watch?v=C89c0fsHYIQ)
+5. **The Crash Is The Plan** — Andrei Jikh · 36.1× their median · 1,333,817 views (488,242/day) · [watch](https://www.youtube.com/watch?v=zzKlEGCLXvc)
+6. **How People Are Bringing In Millions In California’s Gold Country** — CNBC Make It · 21.4× their median · 121,630 views (10,187/day) · [watch](https://www.youtube.com/watch?v=Ko-rV1vj-Tk)
+7. **Major Bank *JUST* Collapsed** — Meet Kevin · 7.3× their median · 477,632 views (90,010/day) · [watch](https://www.youtube.com/watch?v=suA21sZrItg)
+8. **ACCOUNTANT WARNS: Do This NOW Before the Nvidia Crash** — Nischa · 5.2× their median · 1,704,625 views (106,871/day) · [watch](https://www.youtube.com/watch?v=CYiyZqp0jPA)
+9. **oh sh*t... i might be wrong.** — Meet Kevin · 4.8× their median · 310,412 views (46,992/day) · [watch](https://www.youtube.com/watch?v=h3K7JwY_za4)
+10. **She's Ready To Be Done** — The Ramsey Show · 3.9× their median · 215,788 views (27,320/day) · [watch](https://www.youtube.com/watch?v=_-7lA_sCyT4)
+11. **Trump’s 2027 Plan To Wipe Out The $40 Trillion Debt** — Minority Mindset · 3.9× their median · 905,376 views (47,541/day) · [watch](https://www.youtube.com/watch?v=eSkRta5aldE)
+12. **Why China's AI Bubble Popped... And Ours Hasn't...** — How Money Works · 3.0× their median · 2,767,095 views (119,949/day) · [watch](https://www.youtube.com/watch?v=WXV9emaUeo0)
+13. **They’re About To Reset The Price Of Gold, Silver, And Bitcoin** — Minority Mindset · 2.9× their median · 687,958 views (68,494/day) · [watch](https://www.youtube.com/watch?v=ZFeXrGgUXx8)
+14. **Friday's Major Bank Failure was WORSE than Thought.** — Meet Kevin · 2.9× their median · 189,318 views (52,166/day) · [watch](https://www.youtube.com/watch?v=nrCgxDSiNLc)
+15. **AI Is Speedrunning India's Economic Demise** — Economics Explained · 2.8× their median · 2,112,894 views (264,941/day) · [watch](https://www.youtube.com/watch?v=4hPRHFTY08I)
 
 <details><summary>Radar notes</summary>
 
