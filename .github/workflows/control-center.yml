@@ -1,0 +1,46 @@
+name: Lex Control Center
+on:
+  workflow_dispatch:
+    inputs:
+      action:
+        description: "gpu-check | clips | flow"
+        default: "gpu-check"
+      job:
+        description: "clips: folder in lex-assets with jobs.json + images.  flow: folder in lex-assets/flow with clips"
+        default: ""
+      queue_min:
+        description: "stop waiting if Kaggle keeps the job queued this many minutes"
+        default: "5"
+      run_min:
+        default: "60"
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        if: ${{ inputs.job != '' }}
+        with:
+          repository: Ashish121930/lex-assets
+          token: ${{ secrets.LEX_ASSETS_TOKEN }}
+          path: la
+          sparse-checkout: ${{ inputs.action == 'flow' && format('flow/{0}', inputs.job) || inputs.job }}
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install -q "kaggle>=1.7.4" six requests && sudo apt-get install -y -qq ffmpeg >/dev/null
+      - name: Run
+        env:
+          KAGGLE_API_TOKEN: ${{ secrets.KAGGLE_API_TOKEN }}
+          KAGGLE_USERNAME: thedetectivelex
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: |
+          mkdir -p out
+          case "${{ inputs.action }}" in
+            gpu-check) python3 lex_tools/control_center.py gpu-check --queue-min ${{ inputs.queue_min }} | tee out/report.txt ;;
+            clips) python3 lex_tools/control_center.py clips la/${{ inputs.job }} --out out --queue-min ${{ inputs.queue_min }} --run-min ${{ inputs.run_min }} | tee out/report.txt ;;
+            flow) python3 lex_tools/control_center.py flow out/final.mp4 la/flow/${{ inputs.job }}/*.mp4 | tee out/report.txt ;;
+          esac
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: control-center, path: out, retention-days: 7 }
