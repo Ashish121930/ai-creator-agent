@@ -2,14 +2,18 @@
 import os, time, subprocess, sys, json
 t0 = time.time()
 subprocess.run([sys.executable, "-m", "pip", "install", "-q", "-U", "diffusers>=0.33", "transformers", "accelerate",
-                "sentencepiece", "protobuf"], check=True)
+                "sentencepiece", "protobuf", "bitsandbytes"], check=True)
 import torch
-from diffusers import ZImagePipeline
+from diffusers import ZImagePipeline, AutoModel, BitsAndBytesConfig
 print("GPU:", torch.cuda.get_device_name(0), "| setup", round(time.time() - t0), "s", flush=True)
 M = "Tongyi-MAI/Z-Image-Turbo"     # Apache-2.0, not gated
 t1 = time.time()
-pipe = ZImagePipeline.from_pretrained(M, torch_dtype=torch.bfloat16)
+# T4 has 15 GB: transformer in 8-bit (~6 GB) so activations fit
+tr = AutoModel.from_pretrained(M, subfolder="transformer", torch_dtype=torch.bfloat16,
+                               quantization_config=BitsAndBytesConfig(load_in_8bit=True))
+pipe = ZImagePipeline.from_pretrained(M, transformer=tr, torch_dtype=torch.bfloat16)
 pipe.enable_model_cpu_offload()
+pipe.vae.enable_tiling()
 print("model load", round(time.time() - t1), "s", flush=True)
 STYLE = ("comic noir graphic novel illustration, bold ink outlines, cel shading, cinematic lighting, rich warm and teal "
          "colors, detailed background, 16:9 film still, no text, no letters, no watermark")
@@ -24,7 +28,8 @@ P = {
 res = {}
 for name, p in P.items():
     t2 = time.time()
-    img = pipe(prompt=p + ", " + STYLE, width=1344, height=768, num_inference_steps=9, guidance_scale=0.0,
+    torch.cuda.empty_cache()
+    img = pipe(prompt=p + ", " + STYLE, width=1280, height=720, num_inference_steps=9, guidance_scale=0.0,
                generator=torch.Generator("cuda").manual_seed(11)).images[0]
     img.save(name + ".png")
     res[name] = round(time.time() - t2, 1)
