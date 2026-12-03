@@ -28,7 +28,7 @@ jobs:
           sparse-checkout: ${{ inputs.action == 'flow' && format('flow/{0}', inputs.job) || inputs.job }}
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
-      - run: pip install -q "kaggle>=1.7.4" six requests && sudo apt-get install -y -qq ffmpeg >/dev/null
+      - run: pip install -q "kaggle>=1.7.4" six requests && (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null || true)
       - name: Run
         env:
           KAGGLE_API_TOKEN: ${{ secrets.KAGGLE_API_TOKEN }}
