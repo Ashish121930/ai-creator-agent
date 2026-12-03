@@ -1,0 +1,77 @@
+name: Py Render (parallel)
+on:
+  workflow_dispatch:
+    inputs:
+      pack:
+        description: "Folder in lex-assets with img/ depth/ build/ fonts/ (e.g. case5r)"
+        required: true
+      total:
+        description: "Video length in seconds"
+        required: true
+      chunks:
+        default: "16"
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs:
+      m: ${{ steps.p.outputs.m }}
+    steps:
+      - id: p
+        run: python3 -c "import json;n=int('${{ inputs.chunks }}');print('m='+json.dumps(list(range(n))))" >> $GITHUB_OUTPUT
+  render:
+    needs: plan
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      matrix:
+        i: ${{ fromJson(needs.plan.outputs.m) }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          repository: Ashish121930/lex-assets
+          token: ${{ secrets.LEX_ASSETS_TOKEN }}
+          path: la
+          sparse-checkout: |
+            ${{ inputs.pack }}
+            lex/poses
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.11" }
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg && pip install -q numpy opencv-python-headless pillow
+      - name: Render chunk
+        env:
+          R: la/${{ inputs.pack }}
+          FD: la/${{ inputs.pack }}/fonts
+          GF: la/${{ inputs.pack }}/fonts
+          POSES: la/lex/poses
+          PYTHONPATH: video_maker
+        run: |
+          python3 - <<'E'
+          import subprocess
+          n=int("${{ inputs.chunks }}"); T=float("${{ inputs.total }}"); i=${{ matrix.i }}
+          F=int(T*30); fa=F*i//n; fb=F*(i+1)//n; a=(fa+0.5)/30; b=(fb+0.5)/30
+          s=open("la/${{ inputs.pack }}/build/render_v4.py").read().replace('sys.path.insert(0, "/home/claude/ai-creator-agent/video_maker")','sys.path.insert(0, "video_maker")')
+          open("r.py","w").write(s)
+          subprocess.run(["python3","r.py",str(a),str(b),f"part_{i:03d}.mp4"],check=True)
+          E
+      - uses: actions/upload-artifact@v4
+        with: { name: "part-${{ matrix.i }}", path: "part_*.mp4", retention-days: 2 }
+  join:
+    needs: render
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          repository: Ashish121930/lex-assets
+          token: ${{ secrets.LEX_ASSETS_TOKEN }}
+          sparse-checkout: ${{ inputs.pack }}/build/mix_master.flac
+      - uses: actions/download-artifact@v4
+        with: { pattern: "part-*", merge-multiple: true, path: parts }
+      - run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          ls parts/*.mp4 | sort | sed "s/^/file '/;s/$/'/" > list.txt
+          ffmpeg -v error -f concat -safe 0 -i list.txt -i ${{ inputs.pack }}/build/mix_master.flac -map 0:v -map 1:a -c:v copy -c:a aac -b:a 192k -movflags +faststart -shortest final.mp4
+          ffprobe -v error -show_entries format=duration -of csv=p=0 final.mp4
+      - uses: actions/upload-artifact@v4
+        with: { name: final, path: final.mp4, retention-days: 3 }
