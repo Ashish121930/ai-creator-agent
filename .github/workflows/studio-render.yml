@@ -10,9 +10,9 @@ on:
         required: true
         default: "case6_hook"
       chunks:
-        description: "How many machines (max 20)"
+        description: "Machines (0 = auto, max 20)"
         required: false
-        default: "16"
+        default: "0"
 
 jobs:
   plan:
@@ -40,11 +40,11 @@ jobs:
         with: { node-version: "20" }
       - name: Setup
         run: |
-          sudo apt-get -qq update && sudo apt-get -qq install -y ffmpeg >/dev/null
+          which ffmpeg || (sudo apt-get -qq update && sudo apt-get -qq install -y ffmpeg >/dev/null)
           pip -q install playwright && python -m playwright install --with-deps chromium >/dev/null
           cd studio/projects/${{ inputs.project }} && npm install --silent --no-audit --no-fund
       - name: Render chunk ${{ matrix.i }}
-        run: python studio/render_chunk.py studio/projects/${{ inputs.project }} ${{ matrix.a }} ${{ matrix.b }} chunk_$(printf %03d ${{ matrix.i }}).mp4 30 2
+        run: python studio/render_chunk.py studio/projects/${{ inputs.project }} ${{ matrix.a }} ${{ matrix.b }} chunk_$(printf %03d ${{ matrix.i }}).mp4 30 $(nproc)
       - uses: actions/upload-artifact@v4
         with:
           name: chunk-${{ matrix.i }}
@@ -56,7 +56,9 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - run: sudo apt-get -qq update && sudo apt-get -qq install -y ffmpeg >/dev/null
+      - run: which ffmpeg || (sudo apt-get -qq update && sudo apt-get -qq install -y ffmpeg >/dev/null)
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.11" }
       - uses: actions/download-artifact@v4
         with: { pattern: chunk-*, merge-multiple: true, path: parts }
       - name: Join
@@ -67,8 +69,13 @@ jobs:
           A=studio/projects/${{ inputs.project }}/mix.wav
           if [ -f "$A" ]; then ffmpeg -v error -y -i video_noaudio.mp4 -i "$A" -c:v copy -c:a aac -b:a 192k -shortest final.mp4; else mv video_noaudio.mp4 final.mp4; fi
           ffprobe -v error -show_entries format=duration -of csv=p=0 final.mp4
+      - name: Quality check
+        continue-on-error: true
+        run: python -m lex_tools.video_qc final.mp4 --out qc && cat qc/*.md >> "$GITHUB_STEP_SUMMARY" || true
       - uses: actions/upload-artifact@v4
         with:
           name: ${{ inputs.project }}-video
-          path: final.mp4
+          path: |
+            final.mp4
+            qc/
           retention-days: 14

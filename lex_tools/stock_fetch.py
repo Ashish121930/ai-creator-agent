@@ -64,6 +64,43 @@ def pixabay(q, key, video=False):
                "creator": h.get("user", ""), "lic": "Pixabay License", "page": h.get("pageURL", ""), "w": h.get("imageWidth", 0)}
 
 
+def relevant(data, q, kind):
+    """Gemini checks the picture really shows the query. Videos: first frame. True if no key."""
+    if os.environ.get("NO_AI_CHECK"):
+        return True, ""
+    try:
+        from lex_tools import ai
+    except Exception:
+        return True, ""
+    if not ai.available():
+        return True, ""
+    img = data
+    if kind == "video":
+        import subprocess, tempfile
+        with tempfile.NamedTemporaryFile(suffix=".bin") as f:
+            f.write(data); f.flush()
+            r = subprocess.run(["ffmpeg", "-v", "error", "-ss", "1", "-i", f.name, "-frames:v", "1", "-vf", "scale=768:-2",
+                                "-f", "image2", "-c:v", "mjpeg", "-"], capture_output=True)
+            img = r.stdout
+        if not img:
+            return False, "no frame"
+    else:
+        try:
+            from PIL import Image
+            import io
+            im = Image.open(io.BytesIO(data)).convert("RGB"); im.thumbnail((768, 768))
+            b = io.BytesIO(); im.save(b, "JPEG", quality=85); img = b.getvalue()
+        except Exception:
+            return False, "bad image"
+    ans = ai.ask_image(img, f'Does this image clearly and mainly show: "{q}"? Also: any visible brand logo, watermark, or recognizable real person\'s face? '
+                            'Reply exactly: MATCH <0-10> | PROBLEM <none|logo|watermark|face|text-heavy>') or ""
+    ai.pace(4)
+    m = re.search(r"MATCH\s*(\d+)", ans)
+    score = int(m.group(1)) if m else 5
+    prob = (re.search(r"PROBLEM\s*(\w[\w-]*)", ans) or [None, "none"])[1].lower()
+    return score >= 6 and prob in ("none", "text-heavy"), f"AI {score}/10 {prob}"
+
+
 def allowed(lic):
     l = lic.lower().replace("-", " ")
     if "pixabay" in l or "cc0" in l or "public domain" in l or l.startswith("pdm") or l.startswith("pd"):
@@ -101,11 +138,15 @@ def main():
                 data = get(c["url"], raw=True)
                 if len(data) > 150_000_000:
                     continue
-                open(os.path.join(OUT, fn), "wb").write(data)
             except Exception:
                 continue
+            good, why = relevant(data, q, c["kind"])
+            if not good:
+                rows.append(f"| {q} | skipped ({why}) | {c['kind']} | | [{c['src']}]({c['page']}) |")
+                continue
+            open(os.path.join(OUT, fn), "wb").write(data)
             seen.add(c["url"]); got += 1; n += 1
-            rows.append(f"| {q} | {fn} | {c['kind']} | {c['lic']} | [{c['src']}]({c['page']}) |")
+            rows.append(f"| {q} | {fn} | {c['kind']} | {c['lic']} · {why} | [{c['src']}]({c['page']}) |")
             if tag == "credit":
                 credits.append(f'- "{c["title"][:60]}" by {c["creator"]} — {c["lic"]} — {c["page"]}')
             time.sleep(0.5)
