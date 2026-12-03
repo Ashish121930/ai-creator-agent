@@ -19,7 +19,7 @@ permissions:
 jobs:
   kaggle:
     runs-on: ubuntu-latest
-    timeout-minutes: 120
+    timeout-minutes: 50
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -50,12 +50,12 @@ jobs:
           cat k/kernel-metadata.json
           kaggle kernels push -p k
           echo "SLUG=$SLUG" >> $GITHUB_ENV
-      - name: Wait for Kaggle (max ~100 min)
+      - name: Wait for Kaggle (max ~40 min)
         env:
           KAGGLE_API_TOKEN: ${{ secrets.KAGGLE_API_TOKEN }}
           KAGGLE_USERNAME: thedetectivelex
         run: |
-          for i in $(seq 1 100); do
+          for i in $(seq 1 40); do
             s=$(kaggle kernels status thedetectivelex/$SLUG 2>&1 | tail -1); echo "$(date -u +%T) $s"
             case "$s" in *COMPLETE*|*complete*) break;; *ERROR*|*error*|*CANCEL*) break;; esac
             sleep 60
