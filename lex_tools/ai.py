@@ -119,9 +119,9 @@ def ask_image(jpeg_bytes: bytes, prompt: str, temperature: float = 0.1):
     body = {"contents": [{"role": "user", "parts": [
         {"inline_data": {"mime_type": mime, "data": base64.b64encode(jpeg_bytes).decode()}}, {"text": prompt}]}],
         "generationConfig": {"temperature": temperature}}
-    for m in models[:4]:
+    for m in models[:2]:
         try:
-            r = requests.post(BASE + f"models/{m}:generateContent", params={"key": _key()}, json=body, timeout=120)
+            r = requests.post(BASE + f"models/{m}:generateContent", params={"key": _key()}, json=body, timeout=45)
         except requests.RequestException:
             continue
         if r.status_code != 200:

@@ -28,10 +28,10 @@ def slug(s):
 
 def openverse(q):
     lt = "cc0,pdm" if LIC == "cc0" else "cc0,pdm,by,by-sa"
-    p = {"q": q, "license": lt, "page_size": 12, "mature": "false"}
+    p = {"q": q, "license": lt, "page_size": 8, "mature": "false"}
     res = get("https://api.openverse.org/v1/images/?" + urllib.parse.urlencode(p))["results"]
     for r in res:
-        yield {"src": "Openverse", "kind": "image", "url": r["url"], "title": r.get("title") or "",
+        yield {"src": "Openverse", "kind": "image", "url": r["url"], "thumb": r.get("thumbnail"), "title": r.get("title") or "",
                "creator": r.get("creator") or "unknown", "lic": f'{r["license"].upper()} {r.get("license_version") or ""}'.strip(),
                "page": r.get("foreign_landing_url") or "", "w": r.get("width") or 0}
 
@@ -39,7 +39,7 @@ def openverse(q):
 def commons(q, video=False):
     ft = "filetype:video" if video else "filetype:bitmap"
     p = {"action": "query", "format": "json", "generator": "search", "gsrnamespace": 6,
-         "gsrsearch": f"{q} {ft}", "gsrlimit": 12, "prop": "imageinfo",
+         "gsrsearch": f"{q} {ft}", "gsrlimit": 6, "prop": "imageinfo",
          "iiprop": "url|extmetadata|size", "iiurlwidth": 1920}
     pages = get("https://commons.wikimedia.org/w/api.php?" + urllib.parse.urlencode(p)).get("query", {}).get("pages", {})
     for pg in pages.values():
@@ -47,7 +47,9 @@ def commons(q, video=False):
         md = ii.get("extmetadata", {})
         lic = md.get("LicenseShortName", {}).get("value", "")
         artist = re.sub("<[^>]+>", "", md.get("Artist", {}).get("value", "unknown"))[:60]
-        yield {"src": "Wikimedia", "kind": "video" if video else "image",
+        if video and ii.get("size", 0) > 80_000_000:
+            continue
+        yield {"src": "Wikimedia", "kind": "video" if video else "image", "thumb": ii.get("thumburl"),
                "url": ii.get("url") if video else (ii.get("thumburl") or ii.get("url")),
                "title": pg.get("title", ""), "creator": artist.strip(), "lic": lic,
                "page": ii.get("descriptionurl", ""), "w": ii.get("width", 0)}
@@ -60,7 +62,8 @@ def pixabay(q, key, video=False):
         p["image_type"] = "photo"
     for h in get(base + "?" + urllib.parse.urlencode(p)).get("hits", []):
         url = (h["videos"]["large"]["url"] or h["videos"]["medium"]["url"]) if video else h.get("largeImageURL")
-        yield {"src": "Pixabay", "kind": "video" if video else "image", "url": url, "title": h.get("tags", ""),
+        thumb = (h["videos"]["medium"].get("thumbnail") if video else h.get("webformatURL"))
+        yield {"src": "Pixabay", "kind": "video" if video else "image", "url": url, "thumb": thumb, "title": h.get("tags", ""),
                "creator": h.get("user", ""), "lic": "Pixabay License", "page": h.get("pageURL", ""), "w": h.get("imageWidth", 0)}
 
 
@@ -110,6 +113,10 @@ def allowed(lic):
     return None
 
 
+T0 = time.time()
+BUDGET = float(os.environ.get("TIME_BUDGET", "600"))  # seconds
+
+
 def main():
     qs = [q.strip() for q in (sys.argv[1] if len(sys.argv) > 1 else "").split("|") if q.strip()]
     if not qs:
@@ -134,13 +141,26 @@ def main():
             if ext not in (".jpg", ".jpeg", ".png", ".webp", ".mp4", ".webm", ".ogv"):
                 continue
             fn = f"{slug(q)}_{got+1}_{c['src'].lower()}{ext}"
+            if time.time() - T0 > BUDGET:
+                rows.append(f"| {q} | stopped: time budget | | | |"); break
+            print(f"  [{q}] checking {c['src']} {c['kind']} …", flush=True)
             try:
-                data = get(c["url"], raw=True)
-                if len(data) > 150_000_000:
-                    continue
+                small = get(c["thumb"], raw=True) if c.get("thumb") else None
             except Exception:
-                continue
-            good, why = relevant(data, q, c["kind"])
+                small = None
+            if small:
+                good, why = relevant(small, q, "image")
+            else:
+                good, why = True, ""
+            if good:
+                try:
+                    data = get(c["url"], raw=True)
+                    if len(data) > 150_000_000:
+                        continue
+                except Exception:
+                    continue
+                if not small:
+                    good, why = relevant(data, q, c["kind"])
             if not good:
                 rows.append(f"| {q} | skipped ({why}) | {c['kind']} | | [{c['src']}]({c['page']}) |")
                 continue
