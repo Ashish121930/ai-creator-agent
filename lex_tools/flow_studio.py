@@ -43,27 +43,31 @@ def scan(f):
 
 
 def ai_bad_seconds(f, d):
+    """Two independent Gemini passes; a frame counts as broken only if BOTH flag it."""
     try:
         from lex_tools import ai
     except Exception:
         return []
     if not ai.available():
         return []
-    out = []
+    n = int(d * 2)
+    q = (f"This grid shows {n} frames of one 2D cartoon clip, 0.5 s apart, left-to-right, top-to-bottom "
+         "(first frame = 0). Cartoon style, simple shapes and camera moves are NORMAL. Only flag a frame if "
+         "something is clearly WRONG: a hand with extra/missing/melted fingers, a hand on the wrong side, "
+         "a face that turns into a different person, a duplicated limb, or an object that melts or "
+         'teleports. If unsure, do not flag. Answer only JSON: {"bad": [frame numbers]}')
+    votes = []
     with tempfile.TemporaryDirectory() as td:
-        sh(["ffmpeg", "-v", "error", "-i", f, "-vf", "fps=2,scale=320:-1,tile=6x5", "-frames:v", "1", f"{td}/g.jpg"])
-        n = int(d * 2)
-        ans = ai.ask_image(open(f"{td}/g.jpg", "rb").read(),
-            f"This grid shows {n} frames of one animated clip, 0.5 s apart, left-to-right, top-to-bottom "
-            "(frame k is at k*0.5 s). List the frame numbers (0-based) where a character's hands, fingers, "
-            "face or body is visibly broken, melted, duplicated or morphing, or an object changes shape. "
-            'Answer only JSON: {"bad": [numbers]}')
-        if ans:
+        sh(["ffmpeg", "-v", "error", "-i", f, "-vf", "fps=2,scale=400:-1,tile=6x5", "-frames:v", "1", f"{td}/g.jpg"])
+        img = open(f"{td}/g.jpg", "rb").read()
+        for _ in range(2):
+            ans = ai.ask_image(img, q)
             try:
-                out = [k * 0.5 for k in json.loads(ans[ans.index("{"):ans.rindex("}") + 1])["bad"]]
+                votes.append(set(json.loads(ans[ans.index("{"):ans.rindex("}") + 1])["bad"]))
             except Exception:
-                pass
-    return out
+                return []
+    bad = sorted(votes[0] & votes[1])
+    return [k * 0.5 for k in bad]
 
 
 def plan(f, maxshot, use_ai, rep):
