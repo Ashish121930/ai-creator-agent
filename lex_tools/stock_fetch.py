@@ -99,7 +99,9 @@ def relevant(data, q, kind):
                             'Reply exactly: MATCH <0-10> | PROBLEM <none|logo|watermark|face|text-heavy>') or ""
     ai.pace(4)
     m = re.search(r"MATCH\s*(\d+)", ans)
-    score = int(m.group(1)) if m else 5
+    if not m:
+        return True, "unchecked"
+    score = int(m.group(1))
     prob = (re.search(r"PROBLEM\s*(\w[\w-]*)", ans) or [None, "none"])[1].lower()
     return score >= 6 and prob in ("none", "text-heavy"), f"AI {score}/10 {prob}"
 

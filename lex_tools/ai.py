@@ -125,11 +125,13 @@ def ask_image(jpeg_bytes: bytes, prompt: str, temperature: float = 0.1):
         except requests.RequestException:
             continue
         if r.status_code != 200:
+            print(f"   img {m}: {r.status_code} {r.text[:160]}", flush=True)
             continue
         c = (r.json().get("candidates") or [{}])[0]
         text = "".join(p.get("text", "") for p in c.get("content", {}).get("parts", []) if not p.get("thought"))
         if text.strip():
             return text
+        print(f"   img {m}: empty answer {str(c)[:160]}", flush=True)
     return None
 
 
