@@ -8,6 +8,10 @@ on:
         description: "kernel file in clip_factory/ (without .py)"
         required: false
         default: "kernel_ltx"
+      img:
+        description: "optional start image inside lex-assets (embedded privately into the kernel)"
+        required: false
+        default: ""
 
 permissions:
   contents: read
@@ -21,6 +25,13 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+      - uses: actions/checkout@v4
+        if: ${{ inputs.img != '' }}
+        with:
+          repository: Ashish121930/lex-assets
+          token: ${{ secrets.LEX_ASSETS_TOKEN }}
+          path: la
+          sparse-checkout: ${{ inputs.img }}
       - run: pip install -q "kaggle>=1.7.4" six
       - name: Push kernel to Kaggle
         env:
@@ -29,6 +40,7 @@ jobs:
           KERNEL: ${{ inputs.kernel || 'kernel_ltx' }}
         run: |
           mkdir -p k && cp clip_factory/$KERNEL.py k/
+          if [ -n "${{ inputs.img }}" ]; then python3 -c "import base64,sys;p='k/$KERNEL.py';s=open(p).read().replace('__IMG_B64__',base64.b64encode(open('la/${{ inputs.img }}','rb').read()).decode());open(p,'w').write(s)"; fi
           SLUG=$(echo "lex-$KERNEL" | tr '_' '-')
           cat > k/kernel-metadata.json <<EOF
           {"id": "thedetectivelex/$SLUG", "title": "$SLUG", "code_file": "$KERNEL.py", "language": "python",
