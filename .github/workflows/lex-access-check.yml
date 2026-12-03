@@ -1,0 +1,13 @@
+name: Lex Access Check
+on: workflow_dispatch
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          repository: Ashish121930/lex-assets
+          token: ${{ secrets.LEX_ASSETS_TOKEN }}
+          path: lex
+          sparse-checkout: README.md
+      - run: test -f lex/README.md && echo "LEX ACCESS OK"
