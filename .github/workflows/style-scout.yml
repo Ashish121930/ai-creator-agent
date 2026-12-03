@@ -1,0 +1,46 @@
+name: Style Scout (2D channel research + our sample check)
+on:
+  workflow_dispatch:
+    inputs:
+      handles:
+        description: "Extra channel handles to include, comma separated"
+        required: false
+        default: "moneycode_mc"
+      sample:
+        description: "Our sample file inside lex-assets (blank = none)"
+        required: false
+        default: "samples/Lex_Case6_Part2_v3.mp4"
+      max:
+        description: "How many discovered channels"
+        required: false
+        default: "14"
+permissions:
+  contents: write
+jobs:
+  scout:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        if: ${{ inputs.sample != '' }}
+        with:
+          repository: Ashish121930/lex-assets
+          token: ${{ secrets.LEX_ASSETS_TOKEN }}
+          path: lexpriv
+          sparse-checkout: samples
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.11" }
+      - run: pip install -q requests
+      - name: Scout
+        env:
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
+        run: python -m lex_tools.style_scout --handles "${{ inputs.handles }}" --max ${{ inputs.max }} ${{ inputs.sample != '' && format('--sample lexpriv/{0}', inputs.sample) || '' }}
+      - uses: actions/upload-artifact@v4
+        with: { name: style, path: style/ }
+      - name: Save report
+        run: |
+          git config user.name "lex-bot"; git config user.email "lex-bot@users.noreply.github.com"
+          git add style/report.md && git commit -m "Style Scout report" && git pull --rebase -q && git push -q || true
