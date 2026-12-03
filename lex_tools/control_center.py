@@ -84,6 +84,10 @@ def clips(a):
     print("RESULT:", st); return 0 if st == "COMPLETE" else 2
 
 
+def fetch_cmd(a):
+    print(sh("kaggle", "kernels", "status", f"{USER}/{a.slug}")); fetch(a.slug, a.out); return 0
+
+
 def flow(a):
     return subprocess.call([sys.executable, os.path.join(HERE, "flow_studio.py"), a.outfile, *a.clips])
 
@@ -93,6 +97,7 @@ if __name__ == "__main__":
     g = sp.add_parser("gpu-check"); g.add_argument("--queue-min", type=float, default=5)
     c = sp.add_parser("clips"); c.add_argument("job"); c.add_argument("--out", default="out")
     c.add_argument("--queue-min", type=float, default=5); c.add_argument("--run-min", type=float, default=60)
+    fe = sp.add_parser("fetch"); fe.add_argument("slug"); fe.add_argument("--out", default="out")
     f = sp.add_parser("flow"); f.add_argument("outfile"); f.add_argument("clips", nargs="+")
     a = p.parse_args()
-    sys.exit({"gpu-check": gpu_check, "clips": clips, "flow": flow}[a.cmd](a))
+    sys.exit({"gpu-check": gpu_check, "clips": clips, "flow": flow, "fetch": fetch_cmd}[a.cmd](a))

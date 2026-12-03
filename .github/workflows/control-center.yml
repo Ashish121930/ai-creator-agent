@@ -3,7 +3,7 @@ on:
   workflow_dispatch:
     inputs:
       action:
-        description: "gpu-check | clips | flow"
+        description: "gpu-check | clips | flow | fetch (job = kaggle notebook slug)"
         default: "gpu-check"
       job:
         description: "clips: folder in lex-assets with jobs.json + images.  flow: folder in lex-assets/flow with clips"
@@ -20,7 +20,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - uses: actions/checkout@v4
-        if: ${{ inputs.job != '' }}
+        if: ${{ inputs.job != '' && inputs.action != 'fetch' }}
         with:
           repository: Ashish121930/lex-assets
           token: ${{ secrets.LEX_ASSETS_TOKEN }}
@@ -39,6 +39,7 @@ jobs:
           case "${{ inputs.action }}" in
             gpu-check) python3 lex_tools/control_center.py gpu-check --queue-min ${{ inputs.queue_min }} | tee out/report.txt ;;
             clips) python3 lex_tools/control_center.py clips la/${{ inputs.job }} --out out --queue-min ${{ inputs.queue_min }} --run-min ${{ inputs.run_min }} | tee out/report.txt ;;
+            fetch) python3 lex_tools/control_center.py fetch ${{ inputs.job }} --out out | tee out/report.txt ;;
             flow) python3 lex_tools/control_center.py flow out/final.mp4 la/flow/${{ inputs.job }}/*.mp4 | tee out/report.txt ;;
           esac
       - uses: actions/upload-artifact@v4
