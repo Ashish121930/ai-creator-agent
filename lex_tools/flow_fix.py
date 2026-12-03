@@ -52,7 +52,7 @@ def build(out, segs):
         cur, t = f"x{i}", t - x + dur
     subprocess.run(["ffmpeg", "-y", "-v", "error", *inputs, "-filter_complex",
                     ";".join(chains), "-map", f"[{cur}]", "-c:v", "libx264", "-crf", "17",
-                    "-preset", "veryfast", "-an", out], check=True)
+                    "-preset", "veryfast", "-pix_fmt", "yuv420p", "-profile:v", "high", "-movflags", "+faststart", "-an", out], check=True)
     print(json.dumps({"out": out, "dur": round(t, 2)}))
 
 
