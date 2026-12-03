@@ -8,11 +8,9 @@ from diffusers import ZImagePipeline, AutoModel, BitsAndBytesConfig
 print("GPU:", torch.cuda.get_device_name(0), "| setup", round(time.time() - t0), "s", flush=True)
 M = "Tongyi-MAI/Z-Image-Turbo"     # Apache-2.0, not gated
 t1 = time.time()
-# T4 has 15 GB: transformer in 8-bit (~6 GB) so activations fit
-tr = AutoModel.from_pretrained(M, subfolder="transformer", torch_dtype=torch.bfloat16,
-                               quantization_config=BitsAndBytesConfig(load_in_8bit=True))
-pipe = ZImagePipeline.from_pretrained(M, transformer=tr, torch_dtype=torch.bfloat16)
-pipe.enable_model_cpu_offload()
+# T4 has 15 GB: stream layers from CPU RAM (slower, but never runs out of GPU memory)
+pipe = ZImagePipeline.from_pretrained(M, torch_dtype=torch.bfloat16)
+pipe.enable_sequential_cpu_offload()
 pipe.vae.enable_tiling()
 print("model load", round(time.time() - t1), "s", flush=True)
 STYLE = ("comic noir graphic novel illustration, bold ink outlines, cel shading, cinematic lighting, rich warm and teal "
