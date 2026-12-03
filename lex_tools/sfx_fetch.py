@@ -40,7 +40,7 @@ def search(key, q):
     if LIC == "cc0":
         filt += ' license:"Creative Commons 0"'
     params = {
-        "query": q, "filter": filt, "sort": "rating_desc", "page_size": 15,
+        "query": q, "filter": filt, "sort": "score", "page_size": 15,
         "fields": "id,name,username,license,duration,previews,avg_rating,num_downloads,url",
         "token": key,
     }
@@ -53,7 +53,7 @@ def main():
         sys.exit("FREESOUND_API_KEY missing")
     queries = [q.strip() for q in (sys.argv[1] if len(sys.argv) > 1 and sys.argv[1].strip() else DEFAULT).split("|") if q.strip()]
     os.makedirs(OUT, exist_ok=True)
-    rows, credits = [], []
+    rows, credits, seen = [], [], set()
     for q in queries:
         try:
             res = search(key, q)
@@ -63,7 +63,7 @@ def main():
         got = 0
         for s in res:
             tag = ok_license(s["license"])
-            if not tag:
+            if not tag or s["id"] in seen:
                 continue
             slug = re.sub(r"[^a-z0-9]+", "_", q.lower()).strip("_")
             fn = f"{slug}_{got+1}_{s['id']}.mp3"
@@ -72,6 +72,7 @@ def main():
             except Exception:
                 continue
             open(os.path.join(OUT, fn), "wb").write(data)
+            seen.add(s["id"])
             got += 1
             rows.append(f"| {q} | {fn} | {s['duration']:.1f}s | {tag} | {s.get('avg_rating',0):.1f} |")
             if tag != "CC0":

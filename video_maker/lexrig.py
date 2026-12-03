@@ -294,3 +294,35 @@ def viseme_track(words, duration, fps, energy=None):
         if track[i] != track[i - 1] and track[i] != track[i + 1]:
             track[i] = track[i - 1]
     return track
+
+
+# ---------------------------------------------------------------------------
+# audio-driven mouth (v2): opens on every syllable, closes in pauses and on M/B/P
+# ---------------------------------------------------------------------------
+def mouth_from_audio(voice, duration, fps, visemes=None, lead_frames=1):
+    """Boolean per frame. Driven by the voice's own loudness envelope, so the mouth can never sit
+    closed while words are audible. Syllable dips close it briefly; M/B/P visemes force it shut."""
+    import subprocess
+    raw = subprocess.run(["ffmpeg", "-v", "error", "-i", voice, "-ac", "1", "-ar", "16000", "-f", "f32le", "-"],
+                         capture_output=True, check=True).stdout
+    a = np.frombuffer(raw, np.float32)
+    n = int(duration * fps) + 2
+    hop = 16000 / fps
+    rms = np.array([np.sqrt(np.mean(a[int(i * hop):int((i + 1) * hop)] ** 2) + 1e-12) if int(i * hop) < len(a) else 0
+                    for i in range(n)])
+    env = np.convolve(rms, np.ones(2) / 2, mode="same")
+    floor = np.percentile(env[env > 0], 30) * 1.6
+    w = max(int(fps * 0.25), 3)
+    local_max = np.array([env[max(0, i - w):i + w].max() for i in range(n)])
+    open_ = (env > floor) & (env > 0.45 * local_max)
+    if visemes is not None:
+        for i in range(min(n, len(visemes))):
+            if visemes[i] == "closed" and env[i] < 0.8 * local_max[i]:
+                open_[i] = False
+    # tidy: no 1-frame blips either way
+    for i in range(1, n - 1):
+        if open_[i] != open_[i - 1] and open_[i] != open_[i + 1]:
+            open_[i] = open_[i - 1]
+    if lead_frames:                                  # animators open the mouth a frame before the sound
+        open_ = np.concatenate([open_[lead_frames:], np.zeros(lead_frames, bool)])
+    return open_
