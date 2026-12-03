@@ -26,7 +26,12 @@ def push(slug, code):
     json.dump({"id": f"{USER}/{slug}", "title": slug, "code_file": f"{slug}.py", "language": "python", "kernel_type": "script",
                "is_private": True, "enable_gpu": True, "enable_internet": True, "dataset_sources": [],
                "competition_sources": [], "kernel_sources": []}, open(f"{d}/kernel-metadata.json", "w"))
-    print(sh("kaggle", "kernels", "push", "-p", d), flush=True)
+    out = sh("kaggle", "kernels", "push", "-p", d); print(out, flush=True)
+    if "error" in out.lower():
+        if "session count" in out.lower():
+            print("BLOCKED: Kaggle already has its 2 GPU job slots taken by older jobs (often stuck in the queue). "
+                  "Cancel them on kaggle.com > Your Work > Code > each lex-* notebook > Cancel run, then retry.", flush=True)
+        raise SystemExit(3)
 
 
 def watch(slug, queue_min, run_min, poll=20):
@@ -39,6 +44,8 @@ def watch(slug, queue_min, run_min, poll=20):
         print(f"[{el:4.1f} min] {state}", flush=True)
         if state == "RUNNING" and started is None: started = time.time()
         if state in ("COMPLETE", "ERROR"): return state
+        if state not in ("RUNNING", "QUEUED") and el > 1:
+            print("STOPPED: unexpected Kaggle answer:", s, flush=True); return "UNKNOWN"
         if state == "QUEUED" and el > queue_min:
             print(f"STOPPED WAITING: still queued after {queue_min} min. Kaggle is not giving a GPU now "
                   "(busy, weekly 30 h quota used up, or phone not verified). Use the 2D engine instead.", flush=True)
