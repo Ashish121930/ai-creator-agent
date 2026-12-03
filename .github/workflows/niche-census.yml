@@ -3,6 +3,8 @@ on:
   workflow_dispatch:
     inputs:
       watch: { description: "How many top outlier videos Gemini watches", required: false, default: "8" }
+      nq: { description: "Search queries per group", required: false, default: "99" }
+      cap: { description: "Max channels", required: false, default: "500" }
 permissions:
   contents: write
 jobs:
@@ -17,6 +19,8 @@ jobs:
       - env:
           YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          NQ: ${{ inputs.nq }}
+          CAP: ${{ inputs.cap }}
         run: python -m lex_tools.niche_census --watch ${{ inputs.watch }} --out census
       - uses: actions/upload-artifact@v4
         with: { name: census, path: census/ }

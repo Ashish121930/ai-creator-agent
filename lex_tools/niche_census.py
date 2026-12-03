@@ -37,9 +37,10 @@ def main():
     ap = argparse.ArgumentParser(); ap.add_argument("--out", default="census"); ap.add_argument("--watch", type=int, default=8)
     a = ap.parse_args(); os.makedirs(a.out, exist_ok=True)
     groups = {}
-    for q in FIN:
-        for c in search_channels(q): groups.setdefault(c, set()).add("finance")
-    for q in ANIM:
+    nq = int(os.environ.get("NQ", "99"))
+    for q in FIN[:nq]:
+        for c in search_channels(q, 1): groups.setdefault(c, set()).add("finance")
+    for q in ANIM[:max(4, nq // 2)]:
         for c in search_channels(q, 1): groups.setdefault(c, set()).add("anim")
     ids = list(groups); chans = []
     for i in range(0, len(ids), 50):
@@ -52,6 +53,9 @@ def main():
                               "uploads": c["contentDetails"]["relatedPlaylists"]["uploads"], "groups": sorted(groups[c["id"]]),
                               "anim_hint": bool(ANIM_WORDS.search(txt))})
     print("channels in range:", len(chans), flush=True)
+    cap = int(os.environ.get("CAP", "500"))
+    chans.sort(key=lambda c: ("finance" not in c["groups"], -c["subs"]))
+    chans = chans[:cap]
     vids_all = []
     for ch in chans:
         pl = yt("playlistItems", part="contentDetails", playlistId=ch["uploads"], maxResults=50)
@@ -60,7 +64,7 @@ def main():
         v = yt("videos", part="snippet,statistics,contentDetails", id=",".join(vids))
         rows = []
         for it in v.get("items", []):
-            d = dur(it["contentDetails"]["duration"])
+            d = dur(it.get("contentDetails", {}).get("duration", ""))
             rows.append({"id": it["id"], "t": it["snippet"]["title"], "views": int(it["statistics"].get("viewCount", 0) or 0), "dur": d,
                          "date": it["snippet"]["publishedAt"][:10], "anim": bool(ANIM_WORDS.search(it["snippet"]["title"] + " " + it["snippet"].get("description", "")[:300]))})
         longs = [x for x in rows if x["dur"] >= 240]
