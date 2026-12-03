@@ -1,0 +1,40 @@
+name: Stock Fetch (free images + videos)
+
+# Phone: Actions -> "Stock Fetch" -> Run workflow -> type what you need, separated by |
+# Zip is on the run page (Artifacts -> stock-pack). Default = CC0 / public domain only.
+on:
+  workflow_dispatch:
+    inputs:
+      queries:
+        description: "What to find, separated by |"
+        required: true
+        default: "social security card|calendar|old check paper"
+      license:
+        description: "cc0 (no credit) or cc0+by (credit needed)"
+        required: false
+        default: "cc0"
+      per_query:
+        description: "How many per search"
+        required: false
+        default: "4"
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Fetch
+        env:
+          PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
+          LICENSE: ${{ inputs.license }}
+          PER_QUERY: ${{ inputs.per_query }}
+        run: python -m lex_tools.stock_fetch "${{ inputs.queries }}"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: stock-pack
+          path: stock/
+          retention-days: 30
