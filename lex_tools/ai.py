@@ -119,11 +119,13 @@ def ask_image(jpeg_bytes: bytes, prompt: str, temperature: float = 0.1):
     body = {"contents": [{"role": "user", "parts": [
         {"inline_data": {"mime_type": mime, "data": base64.b64encode(jpeg_bytes).decode()}}, {"text": prompt}]}],
         "generationConfig": {"temperature": temperature}}
-    for m in models[:2]:
+    for m in models[:2] * 2:  # second pass = retry after a pause (503 overload is common)
         try:
             r = requests.post(BASE + f"models/{m}:generateContent", params={"key": _key()}, json=body, timeout=45)
         except requests.RequestException:
             continue
+        if r.status_code in (429, 503):
+            time.sleep(6)
         if r.status_code != 200:
             print(f"   img {m}: {r.status_code} {r.text[:160]}", flush=True)
             continue
