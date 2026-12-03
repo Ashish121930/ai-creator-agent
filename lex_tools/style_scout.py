@@ -46,25 +46,42 @@ Channel notes:
 """
 
 
+_MODELS = None
+_DEAD = set()
+
+
+def models():
+    global _MODELS
+    if _MODELS is None:
+        r = requests.get(BASE + "models", params={"key": _key(), "pageSize": 200}, timeout=30).json()
+        names = [m["name"].split("/")[-1] for m in r.get("models", []) if "generateContent" in m.get("supportedGenerationMethods", [])]
+        fl = [n for n in names if "flash" in n and "image" not in n and "tts" not in n and "live" not in n and "audio" not in n]
+        ver = lambda n: float((re.search(r"(\d+\.\d+)", n) or [0, "0"])[1])
+        _MODELS = sorted(fl, key=lambda n: (-ver(n), "lite" in n, "preview" in n))
+        print("models:", _MODELS[:8], flush=True)
+    return [m for m in _MODELS if m not in _DEAD]
+
+
 def gem(parts, prompt, low=True, temperature=0.2):
     body = {"contents": [{"role": "user", "parts": parts + [{"text": prompt}]}],
             "generationConfig": {"temperature": temperature, **({"mediaResolution": "MEDIA_RESOLUTION_LOW"} if low else {})}}
-    for m in [os.environ.get("GEMINI_MODEL") or "", "gemini-3.8-flash", "gemini-3.7-flash", "gemini-2.5-flash"]:
-        if not m:
-            continue
-        for attempt in range(3):
+    for m in models()[:6]:
+        for attempt in range(2):
             try:
-                r = requests.post(BASE + f"models/{m}:generateContent", params={"key": _key()}, json=body, timeout=600)
+                r = requests.post(BASE + f"models/{m}:generateContent", params={"key": _key()}, json=body, timeout=300)
             except requests.RequestException as e:
-                print("   net", e); time.sleep(10); continue
+                print("   net", e); continue
             if r.status_code == 200:
                 c = (r.json().get("candidates") or [{}])[0]
                 t = "".join(p.get("text", "") for p in c.get("content", {}).get("parts", []) if not p.get("thought"))
                 if t.strip():
-                    return t
-            print(f"   {m}: {r.status_code} {r.text[:150]}", flush=True)
-            if r.status_code in (429, 503, 500):
-                time.sleep(25 * (attempt + 1)); continue
+                    print(f"   ok via {m}", flush=True); return t
+            msg = r.text[:200]
+            print(f"   {m}: {r.status_code} {msg[:90]}", flush=True)
+            if r.status_code == 429 and "quota" in msg.lower():
+                _DEAD.add(m); break          # daily quota gone for this model: try the next model
+            if r.status_code in (503, 500):
+                time.sleep(15); continue
             break
     return None
 
@@ -131,7 +148,7 @@ def best_video(ch):
 
 def main():
     ap = argparse.ArgumentParser(); ap.add_argument("--sample"); ap.add_argument("--out", default="style")
-    ap.add_argument("--max", type=int, default=14); ap.add_argument("--handles", default="")
+    ap.add_argument("--max", type=int, default=14); ap.add_argument("--nowatch", action="store_true"); ap.add_argument("--handles", default="")
     a = ap.parse_args(); os.makedirs(a.out, exist_ok=True)
     chans = discover(a.max)
     for h in [x.strip().lstrip("@") for x in a.handles.split(",") if x.strip()]:
