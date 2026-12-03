@@ -31,9 +31,17 @@ for j in JOBS:
     if time.time() - t0 > BUDGET: P("time budget reached; remaining jobs skipped"); break
     t2 = time.time()
     try:
-        img = Image.open(io.BytesIO(base64.b64decode(j["img_b64"]))).convert("RGB").resize((832, 480))
-        out = pipe(image=img, prompt=j["prompt"], negative_prompt=neg, width=832, height=480, num_frames=int(j.get("frames", 49)),
-                   num_inference_steps=steps, guidance_scale=cfg, generator=torch.Generator("cpu").manual_seed(3)).frames[0]
+        src = Image.open(io.BytesIO(base64.b64decode(j["img_b64"]))).convert("RGB")
+        out = None
+        for w, h in [(704, 400), (640, 352), (512, 288)]:          # T4 16 GB: drop size until it fits
+            try:
+                out = pipe(image=src.resize((w, h)), prompt=j["prompt"], negative_prompt=neg, width=w, height=h,
+                           num_frames=int(j.get("frames", 49)), num_inference_steps=steps, guidance_scale=cfg,
+                           generator=torch.Generator("cpu").manual_seed(3)).frames[0]
+                P(j["name"], "fits at", w, "x", h); break
+            except torch.OutOfMemoryError:
+                P(j["name"], "OOM at", w, "x", h); torch.cuda.empty_cache()
+        if out is None: raise RuntimeError("OOM at every size")
         export_to_video(out, j["name"] + ".mp4", fps=24); res[j["name"]] = round(time.time() - t2, 1)
     except Exception as e:
         res[j["name"]] = "ERR " + str(e)[:300]
