@@ -15,7 +15,11 @@ def main():
     md = ["# Watch List report"]
     h = os.environ.get("HANDLE", "").lstrip("@").strip()
     if h:  # channel mode: stats table of all uploads, then watch the top videos
-        c = yt("channels", part="snippet,statistics,contentDetails", forHandle=h)["items"][0]
+        items = yt("channels", part="snippet,statistics,contentDetails", forHandle=h).get("items")
+        if not items:  # not a handle: search channel by name
+            cid = yt("search", part="snippet", q=h, type="channel", maxResults=1)["items"][0]["snippet"]["channelId"]
+            items = yt("channels", part="snippet,statistics,contentDetails", id=cid)["items"]
+        c = items[0]
         st = c["statistics"]; md += [f"## Channel {c['snippet']['title']} (@{h}) - {int(st.get('subscriberCount', 0)):,} subs, {st.get('videoCount')} videos, {int(st.get('viewCount', 0)):,} views, created {c['snippet']['publishedAt'][:10]}",
                                      c["snippet"].get("description", "")[:600], "", "| Date | Views | Length | Title |", "|---|---|---|---|"]
         pl = yt("playlistItems", part="contentDetails", playlistId=c["contentDetails"]["relatedPlaylists"]["uploads"], maxResults=50)
