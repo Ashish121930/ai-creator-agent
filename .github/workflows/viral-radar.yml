@@ -28,4 +28,4 @@ jobs:
       - run: |
           git config user.name "lex-bot"; git config user.email "lex-bot@users.noreply.github.com"
           mkdir -p reports && cp viral_radar/report.md "reports/viral_radar_$(date +%F).md" 2>/dev/null
-          git add reports && git commit -m "Viral Radar report" && git pull --rebase -q && git push -q || true
+          git add reports lex_tools/radar_search_cache.json && git commit -m "Viral Radar report" && git pull --rebase -q && git push -q || true

@@ -50,19 +50,49 @@ Titles:
 """
 
 
+MONEY = re.compile(r"money|\\$|dollar|price|cost|rich|broke|debt|loan|bank|tax|invest|stock|market|econom|business|income|salary|wage|rent|mortgage|house|housing|inflation|tariff|billion|million|profit|company|crypto|bitcoin|budget|retire|insurance|credit", re.I)
+
+
 def iso(d): return d.strftime("%Y-%m-%dT%H:%M:%SZ")
 
 
+CACHE = "lex_tools/radar_search_cache.json"
+
+
 def search_all(nq, days):
-    since = iso(dt.datetime.utcnow() - dt.timedelta(days=days)); vids = {}
+    since = iso(dt.datetime.utcnow() - dt.timedelta(days=days))
+    try: vids = json.load(open(CACHE))
+    except Exception: vids = {}
+    done = {v["q"] for v in vids.values()}
     for i, q in enumerate(Q[:nq]):
+        if q in done: continue
         order = "viewCount" if i % 4 else "relevance"
         r = yt("search", part="snippet", q=q, type="video", maxResults=50, order=order, regionCode="US", relevanceLanguage="en",
                videoDuration="medium" if i % 3 == 0 else "long", publishedAfter=since)
         for it in r.get("items", []):
             vids.setdefault(it["id"]["videoId"], {"q": q, "ch": it["snippet"]["channelId"]})
         print(f"search {i+1}/{nq} {q!r}: total videos {len(vids)}", flush=True)
+        json.dump(vids, open(CACHE, "w"))
+        if not r: print("search quota reached, continuing with cache + seeds", flush=True); break
     return vids
+
+
+def seed_and_trending():
+    chans, vids = set(), {}
+    for h in [x.strip() for x in open("lex_tools/radar_seeds.txt") if x.strip()]:
+        it = yt("channels", part="id", forHandle=h).get("items")
+        if it: chans.add(it[0]["id"])
+    for cat in ("22", "24", "25", "27", "28"):
+        tok = None
+        for _ in range(4):
+            r = yt("videos", part="snippet", chart="mostPopular", regionCode="US", videoCategoryId=cat, maxResults=50, **({"pageToken": tok} if tok else {}))
+            for it in r.get("items", []):
+                if MONEY.search(it["snippet"]["title"] + " " + it["snippet"].get("description", "")[:200]):
+                    vids.setdefault(it["id"], {"q": "trending:" + cat, "ch": it["snippet"]["channelId"]})
+            tok = r.get("nextPageToken")
+            if not tok: break
+    print("seed channels", len(chans), "trending videos", len(vids), flush=True)
+    return chans, vids
 
 
 def chunks(a, n):
@@ -77,7 +107,7 @@ def video_stats(ids):
             out[it["id"]] = {"id": it["id"], "ch": sn["channelId"], "channel": sn["channelTitle"], "title": sn["title"],
                              "desc": sn.get("description", "")[:300].replace("\n", " "), "pub": sn["publishedAt"][:10],
                              "views": int(s.get("viewCount", 0) or 0), "likes": int(s.get("likeCount", 0) or 0),
-                             "comments": int(s.get("commentCount", 0) or 0), "dur": dur(it["contentDetails"]["duration"]),
+                             "comments": int(s.get("commentCount", 0) or 0), "dur": dur(it.get("contentDetails", {}).get("duration", "")),
                              "lang": sn.get("defaultAudioLanguage", sn.get("defaultLanguage", "")),
                              "thumb": (sn.get("thumbnails", {}).get("maxres") or sn.get("thumbnails", {}).get("high") or {}).get("url", "")}
     return out
@@ -91,11 +121,12 @@ def main():
     for k, v in [("out", "viral_radar"), ("nq", 90), ("days", 120), ("cap", 600), ("watch", 120), ("thumbs", 150)]: ap.add_argument("--" + k, default=v, type=type(v))
     a = ap.parse_args(); os.makedirs(a.out, exist_ok=True); today = dt.date.today()
     found = search_all(a.nq, a.days)
+    seeds, trend = seed_and_trending(); found.update(trend)
     V = video_stats(found.keys())
     V = {k: v for k, v in V.items() if v["dur"] >= 240 and english(v["title"])}
     print("long English videos:", len(V), flush=True)
     # channels: most frequent first, capped
-    cnt = collections.Counter(v["ch"] for v in V.values()); chans = [c for c, _ in cnt.most_common()][:a.cap]
+    cnt = collections.Counter(v["ch"] for v in V.values()); chans = list(seeds) + [c for c, _ in cnt.most_common() if c not in seeds]; chans = chans[:a.cap]
     C = {}
     for c in chunks(chans, 50):
         for it in yt("channels", part="snippet,statistics,contentDetails", id=",".join(c)).get("items", []):
