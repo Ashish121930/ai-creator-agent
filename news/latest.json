@@ -1,30 +1,480 @@
 {
- "generated": "2026-12-04T07:24:30.155639+00:00",
+ "generated": "2026-12-04T19:53:50.592609+00:00",
  "stories": [
   {
    "rank": 1,
-   "score": 40.7,
+   "score": 48.5,
    "type": "company_story",
    "outlets": [
-    "CBC",
-    "CTV News",
-    "Castanet",
-    "Dosya Haber",
-    "JNS",
-    "NewsCord",
-    "Philippine Canadian Inquirer",
-    "Radio-Canada",
-    "SuaraGarut.ID",
-    "The Canadian Jewish News",
-    "The Jerusalem Post",
-    "The Times of Israel",
-    "Western Standard",
-    "Winnipeg Free Press",
-    "Yahoo News Canada",
-    "cwibc.co.id"
+    "Jefferson City News Tribune",
+    "MLQ.ai",
+    "Storyboard18",
+    "The Ankler",
+    "The Times of India",
+    "TradingView",
+    "Washington Times",
+    "\u73a9\u5177\u4eba TOY PEOPLE"
    ],
    "trend": false,
    "headlines": [
+    {
+     "title": "Warner Bros. Mood Glum Amid Skydance Layoff Chatter",
+     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9scWFINnlxTE1PS0FqY291cURaQ3dMNHpzX3FHVmdQSUZlelQxS216eURWMVZEaGFIWTVfYjB3eVI3R0Z5LUoxY3YzSndkaW9zSGJ1aERndWZQX05KUHA4MA?oc=5",
+     "outlet": "The Ankler",
+     "date": "2026-12-04T18:31:26+00:00"
+    },
+    {
+     "title": "Skydance to have mass layoffs following merger with Warner Bros.: Report",
+     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNbnEyRjlCYmk5dmtyZ1pOSjAxSjhNY0ZmN1RYa2UwZDlFVUx4MDlCNnZ1MjNrNzNncjJsZUpZeU9xbkhlQ094TDF4MUU0RkRNWEx5SlhfUjVvSVN6UkFIZW16N19uQzR3TzVBRXM5S05iOHc3ZWIyVUc0X2JwMVRmLVJpeWVUSlcwWTc5UkpaS3psUkFkcnJZRzRYWDNVQ0tiNF90dll1QzFpdw?oc=5",
+     "outlet": "Washington Times",
+     "date": "2026-12-04T15:38:21+00:00"
+    },
+    {
+     "title": "Two months after its $111-billion merger with Warner Bros, Skydance tells investors: May layoff 50% of Wa",
+     "link": "https://news.google.com/rss/articles/CBMixwJBVV95cUxPNk5wb19LalZXdmZ2RDhZQzkxM216THFoMGVGSlZqaHFzSW1nRmpjTmJxbUQ2TUgtQ2xnRWRQYXV0dkNjTDdlTEpoazBkN1FtS1VOWDhNNlBCYkFmSVlseFB4WVQyWV9RYlRvWHBaeTc2OHNNREdXZkVYRHNOMUF0akVRMXhTUXlaSElORU9WVDY3Sm1PQ1JJVXVIbEhFOEVrdmdrSFV3VDRfQTE1SXl4Qmw4cmVTZUxSZldHYWlXTnMtYTFYbXZUSUdNMUdIRlZVN0lMYzFKZjNRemxBVkxoUjkxeWduRXFqV09GbWdIcXg0UXhYcWxLOEtqRUdwc2ptT2FuYTRvcGNpVm1ZZUViVGt0WnN1eVlIOW05Y0RkNUpUajJHSXdKRnRrdmVSbGt1aEZmVndEMjlsbW1uVmVmVGIwMFZWeDDSAcwCQVVfeXFMTlY4OFQxbEU3bnhhTnRUektkZlNvdVJFS3F1QlMyaWY3dTVzSXh4U0w2anhicVR3dVoxU0VFQUpQSUM5cm9PV2JUVER5NHJ0ek5odGtNZzQ0NEl6d2gzaXBqNEs2NmNUUEtVdnhaMjU5X3pJVGYyajJnUExhd2c5NDlwSm8wNHNFTTlBT2dEa2lPNTZjRzZnbFMxb3dsY0pmMEtwZ242LVJRcy1GeG1KajNuOURzcXBUa1hpdEtHTENzcHFMWXl2MjlpdFMyTmYyMHAtSGpMTVlQMGlSclp2a3I2X2t3QTlhVUl2TVZlMVdTUXRDUDh4RFVIdV8tMDhOQVpZc1JPX0hTNHZlcXVOWHFvZFZ1aWFhRjlCZ1hTOEprT1hqQ2tWVTc5T01ndllOb25QZ1RtV3BpcVRsU25rSTZHcTFXbnI4SmpSRGI?oc=5",
+     "outlet": "The Times of India",
+     "date": "2026-12-04T11:39:00+00:00"
+    },
+    {
+     "title": "Skydance prepares for massive layoffs after Warner Bros. merger",
+     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPTDFtNktBNm1IQTZxSmt1UWxRV21GUGtfaXdjMHp4eWtsZ1RwaHB0R09PZDJWQTVESEI2ZlM3TDl3bk1JVXIwMDc5NklLSHpud1R1XzJsQXB1cm9Tc0phVU84UkIzNW55RzVJYVZ0UzRHUUo2UXRIWEdmY2MwQUd6S2ZFR1VSSnZfTHpBUm5PVldpOW8?oc=5",
+     "outlet": "Jefferson City News Tribune",
+     "date": "2026-12-04T10:00:00+00:00"
+    },
+    {
+     "title": "Skydance plans major layoffs after Warner Bros. merger, targets over $6 billion in savings",
+     "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNbDJLcFJHLUZ4Tlp5cjU4Y2x1ZHlOOFdFb1JZMEc1cU1TcVZLSl9mMWNoY29QZWUyc1pTV005UGx2N1dod0k3aHJsN1lkWW1sWk5RdnB2SHI0TXIwS2JfWG84SDk0eGN3UkRic3hTRElKVm9JU2JGaDFhVmc2QURWVzB2dnRMRExsVUt6dkk3Uy02aHhXTFljUEtsNHVHOGNPeXoteUFvcEFWNTJfZTZJVEtOWXd1Z2Z0NHJmOUZ1elk5YXo0VWxYZkZ1LVhnbXk1SmRN0gHYAUFVX3lxTE1qNnJvMUlJS1l6Z0tTNUNkZTIycDNlQlc0aGp6Yk5vdlIycHFubnQxcXNRVk5DTnRYTi1wUnJkbEVxM1RFVkR3eFNmY2J4S1hFNlBJdGtEOVBNZ1ZwbmJBRDh1YnZVN2l2RE1LbHlzQWRxWXRDTUhMb0pWUWNUQnFUXzRCUjRoUDlVdXZlODRpTm9mMzdFZm1mMHI2Y3JSbFY4YWR4cU1ILUxCNE1SOXg1VW1WNTFOajVVdkRBc1A4Yk9aemo4LWgwWUQyekhWSVVPV2treGdYUg?oc=5",
+     "outlet": "Storyboard18",
+     "date": "2026-12-04T08:16:40+00:00"
+    },
+    {
+     "title": "Skydance Eyes 8,000 Warner Bros. Layoffs in 2027 as It Tackles $87 Billion Debt Load",
+     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5IeHRGRGRRaTU0T2JVdEpFb0ZNQTVLc3lmZk5uVWpjRDdnSmtpOENTVGxmY1RVbWRKbWI0TFYyVklFNGZvRmxzYXVfdHFtN085?oc=5",
+     "outlet": "\u73a9\u5177\u4eba TOY PEOPLE",
+     "date": "2026-12-04T08:03:55+00:00"
+    },
+    {
+     "title": "Skydance said to plan broad layoffs after Warner Bros. merger, targets over $6B in cost savings",
+     "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNOTBjX0lDUEdsbXlQbENFWjRFdEE3S0JRZ3pzM19SX040THFDV29SQW5qOTF6TGo3Zzl5dWF0aDY2cHV1aGlNVERiNThVakFlZDVhcEJCRmw4MkpVM29sRG5iWUdUcVhXRE16bTJDWktIMXI5NlUtZTdOX3ZVa1hET0E2WWJxeEsyMmd6QVViNkZ2Y3lvTlhXTjFlUDRPbDVJdWs4RXcwRnphRVNwM0htVlZ0TVQ5dVhKLWljYUN6Yk1sNE4wODhXYUhtMUpUZXVmZW9Sa3VEcHl4OVZjOWtmXzVOUEZFRWJRT1Br?oc=5",
+     "outlet": "TradingView",
+     "date": "2026-12-04T05:12:00+00:00"
+    },
+    {
+     "title": "Skydance reportedly signals up to 8,000 Warner Bros. layoffs as it chases $6B in cuts",
+     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNLTRfN0ZJeFZTdUNmOUJCTVY3Q0d0NW5ZMjRaakJHcW5lYndtbC1GeUdZZWluTmFCcEYtbUxNVVF6bnF1QUEtci1FSFNheGVOSmo0YXhlOG1VUlU5U3FfWG9ic25ESEtEMFZLVjg2Zmc2b3g0WjVTLUMxREZNRjFzRDhzNGoxWGxBVUVHZTMxeEpHVV83dXltd1kyRGJHeWFHZm93VGlB?oc=5",
+     "outlet": "MLQ.ai",
+     "date": "2026-12-03T22:36:43+00:00"
+    }
+   ],
+   "angle": {
+    "n": 1,
+    "case_title": "The $87 Billion Debt Trap Behind 8,000 Layoffs",
+    "hook": "A massive merger just put 8,000 jobs on the chopping block to pay off a mountain of debt.",
+    "why_viewers_care": "It shows how corporate debt directly leads to job insecurity for thousands of families in the media sector.",
+    "format": "both",
+    "evergreen": false,
+    "verify": [
+     "The specific debt-to-equity ratio of the combined Skydance-Warner entity",
+     "The timeline for the $6 billion in projected cost savings",
+     "Official statements from Warner Bros. Discovery regarding the 8,000 figure"
+    ],
+    "risk": ""
+   }
+  },
+  {
+   "rank": 2,
+   "score": 37.1,
+   "type": "company_story",
+   "outlets": [
+    "Bloomberg.com",
+    "WSJ",
+    "Wealth Management"
+   ],
+   "trend": false,
+   "headlines": [
+    {
+     "title": "Brokerage Promising Access to Hot IPO Shares Was a $4 Billion Fraud, SEC Says",
+     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNS29PcmtMZmlJbVB6aG0wc3c4Nzh4MGxiRlRSdmFyLUlHZ3FXRS1uWW9KZmthdkRaUEFOVURlekRGdDgzbFYtTUxfSnZFcUxjQ0pLLWNodm12bXlfWTFPNWJWZFhuQzFBNVlVZVZKOWx3MG1QcGdlRkthNGlYSlhfcThaQ0RFeS1JZjM2anVuZk1weGR4S012WW9xVHhIMFRjUUEzeWVDZ3RubXllVUpHU0Voc09ya0RLX2VJ?oc=5",
+     "outlet": "WSJ",
+     "date": "2026-12-04T18:58:00+00:00"
+    },
+    {
+     "title": "SEC Accuses Billionaire Kazakh Brokerage CEO, Firm of Fraud",
+     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQZGZ4R21jbGM4YmV6OUZ3U2lTM1RETEJwLW9jTmszcjd2ZWttYjdYN2ZJR1dEMmVBRkl1VndTTGlOcjVlVkpTdk1NVC1rU1plTEVZZzRNV2xfa1RwOVhRQ1dWUDh6T3JTaktXY0Fna255X3k3MDRnNHdnRlJJSzV3OEpOdlYyWXJKcVN0RUtZVlUzdXRoSzRJRG10LUJDM1ctel81WGJmSTZqZUp4QUE?oc=5",
+     "outlet": "Bloomberg.com",
+     "date": "2026-12-04T16:53:28+00:00"
+    },
+    {
+     "title": "SEC Sues Freedom Holding and CEO Turlov Over Fraud Claims",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOTkg2QkNnY21ISm1UMHNlWVFzZUVSZGxiU3BtcU9UazlGU1lUZW9QQjB4azVlQWFpM3R0M1dzMmd1dVZKcHhvUlRrcU1IVFFhUFh5TmdXTmQ0RVNIZU9tUTZoVy1lVld1RDJEby1kSWFERy13T1FsZmpuN3NTTXpOcTFkcUZyb25hVlE2ME1pb0pzOVdGa2MwRGRNRlpLX0pYNFJTaG80djV3enpkU0plOVl4Zw?oc=5",
+     "outlet": "Wealth Management",
+     "date": "2026-12-04T16:26:07+00:00"
+    }
+   ],
+   "angle": {
+    "n": 2,
+    "case_title": "The $4 Billion 'Hot IPO' Scam Exposed by the SEC",
+    "hook": "They promised exclusive access to the hottest stocks, but the SEC says it was a $4 billion lie.",
+    "why_viewers_care": "It serves as a warning against 'exclusive' brokerage offers that promise impossible access to private markets.",
+    "format": "long 12-18 min",
+    "evergreen": true,
+    "verify": [
+     "The specific SEC filing number for the lawsuit against Timur Turlov",
+     "The mechanism used to allegedly fabricate the IPO access",
+     "Freedom Holding's current regulatory status in the US and Kazakhstan"
+    ],
+    "risk": ""
+   }
+  },
+  {
+   "rank": 3,
+   "score": 37.0,
+   "type": "family_money",
+   "outlets": [
+    "24/7 Wall St.",
+    "BigGo Finance",
+    "Bloomberg.com",
+    "Visual Capitalist"
+   ],
+   "trend": false,
+   "headlines": [
+    {
+     "title": "Anthropic IPO Delivers $1 Billion Income Tax Boost to California",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNeWE5d19CMkxrMWczU1NsWUVPM2FCcGZsX2lCLVdpZXlreF9TSkhpYTdUb0NqYUU4TnhGZmRZQm5HSk1zSEU3d3M1TlhFRlk2QmFEVjFvaVhjRzZQXzlzS2lLX1R6cTViSFA0MnBkMi1ZUVpsekNVdmE4NmZxVVpRMUM0M0YzRlRsY1lTUHBZaFd3RnlUMFlKemVkUnBLMmpWS1Q1cC1qMHV5dE9BTURSMW9aTVE?oc=5",
+     "outlet": "Bloomberg.com",
+     "date": "2026-12-04T13:51:22+00:00"
+    },
+    {
+     "title": "Which U.S. States Tax Retirement Income in 2026?",
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPWjRVS0lsTHBfSEJaZUZtVlp1Q0I1c1ZZYmtwREFNTk5aRFo3MXZySk1ycHdSOExJcGtoQTlHYV9WNUdYVlpsWDRtUUFWTXF1M25QNlhFeThaWVJraTVJR3lEQ2xjNHNtbUN5emM4VHpKTXcwU20wdGVDWlM3cFBtOFBFbDVxaGM?oc=5",
+     "outlet": "Visual Capitalist",
+     "date": "2026-12-04T13:07:10+00:00"
+    },
+    {
+     "title": "How a Retiree With $200,000 of Income Pays $0 in Tax on Social Security",
+     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQUi16cl91WlJDQm4yRWxTampCR1FYeXNWemhINW9uU1BtTU5Rb0Rnek9wSWgtTGtwOUU4YjUyUDdxSDUtSmVKcTF0Tzg3eU9fOTVlNzRZNFc4alRHU2M3SjI3MnpTSGJDd2VYZE5NWWlEOVJ2QWNJeTYzRDRFeWJjUzN4SmhFcXQ1NnhFckc4ckk0NUZ1UWo2cUdmTHFFeGh4eFZuMHlETWF2X0JYd2VDbVhJajlTZDFOcjNz?oc=5",
+     "outlet": "24/7 Wall St.",
+     "date": "2026-12-04T09:55:00+00:00"
+    },
+    {
+     "title": "Anthropic IPO Adds \u00a5161 Billion to California Tax Coffers as AI Wealth Enriches State Finances",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1lWkdEVV9RQ3c4S0hGVTVUbkZrdVNUMHNGX2VaMmhqWkNxV0FOeGdRQll6T2hUU2NFYXA0aS1VWktDVDMxWjc0cWhqTEhlYXRzV2tkbUZoSk5kb09ybXRuOEJfekYwU3loeWg1UEhlVU1DTG9JZ0E?oc=5",
+     "outlet": "BigGo Finance",
+     "date": "2026-12-04T02:55:00+00:00"
+    }
+   ],
+   "angle": {
+    "n": 3,
+    "case_title": "How One AI Company Just Paid California $1 Billion",
+    "hook": "California\u2019s budget just got a billion-dollar boost, and it\u2019s all thanks to one AI company\u2019s IPO.",
+    "why_viewers_care": "It explains how tech wealth transfers into public services and state infrastructure through capital gains taxes.",
+    "format": "short",
+    "evergreen": false,
+    "verify": [
+     "The specific tax rate applied to the Anthropic IPO gains",
+     "California's current budget deficit or surplus status prior to this boost",
+     "The lock-up period for Anthropic insiders selling shares"
+    ],
+    "risk": ""
+   }
+  },
+  {
+   "rank": 4,
+   "score": 36.6,
+   "type": "billionaire",
+   "outlets": [
+    "BigGo Finance",
+    "Business Manchester",
+    "FF News",
+    "Legal 500",
+    "money.com",
+    "\uc870\uc120\uc77c\ubcf4"
+   ],
+   "trend": false,
+   "headlines": [
+    {
+     "title": "Sanity Restored? The Impact Of The Pension Changes On The Reduced Rate Of Inheritance Tax",
+     "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNVkV0ZWczNXFXb1pIU3E2M3pWLTZudHJmNDhoaWdaVlpTWnI2M0VHc1hGSUpweENWNWJFRmZpQmE3a0Nnems5bldJcWxlWko4aGdsT2xsVlp2SzZfYWpRSFJuR3hQY2FsTG1jRjZ5SUZuTUNqQzFlajNXTHNmRDctZENldkpmRDdreFg4ZGdyZXY0QVFuTkNkOXplalU2bkw5RWg3dlNMTTM4SFpGLTBSQXVWTFVjN0dIX3hRbmpoVFZucWxtYXI5NXBTTW1vcms4d3F5d0RxM2ZpX3RhdXc?oc=5",
+     "outlet": "Legal 500",
+     "date": "2026-12-04T19:24:22+00:00"
+    },
+    {
+     "title": "Social Security Just Announced Big Changes to Impact When You File for Retirement Benefits",
+     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE55UlNBX3AyU2M0WG9ScC1TS2tJd1ZiZG1SQWJfZk5LNGRYTGw5UndOVVNtbGM1X295U1QzRFdpWFM2S0dfd2hITXpFTDFzazEyYS14ZkVkNmNiSzVkc1BpOTNiWQ?oc=5",
+     "outlet": "money.com",
+     "date": "2026-12-04T18:09:00+00:00"
+    },
+    {
+     "title": "Japan Debates Inheritance Tax on Keigo Higashino's Estate",
+     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQdjExX0ZncDlOdVlZQVhTZ1dySmNVeko4R0lEYS1adS1LU0RwcEJCMVlDRDRRNThWQ1FqZzZDU0JXR282d2x4MWNINTJHXzZ6anE0c3IxamRWeEtWcWVXM21FV2UzUzgtOW5QNjFxRTJ3R1E3VnNUZ2lQV0E4TVN4VU8yVU85d0J0bG5YZDBB?oc=5",
+     "outlet": "\uc870\uc120\uc77c\ubcf4",
+     "date": "2026-12-04T00:04:21+00:00"
+    },
+    {
+     "title": "Buffett's $157.5 Billion Estate and Why Inheritance Tax May Be Just approximately $310 Million\u2014Would Have Been approximately $58.4 Billion in South Korea",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5DQ3dpNWRxTjVOaVJrYy0yaE1GNldET0U2cG13QXlVUEpsWVJFemlNZUxSN0JFQkpHMkg3U0N2NFdqWjR3YzNBc1dtMnBHODB4dWg3NDk3eERyYlBPTU9nU3NTbVBFRG5mcTdQU0JvNTJtWFVpVkE?oc=5",
+     "outlet": "BigGo Finance",
+     "date": "2026-12-03T21:05:00+00:00"
+    },
+    {
+     "title": "Pension or ISA First? How the 2027 Inheritance Tax Rules Change the Order You Spend Your Savings",
+     "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPYTF4d0huRlUzbG4zQnlFZ29WVklrcS1ZRXc1dms4S0daV1ZOQTdIV0xPcWtla0lORjRSdFFXdmgxanZKM3VBUy1iS3ZpcVhFaFgxQ192R0tHZWNFTERaQUk5VWlXU3BZSjJ3U0REUlFTZlpLUFhjdjl0dGdWVnk2Q1ZUV2dCdmgybU9qblRRcUhFZVVtNGozV1duM0drR3ZnTUQ1dl84WGY3cS1lMkRwbUctV1NlTXJkQWhqLUZfdEpMbXdSbTR2YzV3b0NzbDVSNFZlS0tIZFoxYWxD?oc=5",
+     "outlet": "Business Manchester",
+     "date": "2026-12-03T15:58:34+00:00"
+    },
+    {
+     "title": "UK Pension Inheritance Tax Reform: Redmill Advance Warns Advisers to Review Estate Planning Strategies",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNOEQ5UFVsT0FaNmNIckNsbXh0TlluVVZYNEhNSkZUSE1ld2wxejUxNXVhWHVaQ0gtM2VESkNlYmZHQ2FiM0llbllqOFRwMmE5aTlPMXRSWEY2VWllLTdYY3ZKRzJqYXowb0VxOFpqMjIzNDZZc0tJbWJ2dDIzN3lLaXBIblVMS3JUOTBLQ0JYbDBub2V5OVRIVW1vUEJtVU8xYVN6THNpSm01OUdQeW4yakV3RQ?oc=5",
+     "outlet": "FF News",
+     "date": "2026-12-03T13:23:43+00:00"
+    }
+   ],
+   "angle": {
+    "n": 4,
+    "case_title": "The $157 Billion Estate: Why Buffett Pays No Tax",
+    "hook": "Warren Buffett is worth billions, but his tax bill might be smaller than yours\u2014here is the loophole.",
+    "why_viewers_care": "It highlights the massive disparity in inheritance tax rules between the US, UK, and Asia.",
+    "format": "long 12-18 min",
+    "evergreen": true,
+    "verify": [
+     "The current US federal estate tax exemption limit for 2024/2025",
+     "South Korea's specific inheritance tax percentage for top-tier estates",
+     "The 2027 UK pension inheritance tax rule changes mentioned in the headlines"
+    ],
+    "risk": ""
+   }
+  },
+  {
+   "rank": 5,
+   "score": 36.3,
+   "type": "prices",
+   "outlets": [
+    "Dosya Haber",
+    "Global Banking & Finance Review",
+    "SBS \ub274\uc2a4",
+    "Thai Examiner",
+    "The Daily Scrum News"
+   ],
+   "trend": false,
+   "headlines": [
+    {
+     "title": "United States Home Prices Fall for a Fourth Straight Week as Buyers Gain Ground in the Winter Market",
+     "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPbnh1TmVxUDZGOG1uWWZpbGkwM0Z3dnVVNEpyTjVOUnkyQ2dVd1dEcUdBR1lhSVpYa2VBa0FkRWtaMThxbzhHSkJOSzM4UTJ2d0laY0pQSVlFQWs1MUtnaFFTeTdHbFo1UU1iS3p5aWZuZHIxVkRycVl0RU5wV0ZrQm9CclNWRTNhVTZNeUx2SXNFOHhlUTIzQmFhREZqRkE5X2FoZEZTbjJOc1MtUDlwZXNjUFdYOG0wbVRjN3JwQ0JCTlZyRWhOU1p6cHRXNmJi?oc=5",
+     "outlet": "The Daily Scrum News",
+     "date": "2026-12-04T18:24:22+00:00"
+    },
+    {
+     "title": "UK Home Prices to Barely Rise in 2027 Amid High Mortgage Rates",
+     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPVGJTdHR0djZOSkk3T0ZZZi1HVDk0Mjg0UUJnU29MUXVyRktwOUtXT0cwQzBQWWYzRUZsT3c1NC1wdjNDMTBIaWxSbjhHNmtZWE4wS09YMjJFVE1BdGhaWGNJVk5MWXN5SG1SWFdKU09MUjVBN3dxT005RGFLOFdzNDN3SzFPZXpaU0d3b0hkR2JWWVB1cDVDNlFMb1l4M3lpX0Q4?oc=5",
+     "outlet": "Global Banking & Finance Review",
+     "date": "2026-12-04T13:51:56+00:00"
+    },
+    {
+     "title": "PM claims many Thais are better off economically than people living in the United States and Europe",
+     "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPUmxQQlRqeTNmWFRXQ2h1aTVEVHpsbkpjdWVRbkpvQmpKTkx6dXRjVDVUUmZMdjl2UDZ0N01UZzdNb2NlQzEwb05JRW9uNEJrMDZNaF8tTWc0dENBRmVNX3hyanp5Wl9mQTFDWW1rdnpZRHB3WVBRTDM3dzFQTTNqX3pNTmd5RW1ob2VEckNDN2prYm13MjJDS2pmTDg4dmpkWDRST0xJMHhhVnNkS093NV9PeHlMcGpqbFRLTFNrU0hiZ2pScDJnTzVjT2xpRW5GZUxYTGc1dThILW1QNlVabDVwNTQxNHJsb09GQ1QyZVNyQjJCbTVoYmt3?oc=5",
+     "outlet": "Thai Examiner",
+     "date": "2026-12-04T05:27:15+00:00"
+    },
+    {
+     "title": "Seoul House Prices Fall for First Time in 2 Years and 8 Months... The Start of a Correction?",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1hX3hVc1FYaU5OWjVHNEd6eGM1b1NmU0hRUmtfc29PUUlMSm5xcDkydmwyZEtzZmdRTG9PWEZ2bWI3TWpLcW9iSDNvNk84OXF3RWp1U2ltVVVNbkk5WDRXQ3ZSaWNNcEh2bzdpRjVB0gFmQVVfeXFMUFlQUWxpRmtfUWJIckZFQ3dSZ19zSXhUOTU0WkNobmdXMGV5dmt5djU4QlYyeFQzczlna1JkWklJZFhzMFVUYmlxSmFSdmNoMVdzcUh4SjNxazF3S2twVnJYUkp2aVpR?oc=5",
+     "outlet": "SBS \ub274\uc2a4",
+     "date": "2026-12-03T23:33:00+00:00"
+    },
+    {
+     "title": "CommBank CEO Backs Tax Reforms as Australian Home Prices Drop",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNUFhrU1dhSE5aVWVYekJIWnRJNkY5Q0MtYjJBT3U0WEdPcTNodU1JVUtFQkVES1NZdUszWm1qbUVNOTE2U0I2VTVqZVNXRDRfd2d2S2taMkxmb3lmMzZTRFB6aHFZQkZXSTZkZUFZWFlEYWFpRTFsMHFCdXlRYUF3a2szZVI5RWhpU2gxSHFJVm1sV1Zxa1h0T3Z6cWJJRWZoSlRJODExZw?oc=5",
+     "outlet": "Dosya Haber",
+     "date": "2026-12-03T21:20:24+00:00"
+    }
+   ],
+   "angle": {
+    "n": 5,
+    "case_title": "The Global Housing Correction: Where Prices Are Falling",
+    "hook": "Home prices are finally dropping in major markets, but is this a crash or a correction?",
+    "why_viewers_care": "Potential homebuyers can see if the 'winter market' slowdown is a temporary dip or a long-term opportunity.",
+    "format": "both",
+    "evergreen": false,
+    "verify": [
+     "The percentage drop in Seoul house prices over the last month",
+     "The specific 'four straight week' data source for US home price declines",
+     "Australian tax reform proposals mentioned by the CommBank CEO"
+    ],
+    "risk": ""
+   }
+  },
+  {
+   "rank": 6,
+   "score": 34.4,
+   "type": "markets",
+   "outlets": [
+    "Coinpaper",
+    "Forbes",
+    "MONEY",
+    "Norada Real Estate Investments"
+   ],
+   "trend": false,
+   "headlines": [
+    {
+     "title": "Mortgage Rates Forecast for 2027 by Top Economists",
+     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQVERfWDFwQ2Z2a0RWX3BBYVc2WWpTRlZZUTRmQjFBaHNUbTRQUmNoZ1EyRHRhNkhQcDNjSUkzeE9NY3JmU252RWJ3SHZfdXJXSm9EMlB3cWVocktub0pKRXc5Q29aVXc4TWNNX3BXM0lXWklEbkdMX2JhR3NyV1F1UlZ2UU5pYlNSZlE?oc=5",
+     "outlet": "Norada Real Estate Investments",
+     "date": "2026-12-04T19:50:58+00:00"
+    },
+    {
+     "title": "Mortgage Rates Today: Can US Homebuyers Expect Rates Below 7% in 2027?",
+     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOcHBjRkswUE9yZzRJX2JkUVY5dzZ6dkVkN0J3LXozV2dwYVhVblVZSS1iZ1dYSV9GaFJoZjhRalQ4N2llWlNwZXpnVmEwRVFkX1RrUTd5Nkl1T3dzdVdZYzl5LXRDVFkyNlhDZnotOUZNNVotQmZNRXRtYTNkaGo0TkQyb0l0RVhrRFBJWEdVMVFOM3pHY0RTcjNtSQ?oc=5",
+     "outlet": "Coinpaper",
+     "date": "2026-12-04T18:15:21+00:00"
+    },
+    {
+     "title": "Zillow Housing Market Forecast for 2027: Slow Sales and High Rates",
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQNkI1czUyOGJQbnJtVDFmSDh3czRMSF9zRkVCYzhpbFFpeG5KWVB5RE9udFhidlFaUFVSZ1RuaEJ2eDdXdmp5Ym84N3FYS3ByN0NxVjM1Q0p2QnBfVUpNbkh2bXdvNVc0b0Y0QkJ1S1I0WDRWT1Y4SHRjNDdla3V1R1dDUEkwQU9MNWpHV0NFQjVXUHNKM0Z6TFFYU1I?oc=5",
+     "outlet": "Norada Real Estate Investments",
+     "date": "2026-12-04T15:40:34+00:00"
+    },
+    {
+     "title": "Mortgage Rates Today: 4 December 2026",
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9RNjQ3M0x3M1JqQ1BhbVFVRFlhWXpMMHhvVnBjWmdNY1RtdkhJeTBXSlpUOTUydnI2ZU5XMnd1d0RaM3FRX2lGaDV6NkxoX2FvMUtDUnFpRkhWNXFvUTkwSENQZnhxYUU2azFn?oc=5",
+     "outlet": "Forbes",
+     "date": "2026-12-04T14:14:00+00:00"
+    },
+    {
+     "title": "Today\u2019s Mortgage Rates, December 4: 30-Year Rate Up 11 Basis Points",
+     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNSUFkdE9NNng5dEw0NFJ0VlVpR0E4MUdxLUhWYllURGZwdm9xQXFNTW1MWkJwUGgySkxpZ1JvWUxtcW0zNHBLSk9mT0lNcEZxX0RHRDN3OUcweGZlT0k5SWt0azR5Y2dfOEoxM1lqX2FmNHVCbnBEM2psYWZKcjAtNHhrNFoyN2hEazVV?oc=5",
+     "outlet": "Norada Real Estate Investments",
+     "date": "2026-12-04T13:35:00+00:00"
+    },
+    {
+     "title": "Today's Mortgage Rates: December 4, 2026",
+     "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5rdmpsVUwtTnZNcjlIbUQ5a0oyZDlUSV9IV1ZYQy0yOHViOEttMVlsTXlfUVEwcXBibVcycFRJZTY2WEhfM2Voby0xbVpIVUtMZ05j?oc=5",
+     "outlet": "MONEY",
+     "date": "2026-12-04T12:37:00+00:00"
+    },
+    {
+     "title": "Mortgage Rates Forecast For 2026: Experts Predict Whether Interest Rates Will Drop",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9kMlJHRWhRY2owbnpsZWhWOHVVZFR1ZmM3NzhqTUVEVnpHR2xlMHp0QnR2eXFwV2wzQ2FMbXZTN3lTLUJ5OHgxdnk0S3Z2Q3hEQ2pEYW9xcWhrRktVS3B0RXB0NkdnM0hPMzBReG5neWZ1TTdvVWs4bWgxdWFNUkk?oc=5",
+     "outlet": "Forbes",
+     "date": "2026-12-04T12:31:59+00:00"
+    },
+    {
+     "title": "Compare Today\u2019s Mortgage Rates",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBZWTRCWTZjV2FtYlpMOFBxWjVNRF9EbGN0QUJYRHVXY1VyMTdSdGc2blVoM2lFYkI0elJNRVY2VER1RTJZNGEwendkNEFGejdfZkNOVTRTa3FWSkdISHNTcmNfYlBTY3M?oc=5",
+     "outlet": "Forbes",
+     "date": "2026-12-04T12:31:00+00:00"
+    }
+   ],
+   "angle": {
+    "n": 6,
+    "case_title": "The 2027 Mortgage Forecast: When Will Rates Drop?",
+    "hook": "If you\u2019re waiting to buy a home, the latest 2027 interest rate forecasts just changed the game.",
+    "why_viewers_care": "It helps families decide whether to lock in a rate now or wait another year for potential savings.",
+    "format": "both",
+    "evergreen": false,
+    "verify": [
+     "The current average 30-year fixed rate in Texas vs the US national average",
+     "Specific economist names tied to the 2027 forecast",
+     "The Fed's stated inflation target for the 2026-2027 period"
+    ],
+    "risk": "Avoid giving specific financial advice on whether to buy or sell."
+   }
+  },
+  {
+   "rank": 7,
+   "score": 33.5,
+   "type": "company_story",
+   "outlets": [
+    "Barchart.com",
+    "PYMNTS.com",
+    "WSJ",
+    "Yahoo Finance",
+    "Yahoo Finance Singapore"
+   ],
+   "trend": false,
+   "headlines": [
+    {
+     "title": "Weak OpenAI Revenue is Dragging Down the Entire AI Trade Today \u2014 And Could Delay Wall Street's Next Monster IPO",
+     "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOZkdROWxjYVJjd0plc1hmRUs0UnlKNG9sbmhYcnFfNjVDNU1QMmxzbnhlcjlQSWVLYnZwd3pXZEpQUHdKZXZqRmc4bGVwYm4tM3RXQXRrZUpEWk9SMzBiQkh1WHVmOWVlUGJ5WUVDRUNfTHc3MFJIXzJ2bUdUOWpUUHlHNzlwRFVMei1IR2lrc1V1MVRFUVNXTUtadWdyWFlISVlfRVJKNk1TMVZiS0ZwUG05a3ZVdDdEaU9ydXl2ZEZPOEZ3eVVPM1BRNmRxb3lxQWNEd2RDb196MUtoaWZSb3hjNmJDNmNE?oc=5",
+     "outlet": "Barchart.com",
+     "date": "2026-12-04T16:26:11+00:00"
+    },
+    {
+     "title": "OpenAI Annualized Revenue Stalls at $50 Billion Ahead of Potential IPO",
+     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOV0U4UnBtTmZ6RmplMmZpYmsxcHZpbTRhT0NQMFhMZDF5VG9HVk1PM0RCT1NXQkNVM3ZsMy03by02MWlZcGN4ZEJwbFZsWC1BZTh0cEhKSXhyNW1rQTJBR1M0MnBfcTZfWkxjSWZJR1poVFRkbzBZUW5TRGJtR0hmNnUwOEYzdUx5YVo0N0dHVmxaTVJzN0hJWjNsem9RRHpzRjBzSl8yb1lTZmdreEppd3pOZzczbDBlQkR0SHU5Q2ZDeTc0YjBwZ0RB?oc=5",
+     "outlet": "PYMNTS.com",
+     "date": "2026-12-04T15:54:25+00:00"
+    },
+    {
+     "title": "Anthropic Is Riding High On Wall Street After its IPO. OpenAI, in Turn, Is Reportedly Struggling To Hit Revenue Targets.",
+     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNY1FCTGlNSUpnSmlFbnp5RkZ2eTNFZkkwUUFlNzBKSmFNRTV3NHJUVGt6Qzhzbk15WkFRUTk1cjJXaUJwRmNGRWdHQXVZdkxla3o3Zkt0Yk0xb3IweUpacjNuTWxwWHNiOG5GdFN1clBfNGMtZzBzb2dRb2JMWnFJQVNtV0YtMHNYVkE?oc=5",
+     "outlet": "Yahoo Finance Singapore",
+     "date": "2026-12-04T14:16:52+00:00"
+    },
+    {
+     "title": "Why Nvidia Stock Is Down Today and Broadcom, Oracle and AMD Are Falling With It After a Report That OpenAI\u2019s Revenue Stalled at $50 Billion",
+     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNUzdVSmg1dzd5blVScHktcWo3d2pVY09KYU1MNE82R0dsMHlZaTM1cEh6cmlYNldVNDVDcGxybnFHUEpJdTJSZlZabTZVUW92cFlBYzFwXzhwZ1Y0bVlnUmxobzBELXQxLW56X1JCYXVGWkRGQXlDb19IamtCdDhHVlhuNW1vVk9VajNUZFJyek85QTcyMnRr?oc=5",
+     "outlet": "Yahoo Finance",
+     "date": "2026-12-04T10:53:00+00:00"
+    },
+    {
+     "title": "Exclusive | OpenAI Trails Internal Targets in Year-End Push to Increase Revenue",
+     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9qM2NXM2ZHTTNuN0c1cmdLMkxSN3JuZF9IX2hUc0dZNTgyNFhUSFFDRDhzdG1UVEFyQTV5TlkxMVNQdlJsN2JkdjdSaFpycVQwckFmbkdRQlQ5eGZvcGtwU1Q1N2ZrVzczRENFYV9MSGxRZE0?oc=5",
+     "outlet": "WSJ",
+     "date": "2026-12-04T01:58:00+00:00"
+    }
+   ],
+   "angle": {
+    "n": 7,
+    "case_title": "Is the AI Bubble Bursting? OpenAI\u2019s $50 Billion Problem",
+    "hook": "OpenAI\u2019s revenue just hit a wall, and it\u2019s sending shockwaves through the entire stock market.",
+    "why_viewers_care": "Stalling revenue at the industry leader could signal a broader tech market downturn affecting retirement accounts.",
+    "format": "long 12-18 min",
+    "evergreen": false,
+    "verify": [
+     "The specific revenue target OpenAI allegedly missed",
+     "Nvidia's stock price reaction immediately following the OpenAI report",
+     "The date of OpenAI's next scheduled funding round or IPO window"
+    ],
+    "risk": ""
+   }
+  },
+  {
+   "rank": 8,
+   "score": 32.7,
+   "type": "company_story",
+   "outlets": [
+    "ARTnews.com",
+    "Arab News",
+    "CTV News",
+    "Castanet",
+    "Classic107",
+    "Dosya Haber",
+    "National Post",
+    "NewsCord",
+    "Philippine Canadian Inquirer",
+    "The Canadian Jewish News",
+    "The Times of Israel"
+   ],
+   "trend": false,
+   "headlines": [
+    {
+     "title": "Canadian Museum for Human Rights CEO Resigns Over Palestinian Exhibition Controversy, Spain\u2019s Political Shift to the Right Threatens Plans to \u2018Decolonize\u2019 Museums, and More: Morning Links for December 4, 2026",
+     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOUWJGaTlBTGlfQVlOS2xucGE3djFpS0ZIYVpRUm1VeVhUbnZMam5BT2Ruc09pTkFzTVBlZV8tU1ctVm1mUnFPSUo2dlJpSHNKanBXdHNDZlJBeDh6elhtUWFGck9LbzdiWE1xQzFrSDBpcWZTa295NXp5RThzX3NwSXFiRzhpYjZuU25NRV9uRjFudmE1OU9MR2R0S1RGX3lVRFE?oc=5",
+     "outlet": "ARTnews.com",
+     "date": "2026-12-04T14:05:00+00:00"
+    },
+    {
+     "title": "CEO of Canadian Museum for Human Rights resigns after pressure over Palestine exhibit",
+     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNeE5leTE4VW9VZ05UbmF3bEU3am1CYURSNFA2MFdNM3AtN0dXQkhlLUNXaUlzZHI2dUFrSWRuQWtiUWYzVklSVXdnLWhDNFA4SXJ1Z2Z3SmxtU3JqeE1zZVVEc0NsSXJZRERNeFBrTkVjQkczaDhyUUNwaXJMNmhYUzg0N2VCV0Z0OE5jWURYb2picXlnU2hmWmh6TjB4RE1vd3JZSm5kbzE5WE4xbTFlUFFvWGdpa25hTFhXY1loaTNWZw?oc=5",
+     "outlet": "Arab News",
+     "date": "2026-12-04T13:18:20+00:00"
+    },
+    {
+     "title": "Canadian Human Rights Museum CEO resigns amid backlash over Palestine exhibit",
+     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQQ2FYRkJRMTc1Y3paWE9Zcm02RkRVamtLR0NLNldkenVCOUhhQ1d4SEtmeExVUmQ0bTA2ZHctcldOczhRUmlBQ25EYkgzbldIYnlPaWtXYWF1dVdFeFBNZDhUWmtEelNaamFVbmIwY1RHT1M0NnZHd0hTZDZyV3haX1VJZE9oeHpWZ2tZUmZVUWRjX3QwQVB1YVpiRzFreVJSeFB6RlFHRjNsN1JoMWc?oc=5",
+     "outlet": "Classic107",
+     "date": "2026-12-04T11:25:30+00:00"
+    },
     {
      "title": "Canadian Museum for Human Rights CEO Isha Khan resigns amid dispute over Nakba exhibit",
      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNQXN2RV9HMnZkLVVYc0ItcHpvWjVRVDd0XzlUZlprNjBnR1FVVjhMY19ZS0RVUTNIU1NuYXRzRUM4YU5obEdtYVlBU2E0djRRZDdZM0FncGhaSVBUSXJUU2t0bnVoczBNNkItNFRTaWhRNmRVb1U5SUdYSHNLT2NDR0FuQ2RXVFNWNUZGT2FJQi1hb3dyUVZOTlNHNEpSUjA3QzBJZ0FxYWk4eE5zUkVPRkpoMWdGVU45RXhOb2JWaVFEd0xnN0E?oc=5",
@@ -36,12 +486,6 @@
      "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxORzlTMUZJeVhNYWNXZ2VZc2UxVzhwNGhCVW1yLWwyZnQ2V2JrTFZHMkMtUUN6RFJGZmJRamoxdDRQZ3UzMXJfTDRrRi1PM2NaVHNfMDZDVENmUDdvSFYxdmRyOFVEMk9tLVpGZXVVWFFlZGYwLW43ODk0M21BRjZCaklzdUY4ZTctd182RUFjc1V4MnJleFduTHJQQzlUa1gzYno5ZmNZdXFfa2pkMzVkU3Q3NjJwdW8waW9YZVR0ZXZYX29UeDlwZEctODRmWUp1VGpwQzhZeTBfSkJRcjBEZjRLME1wa1d6M1E?oc=5",
      "outlet": "NewsCord",
      "date": "2026-12-04T05:24:19+00:00"
-    },
-    {
-     "title": "Human rights museum CEO resigns over polarizing Nakba exhibit",
-     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE13WklVcEVYVjFsUkR5dFJBQlVCbmI5ekdmTE8tVEVBcDFDai1KbXY2VGVwakFFRnVRZTZ6RmZ4UG13UDE3UG5CN2JMOERPWUpYUUZLMW1ESzVBdw?oc=5",
-     "outlet": "CBC",
-     "date": "2026-12-04T03:43:13+00:00"
     },
     {
      "title": "Canadian Museum for Human Rights CEO resigns following controversial Nakba exhibit",
@@ -60,194 +504,43 @@
      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNZFlQcWNWZ3BKRW5hVEkyTzZsdUgybDBia1NKTUFjLXl0ZHh1Vi1qZU5oQVRxbjFfR2N4S2trYVlQOHQyaUc0OUlaT2ZDajBTc3VVZHM1NnRKcTRqNGxudmJpZ2otaE5XUDlFNUVFTWZ1eXRtMmdVNVI4eFFpaVNoTGpuNkRDSjBlS1JJaG9IRmhhd05ieHhDVFpSMDBuM25oc2hXZm54WDBINjlxU1RHNEo2amd2cnZWTGRKdDZWeHNvdTFWNjBZ?oc=5",
      "outlet": "Castanet",
      "date": "2026-12-03T23:35:00+00:00"
-    },
-    {
-     "title": "Jewish groups see chance for reset, as CEO of public Canadian human rights museum resigns after \u2018Nakba\u2019 exhibit",
-     "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQS2ktU3E5SEd0bEM1RTNMeUMzaDRrelNka2hmZmhCeC1QeFV5eEUwRUl2Y180WHVUNmt6cnQtdTdVaU5TVXRMMGJqc1R1eTVVclphNVFXMXZtR2lVeHVQN1FnNExSWkE0ZE84ZTRZN0JHOUZyMURZdDBYYjRzYkVYRG1TcjlVd3M1ZHZLTWxlZWRqbm9YMGhQM3RvUVFhNmRiSXJ5ZXVSNHNMWnBLT1pIMDl4d25uZmxtMXVHMWlGc3dlTFpZOWw2VFZzR05PQkZ3algtaW1R?oc=5",
-     "outlet": "JNS",
-     "date": "2026-12-03T22:24:49+00:00"
-    },
-    {
-     "title": "Canadian Museum for Human Rights CEO Resigns Over Nakba Exhibit",
-     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPYkRYa3BXQ3dQamRjRjdYcnhiTGpuVHZfY2Vxb0JSTGIxcjFQSjlDMFpPUUlWZ1ZhdWpocDEwdUtVZjIxaEtkRnFKYl96bVZoNmpVaGpleFc3NVE4LVhMcnYzTnZxTi1wN2VvT1RTR05KelhfT0k4bmE5ejc4UWUyZU5qVUl6RzRsejBTcnhyTHJWVzFfb3MwelM4MzZ5ZFRvRVRtNHhHTkZUZw?oc=5",
-     "outlet": "Dosya Haber",
-     "date": "2026-12-03T21:22:52+00:00"
     }
    ],
    "angle": {
-    "n": 1,
-    "case_title": "Museum CEO Resigns Over Middle East Exhibit",
-    "hook": "A national museum CEO resigns under pressure after a dispute over a Middle East exhibit.",
-    "why_viewers_care": "It highlights how cultural controversies can abruptly disrupt publicly funded institutions and leadership.",
+    "n": 8,
+    "case_title": "Museum CEO Resigns Amid Exhibit Controversy",
+    "hook": "A museum CEO is out after a controversy over a specific exhibit\u2014here is the money trail.",
+    "why_viewers_care": "It illustrates how public funding and institutional leadership are sensitive to geopolitical controversies.",
     "format": "skip",
     "evergreen": false,
     "verify": [
-     "Official resignation statement from Isha Khan and the museum board",
-     "Public funding and government grant allocations to the Canadian Museum for Human Rights",
-     "Specific details and timeline of the Nakba exhibit dispute"
+     "The museum's annual budget and percentage of government funding",
+     "The specific terms of the CEO's resignation",
+     "The nature of the Palestinian exhibit that caused the backlash"
     ],
-    "risk": "High sensitivity regarding the Israeli-Palestinian conflict and potential community guidelines restrictions."
+    "risk": "High risk of violating 'Sensitive Events' policy regarding the Israel-Palestine conflict."
    }
   },
   {
-   "rank": 2,
-   "score": 34.2,
-   "type": "company_story",
-   "outlets": [
-    "AOL.com",
-    "BBC Business",
-    "CNBC Top",
-    "Crypto Briefing",
-    "Forbes",
-    "MarketWatch",
-    "News, Sports, Celebrities and Showbiz",
-    "The Verge",
-    "bloomingbit"
-   ],
-   "trend": false,
-   "headlines": [
-    {
-     "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
-     "link": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
-     "outlet": "BBC Business",
-     "date": "2026-12-04T07:16:32+00:00"
-    },
-    {
-     "title": "Nvidia CEO Jensen Huang testifies before Congress",
-     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOU2llVFEzTzBjQ2VGVjBFbTFScmR1NjVfbFY1MHc3eHFEc3NMWHIySnZZVEUtb2xKc0p5UmRoYkFSbWpuVldIMHNRVFJhc2tlaHUzVDNfZ3p6MkprcDZ4MTI5V2JrTDhXSG9Ja211enlHd201SmFxemZvbHF5ZTVMNHpYTmlRVDZMQmR1dG1fWGhXWnFqU1NLcy11WENrV3haVWc?oc=5",
-     "outlet": "The Verge",
-     "date": "2026-12-04T04:37:30+00:00"
-    },
-    {
-     "title": "Jensen Huang testimony shows national security commitment, Nvidia says",
-     "link": "https://www.cnbc.com/2026/12/04/jensen-huang-nvidia-national-security.html",
-     "outlet": "CNBC Top",
-     "date": "2026-12-04T01:57:58+00:00"
-    },
-    {
-     "title": "Nvidia\u2019s Jensen Huang is under fire and AI volatility is rising. Here\u2019s how exposed the S&P 500 really is.",
-     "link": "https://www.marketwatch.com/story/nvidias-jensen-huang-is-battling-to-defend-his-stewardship-over-the-ai-ecosystem-and-heres-how-exposed-the-s-p-500-really-is-d5330984?mod=mw_rss_topstories",
-     "outlet": "MarketWatch",
-     "date": "2026-12-04T00:17:00+00:00"
-    },
-    {
-     "title": "I sat behind Jensen Huang. Today, he was the loneliest man in Washington",
-     "link": "https://www.cnbc.com/2026/12/03/jensen-huang-loneliest-man-washington-hearing.html",
-     "outlet": "CNBC Top",
-     "date": "2026-12-03T23:12:17+00:00"
-    },
-    {
-     "title": "Jensen Huang Testimony Analysis",
-     "link": "https://www.cnbc.com/jensen-huang-testimony-analysis/",
-     "outlet": "CNBC Top",
-     "date": "2026-12-03T22:37:36+00:00"
-    },
-    {
-     "title": "Top tech investor Dan Ives talks questions Nvidia CEO Jensen Huang still needs to answer",
-     "link": "https://www.cnbc.com/video/2026/12/03/top-tech-investor-dan-ives-talks-questions-nvidia-ceo-jensen-huang-still-needs-to-answer.html",
-     "outlet": "CNBC Top",
-     "date": "2026-12-03T20:30:50+00:00"
-    },
-    {
-     "title": "Nvidia stock crashes live on screen as Jensen Huang skewered by Senators",
-     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNWVpqemFLd1dYZWFmUHlIQlFCYjZLYVhaam41REREMG1zc1ZERjdvcEtBdDl5emVWLVVDeVp3Y3lsMWR6b3NhR1FIVkFQRXJQRGt2R2J0di1YNVgwaVppelRaMUQ4TUpQRE9qcGZqakFLenN2ZmVxcnNkeWVpbnY5cVFB?oc=5",
-     "outlet": "AOL.com",
-     "date": "2026-12-03T18:48:07+00:00"
-    }
-   ],
-   "angle": {
-    "n": 2,
-    "case_title": "Why Washington Is Probing Nvidia\u2019s AI Chips",
-    "hook": "Lawmakers are questioning Nvidia over how advanced AI chips are reportedly being smuggled into China.",
-    "why_viewers_care": "Regulatory crackdowns on tech giants directly impact tech prices and the performance of common retirement funds.",
-    "format": "both",
-    "evergreen": false,
-    "verify": [
-     "Official transcripts of Jensen Huang's Senate testimony",
-     "Commerce Department reports or findings on AI chip smuggling routes",
-     "Accuracy of tabloid claims regarding personal divorce or scandal versus official hearing matters"
-    ],
-    "risk": "High defamation risk regarding unsubstantiated personal scandal claims; must strictly stick to official congressional records."
-   }
-  },
-  {
-   "rank": 3,
-   "score": 33.0,
-   "type": "company_story",
-   "outlets": [
-    "Insider Gaming",
-    "Los Angeles Times",
-    "MLQ.ai",
-    "The Daily Wire",
-    "TradingView"
-   ],
-   "trend": false,
-   "headlines": [
-    {
-     "title": "Skydance said to plan broad layoffs after Warner Bros. merger, targets over $6B in cost savings",
-     "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNOTBjX0lDUEdsbXlQbENFWjRFdEE3S0JRZ3pzM19SX040THFDV29SQW5qOTF6TGo3Zzl5dWF0aDY2cHV1aGlNVERiNThVakFlZDVhcEJCRmw4MkpVM29sRG5iWUdUcVhXRE16bTJDWktIMXI5NlUtZTdOX3ZVa1hET0E2WWJxeEsyMmd6QVViNkZ2Y3lvTlhXTjFlUDRPbDVJdWs4RXcwRnphRVNwM0htVlZ0TVQ5dVhKLWljYUN6Yk1sNE4wODhXYUhtMUpUZXVmZW9Sa3VEcHl4OVZjOWtmXzVOUEZFRWJRT1Br?oc=5",
-     "outlet": "TradingView",
-     "date": "2026-12-04T05:12:00+00:00"
-    },
-    {
-     "title": "Hollywood Braces For A Wave Of Layoffs After Warner Bros. Mega-Merger",
-     "link": "https://news.google.com/rss/articles/CBMingNBVV95cUxOai1yX2JleDVuejU3U3hHOHJNNzh1U3RCTlRFS1JOTnI0NUQ4Zkh0RW80U0k2TlF1Um9STUVDbnBUOFR6OUtRRUJjWU8wajNEZmFaV3NRUXN0RWRxb0Q4VUljUXVCdTdNUW15bHo5MHNuUDhnWGp3WVhJVmV3aUptMlkxZXVQeXRkV2V6clJpUVhib2VuY25YWlE5YmdBR29WbmJ3VTllU3ptaGJVNlZMTlFEM3hnU19kYmxuZlA0em5YMmItTXJFQjBIX19HQjRMUzIwZzBJN052MTU4b1R4dHBzWTVfdUxSaDV6Z3gwS1pGVmZyZlh5dm9rVVB5eFVUT1N5Rm9qTnRSOGdSM1R1OGNlcmVXbFc2bENFOFpaaWNOZ0xKaURSWlpaQ3pid29IV0ktVTBjazdwT2tjcm1GQjlqR0tZTWI3YTdJQUd2QTdiNklJOXNkdDJ3cGtVRTFOWE1LLTBBQ3dTZjRTTlRGR0ZjMnhoR29DM0Ywb0E5emszMGJYVFpsY0VqUVBobFZuc0Z3dERfVVltWnBQWUE?oc=5",
-     "outlet": "The Daily Wire",
-     "date": "2026-12-04T00:50:27+00:00"
-    },
-    {
-     "title": "Skydance reportedly signals up to 8,000 Warner Bros. layoffs as it chases $6B in cuts",
-     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNLTRfN0ZJeFZTdUNmOUJCTVY3Q0d0NW5ZMjRaakJHcW5lYndtbC1GeUdZZWluTmFCcEYtbUxNVVF6bnF1QUEtci1FSFNheGVOSmo0YXhlOG1VUlU5U3FfWG9ic25ESEtEMFZLVjg2Zmc2b3g0WjVTLUMxREZNRjFzRDhzNGoxWGxBVUVHZTMxeEpHVV83dXltd1kyRGJHeWFHZm93VGlB?oc=5",
-     "outlet": "MLQ.ai",
-     "date": "2026-12-03T22:36:43+00:00"
-    },
-    {
-     "title": "Skydance prepares for massive layoffs after Warner Bros. merger",
-     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOV1J3ZnJUalliOXNKNEc1aUR0ZlVfcGswMlp4Rjl2cGxEWFl2VzJTbWlXeXNRanE2NS1IZFVjTXJ2RkE1akZHNHJ4eW9UZm90U1RhM193NDhOaXV4V0w1SmVDSEY5dXUtcERUUEdQaFI5UlV5TG8xWDVHQTBERVFVNTczWFpKQURxSHZLek92MnlUOGxVa1BKMHpvZFVvXzhyTHBmaG9sUzA2WFRyVUt1ZFN6ZlMyNlhJbVdnZjJxR3h4WUdJaElzZzNoVQ?oc=5",
-     "outlet": "Los Angeles Times",
-     "date": "2026-12-03T18:19:00+00:00"
-    },
-    {
-     "title": "Skydance Prepares for up to 8000 Layoffs Following Warner Bros. Merger",
-     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE96ZlZuRHFULWpob3prTk9peEM5MzFIZXZpU1QybXNReWdlSkIxYzh4aUNuSDZmbWpzV01yMGpUeVFSSU5KZUFWQjM2RTExbWozYVJkZjhwbmtxU2x3Wmc?oc=5",
-     "outlet": "Insider Gaming",
-     "date": "2026-12-03T18:04:32+00:00"
-    }
-   ],
-   "angle": {
-    "n": 3,
-    "case_title": "Inside the Mega-Merger Planning 8,000 Layoffs",
-    "hook": "A massive entertainment merger is chasing six billion dollars in cuts, putting eight thousand jobs on the line.",
-    "why_viewers_care": "Massive media consolidations often lead to higher monthly streaming bills and fewer entertainment choices.",
-    "format": "both",
-    "evergreen": false,
-    "verify": [
-     "SEC regulatory filings detailing the Warner Bros. and Skydance transaction",
-     "Internal communications or official statements confirming up to 8,000 planned layoffs",
-     "Financial documentation detailing the projected $6 billion cost-cutting plan"
-    ],
-    "risk": "Speculative reporting on unconfirmed employee termination numbers requires clear sourcing."
-   }
-  },
-  {
-   "rank": 4,
-   "score": 32.5,
+   "rank": 9,
+   "score": 31.4,
    "type": "family_money",
    "outlets": [
+    "AOL.com",
     "Common Dreams",
-    "LongIsland.com",
+    "Credit Union Daily",
+    "Money Talks News",
     "MoneyLion",
-    "NewsBreak: Local News & Alerts",
     "The Century Foundation",
-    "Yahoo"
+    "WNBF"
    ],
    "trend": false,
    "headlines": [
     {
-     "title": "Voters With Credit Card Debt Swung Hard For Democrats In Midterms, Study Finds",
-     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOR0F5clN0OVJPanVnS09hX0l0T1lEVUFXcTFlTTZWNmlIaWlfbzVKaHBVRGRCOGZuUjhjOHFjR2NWdURocXFYLVU0QmQxT2I0Vml2OEthRzVvOHdZWFBVOGJDTU5ZcFdhN0NjaWNZVUNuaE5fZ05GNnowTmtEaUZhN1AtYkhGakV3TWx6S012dlB5VkU?oc=5",
-     "outlet": "Yahoo",
-     "date": "2026-12-03T21:24:24+00:00"
+     "title": "Your Credit Card May Cover the Gift That Breaks. 6 Perks to Check",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPOVJqSDJ6NVdDM0xncVhQN1VNMTZra3V2QVFycC1CeW8yYWVnQ3FjM2RFOGdJa2c0NkxJaUpfRUdkUnVKQk5WZlpJaG1LSW9YR2hwcG1LdGVmelEydmpJbmFEWHNTRFVzR2ZvOGFCMlBnS2NKQ0hqb2xNaEZzLWtFNEFZVE91SF9VTWxUNjJoXzVMdW5wMWlfeVpn?oc=5",
+     "outlet": "Money Talks News",
+     "date": "2026-12-04T16:30:01+00:00"
     },
     {
      "title": "5 Ways To Pay Off $6K in Credit Card Debt Faster",
@@ -256,515 +549,233 @@
      "date": "2026-12-03T20:53:21+00:00"
     },
     {
-     "title": "6 Paycheck Habits That Can Make It Easier To Avoid Credit Card Debt",
-     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNNDdtWFFKZ3lGa09ucmk4YkMyTjgxdkdlUFpxVkQwdlZRY0JnSXp0YTVQV3p1NmlUbUJyMjNGcEZtbURabGh2YlhScjJOUnJybTg3RjFwZ0FsMDZCTnFBUXV4VEdVZDRMZnhLcW5ONG0yTzkyMUN0T2VSWnQ0SlpvNVVrQVhMQQ?oc=5",
-     "outlet": "MoneyLion",
-     "date": "2026-12-03T18:56:02+00:00"
-    },
-    {
      "title": "Counties With High Credit Card Debt Helped Elect Democrats in the Midterms\u2014And Voters Want a 10% Interest Rate Cap",
      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAtQTcwWm9xWDMzblUwU1hKSWpiLTIyY0syZUFFSldUeGRhMjI3U1V1d1pGaUY5SHNDME9XZDB5NXR6RmI3TzhKRGw0bC1VMk4xQUhtZWxHWFNoaTZYUWNwRklTbXQwSkRqLURSdEd2VFc?oc=5",
      "outlet": "Common Dreams",
      "date": "2026-12-03T18:50:33+00:00"
     },
     {
+     "title": "6 Paycheck Habits That Can Make It Easier To Avoid Credit Card Debt",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1FNkNkWjJCbU1LUWFaY3Rxd2RSVW5aMTI4NDB2TVlMMWtuRnAtY0FxTENyUmlyQ3pjbjNDamxkZGhiOXNSMEUyZm0tSDlFRU9YUWFiMEdnXzBvWXRJa054SjFudHM1RXBmUlJKUXBvOGlJZlJXb0VlZVNIeDdGMWc?oc=5",
+     "outlet": "AOL.com",
+     "date": "2026-12-03T17:30:23+00:00"
+    },
+    {
      "title": "Survey: 45% Feel Stressed Or Guilty About Credit Card Debt As Holidays Near",
-     "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQRFFTNk1UZ3FveG8zQmlzZEFUQlpEb0ZKWVJlLUYzMWw1bzR6U3dSSDZjcVhDeEl1a0xsMEQwTVpkTDJpdzc0THVLc3BYZ0hnNDU2VjY2X3Jrb0tLRkUxU1JjclV6X1FKMkUxUFNSVGZVWndvUWVvQlR2bHhzaWp4NUhRZHlnVzVTMlVCYnVqcU5qLXdwZWotM1pNLVpGemozTW44cGRKbi1IVFBJT0p4MmlkYjc3WnppMS1nUlhaeU5QY3lZNFpNZnNiR3pfMkxxZTh3TFNRSEZQNEFrZW5iVzhpdkllUXZNMEN6QQ?oc=5",
-     "outlet": "NewsBreak: Local News & Alerts",
-     "date": "2026-12-03T16:35:35+00:00"
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0wajFESFBScnE0MDZBR2RMSllmWm1DTnhJUTlyckdmRVZDYVA5UXhVZWV1WHhDZDNNbm5pcWk3ZEM5VllrLVdSUy0yZ1NhXzVRZEJ0RldoMUJBZWFjRWZubXNtcWIyb2pjMWc?oc=5",
+     "outlet": "WNBF",
+     "date": "2026-12-03T16:30:48+00:00"
+    },
+    {
+     "title": "What Would a 10% Credit Card Rate Cap Mean for Market? Congressional Research Office Weighs In With Analysis",
+     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPSGQyUmplRWdLYVhHLWtJTE5vN1FqbThWMzdpZjZZU0V6Tk5jVHpLZVB3SmxBYnBIS1VyQ3NJaE5fNFhlMlZkNEZUUUlaOWtKSGtINjNvSlRDLTV3aTdPUUp5clhVajhxZ0tmYXdyN3dwRVJWRXZnWGZiZGlTal9wLTQtcjhtZGtSck5pVGpFWUI5TkZuMnVwZU5mZm4yU3Zxek4tYUtzamxpNWw4ZTZoNk04bzI4OUxVVVBJaFloN1J3UEUtcDAyTzNR?oc=5",
+     "outlet": "Credit Union Daily",
+     "date": "2026-12-03T10:48:14+00:00"
     },
     {
      "title": "Where Credit Card Stress Was Higher, Voters Swung Further in 2026",
      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOcC1PNU92cmViLUFtTV93SXM5NUFiTl9FejBKbEJwemlyT19neUpyUlA2dF9fVjVoVVpsc1hyajVXY1gxdFdiQ3ZmNGhOWUJERC1oRUM0TzJVeHA0bU1FUnVuMUZ2ZGxmdXh2WmZISXdPX29TbVJCZlBRWWVyMnNGdWRncDJKWHdUdHMtQU5qY1FKQlQtaUs1WnhxbElTVDRQZWc?oc=5",
      "outlet": "The Century Foundation",
      "date": "2026-12-03T04:13:03+00:00"
-    },
-    {
-     "title": "$15 Billion Increase in Credit Card Debt Projected: Study",
-     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOZzN4aEp4cE1uemlfTmF1N0s5ejBNUVEyZ2dqVmQySDdSeHlLMjVCY2pHbzhXMFBzRW9lajhNZjNscVAxbFM3NlJrWFU3SWM4OXNUcU9oODZBX3FWeExuZnZIMExaN2xrb25NN1I0eEdWMFpoQVgyNHdtY1hhaHVoQVpVd1VkZXp0TDNGYXVZd3h1V3JuUGtCTGVUcms1MlhwQV8w?oc=5",
-     "outlet": "LongIsland.com",
-     "date": "2026-12-02T11:02:48+00:00"
-    }
-   ],
-   "angle": {
-    "n": 4,
-    "case_title": "The Growing Credit Card Debt Trap Facing Families",
-    "hook": "Total credit card debt is climbing billions higher, leaving millions of households struggling to keep up.",
-    "why_viewers_care": "Escalating balances and high interest rates mean families spend hundreds more each month just servicing debt.",
-    "format": "both",
-    "evergreen": true,
-    "verify": [
-     "Primary source and methodology behind the $15 billion debt increase projection",
-     "Federal Reserve data on current average credit card interest rates",
-     "Legislative text and status of proposed federal 10% credit card interest rate caps"
-    ],
-    "risk": "Ensure pay-down guidance does not cross into personalized financial advice."
-   }
-  },
-  {
-   "rank": 5,
-   "score": 32.2,
-   "type": "company_story",
-   "outlets": [
-    "ABC7 New York",
-    "Bergen Record",
-    "Cincinnati Enquirer",
-    "DelmarvaNow.com",
-    "Newsday",
-    "The Clarion-Ledger",
-    "The Coloradoan",
-    "The Des Moines Register",
-    "The News-Press",
-    "USA Today",
-    "WRAL"
-   ],
-   "trend": false,
-   "headlines": [
-    {
-     "title": "The Children's Place closing all stores. Up to 60% off.",
-     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNY3dlSEVyQzhOMkVQbVptTU5oMXVaMEF5U2IxR0FjenJfX0xpVmZiWGh0YVZWV1RJX1VmTXNCdXU3bUxpMzJ6YlVoNEZySFE3WTBEYzdNbW1EN1dqeC1yLUFMeXI1ZjdPZVUyQ1VpZ0g3d1hjaGRDeXN1cFV5RWFPbG9PMWVXaGoxUmQtMkp4V3c?oc=5",
-     "outlet": "Newsday",
-     "date": "2026-12-03T22:49:43+00:00"
-    },
-    {
-     "title": "The Children's Place closing Colorado stores after bankruptcy filing",
-     "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxONjZOMVE3c1hWVEFFbkJfMEw5X0RfYnl3OWxaejVVRmVuRzdCQVV6a1VtR0RUTGtlYkQtcDlDZXd3YkJtTjFXWXJTNXBzdjBoZGhUcDJWR2l2MnBfX0xFZ25qX3ZMa1F3ZVdNWDdmck5oOEZBMFQ2eTdvRFpVUm94cXFtcDJYMnBfSnN0MHNpcEJPMnNSc21LLTc0WnZLMEh1aFdaY09VS0JkZUNEY284U0xWQzNmeEVERXdpVmk3MmtGb2pSQXJXZmgyZEtaM3VlV3pTSFNWQQ?oc=5",
-     "outlet": "The Coloradoan",
-     "date": "2026-12-03T19:43:00+00:00"
-    },
-    {
-     "title": "Time running out to use Children's Place gift cards as Ohio stores close",
-     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPWk0tQmVSTHNubXZFOFU2eGMxT0djbGdueDhrRFdIblNBSl9NU0hIN2QzaEF1djZSeUxlMlNiLTNVRmtLTlltTnNPQi1OOEZqalhCT09KS1hLZkpZMWhKLTlNMjMwLWd0TllFZWt6S1VVdWdRdTU0NHFRdTZvT1N5alEzRkViNzEyNTJLa0RZSTJFdTVwX2NOSUdkM0xUdzI0dTlmb2dtWWdaMnpyQkNQQ1duUHRBaFo0dVlycU1ObG1wOW52M2ViRGs1NA?oc=5",
-     "outlet": "Cincinnati Enquirer",
-     "date": "2026-12-03T19:29:00+00:00"
-    },
-    {
-     "title": "The Children's Place bankruptcy: Which store locations are closing and when?",
-     "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPWXJhNFA4MmJGNjdGWHR4Z3ItVFpiNkJHSi1TclNmQkJNTkgyS3pySU1BT1NkMWlRcDViSm0wczRnbF95VnpXVmllSUI2MzZfT2d3RTM1TkFzcFBkb1kwRFViWkpEZ3I2SWlHZzNGaVdST25iNEJlbEdMaGItY0hwb0R3WWN6S013ckdIdy13MVZOWVJlOGNWai16WkQwelprX1VTNHByRFdnc2VWN1I2cDQxQ2MydUc2ZHNnX3VNWlNYNW5VanExenV6d2VhTDBNQVdkQjZ4eTdQVjRGVXZBYk0yeG9ESXE5ejNqQWlXSkN0dFdF?oc=5",
-     "outlet": "Bergen Record",
-     "date": "2026-12-03T18:42:00+00:00"
-    },
-    {
-     "title": "The Children's Place closing all stores after filing for bankruptcy",
-     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPZ01uTm1oWnlwUmMwT0ZlUUFOMFl5VWVtdHdkU0tmenlVVktXclducHh0MXJnM0dmYlNvMmZqNTZURWVfWlduaXdSU1BPcldORHNhTGp3ZERwM2lNNXFURGNsd2hnVjYzNWdXQXlOSFNGNm0wWWRRZGRhSkZZSlBnQ0dMNGhycklLN1HSAY8BQVVfeXFMUE9CVjBKQ2d6bnZJZ3pDV0RSU3BQc2tnR1drVHV3UnZySWxKTjc4Sk8zUXdpV2ZXYTM5V3B1eE5pQWJjaVFXVVJGZTU5NGtzU3FPaU1oTlJ6U3daQktUdWpaVm5uN0hZc3BKeXVHRjcxa1RuMmRZbzB5aTU3TmtmTUtJNlM5MWRNeC1BMjFuMFE?oc=5",
-     "outlet": "ABC7 New York",
-     "date": "2026-12-03T18:24:35+00:00"
-    },
-    {
-     "title": "The Children's Place is closing all stores",
-     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQTjlZTXVPbGRsMGdUeW04bFFmWHJxWWVScDhEQ0lyUWhzb1lLSlZJVlhiR0ZhRkgwUktLVWc1V0NhRVM2ME9uMmk0cUp0dTgwTktDcVJvSElfWVNWaVl6VlFBUDJtT25PYkluOENUQXc4QS1QTkJQa3NTM08wVTcwSmhCdFNBdjViMEhiTW4zUjltck54TEZvbA?oc=5",
-     "outlet": "WRAL",
-     "date": "2026-12-03T16:40:08+00:00"
-    },
-    {
-     "title": "The Children's Place closing all stores, including 7 in Mississippi",
-     "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNV2JLVVVVVHpscHVWVG1zZ1lDY0FVUUltODR4Qm1rejItaE9TNFE1M3h4MXd5bzFhN3VoczQ3ZGIwNkxhNDN6djBtdXZubDg2QlNtUkhOS3pub3VrMi1ETFlFSWZ0VFUzSjFfUXBvWkM5S050X3VYU01GenpkRnpRUXl2cE9nX2R4OUVXVmItRlVnN0tSQjR5UWdjRTlnanNya2lTOGI1ekYySzFuZFVGZE1aSW41dFdQWENoNXI3WDFPYzlhSDU0TXlWWTROQTA?oc=5",
-     "outlet": "The Clarion-Ledger",
-     "date": "2026-12-03T15:58:00+00:00"
-    },
-    {
-     "title": "The Children's Place closing all stores after bankruptcy filing",
-     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOdHZDT1dpa0EyamlmQThzb1Z4ZkhnZW9Xck9IY3o1aTBLSDQyT2dUZk9ZWURKbDh6ZEdadmVpRFNqbTJZc3IzNGUwZ3ZqbVdKWmtVek9mbmFXMlV6SkdrRXlMWW01N3J0ci10R1pJQTdjb2xfZzhRRzFjdjc4eXUwYnZnbFZuQS0ycXRRTHpPeUJ5UUc2Z0U5VjRydkVVaDhGQ0lRSkk3UUtHNUJXTHJiTXVPbXdvRUlxV1Q4?oc=5",
-     "outlet": "USA Today",
-     "date": "2026-12-03T14:15:00+00:00"
-    }
-   ],
-   "angle": {
-    "n": 5,
-    "case_title": "Why The Children\u2019s Place Is Closing Store Doors",
-    "hook": "A staple kids\u2019 clothing brand is shutting down locations after filing for bankruptcy.",
-    "why_viewers_care": "Parents lose an affordable clothing option and risk losing the value of unspent gift cards.",
-    "format": "short",
-    "evergreen": false,
-    "verify": [
-     "Chapter 11 bankruptcy court filings for The Children's Place",
-     "Official list and timeline of specific retail store closures by state",
-     "Court orders regarding customer gift card redemptions and store liquidation sales"
-    ],
-    "risk": ""
-   }
-  },
-  {
-   "rank": 6,
-   "score": 31.4,
-   "type": "company_story",
-   "outlets": [
-    "BigGo Finance",
-    "Legal 500",
-    "Napa Valley Features | Substack",
-    "WSJ",
-    "Wisevoter"
-   ],
-   "trend": false,
-   "headlines": [
-    {
-     "title": "Japan's Chidorimanya Honke and 3 Affiliates Ordered Into Bankruptcy by Fukuoka Court; Liabilities Top \u00a52.2 Billion",
-     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1PTWY1bEMzVUhBYlI2WFJtUUp3anFlV0RIdGxORGZuaWxJZUxicDdqU3QyQk9CcmYxcjkyeGVKUXVKaGQtby1rZkROS21QeVBZRDRPU2V1a2NjczBXWUdpWGktb1VOdmE2VGZsRGVnWmZYSG1oWXc?oc=5",
-     "outlet": "BigGo Finance",
-     "date": "2026-12-04T05:35:00+00:00"
-    },
-    {
-     "title": "Full Federal Court Upholds Bankruptcy Notice Over Legal Fees",
-     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNdVlSVzc2YTZid24yc0szRDhPTi0tTm43cDlacTJvT20zaXBOTVptVUotRWJneXBBdy01N080eFlyRmZxazFOQnJRQVpBQmZYaDREZ0hud3V6S21Ebmw1UTV6YlBnYkJxb05MTTlZT1pPXzZBMW9nUW52M1pjVkp3SWloYVo2ZGEwZ0RGMk1jbUVSNFpqUTU4VWtwcw?oc=5",
-     "outlet": "Wisevoter",
-     "date": "2026-12-04T00:07:57+00:00"
-    },
-    {
-     "title": "Delaware Bankruptcy Court Rules That Parent Company's Purported Loan To Subsidiary Should Be Either Recast As Equity Or Equitably Subordinated To Creditor Claims",
-     "link": "https://news.google.com/rss/articles/CBMi6AJBVV95cUxNcHM2ejNZdVNpRjRKNXB4OVNtX0xVTXR6bTVNdFpBVE5DRnJjaklsNGhyWldBcVZyLUlEY2EwZzdnRUV1bGp4R2l2S2FkQWtmUmJuQmFYclMwRV9UazQ1Z21rUHZKRzcxUm1KTlVaSkpYMEY3Ri1FSWJDcm1wLW5JLXh2YWFqTzQyNzFTNmRLSDVRM29tVVExdlJDcW5fajB5RTgxMUEwMHRaOVViOTJpalh3cnNqc3hHcW9HRFNwZFVRQkZFTTBnTl9rNUQzMEtSRG9SU2c5MVJBRGNCU1dkaXd6MEtQZm8ycHB4NDFVLWdBa3ZHd3VRblFNY1l3Z2VocWpuNENJM3d2UTdZZ2hEWmk3bVJIeDZLcW8wWUl5dHV1VEFuNnRJQlRxX0t2enJsTkcxdjF2S2tKZ2Vyc3VjNUx5Tmt3cFJvNmI4eTZiMldnUTZoaFZZNXNrajBvS2JSakhHaE5QMXg?oc=5",
-     "outlet": "Legal 500",
-     "date": "2026-12-03T22:37:59+00:00"
-    },
-    {
-     "title": "EU Losses From 2026\u2019s Extreme Summer Weather Top $120 Billion, Study Says",
-     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNLTRqbWhQTUxRazZiVHJmWjEtOFFTWmFFdTZaa1FFT2R3V1VFaGdTeGoxaDBWcHQ1S0hZSjJ2cFRHcU9MTjg4MXZwUHMyOVVKQ0gxck5YWmpEcjBnQUYydXl6UE8ycXZ0TzhNUTZMV0NyTzA2X3Ztd2JrU3F0VG5Ea2RpZG13S1NldzBWUlNSSGZLd2w5bmtENm00Q1M1VFluVWlIcUlFaVJOVjhaRDR2am13?oc=5",
-     "outlet": "WSJ",
-     "date": "2026-12-03T16:50:00+00:00"
-    },
-    {
-     "title": "Under the Hood: Wine Country\u2019s Distressed Owners Head to Bankruptcy Court",
-     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPVmlmTXkwa2phNnNPVkNWQklkVlpXSUhlVUFHUzlCQmpNSS1xckllUHV3WVdqUzl6TWRKMTA1MTBEaksyOHk3UlVZeHNZUW9jOG00bXFMOG1DZEI3NkVHOXVNcUdDR093OVBTSXVId05ETEEwcm1SXzRtNEZ1RE1UMnB0UENHWlY5YkxHY0NfVDdjMUlmVndEOTBfU3lwY0lIQ3lYTHpkM05WaXZlcF9V?oc=5",
-     "outlet": "Napa Valley Features | Substack",
-     "date": "2026-12-03T14:01:35+00:00"
-    }
-   ],
-   "angle": {
-    "n": 6,
-    "case_title": "From Wine to Tech: Bankruptcy Courts Target Hidden Debt",
-    "hook": "Courts are cracking down on how struggling companies disguise debt before going bust.",
-    "why_viewers_care": "When corporate parent companies manipulate debts, ordinary creditors, vendors, and workers end up unpaid.",
-    "format": "skip",
-    "evergreen": false,
-    "verify": [
-     "Delaware Bankruptcy Court docket and ruling text on parent loan reclassification",
-     "Primary study documentation on the $120 billion EU extreme weather losses",
-     "Fukuoka court bankruptcy order concerning Chidorimanya Honke"
-    ],
-    "risk": ""
-   }
-  },
-  {
-   "rank": 7,
-   "score": 31.4,
-   "type": "billionaire",
-   "outlets": [
-    "24/7 Wall St.",
-    "BigGo Finance",
-    "Business Manchester",
-    "FF News",
-    "\uc870\uc120\uc77c\ubcf4"
-   ],
-   "trend": false,
-   "headlines": [
-    {
-     "title": "Japan Debates Inheritance Tax on Keigo Higashino's Estate",
-     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQdjExX0ZncDlOdVlZQVhTZ1dySmNVeko4R0lEYS1adS1LU0RwcEJCMVlDRDRRNThWQ1FqZzZDU0JXR282d2x4MWNINTJHXzZ6anE0c3IxamRWeEtWcWVXM21FV2UzUzgtOW5QNjFxRTJ3R1E3VnNUZ2lQV0E4TVN4VU8yVU85d0J0bG5YZDBB?oc=5",
-     "outlet": "\uc870\uc120\uc77c\ubcf4",
-     "date": "2026-12-04T00:04:21+00:00"
-    },
-    {
-     "title": "Buffett's $157.5 Billion Estate and Why Inheritance Tax May Be Just approximately $310 Million\u2014Would Have Been approximately $58.4 Billion in South Korea",
-     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5DQ3dpNWRxTjVOaVJrYy0yaE1GNldET0U2cG13QXlVUEpsWVJFemlNZUxSN0JFQkpHMkg3U0N2NFdqWjR3YzNBc1dtMnBHODB4dWg3NDk3eERyYlBPTU9nU3NTbVBFRG5mcTdQU0JvNTJtWFVpVkE?oc=5",
-     "outlet": "BigGo Finance",
-     "date": "2026-12-03T21:05:00+00:00"
-    },
-    {
-     "title": "Everyone Asks Whether a State Taxes Social Security, and Only Eight Still Do. Nobody Asks About the 16 That Tax the Estate or the Heirs",
-     "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPdUhFcVN3STRHUlJ2cVNQZ0NyLTZKZ3lhZWRwRjhZQXM4Y0IwNTdlN1MyMGlQTE9yVG54bXV6eVgyYnNuNF9jMXFjc2VST2VQR05xallUSUI1bnZKcmtNaWtaVms5UTBaZG1YWFlFbWxQc1FDRVYzZmVuOHVGQ21KXzBCcVRTdGpUMjd3OFVoZGZudFg5ZUtQS0IxYnhVX0FTY2tIWFJKcGFxWmpkTkl0Y2s1eUZrdXR2NFhhTEZLc1VhamNtY09jNGo2SVZIbk9wcURnd0xTRm5RSVkwM0I1WXlfQ1RJUTM1RlY1YXp0eEY1eXYzOHY5enBWUERFYVlQcUJ5WXJoR1V6dHptbHVxWFR3?oc=5",
-     "outlet": "24/7 Wall St.",
-     "date": "2026-12-03T16:05:00+00:00"
-    },
-    {
-     "title": "Pension or ISA First? How the 2027 Inheritance Tax Rules Change the Order You Spend Your Savings",
-     "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPYTF4d0huRlUzbG4zQnlFZ29WVklrcS1ZRXc1dms4S0daV1ZOQTdIV0xPcWtla0lORjRSdFFXdmgxanZKM3VBUy1iS3ZpcVhFaFgxQ192R0tHZWNFTERaQUk5VWlXU3BZSjJ3U0REUlFTZlpLUFhjdjl0dGdWVnk2Q1ZUV2dCdmgybU9qblRRcUhFZVVtNGozV1duM0drR3ZnTUQ1dl84WGY3cS1lMkRwbUctV1NlTXJkQWhqLUZfdEpMbXdSbTR2YzV3b0NzbDVSNFZlS0tIZFoxYWxD?oc=5",
-     "outlet": "Business Manchester",
-     "date": "2026-12-03T15:58:34+00:00"
-    },
-    {
-     "title": "UK Pension Inheritance Tax Reform: Redmill Advance Warns Advisers to Review Estate Planning Strategies",
-     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNOEQ5UFVsT0FaNmNIckNsbXh0TlluVVZYNEhNSkZUSE1ld2wxejUxNXVhWHVaQ0gtM2VESkNlYmZHQ2FiM0llbllqOFRwMmE5aTlPMXRSWEY2VWllLTdYY3ZKRzJqYXowb0VxOFpqMjIzNDZZc0tJbWJ2dDIzN3lLaXBIblVMS3JUOTBLQ0JYbDBub2V5OVRIVW1vUEJtVU8xYVN6THNpSm01OUdQeW4yakV3RQ?oc=5",
-     "outlet": "FF News",
-     "date": "2026-12-03T13:23:43+00:00"
-    }
-   ],
-   "angle": {
-    "n": 7,
-    "case_title": "How the Super-Rich Avoid Billions in Inheritance Tax",
-    "hook": "Warren Buffett\u2019s massive estate could face a tiny tax bill while ordinary inheritance rules get tighter.",
-    "why_viewers_care": "Tax loopholes available to the ultra-wealthy leave working families carrying a disproportionate share of the tax burden.",
-    "format": "long 12-18 min",
-    "evergreen": true,
-    "verify": [
-     "Methodology and estate planning structures behind the $310 million Buffett tax estimate",
-     "Official UK Treasury policy documents on 2027 pension inheritance tax reforms",
-     "State tax statutes for the 16 US states with independent estate or inheritance taxes"
-    ],
-    "risk": "Avoid providing tax structuring or legal advice to viewers."
-   }
-  },
-  {
-   "rank": 8,
-   "score": 29.3,
-   "type": "markets",
-   "outlets": [
-    "Forbes",
-    "IndexBox",
-    "MONEY",
-    "Money Crashers",
-    "NerdWallet",
-    "Realtor.com"
-   ],
-   "trend": false,
-   "headlines": [
-    {
-     "title": "The Fed Sets Short-Term Rates, Not Your Mortgage Rate \u2013 Compare Today\u2019s Quotes",
-     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1sWkgxTkM2Umh0QmJDeXktQXV4UXUyY3NxZ3lEMlBUMW96LXhnYVVnb3RpT3lfVGx2LXYwSjI4TEY3MHhEczZsSjAyNGZXenFmdUM4SGkwdDVKenpPSFhLaXd4dG16eFE?oc=5",
-     "outlet": "Money Crashers",
-     "date": "2026-12-04T01:20:00+00:00"
-    },
-    {
-     "title": "2027 Housing Market Forecast: Buyer-Friendly Shift, 6.9% Mortgage Rates - News and Statistics",
-     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQN1FyOVJXY2Y5dTJ3UmtCMmpybkhZeV9CZjdnT21zWnhiS0N6dm4xLWNwT00wazItdTlKeWZqY09CaG9NWFhYV1NaNVpvLTNzTFVLMzJVMDhCTWtfQlpmQnFXSFA4bkFJenpXbGRNVWJlUXlDVDBEOUtURFBzVkhMTmxNSi0xRGVITkZBbVFtR3JSaWZOUDlIODF3R2twTVNidzBtNjNJVlZSejluamFIcW9R?oc=5",
-     "outlet": "IndexBox",
-     "date": "2026-12-03T18:53:40+00:00"
-    },
-    {
-     "title": "Mortgage Rates Are Stable This Week, but Could Head Higher",
-     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9VYWNHQnFlMmtmLWFQb2ozWC1yTUw2cmtEbmdHTlVuOElpWmd0eV9hLW1Pejc5ODRBV05YcHhSTnM3S3VWNUZCR2ZibndMZDhETkpibGNWcy1LS2FEQkptUFBnYWdCMkt4TGpneXJ1VUtzM0VlZGRlR0JpRQ?oc=5",
-     "outlet": "NerdWallet",
-     "date": "2026-12-03T17:42:19+00:00"
-    },
-    {
-     "title": "Mortgage Rates Hold Steady as Markets Await Fed Decision\u2014Offering Stability for Buyers",
-     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQMEY5RHQtLXMxcEpPQlZYSHlCTEl0VThNcVNZSFN2ZFM2Wm9PS2VmT09vaTl2QUozWklqazhySXlyTXZPU3V3LXpidG9vZ0loMVlzOW9mbW5Oa2J4N3BfazRtc01KeHVpNlZQaHRua0MybTZKbW5sWFpzRDJrTzFVcWtuWQ?oc=5",
-     "outlet": "Realtor.com",
-     "date": "2026-12-03T17:00:07+00:00"
-    },
-    {
-     "title": "Mortgage Rates Today: 3 December 2026",
-     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9RNjQ3M0x3M1JqQ1BhbVFVRFlhWXpMMHhvVnBjWmdNY1RtdkhJeTBXSlpUOTUydnI2ZU5XMnd1d0RaM3FRX2lGaDV6NkxoX2FvMUtDUnFpRkhWNXFvUTkwSENQZnhxYUU2azFn?oc=5",
-     "outlet": "Forbes",
-     "date": "2026-12-03T14:38:00+00:00"
-    },
-    {
-     "title": "Today's Mortgage Rates: December 3, 2026",
-     "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5rdmpsVUwtTnZNcjlIbUQ5a0oyZDlUSV9IV1ZYQy0yOHViOEttMVlsTXlfUVEwcXBibVcycFRJZTY2WEhfM2Voby0xbVpIVUtMZ05j?oc=5",
-     "outlet": "MONEY",
-     "date": "2026-12-03T13:13:00+00:00"
-    },
-    {
-     "title": "Current New Jersey Mortgage And Refinance Rates",
-     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5HYjNhaW5VclE5MXRMNHRqd2ZsVHBWWkxNM1ZRbHBZRkR2dHBwRGpQNXY0ZXNpVDliTjM1YjEta2FURnhiSmNJNVpDcVlDVm5vWTNGSW9ld0JsbEotVkxKODNNa0I2ck5venhFWk54dnZtN2Y2?oc=5",
-     "outlet": "Forbes",
-     "date": "2026-12-03T12:30:00+00:00"
-    }
-   ],
-   "angle": {
-    "n": 8,
-    "case_title": "What 2027 Mortgage Rate Forecasts Mean for Buyers",
-    "hook": "Forecasters expect mortgage rates to hover near seven percent, shifting the playing field for homebuyers.",
-    "why_viewers_care": "Persistently high mortgage rates continue to price first-time buyers out of affordable housing.",
-    "format": "short",
-    "evergreen": false,
-    "verify": [
-     "Publisher and economic model behind the 6.9% mortgage rate 2027 forecast",
-     "Current Freddie Mac Primary Mortgage Market Survey average rates",
-     "Federal Reserve economic projection summaries on terminal interest rates"
-    ],
-    "risk": "Do not frame forecasts as guaranteed real estate purchasing advice."
-   }
-  },
-  {
-   "rank": 9,
-   "score": 29.2,
-   "type": "markets",
-   "outlets": [
-    "Insurify",
-    "Norada Real Estate Investments",
-    "Yahoo Finance"
-   ],
-   "trend": false,
-   "headlines": [
-    {
-     "title": "Home Sales Hit 16-Year Low as Rising Insurance Costs Deepen Housing Market Slump",
-     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOZ0g0dzlDZ2ZTb0xWWlIzWFlIWmhTd1VUWFFkVXBWZGs2NXlUdS0xa1JoaVVrandQcEh3VWpScmw1cllnSVhIZnJXcmZkelFEc1pvUE5naWRwQk5PQkFPdDR6OExOa3BHak9ydlNaRGxXYl9hOWM4UU5IV05UN2RIS1ZrRnBOU0ZWZm1B?oc=5",
-     "outlet": "Insurify",
-     "date": "2026-12-03T19:00:00+00:00"
-    },
-    {
-     "title": "Pittsburgh Housing Market: Home Sales Fall 10.6% in October 2026",
-     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOdzY3QVFNZzhBRFp3TjZkcmZFRzNIdHVCX3lZN3pDZTlxcFdvSHZ2ZWl1Y3ZiLW03eGEtM1ota3M4eERQRHc5dUk3YWd6SHhMM3owR2NkVHVzZUVHRnd5dEdiaDhqY0RsSjhRenR6NHNKOWZRdHB3VXpGR3owOFhGZGRnVXNFbHhfMXRPdV9MdlktNS1QVVdMWl9INEtibVY0aS13cjJUekZsQQ?oc=5",
-     "outlet": "Norada Real Estate Investments",
-     "date": "2026-12-03T15:39:26+00:00"
-    },
-    {
-     "title": "St. Louis Housing Market Cools as Home Sales Fall 11%",
-     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNSXZPT01PRGxRZXN1dFY1QTFvQkdVWmFCWjR6RE1wLWxCMk01bTJSZmV0TFcyLTJRbmw3NW54eXN6b3pzbjJ0dklHODZ3ZkZWNUR5QjFVTEZyNWN5QllJVFUybEJDeWFCQ3pmeGlmNU9TUFNLY1NVZjB6Y0trSG9qMlVySlVFdjZ2MHNSSEtmRjhvSzQxMWdZcVVQQQ?oc=5",
-     "outlet": "Norada Real Estate Investments",
-     "date": "2026-12-03T15:34:26+00:00"
-    },
-    {
-     "title": "Bitcoin Crashes Below $54K To Two-Year Low, $1.8B In Crypto Liquidations Hit Traders: Arthur Hayes Says \u2018Rip Up Your Charts\u2019",
-     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNamNtb3h6SFIxNHViWmQ3WDFpblhlYnRNRFM2VmtiV0M3YkVBSVFpdTg0dDVILTRUaGl2cGJadkxFczNyeXZ2T1FIMzlZcEd2VzZ0SVNuNXFQdFF1enVEUWw1YnNXdHFSNTkyaTJkcjNLZTUtMFVnNzlJSFBSZ3g0MDkzeHNlVTl5NWZxNUJfa1BLZTRISkE3SlBB?oc=5",
-     "outlet": "Yahoo Finance",
-     "date": "2026-12-03T11:34:08+00:00"
     }
    ],
    "angle": {
     "n": 9,
-    "case_title": "Rising Insurance Costs Push Home Sales to 16-Year Low",
-    "hook": "Home sales have plunged to a sixteen-year low, driven by a hidden crisis in property insurance.",
-    "why_viewers_care": "Unprecedented insurance rate hikes can derail home sales and drastically inflate monthly housing payments.",
-    "format": "long 12-18 min",
-    "evergreen": false,
+    "case_title": "The 10% Interest Cap: Could Your Debt Vanish?",
+    "hook": "Congress is debating a 10% cap on credit card interest\u2014here is what that actually means for you.",
+    "why_viewers_care": "A 10% cap would drastically lower monthly payments for the 45% of people stressed by holiday debt.",
+    "format": "both",
+    "evergreen": true,
     "verify": [
-     "National Association of Realtors data showing home sales at a 16-year low",
-     "Insurance industry figures quantifying the correlation between premium spikes and deal cancellations",
-     "Data sources tracking the $1.8 billion crypto liquidation event"
+     "The Congressional Research Office's specific findings on market impact",
+     "Current average credit card interest rates in the US",
+     "The specific bill number or legislative sponsor for the 10% cap"
     ],
     "risk": ""
    }
   },
   {
    "rank": 10,
-   "score": 28.6,
-   "type": "billionaire",
+   "score": 31.1,
+   "type": "markets",
    "outlets": [
-    "Barron's",
-    "Funds Society",
-    "NewsCord",
-    "TradingView",
-    "cwibc.co.id"
+    "Boston Herald",
+    "Bozeman Daily Chronicle",
+    "Breaking News, Latest News and Videos",
+    "FXStreet",
+    "Facebook",
+    "Seeking Alpha",
+    "Yahoo Finance Singapore",
+    "\u0634\u0628\u0643\u0629 \u062a\u0648\u0627\u0635\u0644 \u0627\u0644\u0625\u062e\u0628\u0627\u0631\u064a\u0629"
    ],
    "trend": false,
    "headlines": [
     {
-     "title": "UBS Report Finds Billionaire Ranks Top 3,000 as Wealth Hits Nearly $20 Trillion: 10 outlets compared",
-     "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOUzJBRl9uZmdlWGVCOGtfSTZBeWZZcldLcTY0VFhGV2F5dUt6dTAyaDl0S3BoczFDb3RKYXhaMjFGSXhPTEUtMXNwQ1NpX1Q5NURQVkFpOGFwdzJuSGh6V2ViZjFWSlNnNlVYVlE0T011TS1XZnB4dEcwTHQyQkhuZXVmZ2xWb1BOczl1OTlyRWJUNDkwWkdlN1IzbENSZzFaMWpWRUg3MVZJRjJscXlFN2VBZVpfV0wweUlQSEV4dDZQTGpNMFh0b1BoaFczNDhiN2pUSkptM1ZyU25LRTM1SnRmNlVydw?oc=5",
-     "outlet": "NewsCord",
-     "date": "2026-12-03T23:24:22+00:00"
+     "title": "The Federal Reserve has a new problem brewing in the bond market",
+     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNN2xwa05XRkh3eUVrdXVmQU1wTmZKeTF6bi1VckdpZGU5OFU2QUVyaXBMTGNYRm5EUWhxWjZVQ19sUVY0N2RTX0FpSFYxQlQtMFlCbTNOUFhWeVhYeE5ZOW13TWRwOWwyS2ZHbHVvbFNSM2ZlaUR1ZENBeEtaWW55V2MtTmk1aWxlWHpwSQ?oc=5",
+     "outlet": "Yahoo Finance Singapore",
+     "date": "2026-12-04T18:47:00+00:00"
     },
     {
-     "title": "UBS Reports Record Billionaire Wealth as Investors Target AI",
-     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9zVzRkYUJDbnliR2xucG15TXIwQTVFeV9sOWxHdFlIZXJ4OEYtVXd6Q0gtbDRyN3R6WnJWMDVHSU5wRkVuTU9oR21xVmxCVEFTYkZicFZxUlQ4M20xS0xrQlVwTEg0TVk3QzBveg?oc=5",
-     "outlet": "cwibc.co.id",
-     "date": "2026-12-03T21:04:00+00:00"
+     "title": "The Federal Reserve to update its interest rate policy next week amid inflation and home sales reports",
+     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNSEFtSVkxZXFTSm5OeVRmcF9CZWU3TXJjN2dkOTRKTzZqU2R2RUlZN3M1Ni1MUFA2VS1pTUx4bXBYWDl0cGJyZk1pZTRxQnFxNDlfdkUyWS05Zy1ubDZ1ZlJSZXJwSzNYZjVnWTNONWNiMkdFc3VhMDBfTmRtODIxYkRKRnVRNE9fQ0E?oc=5",
+     "outlet": "Boston Herald",
+     "date": "2026-12-04T18:02:42+00:00"
     },
     {
-     "title": "Billionaire Wealth Hits a Record: Reaching $19.7T",
-     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNNHp6LS1oZ3VheGxVNEVzMGlpNnkzZG84ZTdPUGFoa2xEd2VPVVpTMml3SnRZQXdZelUxd2hRelVTU1pMWGo2dUh4eV9fZmJORUljaklvZlZRZ3IzMFNQYUNWd2c2aFppWXFCLWE1cHZxVElydzhqVm9sLVo1dHpTTjF6emdkM1lIWDdzc0dNbXItMUVzZXc5YnpR?oc=5",
-     "outlet": "Funds Society",
-     "date": "2026-12-03T17:06:59+00:00"
+     "title": "3 Things To Look For In The Federal Reserve December Interest Rate Decision (NASDAQ:IEF)",
+     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQUWRwTzduR2xUMHptR25jdmJFVzNxM0ZTeXNXY3RIaVZVamtnOVdBa01QM2JWYWdrQ0FRSlpQdEhBRE9hRnVzSUlqakgxZ01fcE5MX0dCZ1BJV0JTWnVoSWRHb0VLM19hVWJIeHZfNzZfTGxCRERxdDVfNWtlbXY1VjZSeEJNXzAzQUJsRngxVVZQMVRLWWRXWk83OXdHbkJtcnhRb3hSOTk4dEs5TVE?oc=5",
+     "outlet": "Seeking Alpha",
+     "date": "2026-12-04T17:10:37+00:00"
     },
     {
-     "title": "Billionaires' Wealth Surges 25% To Record Level: UBS",
-     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNQi1zUWxEbGZLTXQzYXB2MW5mR3dJdmZPV3MwT2JsQkxBdmplczhGMjdidFJvWWFibW03NmtfOTk3LXdON1pnQVJXWmRkVXd0ZW56enQtZkV3VVFuUDR6TkV4bDBRM3dsTTE4bE9KTjNkcHZSU25OUzdySXkwSGxNVlhEUDUzVTJ1dW5ndTJfdFI?oc=5",
-     "outlet": "Barron's",
-     "date": "2026-12-03T16:15:00+00:00"
+     "title": "The Federal Reserve updates its interest rate policy amid inflation and home sales reports this week",
+     "link": "https://news.google.com/rss/articles/CBMiowJBVV95cUxOajlacklLLTR4NndmRVptcHZTTHp0Qy1NcVpCeVM3RV9GcnZpb1BaenB6X05sX1ZYMTZsS2JmRTJmVkdIMWJTZ0xNWGFHNmFWaVZ0dU5XVE00SzJGeXBfLVZBMW9IM0NBOWxMUjdVQzNrNjdrendJVU5RaHg4UkppbkI5RUxBbVYxOTZZLWJ3ajJfdEFqWE9QWVRQc1k2Nmx0UWpQUUFwbnZaLWRzd3dSWHpJMldPRXdMMVZBekpwcjRhVWROdTVINFN0MkZoU0xXMDFsSmtYTlltLVppRWZEa0UwbHRsR3Y5eEh0cEttQzNCeXlaUkNxbVFSczdDaktWeXZMRGY5R0VJMzBEeTZqeEx2dE91SUpWOUFUdl9tWkM5dTA?oc=5",
+     "outlet": "Bozeman Daily Chronicle",
+     "date": "2026-12-04T16:28:28+00:00"
     },
     {
-     "title": "Chubb Survey Finds Majority of Affluent North Americans Have No Estate-Transfer Plan; Nearly Four in 10 Lack Cyber Insurance",
-     "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxNMXVIRmltbHlXMU9mdHpuY0I1STB0ODBlRFdYRFUwR3JmRkd5OUFrNHJmbnpwYWxCdDFPQ0R0REFXUGpWTzZibmRLTGduVG5fUngtVnI4ZC1Md01xaHF6MFdJZjlzVE5sMVhLUWxnQzdEVmtMYnZoRWx0QTFqbHZDMUI0RVY1RC1wSmZKeFdQYkpTTi1tWkxBVlFmcXY4SHgtQWZBX2dNWVNqbE4zb3BZUmZia3NUWFhsVjFzeF9RdTNaU0RBa2piSVlnY1d2S1dES21YQjNVMzZOZmhVcGxPc0lySTc0bjlzZjVmZkFneFBZcHlFOXZTNFlhN3VodnN6X3oxYUk3RkRkM0hNYnNGalZn?oc=5",
-     "outlet": "TradingView",
-     "date": "2026-12-02T14:00:00+00:00"
+     "title": "Federal Reserve: Strong growth could fuel more rate hikes \u2013 Nordea | FXStreet",
+     "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE4yYmtYcDhkNnVnd2pRTUVPTDh5a0ZSYzJlNnl1MGMzcVFoMExGak1ibnVBejZndEU4NlN0b0h1VEJLVm9MWWlfQWlUZWRhYW8xZjBB?oc=5",
+     "outlet": "\u0634\u0628\u0643\u0629 \u062a\u0648\u0627\u0635\u0644 \u0627\u0644\u0625\u062e\u0628\u0627\u0631\u064a\u0629",
+     "date": "2026-12-04T13:29:09+00:00"
+    },
+    {
+     "title": "Federal Reserve: Strong growth could fuel more rate hikes - Nordea",
+     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPdVA3VHMwM0dnOEQ2enhzbHpGNURmNFZWb3lxbkxRV0s2Y0ZhOGRTQmFBeUFZU2llcXlzT0RKaHdjUUplM1dHMDhVcm40QjVyc25XOWktSWFUMXJOR3EzdEQwZkdnWTBnR01TRkxTQVdZMjZvbGg2Y2hlWmswdkZGT1pIZ2ozUnNWX1JhQ2FqLWVrODIwc19QUWVqREk2dU5IRGJDdVpJdmpuZw?oc=5",
+     "outlet": "FXStreet",
+     "date": "2026-12-04T13:23:54+00:00"
+    },
+    {
+     "title": "The New York Times. . President Trump said Kevin M. Warsh, the chairman of the Federal Reserve, called him to laud the strength of the economy ahead of the central bank\u2019s policy meeting next week, at which officials are expected to raise interest rates.\n\nRead more: https://nyti.ms/4zZLfRS",
+     "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOUDNrdFQxZUgxSmpuV3FiYzdUYXFvc1pmNTY0ckpjRlEwM0RCOTIxX0tOd3E2ck9xS0w0ZWxoeVgzaFVMdU1nTndTY09mUlZTQk5oRmxQNHhCQmRidERtdzJYSUJ4MFUwRkZxTTdIRElFSUttRWxNbjhjNWlWRzc3X090YlpCNmFYazRHdi1HM2RwTjA5YU1ILWdIb2twcTdVX2RfZnFKeEJLd1Z6aEpJQkVHd3l0Vnh2WmdVMVhJbk1mV0lJUlBleG1XcFFudXJCNHJkSQ?oc=5",
+     "outlet": "Facebook",
+     "date": "2026-12-04T12:15:04+00:00"
+    },
+    {
+     "title": "Trump says Federal Reserve chair Warsh reached out to praise economic growth - ABC News",
+     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQSXBtUmFYaXJEY2xBOWh0cHk5b0JIdEZLLUx4eTIwZUhwNXQ1VDV4VWFRYXRRNGpyd0ozbW94U01yS21ZNVp0S0pwY25waU1xMTFxS3RCNlJwRGd1aGZQdDk5U3A2endJQ3YxVlR2THdLdG14cTNFbXdCTWdxQUVxX0UtYUppdUFvZlJUUXI2MG1RX09DM0V6X2xxaXRqWmUzTVpTb3lnWER0Z9IBrwFBVV95cUxQOFBKY0FvMldDTE42enlPS1RKZkhFajhnbXc3ekxYMGpIdWVYNzA1dW5MeVZ0LThGeDV6SndIZ191cWJnVGdlYjZrb2w3Z0ZaRWs5Ukc0SF9XQVIwWC15N1ZDcERuaUEwVGhMRi13RWFvS041NlpLZnMwY1JVd1ZqYl95SHl6V19IcXRDTHNHYjEzT3BhRUhOR0FETXZmcVRmR2l5eXlYTUtWaHoySzM0?oc=5",
+     "outlet": "Breaking News, Latest News and Videos",
+     "date": "2026-12-04T07:48:11+00:00"
     }
    ],
    "angle": {
     "n": 10,
-    "case_title": "How Billionaire Wealth Surged to a Record $19.7T",
-    "hook": "Billionaires added trillions to their wealth this year, powered largely by the massive boom in AI.",
-    "why_viewers_care": "Rapid wealth concentration can accelerate inflation in asset prices, making housing and investments more expensive for everyone else.",
-    "format": "both",
-    "evergreen": true,
+    "case_title": "The Fed\u2019s New Bond Market Problem: What Happens Next?",
+    "hook": "The Federal Reserve is meeting next week, but a new problem in the bond market has them worried.",
+    "why_viewers_care": "Fed decisions on interest rates directly impact everything from car loans to savings account yields.",
+    "format": "short",
+    "evergreen": false,
     "verify": [
-     "UBS Billionaire Ambitions Report publication and calculation methodology",
-     "Exact count of global billionaires cited in the report",
-     "Chubb wealth study findings on affluent estate-transfer readiness"
+     "The date of the Federal Reserve's December interest rate decision",
+     "The specific 'problem' Nordea identifies in the bond market",
+     "Latest US inflation percentage reported in the most recent CPI"
     ],
     "risk": ""
    }
   },
   {
    "rank": 11,
-   "score": 28.0,
-   "type": "billionaire",
+   "score": 29.6,
+   "type": "company_story",
    "outlets": [
-    "Investing.com",
-    "MLQ.ai",
-    "Startup Fortune"
+    "24/7 Wall St.",
+    "BigGo Finance",
+    "Coinpedia"
    ],
    "trend": false,
    "headlines": [
     {
-     "title": "Nscale reportedly pushes IPO to 2027 with $30 billion still to raise",
-     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPblVTOWRtbFk4Rm5QcXF0YUpDQXZSd2tsbENzY2pybXlOU1RFUWx1bWVaanJoU3BMY2N3dFFGekZPdHZhYmZvYUk1TmtXZGF0eUpHRVZUZkVPSWhXY0NBZ3hOT3N0VTVHVjNQTnVkNnRZY0pHNmJmaXZWU3RJdFM2OVRNMEFjcjBmUE9ydEpDamUxZw?oc=5",
-     "outlet": "MLQ.ai",
-     "date": "2026-12-04T07:05:29+00:00"
+     "title": "Bernstein's Douglas Harned Says SpaceX Could Double to $268. Today the Stock Is Down 5%, Back Below Its $135 IPO Price",
+     "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQcWs2ZXlTTksyZlkzYzBRNHFsMGxHZGZsREFFUUt3a2c4Z2tDaEpiSVAtSV9qS1UzZXlhQkpBRV9rdGFyaWRTX0ZfQWpEeVN5S2lfaWE1ejl4V0c3czlhbmkyajNnYXR4ZlNwUUNGdFVKcXE2cUtBejFNMElZYW83NWdBMENXQ0hRY0tuYnN3a2hjQmNHZEhRUlZvVkxOVkRXTFUtMXpxbXFINko4OEtLMnBNQWhEcnBLdGFGbHlINWY2U09YalFMQllBOElwYktILUQ0djFhTGUwQmI0Q1dKLUVYTmdiWWF1a1BHag?oc=5",
+     "outlet": "24/7 Wall St.",
+     "date": "2026-12-04T18:02:00+00:00"
     },
     {
-     "title": "Nscale pushes its IPO to 2027 as a $30 billion financing gap looms",
-     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOd0dmZEdNOVBfZ0dhX2pGclhKQ1RUYzFHLUM4UFJZZW9ua3o1WExfTEE3TnNLZ3Ytd0dKSGVtMFlRU2RMZ0J3LWpUMkxYUGcwQU9BOUFoU1pCVlVBWXlKTWZrRkJUZjczdjFMZnBZM0xXSFd6WWZqZkNabXh0cERzRnF6a1NKVWN1NXMxQTVuY3I5WkptQUpUaw?oc=5",
-     "outlet": "Startup Fortune",
-     "date": "2026-12-04T01:50:21+00:00"
+     "title": "SpaceX Stock Premarket Today: SPCX Falls Below IPO Price On Merger Doubts",
+     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNN0VuRjlFTWc5NmQya3dXMEMzSGllcWpwcU5OTEhxZkI2MEFDR0UweEFFOVVuVnpuYy1lRGRialZsZXhkZ01HdXZhbDR1RV9NNldOc2lPS2o3V0VaM0JfMzhIM0xTMlYyVTJNWUhVNEl6VGZXcWtOTFhyZ3NESGJMTHRfcVhTVFAzLXNmcjYwWV9lQzFIZkp5TnpfczZwRUFkZWxqOW5tbFVESWs1bHM0NUJR0gG3AUFVX3lxTE9GV01TemYtcF9HUFRjVXZjc2J2ZmtXUlV5MmVYb2VDVEE4NndiVmNOM2VRT283eVVOb19NcVN3VndEQlEtVW1VeTcwOFhvOGVUZ0pieWJOSGNrOGEzRG4zd3lyNmZaemQtaWZUZ2lURVc0aGkzTnhoUXg2Yl85a2ZZbTkydGxtekFfVkttWU1qSEI2eFVjTW9NbTViM1hzdFR1Y1lvRlVCZ3Q2cFViZ0xtMmU0bm5aWQ?oc=5",
+     "outlet": "Coinpedia",
+     "date": "2026-12-04T11:01:02+00:00"
     },
     {
-     "title": "Nscale delays IPO as $30 billion funding challenge grows, Bloomberg reports",
-     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxObF9aWFgyZXZiaWJNY2RyWGJ5dGJoeUw3QTMzSEVCelRXTVhtUHF5Z25Ndk83WVl4SWQtRkR0SGNNSUswMFlUTnY1cWNXT0I4Q1BVWGZuR3kwdGI5TVhqcld0MkhacFdoN2VlY3plNkxoSVlBTHhVWngzRFFrYmxxT09vX1VXN0hadVpaNl9XZC1UTV9Nb1VlOUFieUM5cmpwRmNPUlZmMlN2S0pQVEZRRVlDQWtUZ3JZMnNUc2J2a05mYmlZUXBCRUFR?oc=5",
-     "outlet": "Investing.com",
-     "date": "2026-12-03T16:47:44+00:00"
+     "title": "South Korea's Newly Listed IPOs After One Year: Shares Trade 43.9% Below IPO Price on Average",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB5UUlqWGJnRXFRaWx6Y2VrSS1wZkNPMTRKUlVtZEhWb08za1k2ZzNicEZyTlNIUC1TSjNlbjYzT2tDeEItVzRka3I1ODdOUnFwVllxdm0zZDk3UmNCYW1zaVhRVTlJeXdRWW5jMmNvdEZfZEF5ekE?oc=5",
+     "outlet": "BigGo Finance",
+     "date": "2026-12-04T05:25:00+00:00"
     }
    ],
    "angle": {
     "n": 11,
-    "case_title": "The $30 Billion Funding Problem Stalling AI IPOs",
-    "hook": "An ambitious AI infrastructure firm just delayed its IPO because it needs thirty billion dollars in cash.",
-    "why_viewers_care": "Massive capital shortfalls in AI signal that tech valuations may be overheating, posing risks to broader market funds.",
-    "format": "short",
+    "case_title": "Why SpaceX Is Falling Below Its IPO Price",
+    "hook": "Even Elon Musk\u2019s SpaceX isn't immune to the market\u2014shares just dipped below their initial price.",
+    "why_viewers_care": "It shows that even the most hyped 'unicorn' companies can lose value quickly in a volatile market.",
+    "format": "both",
     "evergreen": false,
     "verify": [
-     "Bloomberg reporting detailing Nscale's planned IPO timeline postponement",
-     "Nscale's public financial filings or capital expenditure projections justifying the $30 billion figure",
-     "Underwriter statements regarding market conditions for AI infrastructure listings"
+     "The current trading price of SPCX vs its initial offering price",
+     "The average performance of South Korean IPOs after one year",
+     "Bernstein's specific valuation model for the $268 price target"
     ],
-    "risk": "Avoid making speculative investment assertions about pre-IPO companies."
+    "risk": ""
    }
   },
   {
    "rank": 12,
-   "score": 28.0,
-   "type": "markets",
+   "score": 29.4,
+   "type": "prices",
    "outlets": [
-    "Forbes",
-    "The Mortgage Reports"
+    "Sharjah24",
+    "The Straits Times",
+    "WION",
+    "\u0633\u0627\u0646\u0627",
+    "\u8054\u5408\u65e9\u62a5"
    ],
    "trend": false,
    "headlines": [
     {
-     "title": "HELOC Rate Forecast 2027: Will HELOC Rates Go Down?",
-     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9FemJBaFVnenRnU1FIY2NEQzZpN3R1TWtWWWlQODJuVkFJeWkyVFB6N3B3aldDTENpWlRvR0p5VnMzSTU4R0NaYzhIYy1MZk5hWm1tY0dld3lERXVoZDk5N3JFZHBvR3gx?oc=5",
-     "outlet": "The Mortgage Reports",
-     "date": "2026-12-03T16:05:02+00:00"
+     "title": "Extreme weather costs Europe \u20ac112 billion, fuels food inflation",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNUlJwNVhfeUk1SF9pUE1WalpKYkhrY0ZrenZVV0lFdXRjczU4THMxSnZ6Rm5QaU5FclZIX3RsV0UycFQ4TTREUi0wZnozcUs4anFLRUFfOWFfbWk0cWVwSjk5ZWh6d0cyUHVfMXpqaF9nMGwxTGtRWmhURVl0eWRtUVdpN1o4Z2x4UkNIVnpFTTJxT0l1RHdKQ3BKeUpTb0g5UUpOUWt0bE8?oc=5",
+     "outlet": "Sharjah24",
+     "date": "2026-12-04T14:08:06+00:00"
     },
     {
-     "title": "Mortgage Rates Forecast For 2026: Experts Predict Whether Interest Rates Will Drop",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9kMlJHRWhRY2owbnpsZWhWOHVVZFR1ZmM3NzhqTUVEVnpHR2xlMHp0QnR2eXFwV2wzQ2FMbXZTN3lTLUJ5OHgxdnk0S3Z2Q3hEQ2pEYW9xcWhrRktVS3B0RXB0NkdnM0hPMzBReG5neWZ1TTdvVWs4bWgxdWFNUkk?oc=5",
-     "outlet": "Forbes",
-     "date": "2026-12-03T12:30:00+00:00"
+     "title": "Extreme weather could cost Europe S$157 billion this year: study",
+     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPOWN4bWVhaFFSUXpoOFRSOWlSMm5qanBmSFVVb2Q1TzFsd0J1RE9EM2VfY09pcGVCUWlfV1YyblUtcTJHQTRtQnZ2TzFDMmhLc0tiVHJHMVhEYW5mVkRfUE9Sc3VwZXcxYWc5amRzQ0wyU2lLNW85M1lpeXZ5UHM4Ni10Rng3WDZNSHFYR2U1SFplX3AzbXNkWEQ5QXZoQQ?oc=5",
+     "outlet": "\u8054\u5408\u65e9\u62a5",
+     "date": "2026-12-04T11:58:24+00:00"
+    },
+    {
+     "title": "Extreme weather to cost Europe \u20ac112 billion in 2026, study finds",
+     "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBmQVFaVHVtVXF0bEFDcTB6TU5VOGVSb1N2akcxM2FGV1dGZHZkc2tvdjhTWHl2b3BfMER1bTRBcHFpSHliY21IWnBHTjY?oc=5",
+     "outlet": "\u0633\u0627\u0646\u0627",
+     "date": "2026-12-04T08:59:14+00:00"
+    },
+    {
+     "title": "Extreme weather to cost Europe \u20ac112 Billion in 2026, losses could triple by 2030",
+     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQWEYyaHRKanI4NXJkZE5MVmhSb1ZjWWVBMXo4ajRQazRoQld1NlFKaEdIcjhGMHFnWVFXbndsVjVJOG1zRk5EZHQ2QlRrbFhaOVROVHNGNjJmcTNzRzNaSzZWcGJtSGQ4SnFPUkRLS2NKS01FOGJDcFZPSHQ1czlyeDE4anlCVllOSU9Md3J0WDJ3UEZ2SVpCdjNtXzFwR2pzZl9YQXVzYzRueTVGRE1wTUF1QVJZR01xMzFmX3pMMFc?oc=5",
+     "outlet": "WION",
+     "date": "2026-12-04T08:29:00+00:00"
+    },
+    {
+     "title": "Extreme weather to cost Europe\u2019s economy $157 billion: Study",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNbXdTSmNXYzctdmFhdlVEbjVaNTZNWkdjbHJSWkx1NG5iSmtONGc1ellrX3d4d05tbXE2VWg4anQtbDg3V2piWU9vd2VnUTVUVjU0MW04c3g1WnZ2UV90NEs5Z0s5dGY2cG9DQWVYQzNIUkhWeWpQNE8yb2dfWWdKRFoyYnJLZTBTZnJLLVNEc0lhR3p0ZGVDTDB4OW1Iakg4?oc=5",
+     "outlet": "The Straits Times",
+     "date": "2026-12-03T23:49:00+00:00"
     }
    ],
    "angle": {
     "n": 12,
-    "case_title": "Will Borrowing Against Your Home Get Cheaper Soon?",
-    "hook": "Homeowners relying on HELOCs and mortgages are waiting to see if borrowing costs will finally drop.",
-    "why_viewers_care": "HELOC rates dictate whether using home equity for debt consolidation or repairs remains financially viable.",
-    "format": "short",
-    "evergreen": false,
+    "case_title": "The \u20ac112 Billion Bill: How Weather Is Breaking Your Budget",
+    "hook": "Extreme weather just cost Europe 112 billion euros, and you\u2019re seeing the bill at the grocery store.",
+    "why_viewers_care": "It explains why food prices remain high despite falling inflation in other sectors.",
+    "format": "long 12-18 min",
+    "evergreen": true,
     "verify": [
-     "Federal Reserve benchmark prime rate data governing HELOC interest calculation",
-     "National average rates for HELOCs published by Bankrate or Freddie Mac",
-     "Consensus economic projections for mortgage and home loan rate trajectories through 2027"
+     "The specific study or agency that calculated the \u20ac112 billion figure",
+     "The top three food items most affected by European weather in 2024",
+     "Projected economic losses for 2030 mentioned in the reports"
     ],
-    "risk": "Do not provide specific loan selection or home equity borrowing advice."
+    "risk": ""
    }
   }
  ]
