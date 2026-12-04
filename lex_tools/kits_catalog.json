@@ -540,5 +540,365 @@
    "skills/web-motion-auditor/SKILL.md"
   ],
   "license_file": "LICENSE"
+ },
+ {
+  "repo": "wandaweb/ComfyUI-Kaggle",
+  "commit": "3cd7918",
+  "category": "comfyui",
+  "purpose": "run ComfyUI on Kaggle free GPU (notebook)",
+  "skills": [],
+  "license_file": "LICENSE"
+ },
+ {
+  "repo": "SlavaSexton/ComfyUI-Agent-Kit",
+  "commit": "0d25905",
+  "category": "comfyui",
+  "purpose": "one ComfyUI skill for coding agents, drives a ComfyUI server",
+  "skills": [
+   "claude-code/skills/comfyui/SKILL.md",
+   "claude-code/skills/krea/SKILL.md",
+   "claude-code/skills/minimax-h3/SKILL.md",
+   "claude-code/skills/seedance/SKILL.md",
+   "shared/comfyui/SKILL.md",
+   "shared/krea/SKILL.md",
+   "shared/minimax-h3/SKILL.md",
+   "shared/seedance/SKILL.md"
+  ],
+  "license_file": "LICENSE"
+ },
+ {
+  "repo": "MieMieeeee/comfyui-agent-skill",
+  "commit": "b42d107",
+  "category": "comfyui",
+  "purpose": "run registered ComfyUI workflows from a CLI",
+  "skills": [
+   "SKILL.md"
+  ],
+  "license_file": "LICENSE"
+ },
+ {
+  "repo": "HuangYuChuh/ComfyUI_Skills_OpenClaw",
+  "commit": "723d3a7",
+  "category": "comfyui",
+  "purpose": "agent-friendly ComfyUI workflow skills",
+  "skills": [
+   "SKILL.md"
+  ],
+  "license_file": "LICENSE"
+ },
+ {
+  "repo": "MCKRUZ/ComfyUI-Expert",
+  "commit": "dee27dc",
+  "category": "comfyui",
+  "purpose": "12 ComfyUI video-production skills: image, video, voice",
+  "skills": [
+   "skills/comfyui-api/SKILL.md",
+   "skills/comfyui-character-gen/SKILL.md",
+   "skills/comfyui-inventory/SKILL.md",
+   "skills/comfyui-lora-training/SKILL.md",
+   "skills/comfyui-prompt-engineer/SKILL.md",
+   "skills/comfyui-prompt-interview/SKILL.md",
+   "skills/comfyui-research/SKILL.md",
+   "skills/comfyui-troubleshooter/SKILL.md",
+   "skills/comfyui-video-pipeline/SKILL.md",
+   "skills/comfyui-video-production/SKILL.md",
+   "skills/comfyui-voice-pipeline/SKILL.md",
+   "skills/comfyui-workflow-builder/SKILL.md",
+   "skills/project-manager/SKILL.md",
+   "skills/video-assembly/SKILL.md",
+   "skills/video-publisher/SKILL.md"
+  ],
+  "license_file": "LICENSE"
+ },
+ {
+  "repo": "artokun/comfyui-mcp",
+  "commit": "40f3003",
+  "category": "comfyui",
+  "purpose": "MCP server + agent for ComfyUI images, video, audio",
+  "skills": [
+   "plugin/skills/ai-toolkit-trainer/SKILL.md",
+   "plugin/skills/anima-base/SKILL.md",
+   "plugin/skills/anima-lora-trainer/SKILL.md",
+   "plugin/skills/civitai/SKILL.md",
+   "plugin/skills/color-correction/SKILL.md",
+   "plugin/skills/comfyui-core/SKILL.md",
+   "plugin/skills/comfyui-frontend-extensions/SKILL.md",
+   "plugin/skills/comfyui-launch-flags/SKILL.md",
+   "plugin/skills/comfyui-node-registry/SKILL.md",
+   "plugin/skills/debug-render/SKILL.md",
+   "plugin/skills/director/SKILL.md",
+   "plugin/skills/ernie-image/SKILL.md",
+   "plugin/skills/flux-txt2img/SKILL.md",
+   "plugin/skills/ideogram-ultra/SKILL.md",
+   "plugin/skills/installer-packs/SKILL.md",
+   "plugin/skills/krea2-identity-edit/SKILL.md",
+   "plugin/skills/krea2-txt2img/SKILL.md",
+   "plugin/skills/local-llm-free/SKILL.md",
+   "plugin/skills/lora-manager/SKILL.md",
+   "plugin/skills/ltx-director/SKILL.md",
+   "plugin/skills/ltxv2-video/SKILL.md",
+   "plugin/skills/minimax-h3-video/SKILL.md",
+   "plugin/skills/model-compatibility/SKILL.md",
+   "plugin/skills/model-registry/SKILL.md",
+   "plugin/skills/panel-node-pack-sync/SKILL.md",
+   "plugin/skills/panel-operations/SKILL.md",
+   "plugin/skills/prompt-engineering/SKILL.md",
+   "plugin/skills/qwen-image-edit/SKILL.md",
+   "plugin/skills/qwen-txt2img/SKILL.md",
+   "plugin/skills/report-bug/SKILL.md",
+   "plugin/skills/rgthree/SKILL.md",
+   "plugin/skills/train-character-lora/SKILL.md",
+   "plugin/skills/triton-sageattention/SKILL.md",
+   "plugin/skills/troubleshooting/SKILL.md",
+   "plugin/skills/video-extend/SKILL.md",
+   "plugin/skills/video-upscale/SKILL.md",
+   "plugin/skills/wan-flf-video/SKILL.md",
+   "plugin/skills/wan-multitalk/SKILL.md",
+   "plugin/skills/wan-scail-replacement/SKILL.md",
+   "plugin/skills/wan-t2v-video/SKILL.md",
+   "plugin/skills/workflow-layout/SKILL.md",
+   "plugin/skills/z-image-txt2img/SKILL.md"
+  ],
+  "license_file": "LICENSE"
+ },
+ {
+  "repo": "RevStudio/Rev2D",
+  "commit": "f144581",
+  "category": "character",
+  "purpose": "Live2D/Spine-style 2D rigging for agents, rig = one JSON, headless render",
+  "skills": [],
+  "license_file": "LICENSE"
+ },
+ {
+  "repo": "kevinbadi/claude-codes-influencers",
+  "commit": "90bad98",
+  "category": "character",
+  "purpose": "talking mascot: script to lip-synced vertical video",
+  "skills": [],
+  "license_file": "LICENSE"
+ },
+ {
+  "repo": "DanielSWolf/rhubarb-lip-sync",
+  "commit": "9b9573c",
+  "category": "character",
+  "purpose": "automatic mouth shapes from voice audio (lip sync)",
+  "skills": [],
+  "license_file": "LICENSE.md",
+  "note": "use the prebuilt Linux release binary (MIT); source stripped locally"
+ },
+ {
+  "repo": "danieloquelis/rhubarb-lip-sync-wasm",
+  "commit": "1cefe81",
+  "category": "character",
+  "purpose": "Rhubarb lip sync in WebAssembly (browser)",
+  "skills": [],
+  "license_file": "LICENSE"
+ },
+ {
+  "repo": "aldegad/sprite-gen",
+  "commit": "18e8d74",
+  "category": "character",
+  "purpose": "2D sprite animation atlases with alpha cleanup",
+  "skills": [
+   "SKILL.md"
+  ],
+  "license_file": "LICENSE"
+ },
+ {
+  "repo": "iart-ai/motion-design-skills",
+  "commit": "b85e50c",
+  "category": "motion",
+  "purpose": "motion design fundamentals, timing, typography",
+  "skills": [
+   "skills/after-effects/SKILL.md",
+   "skills/animation-principles/SKILL.md",
+   "skills/beat-sync-editing/SKILL.md",
+   "skills/color-motion/SKILL.md",
+   "skills/logo-animation/SKILL.md",
+   "skills/motion-art-direction/SKILL.md",
+   "skills/motion-background/SKILL.md",
+   "skills/remotion-video/SKILL.md",
+   "skills/shot-composition/SKILL.md"
+  ],
+  "license_file": "LICENSE"
+ },
+ {
+  "repo": "kiselas/every-frame-is-code",
+  "commit": "603357f",
+  "category": "motion",
+  "purpose": "motion graphics and 3D scenes as code",
+  "skills": [
+   "SKILL.md"
+  ],
+  "license_file": "LICENSE"
+ },
+ {
+  "repo": "cumalibilgic/cinematic-3d-video",
+  "commit": "d7949f5",
+  "category": "motion",
+  "purpose": "3D-animation-style videos with three.js + headless Chrome + ffmpeg",
+  "skills": [
+   "SKILL.md"
+  ],
+  "license_file": "LICENSE"
+ },
+ {
+  "repo": "Moh4696/open-3d-skills",
+  "commit": "abb53d2",
+  "category": "motion",
+  "purpose": "3D scenes from code + motion-assets (plans AI stills)",
+  "skills": [
+   "skills/alpha-cutout/SKILL.md",
+   "skills/cursor-rig/SKILL.md",
+   "skills/exploded-view/SKILL.md",
+   "skills/frame-capture/SKILL.md",
+   "skills/motion-assets/SKILL.md",
+   "skills/render-reel/SKILL.md",
+   "skills/scroll-film/SKILL.md",
+   "skills/site-check/SKILL.md",
+   "skills/threejs-scene/SKILL.md"
+  ],
+  "license_file": "LICENSE"
+ },
+ {
+  "repo": "fahniazz/claude-shorts-skills",
+  "commit": "1a9027f",
+  "category": "explainer",
+  "purpose": "3D cartoon story shorts, three.js + Remotion",
+  "skills": [
+   "skills/captions/SKILL.md",
+   "skills/cartoon-3d-short/SKILL.md",
+   "skills/minecraft-shorts/SKILL.md",
+   "skills/minecraft-story/SKILL.md"
+  ],
+  "license_file": "LICENSE"
+ },
+ {
+  "repo": "SunandBean/paper2video",
+  "commit": "e16e5e6",
+  "category": "explainer",
+  "purpose": "paper to narrated fact-checked explainer, local Kokoro TTS",
+  "skills": [
+   "SKILL.md"
+  ],
+  "license_file": "LICENSE"
+ },
+ {
+  "repo": "Aaryan-Kapoor/video-production-skill",
+  "commit": "662738c",
+  "category": "explainer",
+  "purpose": "research, storyboard, narration, animated visuals",
+  "skills": [
+   "skills/video-production/SKILL.md"
+  ],
+  "license_file": "LICENSE"
+ },
+ {
+  "repo": "CFITCorporation/video-watch-skill",
+  "commit": "a00ab16",
+  "category": "qa",
+  "purpose": "videos to timestamped contact sheets for review",
+  "skills": [
+   "SKILL.md"
+  ],
+  "license_file": "LICENSE"
+ },
+ {
+  "repo": "isaacrowntree/color-grade-ai",
+  "commit": "a6eef94",
+  "category": "editing",
+  "purpose": "AI .cube LUT colour grading",
+  "skills": [
+   "SKILL.md"
+  ],
+  "license_file": "LICENSE"
+ },
+ {
+  "repo": "HamSanders/soundbox",
+  "commit": "de0e2c8",
+  "category": "sound",
+  "purpose": "free open alternative to ElevenLabs/Suno: SFX, music, TTS",
+  "skills": [
+   "server/skills/soundbox-sfx/SKILL.md",
+   "server/skills/soundbox-sound-pass/SKILL.md",
+   "server/skills/soundbox-voice-story/SKILL.md"
+  ],
+  "license_file": "LICENSE"
+ },
+ {
+  "repo": "Aboudjem/humanizer-skill",
+  "commit": "ae6ce56",
+  "category": "prompts",
+  "purpose": "make scripts not sound AI-written (55 patterns, score)",
+  "skills": [
+   "skills/humanizer/SKILL.md"
+  ],
+  "license_file": "LICENSE"
+ },
+ {
+  "repo": "petar-nauka/fact-check-skill",
+  "commit": "ebfde09",
+  "category": "prompts",
+  "purpose": "fact-checking and disinformation detection",
+  "skills": [
+   "SKILL.md"
+  ],
+  "license_file": "LICENSE"
+ },
+ {
+  "repo": "agbelemi/google-flow-scripting-skill",
+  "commit": "6e97dbb",
+  "category": "prompts",
+  "purpose": "Google Flow/Veo character consistency, storyboards, continuity",
+  "skills": [
+   "SKILL.md"
+  ],
+  "license_file": "LICENSE"
+ },
+ {
+  "repo": "nigo-studio/ai-film-skills",
+  "commit": "d975e61",
+  "category": "prompts",
+  "purpose": "video prompt direction + character consistency",
+  "skills": [],
+  "license_file": "LICENSE"
+ },
+ {
+  "repo": "renmu2017/Hell-Grind-AIGC-Skill",
+  "commit": "742cb1f",
+  "category": "prompts",
+  "purpose": "AI image/video prompts, production tracking, quality checks",
+  "skills": [
+   "skill/hell-grind-aigc-skill/SKILL.md"
+  ],
+  "license_file": "LICENSE"
+ },
+ {
+  "repo": "AIPMAndy/Andy-Video-Skill",
+  "commit": "7e48373",
+  "category": "index",
+  "purpose": "curated catalog of 12 video-generation skills",
+  "skills": [
+   "00-orchestration/andy-video-director/SKILL.md",
+   "01-programmatic-animation/andy-liquid/SKILL.md",
+   "01-programmatic-animation/andy-manim-video/SKILL.md",
+   "01-programmatic-animation/text-rain-generator/SKILL.md",
+   "02-recording-to-video/andy-screencast-to-viral/SKILL.md",
+   "03-code-to-video/ai-video-producer/SKILL.md",
+   "03-code-to-video/react-content-generator/SKILL.md",
+   "04-script-and-planning/dbs-script-flow/SKILL.md",
+   "04-script-and-planning/duizhaochao-script-generator/SKILL.md",
+   "04-script-and-planning/mrbeast-skill/SKILL.md",
+   "05-stylized-effects/andy-paper-collage-explainer/SKILL.md"
+  ],
+  "license_file": "LICENSE"
+ },
+ {
+  "repo": "comfyanonymous/ComfyUI",
+  "commit": "runtime",
+  "category": "comfyui",
+  "purpose": "ComfyUI itself (GPL-3.0): install only at run time on a free Kaggle GPU via the ComfyUI-Kaggle notebook; never copy into our repo",
+  "skills": [],
+  "license_file": "LICENSE"
  }
 ]
