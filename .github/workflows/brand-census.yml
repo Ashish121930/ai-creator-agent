@@ -1,0 +1,31 @@
+name: Brand Census (US business/brand-story channels)
+on:
+  workflow_dispatch:
+    inputs:
+      nq: { description: "Search queries", required: false, default: "45" }
+      cap: { description: "Max channels", required: false, default: "500" }
+      watch: { description: "Videos Gemini watches", required: false, default: "12" }
+      thumbs: { description: "Thumbnails Gemini reads", required: false, default: "30" }
+permissions:
+  contents: write
+jobs:
+  census:
+    runs-on: ubuntu-latest
+    timeout-minutes: 50
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.11" }
+      - run: pip install -q requests
+      - env:
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          NQ: ${{ inputs.nq }}
+          CAP: ${{ inputs.cap }}
+        run: python -m lex_tools.brand_census --watch ${{ inputs.watch }} --thumbs ${{ inputs.thumbs }} --out brand_census
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: brand_census, path: brand_census/ }
+      - run: |
+          git config user.name "lex-bot"; git config user.email "lex-bot@users.noreply.github.com"
+          git add brand_census/report.md && git commit -m "Brand Census report" && git pull --rebase -q && git push -q || true
