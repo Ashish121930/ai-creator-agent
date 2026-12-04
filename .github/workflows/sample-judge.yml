@@ -19,7 +19,7 @@ jobs:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
         run: |
-          F=""; for x in ${{ inputs.files }}; do F="$F lexpriv/$x"; done
+          F=""; for x in ${{ inputs.files }}; do F="$F lexpriv/samples/$x"; done
           python -m lex_tools.sample_judge --out judge $F
       - uses: actions/upload-artifact@v4
         if: always()
