@@ -1992,5 +1992,131 @@
   "skills": [],
   "license_file": "MIT",
   "source": "Matt Penny video zFlbP6Joh2k"
+ },
+ {
+  "repo": "affaan-m/everything-claude-code",
+  "commit": "4adeee6",
+  "category": "video",
+  "purpose": "Remotion video creation, video editing, short-video distribution skills",
+  "skills": [],
+  "license_file": "MIT",
+  "source": "Skill Scout (skillsdirectory.com API) 2026-12-05"
+ },
+ {
+  "repo": "NousResearch/hermes-agent",
+  "commit": "ec0a2c0",
+  "category": "video",
+  "purpose": "Hyperframes, Manim video, ASCII video skills",
+  "skills": [],
+  "license_file": "MIT",
+  "source": "Skill Scout (skillsdirectory.com API) 2026-12-05"
+ },
+ {
+  "repo": "JimLiu/baoyu-skills",
+  "commit": "bf1ff07",
+  "category": "research",
+  "purpose": "YouTube transcript, podcast summary, URL-to-markdown, image gen skills",
+  "skills": [],
+  "license_file": "MIT",
+  "source": "Skill Scout (skillsdirectory.com API) 2026-12-05"
+ },
+ {
+  "repo": "danielmiessler/Personal_AI_Infrastructure",
+  "commit": "94bd8f2",
+  "category": "audio",
+  "purpose": "StoryFilm, AudioEditor, StudioLights skills",
+  "skills": [],
+  "license_file": "MIT",
+  "source": "Skill Scout (skillsdirectory.com API) 2026-12-05"
+ },
+ {
+  "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
+  "commit": "6bebbb9",
+  "category": "design",
+  "purpose": "Design, banner design, slides, design system skills",
+  "skills": [],
+  "license_file": "MIT",
+  "source": "Skill Scout (skillsdirectory.com API) 2026-12-05"
+ },
+ {
+  "repo": "digitalsamba/claude-code-video-toolkit",
+  "commit": "8938de1",
+  "category": "video",
+  "purpose": "MoviePy, FFmpeg, Blender video toolkit skills",
+  "skills": [],
+  "license_file": "MIT",
+  "source": "Skill Scout (skillsdirectory.com API) 2026-12-05"
+ },
+ {
+  "repo": "revfactory/harness",
+  "commit": "92d9f1b",
+  "category": "design",
+  "purpose": "Thumbnail psychology, cover design psychology, comic creator, character design system",
+  "skills": [],
+  "license_file": "Apache-2.0",
+  "source": "Skill Scout (skillsdirectory.com API) 2026-12-05"
+ },
+ {
+  "repo": "davila7/claude-code-templates",
+  "commit": "b3f7377",
+  "category": "video",
+  "purpose": "Remotion, speech, D3 dataviz skills",
+  "skills": [],
+  "license_file": "MIT",
+  "source": "Skill Scout (skillsdirectory.com API) 2026-12-05"
+ },
+ {
+  "repo": "alirezarezvani/claude-skills",
+  "commit": "40b19f3",
+  "category": "video",
+  "purpose": "Video conform, YouTube full workflow skills",
+  "skills": [],
+  "license_file": "MIT",
+  "source": "Skill Scout (skillsdirectory.com API) 2026-12-05"
+ },
+ {
+  "repo": "garrytan/gstack",
+  "commit": "bb49fa6",
+  "category": "design",
+  "purpose": "Design consultation, design review, media ingest skills",
+  "skills": [],
+  "license_file": "MIT",
+  "source": "Skill Scout (skillsdirectory.com API) 2026-12-05"
+ },
+ {
+  "repo": "gooseworks-ai/goose-skills",
+  "commit": "885edb5",
+  "category": "video",
+  "purpose": "Render flat-vector explainer, voiceover, offer ad, song MV skills",
+  "skills": [],
+  "license_file": "MIT",
+  "source": "Skill Scout (skillsdirectory.com API) 2026-12-05"
+ },
+ {
+  "repo": "jeremylongshore/claude-code-plugins-plus-skills",
+  "commit": "b773c54",
+  "category": "youtube",
+  "purpose": "YT packaging, ElevenLabs/AssemblyAI workflow skills",
+  "skills": [],
+  "license_file": "MIT",
+  "source": "Skill Scout (skillsdirectory.com API) 2026-12-05"
+ },
+ {
+  "repo": "sickn33/antigravity-awesome-skills",
+  "commit": "9e05ce6",
+  "category": "index",
+  "purpose": "Big aggregator (206 matches: Remotion captions, Lottie, Cinetic) - mostly copies, check originals",
+  "skills": [],
+  "license_file": "MIT",
+  "source": "Skill Scout (skillsdirectory.com API) 2026-12-05"
+ },
+ {
+  "repo": "0xsline/openchatcut",
+  "commit": "1d555c2",
+  "category": "video",
+  "purpose": "Explainer video, news rough cut (AGPL - runtime only, never copy)",
+  "skills": [],
+  "license_file": "AGPL-3.0",
+  "source": "Skill Scout (skillsdirectory.com API) 2026-12-05"
  }
 ]
