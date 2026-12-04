@@ -1831,5 +1831,166 @@
   "purpose": "agent skills tutorials and directories",
   "skills": [],
   "license_file": "LICENSE"
+ },
+ {
+  "repo": "matt-j-penny/motion-graphics",
+  "commit": "ade6f09",
+  "category": "motion",
+  "purpose": "Router: picks best motion-graphics repo per graphic (hyperframes/remotion/dataviz/isometric/3d)",
+  "skills": [
+   "motion-graphics"
+  ],
+  "license_file": "none (all rights reserved: use at runtime, never copy)",
+  "source": "Matt Penny video zFlbP6Joh2k"
+ },
+ {
+  "repo": "matt-j-penny/storyboard",
+  "commit": "a37bbab",
+  "category": "qa",
+  "purpose": "Storyboard review page: one still per graphic, Accept/Revise/New idea, before full render",
+  "skills": [
+   "storyboard"
+  ],
+  "license_file": "none (runtime only)",
+  "source": "Matt Penny video zFlbP6Joh2k"
+ },
+ {
+  "repo": "matt-j-penny/rough-cut",
+  "commit": "5586b38",
+  "category": "editing",
+  "purpose": "Cut bad takes/silence from raw footage via transcript",
+  "skills": [
+   "rough-cut"
+  ],
+  "license_file": "none (runtime only)",
+  "source": "Matt Penny video zFlbP6Joh2k"
+ },
+ {
+  "repo": "matt-j-penny/free-b-roll",
+  "commit": "ad0a142",
+  "category": "editing",
+  "purpose": "Free stock B-roll via Pixabay/Unsplash (skip its yt-dlp part: YouTube scraping not allowed)",
+  "skills": [
+   "free-b-roll"
+  ],
+  "license_file": "none (runtime only)",
+  "source": "Matt Penny video zFlbP6Joh2k"
+ },
+ {
+  "repo": "matt-j-penny/ContentAgent",
+  "commit": "490f422",
+  "category": "index",
+  "purpose": "Matt Penny content OS / video manifest used by his skills",
+  "skills": [],
+  "license_file": "none (runtime only)",
+  "source": "Matt Penny video zFlbP6Joh2k"
+ },
+ {
+  "repo": "ace-step/ACE-Step-1.5",
+  "commit": "HEAD",
+  "category": "sound",
+  "purpose": "Local AI background music by story beats (Kaggle GPU)",
+  "skills": [],
+  "license_file": "MIT",
+  "source": "Matt Penny video zFlbP6Joh2k"
+ },
+ {
+  "repo": "hkchengrex/MMAudio",
+  "commit": "HEAD",
+  "category": "sound",
+  "purpose": "Video-to-SFX generation model (check weights licence before commercial use)",
+  "skills": [],
+  "license_file": "MIT (code)",
+  "source": "Matt Penny video zFlbP6Joh2k"
+ },
+ {
+  "repo": "PeterL1n/RobustVideoMatting",
+  "commit": "HEAD",
+  "category": "editing",
+  "purpose": "Cut person/character from background without green screen",
+  "skills": [],
+  "license_file": "GPL-3.0 (runtime only)",
+  "source": "Matt Penny video zFlbP6Joh2k"
+ },
+ {
+  "repo": "getopenscreen/openscreen",
+  "commit": "HEAD",
+  "category": "editing",
+  "purpose": "Screen recording + webcam, auto-zoom on clicks",
+  "skills": [],
+  "license_file": "MIT",
+  "source": "Matt Penny video zFlbP6Joh2k"
+ },
+ {
+  "repo": "WangWilly/gaze-correction-cam",
+  "commit": "HEAD",
+  "category": "editing",
+  "purpose": "Eye-contact correction for face videos",
+  "skills": [],
+  "license_file": "BSD-style",
+  "source": "Matt Penny video zFlbP6Joh2k"
+ },
+ {
+  "repo": "JohnHeibel/ClaudeAnimationBase",
+  "commit": "0ac8bf2",
+  "category": "motion",
+  "purpose": "Base project for Claude-made animations",
+  "skills": [],
+  "license_file": "MIT",
+  "source": "Matt Penny video zFlbP6Joh2k"
+ },
+ {
+  "repo": "vn-envy/isometric-explainers",
+  "commit": "5aaadf9",
+  "category": "explainer",
+  "purpose": "Isometric 3D-look explainer diagrams",
+  "skills": [],
+  "license_file": "MIT",
+  "source": "Matt Penny video zFlbP6Joh2k"
+ },
+ {
+  "repo": "ai42e-channel/style-isometric-explainer",
+  "commit": "286a646",
+  "category": "explainer",
+  "purpose": "Isometric explainer style skill",
+  "skills": [],
+  "license_file": "all rights reserved (look only, never copy)",
+  "source": "Matt Penny video zFlbP6Joh2k"
+ },
+ {
+  "repo": "patch-gg/pixelfx",
+  "commit": "5294518",
+  "category": "motion",
+  "purpose": "Pixel/post effects for web animation",
+  "skills": [],
+  "license_file": "MIT",
+  "source": "Matt Penny video zFlbP6Joh2k"
+ },
+ {
+  "repo": "pmndrs/postprocessing",
+  "commit": "a1f1035",
+  "category": "motion",
+  "purpose": "Three.js post effects (bloom, DOF, grain)",
+  "skills": [],
+  "license_file": "Zlib",
+  "source": "Matt Penny video zFlbP6Joh2k"
+ },
+ {
+  "repo": "joeseesun/opus-video-prompts",
+  "commit": "7977c80",
+  "category": "prompts",
+  "purpose": "Prompt collection for Opus-made videos",
+  "skills": [],
+  "license_file": "none (read only)",
+  "source": "Matt Penny video zFlbP6Joh2k"
+ },
+ {
+  "repo": "yihui-dev/awesome-opus5-5-videos",
+  "commit": "92aee2f",
+  "category": "index",
+  "purpose": "Awesome list of Opus 5.5 video examples/skills",
+  "skills": [],
+  "license_file": "MIT",
+  "source": "Matt Penny video zFlbP6Joh2k"
  }
 ]
