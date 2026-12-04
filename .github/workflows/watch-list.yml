@@ -1,0 +1,24 @@
+name: Watch List (Gemini watches given videos)
+on:
+  workflow_dispatch:
+    inputs:
+      ids: { description: "YouTube video IDs, comma separated", required: true }
+permissions:
+  contents: read
+jobs:
+  watch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.11" }
+      - run: pip install -q requests
+      - env:
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          IDS: ${{ inputs.ids }}
+        run: python -m lex_tools.watch_list --out watch_list
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: watch_list, path: watch_list/ }
