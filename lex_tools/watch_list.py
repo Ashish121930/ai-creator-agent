@@ -13,6 +13,21 @@ def main():
     ap = argparse.ArgumentParser(); ap.add_argument("--out", default="watch_list"); a = ap.parse_args(); os.makedirs(a.out, exist_ok=True)
     ids = [x.strip() for x in os.environ.get("IDS", "").split(",") if x.strip()]
     md = ["# Watch List report"]
+    h = os.environ.get("HANDLE", "").lstrip("@").strip()
+    if h:  # channel mode: stats table of all uploads, then watch the top videos
+        c = yt("channels", part="snippet,statistics,contentDetails", forHandle=h)["items"][0]
+        st = c["statistics"]; md += [f"## Channel {c['snippet']['title']} (@{h}) - {int(st.get('subscriberCount', 0)):,} subs, {st.get('videoCount')} videos, {int(st.get('viewCount', 0)):,} views, created {c['snippet']['publishedAt'][:10]}",
+                                     c["snippet"].get("description", "")[:600], "", "| Date | Views | Length | Title |", "|---|---|---|---|"]
+        pl = yt("playlistItems", part="contentDetails", playlistId=c["contentDetails"]["relatedPlaylists"]["uploads"], maxResults=50)
+        vids = [x["contentDetails"]["videoId"] for x in pl.get("items", [])]
+        rows = [(it["snippet"]["publishedAt"][:10], int(it["statistics"].get("viewCount", 0) or 0), dur(it["contentDetails"]["duration"]), it["snippet"]["title"], it["id"])
+                for it in yt("videos", part="snippet,statistics,contentDetails", id=",".join(vids)).get("items", [])]
+        md += [f"| {d} | {v:,} | {l // 60}m{l % 60:02d} | {t} |" for d, v, l, t, _ in sorted(rows, reverse=True)]
+        longs = [r for r in rows if r[2] > 120]
+        top = sorted(longs, key=lambda r: -r[1])[:int(os.environ.get("TOP", "4"))]
+        newest = max(longs, key=lambda r: r[0]) if longs else None
+        ids = [r[4] for r in top] + ([newest[4]] if newest and newest not in top else [])
+        md.append("")
     for i in range(0, len(ids), 50):
         for it in yt("videos", part="snippet,statistics,contentDetails", id=",".join(ids[i:i + 50])).get("items", []):
             sn = it["snippet"]; d = dur(it["contentDetails"]["duration"]); v = int(it["statistics"].get("viewCount", 0) or 0)

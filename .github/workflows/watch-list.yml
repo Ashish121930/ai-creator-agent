@@ -2,7 +2,8 @@ name: Watch List (Gemini watches given videos)
 on:
   workflow_dispatch:
     inputs:
-      ids: { description: "YouTube video IDs, comma separated", required: true }
+      ids: { description: "YouTube video IDs, comma separated", required: false, default: "" }
+      handle: { description: "Channel handle (channel mode)", required: false, default: "" }
       prompt: { description: "Custom question (blank = format analysis)", required: false, default: "" }
       full: { description: "1 = watch whole video", required: false, default: "0" }
 permissions:
@@ -22,6 +23,7 @@ jobs:
           IDS: ${{ inputs.ids }}
           PROMPT: ${{ inputs.prompt }}
           FULL: ${{ inputs.full }}
+          HANDLE: ${{ inputs.handle }}
         run: python -m lex_tools.watch_list --out watch_list
       - uses: actions/upload-artifact@v4
         if: always()
