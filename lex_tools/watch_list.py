@@ -17,7 +17,10 @@ def main():
         for it in yt("videos", part="snippet,statistics,contentDetails", id=",".join(ids[i:i + 50])).get("items", []):
             sn = it["snippet"]; d = dur(it["contentDetails"]["duration"]); v = int(it["statistics"].get("viewCount", 0) or 0)
             end = "120s" if d > 120 else f"{max(d,5)}s"
-            t = gem([{"file_data": {"file_uri": f"https://www.youtube.com/watch?v={it['id']}"}, "videoMetadata": {"startOffset": "0s", "endOffset": end}}], WATCH)
+            full = os.environ.get("FULL") == "1"
+            part = {"file_data": {"file_uri": f"https://www.youtube.com/watch?v={it['id']}"}}
+            if not full: part["videoMetadata"] = {"startOffset": "0s", "endOffset": end}
+            t = gem([part], os.environ.get("PROMPT") or WATCH)
             th = sn.get("thumbnails", {}); u = (th.get("maxres") or th.get("high") or {}).get("url", "")
             tt = None
             if u:

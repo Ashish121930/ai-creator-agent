@@ -3,6 +3,8 @@ on:
   workflow_dispatch:
     inputs:
       ids: { description: "YouTube video IDs, comma separated", required: true }
+      prompt: { description: "Custom question (blank = format analysis)", required: false, default: "" }
+      full: { description: "1 = watch whole video", required: false, default: "0" }
 permissions:
   contents: read
 jobs:
@@ -18,6 +20,8 @@ jobs:
           YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           IDS: ${{ inputs.ids }}
+          PROMPT: ${{ inputs.prompt }}
+          FULL: ${{ inputs.full }}
         run: python -m lex_tools.watch_list --out watch_list
       - uses: actions/upload-artifact@v4
         if: always()
