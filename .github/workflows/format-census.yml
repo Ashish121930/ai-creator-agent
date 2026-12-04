@@ -1,0 +1,30 @@
+name: Format Census (finance visual formats)
+on:
+  workflow_dispatch:
+    inputs:
+      nq: { description: "Search queries", required: false, default: "25" }
+      cap: { description: "Max channels", required: false, default: "300" }
+      watch: { description: "Videos Gemini watches", required: false, default: "24" }
+permissions:
+  contents: write
+jobs:
+  census:
+    runs-on: ubuntu-latest
+    timeout-minutes: 50
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.11" }
+      - run: pip install -q requests
+      - env:
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          NQ: ${{ inputs.nq }}
+          CAP: ${{ inputs.cap }}
+        run: python -m lex_tools.format_census --watch ${{ inputs.watch }} --out format_census
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: format_census, path: format_census/ }
+      - run: |
+          git config user.name "lex-bot"; git config user.email "lex-bot@users.noreply.github.com"
+          git add format_census/report.md && git commit -m "Format Census report" && git pull --rebase -q && git push -q || true
