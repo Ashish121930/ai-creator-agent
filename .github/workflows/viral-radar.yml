@@ -23,7 +23,7 @@ jobs:
       - env:
           YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-        run: python -m lex_tools.viral_radar --out viral_radar --nq ${{ inputs.nq || 90 }} --days ${{ inputs.days || 120 }} --cap ${{ inputs.cap || 600 }} --watch ${{ inputs.watch || 120 }} --thumbs ${{ inputs.thumbs || 150 }}
+        run: python -m lex_tools.viral_radar --out viral_radar --nq ${{ inputs.nq || 85 }} --days ${{ inputs.days || 120 }} --cap ${{ inputs.cap || 600 }} --watch ${{ inputs.watch || 120 }} --thumbs ${{ inputs.thumbs || 150 }}
       - uses: actions/upload-artifact@v4
         if: always()
         with: { name: viral_radar, path: viral_radar/ }
