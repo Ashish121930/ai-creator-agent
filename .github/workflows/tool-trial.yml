@@ -1,0 +1,54 @@
+name: Tool Trial (OpenMontage + Voicebox engines)
+on:
+  workflow_dispatch:
+    inputs:
+      which: { description: "openmontage, voice or both", default: "both" }
+      variants: { description: "voice variants", default: "design clone0.6B clone1.7B" }
+permissions: { contents: read }
+jobs:
+  openmontage:
+    if: inputs.which != 'voice'
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.11" }
+      - uses: actions/setup-node@v4
+        with: { node-version: "22" }
+      - run: sudo apt-get update -q && sudo apt-get install -y -q ffmpeg
+      # No secrets are given to third-party code in this workflow.
+      # AGPL-3.0 project: cloned and run at runtime only, never copied into this repo
+      - run: git clone --depth 1 https://github.com/calesthio/OpenMontage om
+      - working-directory: om
+        run: make setup 2>&1 | tail -40
+      - working-directory: om
+        run: |
+          mkdir -p ../omout
+          make preflight > ../omout/preflight.json 2>&1 || true
+          tail -c 3000 ../omout/preflight.json
+          ( make demo 2>&1 | tail -60 ) | tee ../omout/demo_log.txt || true
+          find projects -name "*.mp4" -exec cp {} ../omout/ \; || true
+          ls -la ../omout
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: openmontage, path: omout/ }
+
+  voice:
+    if: inputs.which != 'openmontage'
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    steps:
+      - uses: actions/checkout@v4
+        with: { persist-credentials: false }
+      - uses: actions/checkout@v4
+        with: { repository: Ashish121930/lex-assets, token: "${{ secrets.LEX_ASSETS_TOKEN }}", path: lexpriv, sparse-checkout: voice, persist-credentials: false }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: sudo apt-get update -q && sudo apt-get install -y -q sox libsox-dev ffmpeg
+      - run: |
+          pip install -q torch torchaudio --index-url https://download.pytorch.org/whl/cpu
+          pip install -q "qwen-tts>=0.1.1" soundfile
+      - run: python -m lex_tools.trial_qwen_tts --ref lexpriv/voice/lex_ref_kokoroC.wav --reftxt lexpriv/voice/lex_ref_kokoroC.txt --out tts_trial --variants "${{ inputs.variants }}"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: tts_trial, path: tts_trial/ }
