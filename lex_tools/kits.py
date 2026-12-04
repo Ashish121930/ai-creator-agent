@@ -6,12 +6,19 @@
   python -m lex_tools.kits recipe <name>         # print a recipe card
   python -m lex_tools.kits beats <audio> [--out beats.json]   # librosa: tempo, beat times, strong hits (cut reels on beat)
   python -m lex_tools.kits blender               # download headless Blender (for 3D renders on GitHub machines)
+  python -m lex_tools.kits skill <name>          # print path of a downloaded skill's SKILL.md (cinematic-film, still-to-film, shot-director, video, image)
 
 Kits (licences checked 2026-12-04):
   - Video-ShotCraft  github.com/Vincentwei1021/video-shotcraft  Apache-2.0 (125 shot recipes, Remotion templates)
   - Lemo-Opuscar     github.com/lemomo-ai/lemo-opuscar          code MIT, docs CC BY-NC 4.0 + permission to use them to make
                      our own films (commercial OK, films are ours). Do NOT copy its docs into this public repo or sell them.
                      Skip anything with Clawd (Anthropic's character) and third-party logos.
+  - Cinematic Skill  github.com/Moh4696/cinematic-skill            MIT (one camera gliding over one evidence-board world, hits on
+                     the spoken word; Skia engine, beat table, SFX synth, captions) -> skills/cinematic-film/SKILL.md
+  - Cinematic Skills github.com/AustinZ21/cinematic-skills          MIT (shot-director: 22 camera moves + shot specs;
+                     still-to-film: depth-parallax camera + motion INSIDE every still, water/energy masks, film finish, QA)
+  - Visual Skills    github.com/smixs/visual-skills                CC BY 4.0 (film-director dramaturgy for AI video/image prompts;
+                     credit "Visual Skills by smixs" if we reuse its text)
   - librosa          github.com/librosa/librosa                 ISC (music beat/tempo analysis)
   - Blender          blender.org                                GPL (3D, scripted with bpy, headless)
 """
@@ -20,7 +27,10 @@ import glob, json, os, subprocess, sys
 
 HOME = os.path.expanduser(os.environ.get("KITS_DIR", "~/kits"))
 KITS = {"video-shotcraft": ("https://github.com/Vincentwei1021/video-shotcraft", "c358f0c"),
-        "lemo-opuscar": ("https://github.com/lemomo-ai/lemo-opuscar", "439b98a")}
+        "lemo-opuscar": ("https://github.com/lemomo-ai/lemo-opuscar", "439b98a"),
+        "cinematic-skill": ("https://github.com/Moh4696/cinematic-skill", "bf43556"),
+        "cinematic-skills": ("https://github.com/AustinZ21/cinematic-skills", "0e5b3fe"),
+        "visual-skills": ("https://github.com/smixs/visual-skills", "61a60d3")}
 BLENDER = "https://download.blender.org/release/Blender4.2/blender-4.2.3-linux-x64.tar.xz"
 
 
@@ -86,6 +96,15 @@ def beats(path, out=None):
     return r
 
 
+SKILLS = {"cinematic-film": "cinematic-skill/skills/cinematic-film/SKILL.md", "still-to-film": "cinematic-skills/skills/still-to-film/SKILL.md",
+          "shot-director": "cinematic-skills/skills/shot-director/SKILL.md", "video": "visual-skills/video/SKILL.md", "image": "visual-skills/image/SKILL.md"}
+
+
+def skill(name):
+    p = f"{HOME}/{SKILLS[name]}"
+    print(p if os.path.exists(p) else "not downloaded; run: kits setup")
+
+
 def blender():
     d = f"{HOME}/blender"
     if not os.path.isdir(d):
@@ -103,4 +122,5 @@ if __name__ == "__main__":
     elif c == "recipe": recipe(a[1])
     elif c == "beats": beats(a[1], a[a.index("--out") + 1] if "--out" in a else None)
     elif c == "blender": blender()
+    elif c == "skill": skill(a[1])
     else: print(__doc__)
