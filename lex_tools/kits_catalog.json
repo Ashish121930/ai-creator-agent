@@ -1,0 +1,544 @@
+[
+ {
+  "repo": "LottieFiles/motion-design-skill",
+  "commit": "d77a9fc",
+  "category": "motion",
+  "purpose": "timing, easing, choreography, Disney animation principles",
+  "skills": [
+   "skills/motion-design/SKILL.md"
+  ],
+  "license_file": "LICENSE"
+ },
+ {
+  "repo": "iart-ai/motion-skills",
+  "commit": "e8ba1f4",
+  "category": "motion",
+  "purpose": "56 motion-graphics skills: kinetic type, data, transitions",
+  "skills": [],
+  "license_file": "LICENSE"
+ },
+ {
+  "repo": "bangtutorial/bang-motion",
+  "commit": "c1aa65e",
+  "category": "motion",
+  "purpose": "browser motion graphics, openers, 5 explainer styles",
+  "skills": [
+   "SKILL.md"
+  ],
+  "license_file": "LICENSE"
+ },
+ {
+  "repo": "Tejashmakwana/motionmaxxing",
+  "commit": "8c8ec0f",
+  "category": "motion",
+  "purpose": "turns AI-slop videos into motion-designer quality",
+  "skills": [
+   "SKILL.md"
+  ],
+  "license_file": "LICENSE"
+ },
+ {
+  "repo": "charlie947/motion-graphics-skills",
+  "commit": "229022e",
+  "category": "motion",
+  "purpose": "13 launch-grade code motion-graphics skills",
+  "skills": [
+   "skills/animated-chart/SKILL.md",
+   "skills/apple-launch-film/SKILL.md",
+   "skills/brand-intake/SKILL.md",
+   "skills/launch-video/SKILL.md",
+   "skills/loop-cover/SKILL.md",
+   "skills/milestone-reveal/SKILL.md",
+   "skills/model-showdown/SKILL.md",
+   "skills/motion-brief-writer/SKILL.md",
+   "skills/motion-effects/SKILL.md",
+   "skills/motion-prompt-writer/SKILL.md",
+   "skills/newsletter-promo/SKILL.md",
+   "skills/reel-export/SKILL.md",
+   "skills/reference-to-motion/SKILL.md",
+   "skills/title-sequence-3d/SKILL.md",
+   "skills/vox-explainer/SKILL.md"
+  ],
+  "license_file": "LICENSE"
+ },
+ {
+  "repo": "howseen-ai/claude-motion-design",
+  "commit": "3d90d34",
+  "category": "motion",
+  "purpose": "motion design in HTML + Playwright + ffmpeg (our stack)",
+  "skills": [
+   "skill/motion-design/SKILL.md"
+  ],
+  "license_file": "LICENSE"
+ },
+ {
+  "repo": "win4r/video-director",
+  "commit": "4ea7a14",
+  "category": "motion",
+  "purpose": "directing + verifying code-rendered videos, gated workflow",
+  "skills": [
+   "video-director/SKILL.md"
+  ],
+  "license_file": "LICENSE"
+ },
+ {
+  "repo": "echris6/motion-video-kit",
+  "commit": "e4b1c00",
+  "category": "motion",
+  "purpose": "critic loop + motion principles from 28 launches",
+  "skills": [
+   "business-motion-film/SKILL.md"
+  ],
+  "license_file": "LICENSE"
+ },
+ {
+  "repo": "sirioberati/YouTube-AI-Motion-Graphics",
+  "commit": "52b5b94",
+  "category": "motion",
+  "purpose": "74 explainer boards: charts, timelines, diagrams",
+  "skills": [
+   "skills/board-sync/SKILL.md",
+   "skills/explainer-board-brief/SKILL.md",
+   "skills/explainer-board-system/SKILL.md"
+  ],
+  "license_file": "LICENSE"
+ },
+ {
+  "repo": "iart-ai/data-animation-skills",
+  "commit": "6570c0c",
+  "category": "motion",
+  "purpose": "data charts that move with exact numbers",
+  "skills": [
+   "skills/animated-infographic/SKILL.md",
+   "skills/chart-animation/SKILL.md",
+   "skills/presentation-video/SKILL.md"
+  ],
+  "license_file": "LICENSE"
+ },
+ {
+  "repo": "iart-ai/map-animation-skills",
+  "commit": "c8ef846",
+  "category": "motion",
+  "purpose": "animated maps, routes, zoom-to-location",
+  "skills": [
+   "skills/map-animation/SKILL.md"
+  ],
+  "license_file": "LICENSE"
+ },
+ {
+  "repo": "iart-ai/kinetic-typography-skills",
+  "commit": "2b79c81",
+  "category": "motion",
+  "purpose": "beat-synced kinetic type",
+  "skills": [
+   "skills/kinetic-typography/SKILL.md"
+  ],
+  "license_file": "LICENSE"
+ },
+ {
+  "repo": "iart-ai/explainer-video-skills",
+  "commit": "3c13a1b",
+  "category": "explainer",
+  "purpose": "script, storyboard, render narrated explainers",
+  "skills": [
+   "skills/diagram-animation/SKILL.md",
+   "skills/explainer-video/SKILL.md",
+   "skills/isometric-animation/SKILL.md",
+   "skills/whiteboard-animation/SKILL.md",
+   "skills/wrapped-video/SKILL.md"
+  ],
+  "license_file": "LICENSE"
+ },
+ {
+  "repo": "deenukhan/animation-styles",
+  "commit": "7f7afbd",
+  "category": "motion",
+  "purpose": "39 animation styles drawn in code",
+  "skills": [
+   "SKILL.md"
+  ],
+  "license_file": "LICENSE"
+ },
+ {
+  "repo": "ronkenx9/motion-library-skill",
+  "commit": "6d53a37",
+  "category": "motion",
+  "purpose": "study great motion, invent original work",
+  "skills": [
+   "launch-storyboard/SKILL.md",
+   "motion-library/SKILL.md"
+  ],
+  "license_file": "LICENSE"
+ },
+ {
+  "repo": "NiazMorshed2007/reanimate",
+  "commit": "3f7a55a",
+  "category": "motion",
+  "purpose": "reverse-engineer a reference animation frame by frame",
+  "skills": [
+   "skills/reanimate/SKILL.md"
+  ],
+  "license_file": "LICENSE"
+ },
+ {
+  "repo": "JDhruv14/line-art-animation",
+  "commit": "f9be468",
+  "category": "character",
+  "purpose": "ink figures that walk and react",
+  "skills": [
+   "SKILL.md",
+   "skills/line-art-animation/SKILL.md"
+  ],
+  "license_file": "LICENSE"
+ },
+ {
+  "repo": "rossark0/rossark-motion-skill",
+  "commit": "9b20964",
+  "category": "character",
+  "purpose": "any SVG to 60fps animation, live faces",
+  "skills": [
+   "SKILL.md"
+  ],
+  "license_file": "LICENSE"
+ },
+ {
+  "repo": "buildwithhanif/claude-animation-skill",
+  "commit": "4ddb8c8",
+  "category": "character",
+  "purpose": "hand-drawn 2D animation as code, character rigs",
+  "skills": [
+   "plugins/claude-animation/skills/claude-animation/SKILL.md"
+  ],
+  "license_file": "LICENSE"
+ },
+ {
+  "repo": "yenceesanjeev/2d-character-sketch",
+  "commit": "46ef64e",
+  "category": "character",
+  "purpose": "2D cartoon characters that talk",
+  "skills": [
+   "SKILL.md"
+  ],
+  "license_file": "LICENSE"
+ },
+ {
+  "repo": "WU-HAOTIAN34/2dimg2motion",
+  "commit": "d4d73e2",
+  "category": "character",
+  "purpose": "2D character image to animation sequences/spritesheets",
+  "skills": [
+   "SKILL.md",
+   "skills/img2mo-learn/SKILL.md",
+   "skills/img2mo-std/SKILL.md"
+  ],
+  "license_file": "LICENSE"
+ },
+ {
+  "repo": "mromidev/claude-animated-shorts",
+  "commit": "e3b817b",
+  "category": "character",
+  "purpose": "2D characters in a 3D world, three.js + Remotion",
+  "skills": [
+   "SKILL.md"
+  ],
+  "license_file": "LICENSE"
+ },
+ {
+  "repo": "CK42BB/vox-explainer-skill",
+  "commit": "7003225",
+  "category": "explainer",
+  "purpose": "Vox-style explainer: script, keyframes, animation",
+  "skills": [
+   "SKILL.md"
+  ],
+  "license_file": "LICENSE"
+ },
+ {
+  "repo": "BubbleBrainBB/BB-Video",
+  "commit": "da7617b",
+  "category": "explainer",
+  "purpose": "narrated explainers in 37 visual styles",
+  "skills": [
+   "skills/bb-video/SKILL.md"
+  ],
+  "license_file": "LICENSE"
+ },
+ {
+  "repo": "kevinbadi/claude-motion-faceless-skills",
+  "commit": "ca04944",
+  "category": "explainer",
+  "purpose": "74 faceless YouTube explainer styles",
+  "skills": [
+   "skills/motion-styles/SKILL.md"
+  ],
+  "license_file": "LICENSE"
+ },
+ {
+  "repo": "pyang5166/gbro-collage-broll",
+  "commit": "a1a4ee2",
+  "category": "explainer",
+  "purpose": "halftone paper-collage B-roll (matches dossier look)",
+  "skills": [
+   "SKILL.md"
+  ],
+  "license_file": "LICENSE"
+ },
+ {
+  "repo": "qualixar/brief2mp4",
+  "commit": "641682e",
+  "category": "explainer",
+  "purpose": "brief to checked MP4: motion graphics, explainers",
+  "skills": [
+   "plugin/skills/brief2mp4/SKILL.md"
+  ],
+  "license_file": "LICENSE"
+ },
+ {
+  "repo": "mylxsw/cinematic-video-skill",
+  "commit": "0fbcccc",
+  "category": "explainer",
+  "purpose": "fact-checked cinematic motion-graphics film + score",
+  "skills": [
+   "SKILL.md"
+  ],
+  "license_file": "LICENSE"
+ },
+ {
+  "repo": "heygen-com/hyperframes-community-skills",
+  "commit": "ba7a0bb",
+  "category": "explainer",
+  "purpose": "HyperFrames workflows (HTML video)",
+  "skills": [
+   "skills/camera-3d-captions/SKILL.md",
+   "skills/day-in-my-life/SKILL.md",
+   "skills/duo/SKILL.md",
+   "skills/p5-paint-animation/SKILL.md",
+   "skills/prod-by-claude/SKILL.md",
+   "skills/session-story/SKILL.md",
+   "skills/vox-explainer/SKILL.md",
+   "skills/x-posting-license/SKILL.md"
+  ],
+  "license_file": "LICENSE"
+ },
+ {
+  "repo": "kajisho5/ffmpeg-skill",
+  "commit": "e95e3b1",
+  "category": "editing",
+  "purpose": "41 FFmpeg editing tools for agents",
+  "skills": [
+   "SKILL.md",
+   "skills/ffmpeg-skill/SKILL.md"
+  ],
+  "license_file": "LICENSE"
+ },
+ {
+  "repo": "owoevan-dev/music-skill",
+  "commit": "40e35e8",
+  "category": "sound",
+  "purpose": "original instrumental music on free samples",
+  "skills": [
+   "skills/music-production/SKILL.md"
+  ],
+  "license_file": "LICENSE"
+ },
+ {
+  "repo": "owoevan-dev/sfx-skill",
+  "commit": "03c0d29",
+  "category": "sound",
+  "purpose": "original sound effects, synthesis + CC0 recordings",
+  "skills": [
+   "skills/sound-effects/SKILL.md"
+  ],
+  "license_file": "LICENSE"
+ },
+ {
+  "repo": "wuwangzhang1216/DirectorSKILL",
+  "commit": "c65ae0d",
+  "category": "prompts",
+  "purpose": "shot lists, keyframe + video prompts, director overlays",
+  "skills": [
+   "SKILL.md"
+  ],
+  "license_file": "LICENSE"
+ },
+ {
+  "repo": "Rylaispirit/cinematic-video-prompt-skill",
+  "commit": "389c193",
+  "category": "prompts",
+  "purpose": "camera angles, movement, lighting, color for AI video prompts",
+  "skills": [
+   "SKILL.md",
+   "bonus-skills/character-sheet-lite/SKILL.md",
+   "bonus-skills/oriental-scene-lite/SKILL.md"
+  ],
+  "license_file": "LICENSE"
+ },
+ {
+  "repo": "jiangmuran/claude-image",
+  "commit": "f513d47",
+  "category": "prompts",
+  "purpose": "using GPT Image 2 (ChatGPT images) well",
+  "skills": [
+   "SKILL.md"
+  ],
+  "license_file": "LICENSE"
+ },
+ {
+  "repo": "AgriciDaniel/claude-youtube",
+  "commit": "84c3fa6",
+  "category": "youtube",
+  "purpose": "channel audits, SEO, retention scripts, thumbnails",
+  "skills": [
+   "skills/claude-youtube/SKILL.md"
+  ],
+  "license_file": "LICENSE"
+ },
+ {
+  "repo": "TubeLabHQ/youtube-research-skills",
+  "commit": "a8a6746",
+  "category": "youtube",
+  "purpose": "outliers, niche validation, competitor + comment mining",
+  "skills": [
+   "skills/audit-channel-risk/SKILL.md",
+   "skills/comment-mining/SKILL.md",
+   "skills/niche-bending/SKILL.md",
+   "skills/niche-finder/SKILL.md",
+   "skills/niche-validator/SKILL.md",
+   "skills/niche-watchlist/SKILL.md",
+   "skills/revenue-maxxing/SKILL.md",
+   "skills/reverse-engineer-channel/SKILL.md",
+   "skills/reverse-engineer-niche/SKILL.md",
+   "skills/roast-channel/SKILL.md",
+   "skills/script-breakdown/SKILL.md",
+   "skills/sponsorship-prospecting/SKILL.md",
+   "skills/thumbnail-concepts/SKILL.md",
+   "skills/title-formulas/SKILL.md",
+   "skills/trend-report/SKILL.md",
+   "skills/tubelab-mcp/SKILL.md",
+   "skills/video-ideation/SKILL.md"
+  ],
+  "license_file": "LICENSE"
+ },
+ {
+  "repo": "yaxeen/storytelling-skills",
+  "commit": "24ef3c1",
+  "category": "youtube",
+  "purpose": "psychology-based storytelling levers for YouTube",
+  "skills": [
+   "skills/carousel-narratives/SKILL.md",
+   "skills/channel-formula/SKILL.md",
+   "skills/email-hooks/SKILL.md",
+   "skills/long-form-youtube/SKILL.md",
+   "skills/retention-audit/SKILL.md",
+   "skills/storytelling-hooks/SKILL.md",
+   "skills/titles-and-thumbnails/SKILL.md",
+   "skills/wireframe-reviewer/SKILL.md",
+   "skills/wireframe-writer/SKILL.md"
+  ],
+  "license_file": "LICENSE"
+ },
+ {
+  "repo": "rediumvex/viral-hooks-skill",
+  "commit": "e26b339",
+  "category": "youtube",
+  "purpose": "100 viral hook formulas",
+  "skills": [
+   "SKILL.md"
+  ],
+  "license_file": "LICENSE"
+ },
+ {
+  "repo": "sergebulaev/youtube-skills",
+  "commit": "ace74da",
+  "category": "youtube",
+  "purpose": "high-CTR titles, SEO descriptions, retention hooks",
+  "skills": [
+   "SKILL.md",
+   "skills/yt-audience-insights/SKILL.md",
+   "skills/yt-channel-optimizer/SKILL.md",
+   "skills/yt-community-post-writer/SKILL.md",
+   "skills/yt-content-planner/SKILL.md",
+   "skills/yt-description-writer/SKILL.md",
+   "skills/yt-hook-scripter/SKILL.md",
+   "skills/yt-repurposer/SKILL.md",
+   "skills/yt-thumbnail-brief/SKILL.md",
+   "skills/yt-title-optimizer/SKILL.md"
+  ],
+  "license_file": "LICENSE"
+ },
+ {
+  "repo": "utillayer/youtube-agent-skill",
+  "commit": "e0ac1e7",
+  "category": "youtube",
+  "purpose": "pre-upload check: hook score, title vs thumbnail, dead air",
+  "skills": [
+   "skills/yt-audit/SKILL.md",
+   "skills/yt-chapters/SKILL.md",
+   "skills/yt-comment/SKILL.md",
+   "skills/yt-edit/SKILL.md",
+   "skills/yt-package/SKILL.md",
+   "skills/yt-plan/SKILL.md",
+   "skills/yt-research/SKILL.md",
+   "skills/yt-retention/SKILL.md",
+   "skills/yt-script/SKILL.md",
+   "skills/yt-seo/SKILL.md",
+   "skills/yt-shorts/SKILL.md",
+   "skills/yt-viral/SKILL.md"
+  ],
+  "license_file": "LICENSE"
+ },
+ {
+  "repo": "Melvynx/video-agent-skills",
+  "commit": "e431aef",
+  "category": "youtube",
+  "purpose": "script, research, edit short-form videos",
+  "skills": [
+   "skills/broll/SKILL.md",
+   "skills/clips/SKILL.md",
+   "skills/codex-images/SKILL.md",
+   "skills/editing/SKILL.md",
+   "skills/insta-audit/SKILL.md",
+   "skills/outliers/SKILL.md",
+   "skills/pourquoi-acheter-editing-ia-pro/SKILL.md",
+   "skills/publish/SKILL.md",
+   "skills/short-editing/SKILL.md",
+   "skills/short-translate/SKILL.md",
+   "skills/steal/SKILL.md",
+   "skills/studio-script/SKILL.md",
+   "skills/studio-setup/SKILL.md",
+   "skills/vox/SKILL.md",
+   "skills/youtube-editing/SKILL.md"
+  ],
+  "license_file": "LICENSE"
+ },
+ {
+  "repo": "vyralcontent/content-skills",
+  "commit": "349e495",
+  "category": "youtube",
+  "purpose": "short-form hooks, scripts, carousels",
+  "skills": [
+   "skills/viral-captions-and-ctas/SKILL.md",
+   "skills/viral-hooks/SKILL.md",
+   "skills/viral-instagram-reels/SKILL.md",
+   "skills/viral-short-form-ideas/SKILL.md",
+   "skills/viral-short-form/SKILL.md",
+   "skills/viral-tiktok-content/SKILL.md",
+   "skills/viral-youtube-shorts/SKILL.md"
+  ],
+  "license_file": "LICENSE"
+ },
+ {
+  "repo": "frankxai/awesome-motion-design-agent-skills",
+  "commit": "eb9767e",
+  "category": "index",
+  "purpose": "curated list of motion design agent skills",
+  "skills": [
+   "skills/generative-media-director/SKILL.md",
+   "skills/motion-director/SKILL.md",
+   "skills/remotion-video-agent/SKILL.md",
+   "skills/site-motion-excellence-director/SKILL.md",
+   "skills/web-motion-auditor/SKILL.md"
+  ],
+  "license_file": "LICENSE"
+ }
+]

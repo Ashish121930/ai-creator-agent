@@ -6,6 +6,8 @@
   python -m lex_tools.kits recipe <name>         # print a recipe card
   python -m lex_tools.kits beats <audio> [--out beats.json]   # librosa: tempo, beat times, strong hits (cut reels on beat)
   python -m lex_tools.kits blender               # download headless Blender (for 3D renders on GitHub machines)
+  python -m lex_tools.kits catalog [word]        # 44 skill repos from kits_catalog.json (motion, character, explainer, sound, editing, prompts, youtube)
+  python -m lex_tools.kits setup-catalog         # download all catalog repos (text/code only, media stripped) into ~/kits/skills
   python -m lex_tools.kits skill <name>          # print path of a downloaded skill's SKILL.md (cinematic-film, still-to-film, shot-director, video, image)
 
 Kits (licences checked 2026-12-04):
@@ -101,8 +103,34 @@ SKILLS = {"cinematic-film": "cinematic-skill/skills/cinematic-film/SKILL.md", "s
 
 
 def skill(name):
+    if name not in SKILLS:
+        hits = glob.glob(f"{HOME}/skills/*/**/{name}/SKILL.md", recursive=True) + glob.glob(f"{HOME}/skills/*{name}*/**/SKILL.md", recursive=True)
+        print("\n".join(sorted(set(hits))) or "no match"); return
     p = f"{HOME}/{SKILLS[name]}"
     print(p if os.path.exists(p) else "not downloaded; run: kits setup")
+
+
+CAT = os.path.join(os.path.dirname(__file__), "kits_catalog.json")
+
+
+def catalog(word=""):
+    rows = json.load(open(CAT)); n = 0
+    for r in rows:
+        txt = json.dumps(r).lower()
+        if word and word.lower() not in txt: continue
+        n += 1; print(f"[{r['category']:9}] {r['repo']:45} {r['purpose'][:70]}  ({len(r['skills'])} skills)")
+    print(n, "repos ·", sum(len(r["skills"]) for r in rows), "SKILL.md files in catalog")
+
+
+def setup_catalog():
+    base = f"{HOME}/skills"; os.makedirs(base, exist_ok=True)
+    for r in json.load(open(CAT)):
+        d = f"{base}/{r['repo'].replace('/', '__')}"
+        if os.path.isdir(d): continue
+        subprocess.run(["git", "clone", "-q", "--filter=blob:limit=1m", f"https://github.com/{r['repo']}", d], check=False)
+        subprocess.run(["git", "-C", d, "checkout", "-q", r["commit"]], check=False)
+        subprocess.run(["bash", "-c", f"cd '{d}' && rm -rf .git && find . -type f \\( -iname '*.mp4' -o -iname '*.webm' -o -iname '*.mov' -o -iname '*.gif' -o -iname '*.wav' -o -iname '*.mp3' \\) -delete"], check=False)
+    print("catalog ready in", base)
 
 
 def blender():
@@ -123,4 +151,6 @@ if __name__ == "__main__":
     elif c == "beats": beats(a[1], a[a.index("--out") + 1] if "--out" in a else None)
     elif c == "blender": blender()
     elif c == "skill": skill(a[1])
+    elif c == "catalog": catalog(a[1] if len(a) > 1 else "")
+    elif c == "setup-catalog": setup_catalog()
     else: print(__doc__)
