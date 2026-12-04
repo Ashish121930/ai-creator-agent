@@ -1,0 +1,26 @@
+name: Sample Judge (Gemini scores our samples)
+on:
+  workflow_dispatch:
+    inputs:
+      files: { description: "Sample files inside lex-assets, space separated", required: true }
+permissions: { contents: read }
+jobs:
+  judge:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with: { repository: Ashish121930/lex-assets, token: "${{ secrets.LEX_ASSETS_TOKEN }}", path: lexpriv, sparse-checkout: samples }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.11" }
+      - run: pip install -q requests
+      - env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
+        run: |
+          F=""; for x in ${{ inputs.files }}; do F="$F lexpriv/$x"; done
+          python -m lex_tools.sample_judge --out judge $F
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: judge, path: judge/ }
