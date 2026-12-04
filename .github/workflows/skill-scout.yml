@@ -1,0 +1,24 @@
+name: Skill Scout (skillsdirectory.com metadata only)
+on:
+  workflow_dispatch:
+    inputs:
+      queries: { description: "comma separated, empty = default list", default: "" }
+      max: { description: "max searches (free key = 100/day)", default: "40" }
+permissions: { contents: read }
+jobs:
+  scout:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with: { persist-credentials: false }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.11" }
+      - run: pip install -q requests
+      - env:
+          SKILLSDIR_API_KEY: ${{ secrets.SKILLSDIR_API_KEY }}
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python -m lex_tools.skill_scout --out skill_scout --max "${{ inputs.max }}" --queries "${{ inputs.queries }}"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: skill_scout, path: skill_scout/ }
