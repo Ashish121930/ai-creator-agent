@@ -1,0 +1,22 @@
+name: Animation Kits check (ShotCraft, Opuscar, librosa, Blender)
+on: { workflow_dispatch: {} }
+permissions: { contents: read }
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.11" }
+      - run: sudo apt-get update -q && sudo apt-get install -y -q libegl1 libgl1 libxi6 libxkbcommon0 libsm6 xvfb > /dev/null
+      - run: |
+          python -m lex_tools.kits setup
+          python -m lex_tools.kits styles | tail -1
+          python -m lex_tools.kits recipes | tail -1
+          python -m lex_tools.kits blender
+          mkdir -p /tmp/kits_out
+          xvfb-run -a ~/kits/blender/blender -b -P kits_test/cube.py 2>&1 | tail -5
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: kits_out, path: /tmp/kits_out }
