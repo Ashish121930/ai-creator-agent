@@ -1,0 +1,31 @@
+name: Viral Radar (what US money viewers watch)
+on:
+  workflow_dispatch:
+    inputs:
+      nq: { description: "Search queries (max ~95/day)", required: false, default: "90" }
+      days: { description: "Look back days", required: false, default: "120" }
+      cap: { description: "Max channels", required: false, default: "600" }
+      watch: { description: "Videos Gemini watches (first 2 min)", required: false, default: "120" }
+      thumbs: { description: "Thumbnails Gemini reads", required: false, default: "150" }
+permissions:
+  contents: write
+jobs:
+  radar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.11" }
+      - run: pip install -q requests
+      - env:
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python -m lex_tools.viral_radar --out viral_radar --nq ${{ inputs.nq || 90 }} --days ${{ inputs.days || 120 }} --cap ${{ inputs.cap || 600 }} --watch ${{ inputs.watch || 120 }} --thumbs ${{ inputs.thumbs || 150 }}
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: viral_radar, path: viral_radar/ }
+      - run: |
+          git config user.name "lex-bot"; git config user.email "lex-bot@users.noreply.github.com"
+          mkdir -p reports && cp viral_radar/report.md "reports/viral_radar_$(date +%F).md" 2>/dev/null
+          git add reports && git commit -m "Viral Radar report" && git pull --rebase -q && git push -q || true
