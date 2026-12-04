@@ -3,7 +3,8 @@ on:
   workflow_dispatch:
     inputs:
       queries: { description: "comma separated, empty = default list", default: "" }
-      max: { description: "max searches (free key = 100/day)", default: "40" }
+      max: { description: "max searches (free key = 100/day)", default: "30" }
+      details: { description: "detail lookups for top skills", default: "50" }
 permissions: { contents: read }
 jobs:
   scout:
@@ -18,7 +19,7 @@ jobs:
       - env:
           SKILLSDIR_API_KEY: ${{ secrets.SKILLSDIR_API_KEY }}
           GITHUB_TOKEN: ${{ github.token }}
-        run: python -m lex_tools.skill_scout --out skill_scout --max "${{ inputs.max }}" --queries "${{ inputs.queries }}"
+        run: python -m lex_tools.skill_scout --out skill_scout --max "${{ inputs.max }}" --queries "${{ inputs.queries }}" --details "${{ inputs.details }}"
       - uses: actions/upload-artifact@v4
         if: always()
         with: { name: skill_scout, path: skill_scout/ }

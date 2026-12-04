@@ -52,7 +52,7 @@ def gh_license(repo, cache):
 if __name__ == "__main__":
     ap = argparse.ArgumentParser()
     ap.add_argument("--out", default="skill_scout"); ap.add_argument("--max", type=int, default=40)
-    ap.add_argument("--queries", default="")
+    ap.add_argument("--queries", default=""); ap.add_argument("--details", type=int, default=50)
     a = ap.parse_args(); key = os.environ["SKILLSDIR_API_KEY"]
     os.makedirs(f"{a.out}/raw", exist_ok=True)
     qs = [q.strip() for q in a.queries.split(",") if q.strip()] or QUERIES
@@ -66,22 +66,46 @@ if __name__ == "__main__":
         items = js.get("data", []) if isinstance(js, dict) else []
         if isinstance(items, dict):
             items = items.get("skills", []) or items.get("items", [])
-        log.append(f"{q}: HTTP {st}, {len(items)} items, total={pick(js, 'pagination.total', 'meta.total')}, remaining {rem}")
+        log.append(f"{q}: HTTP {st}, {len(items)} items, total={pick(js, 'pagination.totalCount')}, remaining {rem}")
         print(log[-1], flush=True)
         if st == 429 or (rem is not None and rem.isdigit() and int(rem) <= 2):
             log.append("stopped: daily limit"); break
         for it in items:
-            sid = pick(it, "slug", "id", "name")
+            sid = f'{pick(it, "authorName")}/{pick(it, "name")}'.lower()
             if sid in seen:
                 seen[sid]["queries"].add(q); continue
             seen[sid] = {"item": it, "queries": {q}}
         time.sleep(0.5)
+    def num(x):
+        try: return float(x)
+        except Exception: return 0.0
+    order = sorted(seen, key=lambda k: (len(seen[k]["queries"]), num(seen[k]["item"].get("githubStars"))), reverse=True)
+    for k in order[: a.details]:
+        slug = seen[k]["item"].get("slug")
+        st, dj, rem = get(f"/skills/{slug}", key)
+        if st != 200:
+            log.append(f"detail {slug}: HTTP {st}"); 
+            if st == 429: break
+            continue
+        d = dj.get("data", dj) if isinstance(dj, dict) else {}
+        if isinstance(d, dict):
+            content = d.pop("content", "") or ""
+            d["contentChars"] = len(content)
+            seen[k]["item"].update(d)
+            seen[k]["detail"] = True
+        if rem is not None and str(rem).isdigit() and int(rem) <= 1:
+            log.append("details stopped: daily limit"); break
+        time.sleep(0.3)
+    if order and seen[order[0]].get("detail"):
+        json.dump(seen[order[0]]["item"], open(f"{a.out}/raw/detail_sample.json", "w"), indent=1)
     lic_cache, rows = {}, []
     for sid, v in seen.items():
         it = v["item"]; repo = gh_repo(it)
         rows.append({
             "slug": sid, "name": pick(it, "name", "title"),
             "description": str(pick(it, "description", "summary"))[:220].replace("\n", " "),
+            "author": pick(it, "authorName"), "category": pick(it, "category"),
+            "detail": "y" if v.get("detail") else "",
             "grade": pick(it, "securityGrade", "security.grade", "grade"),
             "score": pick(it, "securityScore", "security.score", "score"),
             "stars": pick(it, "githubStars", "stars", "github.stars", "author.stars", default=0),
@@ -90,9 +114,6 @@ if __name__ == "__main__":
             "queries": "|".join(sorted(v["queries"])),
             "url": f"https://skillsdirectory.com/skills/{sid}",
         })
-    def num(x):
-        try: return float(x)
-        except Exception: return 0.0
     rows.sort(key=lambda r: (len(r["queries"].split("|")), num(r["stars"])), reverse=True)
     if rows:
         with open(f"{a.out}/skills.csv", "w", newline="") as f:
@@ -102,8 +123,8 @@ if __name__ == "__main__":
         f.write(f"# Skill Scout\n\nUnique grade-A skills found: {len(rows)}\n\n## API log\n")
         f.write("\n".join(f"- {l}" for l in log) + "\n\n## Field sample (first item)\n```json\n")
         f.write(json.dumps(next(iter(seen.values()))["item"], indent=1)[:3000] if seen else "{}")
-        f.write("\n```\n\n## Top 150 (permissive licence marked OK)\n\n| # | name | grade | stars | licence | queries | repo |\n|---|---|---|---|---|---|---|\n")
+        f.write("\n```\n\n## Top 150 (permissive licence marked OK)\n\n| # | name | author | grade | author stars | licence | queries | repo |\n|---|---|---|---|---|---|---|---|\n")
         for i, r in enumerate(rows[:150], 1):
             okm = "OK " if r["license"] in ok_lic else ""
-            f.write(f"| {i} | {r['name']} | {r['grade']} | {r['stars']} | {okm}{r['license']} | {r['queries']} | {r['repo']} |\n")
+            f.write(f"| {i} | {r['name']} | {r['author']} | {r['grade']} | {r['stars']} | {okm}{r['license']} | {r['queries']} | {r['repo']} |\n")
     print(f"done: {len(rows)} unique skills")
