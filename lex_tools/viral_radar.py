@@ -63,14 +63,15 @@ def search_all(nq, days):
     since = iso(dt.datetime.utcnow() - dt.timedelta(days=days))
     try: vids = json.load(open(CACHE))
     except Exception: vids = {}
-    done = {v["q"] for v in vids.values()}
+    week = str(dt.date.today() - dt.timedelta(days=7))
+    done = {v["q"] for v in vids.values() if v.get("d", "") >= week}
     for i, q in enumerate(Q[:nq]):
         if q in done: continue
         order = "viewCount" if i % 4 else "relevance"
         r = yt("search", part="snippet", q=q, type="video", maxResults=50, order=order, regionCode="US", relevanceLanguage="en",
                videoDuration="medium" if i % 3 == 0 else "long", publishedAfter=since)
         for it in r.get("items", []):
-            vids.setdefault(it["id"]["videoId"], {"q": q, "ch": it["snippet"]["channelId"]})
+            vids[it["id"]["videoId"]] = {"q": q, "ch": it["snippet"]["channelId"], "d": str(dt.date.today())}
         print(f"search {i+1}/{nq} {q!r}: total videos {len(vids)}", flush=True)
         json.dump(vids, open(CACHE, "w"))
         if not r: print("search quota reached, continuing with cache + seeds", flush=True); break
@@ -234,8 +235,8 @@ def main():
               "channel (median, hit rate, new-channel success), and formats to avoid; 3) Winning title formulas with real examples; 4) Thumbnail "
               "formula; 5) Hook formula; 6) Common mistakes of these channels we must avoid; 7) What would make our channel clearly better; "
               "8) 15 specific video topics for Lex ranked by expected performance, each with a working title and why. DATA:\n"
-              + json.dumps({k: data[k] for k in ("by_format", "by_hook", "top_topics", "new_channels", "top_outliers")})[:120000]
-              + "\nWATCH NOTES:\n" + json.dumps(data["watched"])[:150000] + "\nTHUMBNAILS:\n" + json.dumps(data["thumbs"][:120])[:40000], low=False)
+              + json.dumps({k: data[k] for k in ("by_format", "by_hook", "top_topics", "new_channels", "top_outliers")})[:40000]
+              + "\nWATCH NOTES:\n" + json.dumps([{**w, "watch": (w.get("watch") or "")[:700], "thumb_note": (w.get("thumb_note") or "")[:250]} for w in data["watched"]])[:45000], low=False)
     md += ["", "## Strategy (Gemini synthesis)", syn or "(synthesis failed)", "", "## Watch notes"]
     md += [f"### {v['channel']} — {v['title']} ({v['views']:,} views, {v['outlier']}x)\n{v.get('watch','')}\n**Thumbnail:** {v.get('thumb_note','')}\n" for v in picked]
     open(f"{a.out}/report.md", "w").write("\n".join(md))
