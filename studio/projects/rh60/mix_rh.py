@@ -108,11 +108,23 @@ put(FX, pop(), 47.4, .7); put(FX, ding(2400), 52.15, .5); put(FX, thump(), 52.3,
 put(FX, pop(), 54.0, .7); put(FX, ding(1900), 57.9, .3); put(FX, ding(2300), 58.0, .3)
 put(FX, slide(800, 200, .7), 60.05, .45)
 
+
+# ---------- ambience beds per location ----------
+AMB = np.zeros(N)
+def bed(t0, t1, sig_fn, g):
+    i0, i1 = sec(t0), min(N, sec(t1)); n = i1 - i0
+    if n <= 0: return
+    x = sig_fn(n); f = np.ones(n); r = min(n // 2, sec(.3)); f[:r] = np.linspace(0, 1, r); f[-r:] = np.linspace(1, 0, r); AMB[i0:i1] += x * f * g
+rain = lambda n: lp(bp(rng.standard_normal(n), 400, 9000), 6000) * .5 + hp(np.where(rng.random(n) < .0006, rng.uniform(-1, 1, n), 0), 2000) * .6
+hum = lambda n: np.sin(2 * np.pi * 55 * np.arange(n) / SR) * .3 + lp(rng.standard_normal(n), 200) * .8
+wind = lambda n: bp(rng.standard_normal(n), 150, 1200) * (0.6 + .4 * np.sin(2 * np.pi * .15 * np.arange(n) / SR))
+for a, b in [(0, 3.3), (6.8, 21.0), (37.7, 42.0)]: bed(a, b, rain, .05)
+bed(21.0, 37.7, hum, .06); bed(3.3, 6.8, wind, .05); bed(42.0, 61.0, wind, .05)
 # ---------- voice + ducking ----------
 vo = readwav(sys.argv[1])[:N]; V = np.zeros(N); V[:len(vo)] = vo
 V[sec(60.6):] *= np.linspace(1, 0, N - sec(60.6))
 envv = lp(np.abs(V), 6); duck = 1 - .6 * np.clip(envv / (envv.max() * .25 + 1e-9), 0, 1)
-mix = V * 1.0 + M * .26 * duck + FX * .6
+mix = V * 1.0 + M * .26 * duck + FX * .6 + AMB
 mix[-sec(.6):] *= np.linspace(1, 0, sec(.6))
 mix = mix / (np.abs(mix).max() + 1e-9) * .9
 w = wave.open(sys.argv[2], 'w'); w.setnchannels(1); w.setsampwidth(2); w.setframerate(SR)
