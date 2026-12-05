@@ -1,0 +1,20 @@
+name: Gemini Judge (search-grounded)
+on:
+  workflow_dispatch:
+    inputs:
+      file: { description: "prompt file in repo", default: "jobs/topic_judge.md" }
+permissions: { contents: read }
+jobs:
+  judge:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with: { persist-credentials: false }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.11" }
+      - run: pip install -q requests
+      - env: { GEMINI_API_KEY: "${{ secrets.GEMINI_API_KEY }}" }
+        run: mkdir -p out && python -m lex_tools.gem_judge "${{ inputs.file }}" out/judge.md
+      - uses: actions/upload-artifact@v4
+        with: { name: judge, path: out/ }
