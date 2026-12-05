@@ -67,8 +67,14 @@ function sprite(name, x, y, h, o = {}) {
   const w = h * im.width / im.height;
   ctx.save(); ctx.globalAlpha = o.alpha ?? 1; ctx.translate(x, y + yo); ctx.rotate(o.rot ?? 0); ctx.scale((o.flip ? -1 : 1) * sx, sy);
   if (o.shadow !== false) { ctx.save(); ctx.scale(1, .22); ctx.beginPath(); ctx.ellipse(0, 0, w * .38, w * .38, 0, 0, 7); ctx.fillStyle = 'rgba(0,0,0,.28)'; ctx.fill(); ctx.restore(); }
-  ctx.drawImage(im, -w / 2, -h, w, h); ctx.restore(); return { w, h };
+  ctx.drawImage(im, -w / 2, -h, w, h);
+  if (o.head) { const hd = IMG['lexhead_' + o.head]; if (hd) { const k = h / im.height * .78; ctx.drawImage(hd, -w / 2 + 34 * h / im.height, -h, hd.width * k, hd.height * k); } }
+  ctx.restore(); return { w, h };
 }
+
+// Lex talking: mouth from the voice track, blinks every few seconds
+function mouthAt(t) { const M = window.MOUTH || []; const i = Math.floor(t * 12); let m = M[i] ?? 1; const bt = t % 3.7; if (m === 1 && bt > 3.55) m = 7; return m; }
+function lexTalk(x, y, h, t, o = {}) { return sprite('lex_p1', x, y, h, { t: twos(t), bob: 5, shadow: false, ...o, head: o.head ?? mouthAt(t) }); }
 
 // ---------------- props (drawn in the same ink + gold style) ----------------
 function coin(x, y, r, spin = 0, o = {}) {
@@ -165,9 +171,11 @@ scene(0, 3.3, t => {
   CAM = { x: keys(t, [[0, 900], [3.3, 760]]), y: keys(t, [[0, 520], [3.3, 600]]), z: keys(t, [[0, 1.02], [3.3, 1.22]]), r: 0 };
   drawBG('bg_cafe');
   withCam(1, () => { rainOver(640, 120, 1390, 600, t); glow(470, 330, 260, .18 + .04 * Math.sin(t * 9)); glow(1590, 330, 260, .16 + .04 * Math.sin(t * 7 + 1));
-    const tq = twos(t); const x = keys(t, [[0, -200], [1.4, 600]], eout);
-    sprite('cust_1', x, 1000, 640, { t: tq, bob: x < 600 ? 22 : 6, bpm: x < 600 ? 220 : 100 });
-    waves(TERM[0] + 30, TERM[1] - 40, t, 2.42, .9); sparkle(TERM[0], TERM[1] - 20, 70, t, 2.45);
+    const tq = twos(t); const x = keys(t, [[0, -200], [1.4, 560]], eout);
+    sprite('cust_1', x, 1010, 620, { t: tq, bob: x < 600 ? 22 : 6, bpm: x < 600 ? 220 : 100 });
+    if (t > 2.2) { const a = fade(t, 2.2, 3.4, .1); ctx.save(); ctx.globalAlpha = a; ctx.setLineDash([14, 14]); ctx.lineDashOffset = -t * 120; ctx.strokeStyle = GOLD2; ctx.lineWidth = 6;
+      ctx.beginPath(); ctx.moveTo(x + 120, 590); ctx.quadraticCurveTo(x - 60, 640, TERM[0] + 20, TERM[1] - 70); ctx.stroke(); ctx.restore(); }
+    waves(x + 125, 580, t, 2.3, .9); waves(TERM[0] + 30, TERM[1] - 40, t, 2.5, .9); sparkle(TERM[0], TERM[1] - 20, 70, t, 2.45);
     if (t > 2.55) { ctx.fillStyle = `rgba(255,215,122,${.55 * fade(t, 2.55, 3.4, .1)})`; ctx.fillRect(250, 680, 110, 50); } });
   drawNear('bg_cafe');
   bannerText('EVERY  TAP', 960, 150, 84, t, 1.0, 3.5);
@@ -190,6 +198,8 @@ scene(3.3, 6.8, t => {
       const x = lerp(src[0], bx, u), y = lerp(src[1] - 60, by - bh * .35, u) - Math.sin(u * Math.PI) * 260; coin(x, y, 24 * (1 - .3 * u), u * 14, { alpha: u > .9 ? (1 - u) * 10 : 1 });
     }
   });
+  withCam(1, () => { if (t > 5.0) sprite('card_3', 1760, 1010, 330, { t: twos(t), bob: 14, bpm: 170, pop: 5.0 }); });
+  drawNear('bg_plaza');
   bannerText('3 COMPANIES TAKE A CUT', 960, 130, 70, t, 4.3, 6.9);
   if (t > 5.6) sprite('lex_p2', 140 + (1 - spring(t, 5.6)) * -260, 1100, 520, { t: twos(t), bob: 6, shadow: false });
 });
@@ -212,11 +222,11 @@ scene(9.6, 13.3, t => {
   withCam(1, () => {
     const tq = twos(t);
     const pop = spring(t, 9.86, .5); const cx = keys(t, [[9.86, TERM[0]], [11.0, TERM[0] + 120], [12.6, 900]]), cy = keys(t, [[9.86, TERM[1] - 40], [10.4, TERM[1] - 170], [11.0, TERM[1] - 120], [12.6, TERM[1] - 160]]);
-    if (t > 9.86) coin(cx, cy, 46 * pop, t * 4, { label: '12¢' });
+    if (t > 9.86 && t < 11.0) coin(cx, cy, 46 * pop, t * 4, { label: '12¢' });
     sparkle(TERM[0], TERM[1] - 60, 60, t, 9.9);
     // the card sneaks in and grabs it
-    const vx = keys(t, [[10.6, 1250], [11.0, 760], [12.6, 1080]]);
-    if (t > 10.6) sprite(t < 11.0 ? 'card_1' : 'card_2', vx, 1010, 430, { t: tq, bob: t < 11 ? 20 : 8, bpm: t < 11 ? 240 : 100, shadow: false });
+    const vx = keys(t, [[10.6, 1250], [11.0, 520], [12.6, 900]]);
+    if (t > 10.6) sprite(t < 11.0 ? 'card_1' : 'card_2', vx, 845, 300, { t: tq, bob: t < 11 ? 16 : 6, bpm: t < 11 ? 240 : 100 });
   });
   drawNear('bg_cafe');
   inkText('12¢', 1500, 300, 150, { color: GOLD, alpha: fade(t, 9.86, 13.4, .15), scale: .8 + .2 * spring(t, 9.86) });
@@ -230,7 +240,7 @@ scene(13.3, 16.2, t => {
   drawBG('bg_cafe'); ctx.fillStyle = 'rgba(0,0,0,.35)'; ctx.fillRect(0, 0, W, H);
   withCam(1, () => { const tq = twos(t);
     if (t < 14.8) sprite('card_3', 960, 1010, 640, { t: tq, bob: 16, bpm: 160, pop: 13.3, shadow: false });
-    else sprite('lex_p2', 960, 1080, 760, { t: tq, bob: 6, pop: 14.8, shadow: false }); });
+    else lexTalk(960, 1090, 780, t, { pop: 14.8, head: t > 15.0 && t < 15.5 ? 8 : undefined }); });
   drawNear('bg_cafe');
   inkText('SOMETIMES MORE', 960, 160, 80, { color: GOLD, alpha: fade(t, 13.42, 14.8, .15) });
   inkText("HERE'S THE WEIRD PART", 960, 160, 76, { alpha: fade(t, 14.9, 16.3, .15) });
@@ -261,6 +271,7 @@ scene(21.0, 31.3, t => {
       const y = Math.min(-60 + (t - st) * sp, 1000 - (i % 9) * 18); coin(x, y, 22, (t - st) * 9 + i); } }
     if (t > 28.0) sprite('card_2', 1500, 1020, 520, { t: tq, bob: 10, pop: 28.0, shadow: false });
   });
+  drawNear('bg_vault');
   bannerText('12¢ × EVERY SWIPE', 960, 140, 72, t, 23.6, 26.3);
   if (t > 26.4) { const v = 198.25 * eout(prog(t, 26.5, 1.6)); inkText('$' + v.toFixed(2) + 'B', 860, 470, 190, { color: GOLD, scale: .85 + .15 * spring(t, 26.5) });
     inkText('IN CARD FEES · 2025', 860, 610, 56, { alpha: clamp((t - 29.2) / .3) }); }
@@ -279,15 +290,15 @@ scene(31.3, 37.7, t => {
   ctx.font = `34px ${FONT.type}`; ctx.fillText('"$198.25 billion in card fees, 2025"', 0, 20);
   ctx.fillStyle = '#7a1f14'; ctx.font = `40px ${FONT.slab}`; if (t > 34.1) { ctx.globalAlpha = clamp((t - 34.1) / .2); ctx.fillText('NOTE: THEY REPRESENT RETAILERS', 0, 160); }
   ctx.restore();
-  withCam(1, () => sprite('lex_p2', 1600, 1080, 760, { t: twos(t), bob: 6, pop: 31.6, shadow: false }));
+  withCam(1, () => lexTalk(1580, 1090, 780, t, { pop: 31.6, head: t > 34.1 && t < 35.4 ? 8 : undefined }));
 });
 
 // 9. "Where does it go? Let's follow one swipe" (37.7 - 42.0)
 scene(37.7, 42.0, t => {
   CAM = { x: keys(t, [[37.7, 900], [42, 1100]]), y: 560, z: 1.12, r: 0 };
   drawBG('bg_cafe');
-  withCam(1, () => { const tq = twos(t); const x = keys(t, [[37.7, 300], [41.8, 1500]], u => u);
-    sprite('lex_p3', x, 1040, 700, { t: tq, bob: 24, bpm: 210, shadow: false }); });
+  withCam(1, () => { const tq = twos(t); 
+    if (t < 39.9) lexTalk(960, 1090, 760, t); else sprite('lex_p3', lerp(960, 1700, prog(t, 40.3, 1.6)), 1060, 720, { t: tq, bob: 24, bpm: 210, shadow: false }); });
   drawNear('bg_cafe');
   inkText('WHERE DOES IT GO?', 960, 170, 84, { color: GOLD, alpha: fade(t, 38.1, 40.0, .15) });
   inkText("LET'S FOLLOW ONE SWIPE", 960, 170, 80, { alpha: fade(t, 40.05, 42.1, .15) });
@@ -316,7 +327,7 @@ scene(42.0, 61.0, t => {
   inkText('Visa or Mastercard', 1300, 270, 44, { font: FONT.type, alpha: fade(t, 56.1, 61.2, .2) });
   if (t > 57.8) { const pile = t < 60.04 ? spring(t, 57.8) : 1 - spring(t, 60.04, .35);  // "most people think they keep the most" — then "They don't."
     withCam(1, () => { for (let i = 0; i < 28; i++) coin(820 + (i % 7) * 46, 820 - Math.floor(i / 7) * 34 - (1 - pile) * 40, 26 * Math.max(0, pile), 0); }); }
-  if (t > 60.04) { inkText("THEY DON'T.", 1300, 360, 86, { color: GOLD, scale: .8 + .2 * spring(t, 60.04) }); }
+  if (t > 60.04) { inkText("THEY DON'T.", 1300, 400, 86, { color: GOLD, scale: .8 + .2 * spring(t, 60.04) }); }
 });
 
 // ---------------- render ----------------
@@ -339,6 +350,6 @@ window.render = function (t) {
     ['Inter', 'node_modules/@fontsource/inter/files/inter-latin-700-normal.woff2']];
   await Promise.all(fonts.map(async ([fam, u]) => { const ff = new FontFace(fam, `url(${u})`); await ff.load(); document.fonts.add(ff); }));
   await Promise.all(NAMES.map(loadImg));
-  makeNear('bg_cafe');
+  makeNear('bg_cafe'); makeNear('bg_vault', .7); makeNear('bg_plaza', .72);
   window.render(0); window.READY = true;
 })();
