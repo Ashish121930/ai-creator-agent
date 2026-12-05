@@ -1,5 +1,5 @@
 name: Long Watch (Gemini, very long video in segments)
-on: { workflow_dispatch: { inputs: { video: { required: true }, seg: { default: "2400" } } } }
+on: { workflow_dispatch: { inputs: { video: { required: true }, seg: { default: "2400" }, only: { default: "" } } } }
 permissions: { contents: read }
 jobs:
   watch:
@@ -13,7 +13,7 @@ jobs:
         with: { python-version: "3.12" }
       - run: pip install -q requests
       - env: { GEMINI_API_KEY: "${{ secrets.GEMINI_API_KEY }}", GEMINI_MODEL: "${{ vars.GEMINI_MODEL }}", YOUTUBE_API_KEY: "${{ secrets.YOUTUBE_API_KEY }}" }
-        run: python -u -m lex_tools.long_watch --video "${{ inputs.video }}" --seg ${{ inputs.seg }} --k ${{ matrix.k }} --n 4 --out long
+        run: python -u -m lex_tools.long_watch --video "${{ inputs.video }}" --seg ${{ inputs.seg }} --k ${{ matrix.k }} --n 4 --out long --only "${{ inputs.only }}"
       - uses: actions/upload-artifact@v4
         with: { name: "long-${{ matrix.k }}", path: long/ }
   synth:

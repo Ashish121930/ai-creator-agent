@@ -47,10 +47,18 @@ def ts(s):
     s = int(s); return f"{s//3600}:{s%3600//60:02d}:{s%60:02d}"
 
 
+def ONLY(spec):
+    out = set()
+    for part in spec.split(","):
+        if "-" in part: x, y = part.split("-"); out.update(range(int(x), int(y) + 1))
+        elif part.strip(): out.add(int(part))
+    return out
+
+
 def main():
     ap = argparse.ArgumentParser(); ap.add_argument("--video"); ap.add_argument("--seg", type=int, default=2400)
     ap.add_argument("--out", default="long"); ap.add_argument("--k", type=int, default=0); ap.add_argument("--n", type=int, default=1)
-    ap.add_argument("--synth", action="store_true"); a = ap.parse_args(); os.makedirs(a.out, exist_ok=True)
+    ap.add_argument("--synth", action="store_true"); ap.add_argument("--only", default=""); a = ap.parse_args(); os.makedirs(a.out, exist_ok=True)
     if a.synth:
         parts = sorted(f for f in os.listdir(a.out) if f.startswith("seg_"))
         notes = "\n\n".join(open(os.path.join(a.out, f)).read() for f in parts)
@@ -74,6 +82,7 @@ def main():
     segs = [(s, min(s + a.seg, D)) for s in range(0, D, a.seg)]
     for i, (s, e) in enumerate(segs):
         if i % a.n != a.k: continue
+        if a.only and i not in ONLY(a.only): continue
         t = time.time(); txt = watch_seg(url, s, e)
         open(os.path.join(a.out, f"seg_{i:03d}.md"), "w").write(f"## Segment {ts(s)} - {ts(e)}\n{txt or '(no answer)'}\n")
         print(i, ts(s), len(txt), f"{time.time()-t:.0f}s", flush=True)
