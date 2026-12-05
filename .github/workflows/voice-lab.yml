@@ -15,9 +15,14 @@ jobs:
         with: { python-version: "3.11" }
       - run: sudo apt-get install -y -q sox libsox-dev ffmpeg >/dev/null
       - run: |
-          pip install -q torch torchaudio --index-url https://download.pytorch.org/whl/cpu
-          pip install -q "qwen-tts>=0.1.1" clearvoice soundfile "torchmetrics[audio]" onnxruntime librosa requests
-      - run: python -u -m lex_tools.voice_lab --dir voice_in --out lab
+          python -m venv /tmp/cv && /tmp/cv/bin/pip install -q torch torchaudio --index-url https://download.pytorch.org/whl/cpu
+          /tmp/cv/bin/pip install -q clearvoice soundfile "torchmetrics[audio]" onnxruntime librosa requests
+          python -m venv /tmp/q && /tmp/q/bin/pip install -q torch torchaudio --index-url https://download.pytorch.org/whl/cpu
+          /tmp/q/bin/pip install -q "qwen-tts>=0.1.1" soundfile
+      - run: /tmp/cv/bin/python -u -m lex_tools.voice_lab --dir voice_in --out lab --stage se
+      - run: /tmp/q/bin/python -u -m lex_tools.voice_lab --dir voice_in --out lab --stage gen
+      - run: /tmp/cv/bin/python -u -m lex_tools.voice_lab --dir voice_in --out lab --stage sr
+      - run: /tmp/cv/bin/python -u -m lex_tools.voice_lab --dir voice_in --out lab --stage score
       - if: always()
         uses: actions/upload-artifact@v4
         with: { name: lab, path: lab/, retention-days: 1 }

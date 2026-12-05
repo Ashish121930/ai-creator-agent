@@ -50,14 +50,21 @@ def bandwidth_khz(p):
 
 
 def main():
-    ap = argparse.ArgumentParser(); ap.add_argument("--dir"); ap.add_argument("--out", default="lab"); a = ap.parse_args()
+    ap = argparse.ArgumentParser(); ap.add_argument("--dir"); ap.add_argument("--out", default="lab"); ap.add_argument("--stage"); a = ap.parse_args()
     o = a.out; os.makedirs(o, exist_ok=True); d = a.dir
+    {"se": stage_se, "gen": stage_gen, "sr": stage_sr, "score": stage_score}[a.stage](o, d)
+
+
+def stage_se(o, d):
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", f"{d}/lex_qwen_baseline.wav", f"{o}/L0.wav"], check=True)
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", f"{d}/ashish_raw.wav", f"{o}/A0.wav"], check=True)
     from clearvoice import ClearVoice
     se = ClearVoice(task="speech_enhancement", model_names=["MossFormer2_SE_48K"])
     se.write(se(input_path=f"{o}/A0.wav", online_write=False), output_path=f"{o}/A1.wav"); print("A1")
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", f"{o}/A1.wav", "-ac", "1", "-ar", "24000", f"{o}/_ref24.wav"], check=True)
+
+
+def stage_gen(o, d):
     import torch
     from qwen_tts import Qwen3TTSModel
     torch.set_num_threads(os.cpu_count() or 4)
@@ -78,9 +85,17 @@ def main():
                                        "And here's the part nobody tells you: the person paying cash just chipped in for the other guy's cash back.",
                                        voice_clone_prompt=p, language="english")
     sf.write(f"{o}/U2.wav", np.asarray(w[0], np.float32), sr); print("U2")
+
+
+def stage_sr(o, d):
+    from clearvoice import ClearVoice
     srm = ClearVoice(task="speech_super_resolution", model_names=["MossFormer2_SR_48K"])
     for n in ("X1", "X2", "U1", "U2"):
         srm.write(srm(input_path=f"{o}/{n}.wav", online_write=False), output_path=f"{o}/{n}_sr.wav")
+
+
+def stage_score(o, d):
+    import torch
     from torchmetrics.functional.audio.dnsmos import deep_noise_suppression_mean_opinion_score as dnsmos
     rows = []
     for n in ("L0", "A0", "A1", "X1", "X1_sr", "X2", "X2_sr", "U1", "U1_sr", "U2", "U2_sr"):
