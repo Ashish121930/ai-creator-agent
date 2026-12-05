@@ -20,5 +20,6 @@ jobs:
           pip install -q "qwen-tts>=0.1.1" soundfile huggingface_hub librosa unidecode inflect eng_to_ipa cn2an jieba pypinyin
           pip install -q --no-deps git+https://github.com/myshell-ai/OpenVoice.git
       - run: python -u -m lex_tools.accent_vc --ref "voice_in/$(basename '${{ inputs.ref_asset }}')" --out acc
-      - uses: actions/upload-artifact@v4
+      - if: always()
+        uses: actions/upload-artifact@v4
         with: { name: acc, path: acc/, retention-days: 1 }

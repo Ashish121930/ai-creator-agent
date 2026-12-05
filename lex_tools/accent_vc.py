@@ -35,8 +35,10 @@ def main():
     from huggingface_hub import hf_hub_download
     cfg = hf_hub_download("myshell-ai/OpenVoiceV2", "converter/config.json")
     ck = hf_hub_download("myshell-ai/OpenVoiceV2", "converter/checkpoint.pth")
-    from openvoice.api import ToneColorConverter
-    c = ToneColorConverter(cfg, device="cpu", enable_watermark=False); c.load_ckpt(ck)
+    from openvoice.api import ToneColorConverter, OpenVoiceBaseClass
+    c = ToneColorConverter.__new__(ToneColorConverter)  # upstream passes enable_watermark to base __init__ (bug)
+    OpenVoiceBaseClass.__init__(c, cfg, device="cpu")
+    c.watermark_model = None; c.version = getattr(c.hps, "_version_", "v1"); c.load_ckpt(ck)
     src = c.extract_se([f"{a.out}/D_us_base.wav"]); tgt = c.extract_se([a.ref])
     for tau in (0.3, 0.5):
         c.convert(audio_src_path=f"{a.out}/D_us_base.wav", src_se=src, tgt_se=tgt,
