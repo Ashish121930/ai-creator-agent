@@ -67,8 +67,41 @@ def oga(page, out):
     print("oga", slug, n, "files", [x for x in z.namelist()][:6])
 
 
+OGA_KENNEY = ["car-kit", "city-kit-commercial", "city-kit-suburban", "city-kit-roads"]
+KEEP_HDR = {"the_sky_is_on_fire", "kloofendal_48d_partly_cloudy_puresky", "satara_night", "brown_photostudio_02"}
+
+
+def oga_struct(page, out, sub):
+    """keep folder structure for GLB/glTF/FBX models (+textures) and previews"""
+    html = requests.get(page, headers=UA, timeout=60).text
+    zips = re.findall(r'href="(https://opengameart.org/sites/default/files/[^"]+\.zip)"', html)
+    if not zips: print("no zip", page); return
+    slug = page.rstrip("/").split("/")[-1]; d = os.path.join(out, sub, slug)
+    z = zipfile.ZipFile(io.BytesIO(requests.get(zips[-1], headers=UA, timeout=300).content)); n = 0
+    names = z.namelist(); has_glb = any(f.lower().endswith(".glb") for f in names)
+    for f in names:
+        fl = f.lower()
+        if f.endswith("/"): continue
+        ok = ("glb format" in fl or (has_glb and fl.endswith(".glb"))) or ("preview" in fl and fl.endswith(".png")) \
+            or (not has_glb and (fl.endswith(".fbx") or fl.endswith(".gltf") or fl.endswith(".bin"))) \
+            or ("textures" in fl and fl.endswith(".png"))
+        if ok:
+            dst = os.path.join(d, f); os.makedirs(os.path.dirname(dst), exist_ok=True); open(dst, "wb").write(z.read(f)); n += 1
+    print("oga_struct", slug, n, "files; sample:", [x for x in names if x.lower().endswith((".glb", ".fbx", ".gltf"))][:5])
+
+
 def main():
-    ap = argparse.ArgumentParser(); ap.add_argument("--out"); a = ap.parse_args(); os.makedirs(a.out, exist_ok=True)
+    ap = argparse.ArgumentParser(); ap.add_argument("--out"); ap.add_argument("--stage2", action="store_true"); a = ap.parse_args(); os.makedirs(a.out, exist_ok=True)
+    if a.stage2:
+        ph = os.path.join(a.out, "polyhaven")
+        for f in os.listdir(ph):
+            if (f.endswith(".hdr") or f.endswith("_preview.jpg")) and f.replace("_preview.jpg", "").replace(".hdr", "") not in KEEP_HDR: os.remove(os.path.join(ph, f))
+        for s in OGA_KENNEY:
+            try: oga_struct("https://opengameart.org/content/" + s, a.out, "kenney")
+            except Exception as e: print("fail", s, e)
+        try: oga_struct("https://opengameart.org/content/animated-human-low-poly", a.out, "quaternius")
+        except Exception as e: print("fail human", e)
+        return
     for s in KENNEY:
         try: kenney(s, a.out)
         except Exception as e: print("kenney fail", s, e)
