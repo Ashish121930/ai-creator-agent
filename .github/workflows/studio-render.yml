@@ -13,6 +13,10 @@ on:
         description: "Machines (0 = auto, max 20)"
         required: false
         default: "0"
+      plates:
+        description: "Use private photo plates from lex-assets (yes/no)"
+        required: false
+        default: "no"
 
 jobs:
   plan:
@@ -34,6 +38,13 @@ jobs:
       matrix: ${{ fromJson(needs.plan.outputs.matrix) }}
     steps:
       - uses: actions/checkout@v4
+        with: { persist-credentials: false }
+      - name: Private plates (token used only here, not persisted)
+        if: ${{ inputs.plates == 'yes' }}
+        uses: actions/checkout@v4
+        with: { repository: Ashish121930/lex-assets, token: "${{ secrets.LEX_ASSETS_TOKEN }}", path: _assets, persist-credentials: false, sparse-checkout: plates_proc }
+      - if: ${{ inputs.plates == 'yes' }}
+        run: mkdir -p studio/projects/${{ inputs.project }}/assets && rm -rf studio/projects/${{ inputs.project }}/assets/plates && mv _assets/plates_proc studio/projects/${{ inputs.project }}/assets/plates && rm -rf _assets
       - uses: actions/setup-python@v5
         with: { python-version: "3.11" }
       - uses: actions/setup-node@v4

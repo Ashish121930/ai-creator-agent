@@ -237,6 +237,44 @@ function pbr(name, rep = 4, extra = {}) {
   L('Diffuse', true).then(t => { m.map = t; m.needsUpdate = true; }); L('nor_gl').then(t => { m.normalMap = t; m.needsUpdate = true; }); L('Rough').then(t => { m.roughnessMap = t; m.needsUpdate = true; });
   return m;
 }
+
+// ---------- 2.5D photo plates (image + depth map) and Lex billboards ----------
+const PLATES = [];
+const LEXIMG = new Image(); LEXIMG.src = 'assets/plates/L3_lex_34_left.png'; TEXP.push(LEXIMG.decode().catch(() => {}));
+function loadTex(f, srgb) { const p = TL.loadAsync(`assets/plates/${f}`).then(t => { if (srgb) t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = 8; return t; }); TEXP.push(p); return p; }
+function plate(s, name, o = {}) {      // world-anchored, depth-displaced backdrop for set s
+  const m = new THREE.MeshStandardMaterial({ color: 0x000000, emissive: 0xffffff, emissiveIntensity: o.int ?? 1.3, roughness: 1, metalness: 0, fog: false, displacementScale: o.amt ?? .22 });
+  const mesh = new THREE.Mesh(new THREE.PlaneGeometry(16 / 9, 1, 320, 180), m); mesh.visible = false; mesh.renderOrder = -1; scene.add(mesh);
+  loadTex(name + '.jpg', true).then(t => { m.emissiveMap = t; m.needsUpdate = true; });
+  loadTex(name + '_d.png').then(t => { m.displacementMap = t; m.needsUpdate = true; });
+  const P = { s, mesh, o, placed: false }; PLATES.push(P); s.plate = P; return P;
+}
+function placePlate(P, live) {
+  const o = P.o, r = live || P.s.update(o.ref ?? (P.s.t0 + P.s.t1) / 2) || {};
+  const cp = new THREE.Vector3(...r.cp), ct = new THREE.Vector3(...r.ct);
+  const dir = ct.clone().sub(cp); const d0 = dir.length(); dir.normalize();
+  const D = o.dist ?? d0 * (o.k ?? 2.4);
+  const c = cp.clone().addScaledVector(dir, D); c.y += (o.dy ?? 0) * D; c.x += (o.dx ?? 0) * D;
+  P.mesh.position.copy(c); P.mesh.lookAt(cp.x, c.y, cp.z);
+  P.mesh.scale.setScalar(2 * D * Math.tan(THREE.MathUtils.degToRad(16)) * (o.over ?? 1.55));
+  P.mesh.updateMatrixWorld(); P.placed = true;
+}
+function plateAt(P, u, v, dz = 0) { const w = P.mesh.localToWorld(new THREE.Vector3((u - .5) * 16 / 9, .5 - v, 0)); const n = new THREE.Vector3(0, 0, 1).applyQuaternion(P.mesh.quaternion); return w.addScaledVector(n, dz); }
+function lexBill(g, name, h, pos) {      // cut-out character card that faces the camera
+  const m = new THREE.MeshBasicMaterial({ transparent: true, alphaTest: .05, depthWrite: true, fog: false });
+  const geo = new THREE.PlaneGeometry(1, 1); geo.translate(0, .5, 0);
+  const b = new THREE.Mesh(geo, m); b.position.set(...pos); b.userData.h = h; g.add(b);
+  loadTex(name + '.png', true).then(t => { m.map = t; m.needsUpdate = true; b.userData.ar = t.image.width / t.image.height; });
+  const sh = new THREE.Mesh(new THREE.CircleGeometry(.5, 40), new THREE.MeshBasicMaterial({ color: 0x000000, transparent: true, opacity: .35, depthWrite: false }));
+  sh.rotation.x = -Math.PI / 2; sh.position.set(pos[0], pos[1] + .02, pos[2]); sh.scale.set(h * .32, h * .14, 1); g.add(sh);
+  b.userData.shadow = sh; return b;
+}
+function lexLive(b, t, vis = 1) {        // breathing + gentle sway, always turned to camera
+  const h = b.userData.h, ar = b.userData.ar || .45, br = 1 + Math.sin(t * 2.3) * .012;
+  const v = clamp(vis); b.visible = v > .01; b.userData.shadow.visible = b.visible;
+  b.scale.set(h * ar * (2 - br) * (.9 + .1 * v), h * br * v, 1);
+  b.rotation.set(0, Math.atan2(camera.position.x - b.position.x, camera.position.z - b.position.z), Math.sin(t * 1.1) * .012);
+}
 const ENV = {};
 async function loadEnvs() {
   const rl = new RGBELoader();
@@ -289,8 +327,9 @@ const S1 = set(0, 21.0, g => {
   const card = makeCard(); g.add(card);
   const coin = makeCoin(.32, .06); coin.visible = false; g.add(coin);
   const bill = makeBill(); bill.position.set(-5.8, .02, 1.6); bill.rotation.set(-Math.PI / 2, 0, .3); g.add(bill);
-  return { cup, term, card, coin, bill, mover };
+  return { cup, term, card, coin, bill, mover, street };
 });
+S1.street.visible = false; plate(S1, 'B4_cafe', { k: 2.8, ref: 8, over: 1.7, dy: .05 });
 S1.update = (t) => {
   const s = S1;
   // card arcs in and taps at 2.42
@@ -330,9 +369,12 @@ const S2 = set(21.0, 41.8, g => {
     towers.push({ x, z, h: 10 + Math.floor(rnd() * 30), d: rnd() * .8 + Math.hypot(x, z) * .06 });
   }
   const card = makeCard(); card.position.set(0, 9, 0); card.visible = false; g.add(card);
-  return { inst, towers, card, cash, pallets };
+  return { inst, towers, card, cash, pallets, vwall };
 });
 const _m4 = new THREE.Matrix4(), _q = new THREE.Quaternion(), _v = new THREE.Vector3(), _s = new THREE.Vector3(1, 1, 1);
+S2.vwall.visible = false; S2.cash.visible = false; S2.g.children[0].visible = false;
+{ const sc = new THREE.Mesh(new THREE.PlaneGeometry(80, 60), new THREE.ShadowMaterial({ opacity: .45 })); sc.rotation.x = -Math.PI / 2; sc.position.y = .01; sc.receiveShadow = true; S2.g.add(sc); }
+ plate(S2, 'B7_vault', { follow: true, dist: 46, over: 1.15, amt: .16 });
 S2.update = (t) => {
   const s = S2; let n = 0;
   const grow = prog(t, 20.4, 6.8);
@@ -446,12 +488,12 @@ function iconTex(kind, col) {
 const S4X = set(72.8, 74.8, g => {
   const plaza = new THREE.Mesh(new THREE.BoxGeometry(140, .4, 100), CONCRETE); plaza.position.y = -.2; plaza.receiveShadow = true; g.add(plaza);
   const road = new THREE.Mesh(new THREE.BoxGeometry(140, .1, 9), ASPHALT); road.position.set(0, .02, 14); g.add(road);
-  const bank = makeBank(); g.add(bank);
-  ['building-skyscraper-a', 'building-skyscraper-c', 'building-skyscraper-e', 'building-skyscraper-b', 'building-skyscraper-d', 'building-j', 'building-k'].forEach((n, i) => g.add(mdl('city-kit-commercial', n, 8, [-30 + i * 10, 0, -22 - (i % 2) * 8], 0)));
-  for (const x of [-11, 11]) g.add(mdl('city-kit-suburban', 'tree-large', 3, [x, 0, 6]));
-  [['sedan', -14, Math.PI / 2], ['taxi', 6, -Math.PI / 2], ['suv-luxury', 22, Math.PI / 2]].forEach(([n, x, r]) => g.add(mdl('car-kit', n, 4.6, [x, .05, x > 0 ? 12 : 16], r)));
-  return { bank };
+  const bank = lexBill(g, 'P1_bank', 10.5, [0, 0, -1.5]); bank.userData.shadow.visible = false; bank.userData.noShadow = true;
+  const lex = lexBill(g, 'L2_lex_34_mag', 3.6, [-6.2, 0, 7.5]);
+  return { bank, lex };
 });
+plate(S4X, 'B1_skyline', { dist: 70, ref: 73.8, over: 1.9, dy: .12, amt: .12 });
+S4X.post = t => { lexLive(S4X.lex, t, spring(t, 73.2, .5)); lexLive(S4X.bank, 0, 1); S4X.bank.scale.y = S4X.bank.userData.h; S4X.bank.userData.shadow.visible = false; };
 S4X.update = (t) => {
   const cp = keys(t, [[72.8, [10, 4, 30]], [74.8, [1.5, 3.2, 12]]]);
   const ct = keys(t, [[72.8, [0, 4.5, 0]], [74.8, [0, 3.4, 1.5]]]);
@@ -546,6 +588,7 @@ const S5 = set(89.3, 104.9, g => {
   const back = makeCoin(.35, .07); g.add(back);
   return { tag, sliver, ppl, slivers, back };
 });
+plate(S5, 'B6_aisle', { follow: true, dist: 70, over: 1.12, amt: .1 });
 S5.update = (t) => {
   const s = S5;
   s.sliver.position.z = keys(t, [[95.6, .06], [96.4, .7]], eback); s.sliver.material.emissiveIntensity = .25 + Math.max(0, Math.sin((t - 95.6) * 6)) * .6 * (t > 95.6 ? 1 : 0);
@@ -618,15 +661,21 @@ const S6C = set(109.3, 116.2, g => {
   const ring = (x, col) => { const r = new THREE.Mesh(new THREE.RingGeometry(4.2, 4.6, 64), new THREE.MeshBasicMaterial({ color: col, transparent: true, opacity: .85, toneMapped: false, side: THREE.DoubleSide })); r.rotation.x = -Math.PI / 2; r.position.set(x, .25, -11); g.add(r); return r; };
   const rA = ring(-8, 0xdfe3ea), rB = ring(8, C.tealH);
   const coins = []; for (let i = 0; i < 7; i++) { const c = makeCoin(.42, .09); g.add(c); coins.push(c); }
-  return { rA, rB, coins };
+  g.children.forEach(o => o.visible = false); coins.forEach(c => { c.visible = true; c.scale.setScalar(1.5); });
+  const lex = lexBill(g, 'L3_lex_34_left', 2.5, [2.7, -.25, 5.6]);
+  return { rA, rB, coins, lex };
 });
+plate(S6C, 'B2_colony_a', { dist: 30, ref: 109.3, over: 1.25, amt: .18 });
+S6C.post = t => lexLive(S6C.lex, t, spring(t, 109.8, .5));
 S6C.update = (t) => {
   const s = S6C;
   for (const [r, a] of [[s.rA, 109.6], [s.rB, 110.1]]) { const k = spring(t, a, .8); r.scale.setScalar(Math.max(.001, k)); }
   s.coins.forEach((c, i) => { const u = ((t - 112.2 - i * .3) % 2.1) / 2.1; c.visible = t > 112.2 + i * .3;
-    c.position.set(lerp(-8, 8, u), 7.5 + Math.sin(u * Math.PI) * 3.5, -11); c.rotation.set(Math.PI / 2, 0, u * 10); });
-  const cp = keys(t, [[109.3, [-4, 16, 26]], [116.2, [2, 12, 19]]]);
-  const ct = keys(t, [[109.3, [0, 2, -9]], [116.2, [0, 3, -10]]]);
+    if (s.pA) { const a = s.pA, b = s.pB; c.position.set(lerp(a.x, b.x, u), lerp(a.y, b.y, u) + 1.2 + Math.sin(u * Math.PI) * 3.2, lerp(a.z, b.z, u) + 3); }
+    c.rotation.set(Math.PI / 2, 0, u * 10); });
+  if (s.plate.placed && !s.pA) { s.pA = plateAt(s.plate, .24, .43, 3); s.pB = plateAt(s.plate, .53, .41, 3); }
+  const cp = keys(t, [[109.3, [0, 2, 12]], [116.2, [.7, 2.15, 9.8]]]);
+  const ct = keys(t, [[109.3, [0, 2, 0]], [116.2, [.5, 2.15, 0]]]);
   return { cp, ct, light: { pos: [20, 30, 18], target: [0, 0, -6], int: 1100 }, env: 'day', bg: 'hdr', blur: .2, bgI: .8, envI: 1.0, fog: .003, ap: .0012 };
 };
 const S6B = set(116.2, 126.0, deskBuild);
@@ -660,6 +709,7 @@ const S7 = set(126.0, 146.0, g => {
   const cD = makeCard('DEBIT', true), cC = makeCard('LEX BANK', false); cD.position.set(-2.1, 3.0, 1.2); cC.position.set(2.1, 3.0, 1.2); cD.scale.setScalar(.85); cC.scale.setScalar(.85); g.add(cD, cC);
   return { rD, rC, cD, cC };
 });
+plate(S7, 'B6_aisle', { follow: true, dist: 70, over: 1.12, amt: .1 });
 S7.update = (t) => {
   const s = S7;
   for (const [c, a] of [[s.cD, 126.3], [s.cC, 126.7]]) { const k = spring(t, a, .8) * (1 - eio(prog(t, 134.4, .6))); c.visible = k > .01; c.scale.setScalar(Math.max(.001, k) * .85); c.rotation.set(-.15, Math.sin(t * .7) * .2, 0); }
@@ -711,12 +761,16 @@ const S8G = set(152.6, 157.0, g => {
   g.add(mdl('city-kit-commercial', 'building-e', 16, [0, 0, -16], 0));
   g.add(mdl('car-kit', 'sedan', 4.4, [-1.6, .05, 0], 0));
   const passer = mdl('car-kit', 'suv', 4.6, [0, .05, 14], Math.PI / 2); g.add(passer);
-  return { passer, sign };
+  g.children.forEach(o => o.visible = false);
+  const lex = lexBill(g, 'L1_lex_front', 2.7, [-2.9, -.55, 5.2]);
+  return { passer, sign, lex };
 });
+plate(S8G, 'B3_gas', { dist: 22, ref: 152.6, over: 1.32, amt: .2 });
+S8G.post = t => lexLive(S8G.lex, t, spring(t, 152.9, .5));
 S8G.update = (t) => {
   S8G.passer.position.x = keys(t, [[152.6, -40], [157, 40]], x => x);
-  const cp = keys(t, [[152.6, [26, 6.5, 30]], [157, [15, 7.5, 20]]]);
-  const ct = keys(t, [[152.6, [4, 4, 0]], [157, [12, 8.6, 6]]]);
+  const cp = keys(t, [[152.6, [-.6, 2.0, 12]], [157, [1.0, 2.25, 9.6]]]);
+  const ct = keys(t, [[152.6, [-.2, 2.0, 0]], [157, [2.2, 2.6, 0]]]);
   return { cp, ct, light: { pos: [10, 20, 16], target: [0, 0, 0], int: 260 }, env: 'night', bg: 'hdr', blur: .25, bgI: .4, envI: .55, fog: .006, ap: .0004 };
 };
 const S8B = set(157.0, 178.0, clipBuild);
@@ -863,10 +917,10 @@ function overlay(t) {
   // ---- S6
   if (t > 104.9 && t < 126.1) {
     if (t > 109.3 && t < 116.1) {
-      const a = fadeIO(t, 109.4, 116.1, .3); const [x1, y1] = scr(new THREE.Vector3(-8, 6.5, -11)), [x2, y2] = scr(new THREE.Vector3(8, 6.5, -11));
-      txt('CASH HOUSEHOLD', x1, y1 - 70, { size: 34, align: 'center', alpha: a }); txt('CARD HOUSEHOLD', x2, y2 - 70, { size: 34, align: 'center', alpha: a, color: '#6ff0de' });
-      txt(counter(t, 112.6, 113.8, 0, 149, x => '$' + Math.round(x)), (x1 + x2) / 2, Math.min(y1, y2) - 210, { size: 120, font: FONT.black, weight: 400, align: 'center', color: C.gold, alpha: a * clamp((t - 112.5) / .3) });
-      txt('PER YEAR (EST.)', (x1 + x2) / 2, Math.min(y1, y2) - 160, { size: 30, weight: 700, align: 'center', color: C.dim, alpha: a * clamp((t - 114.4) / .3), track: 3 });
+      const a = fadeIO(t, 109.4, 116.1, .3); const [x1, y1] = scr(S6C.pA), [x2, y2] = scr(S6C.pB);
+      txt('CASH HOUSEHOLD', x1, y1 - 30, { size: 34, align: 'center', alpha: a }); txt('CARD HOUSEHOLD', x2, y2 - 30, { size: 34, align: 'center', alpha: a, color: '#6ff0de' });
+      txt(counter(t, 112.6, 113.8, 0, 149, x => '$' + Math.round(x)), W * .74, 300, { size: 120, font: FONT.black, weight: 400, align: 'center', color: C.gold, alpha: a * clamp((t - 112.5) / .3) });
+      txt('PER YEAR (EST.)', W * .74, 350, { size: 30, weight: 700, align: 'center', color: C.dim, alpha: a * clamp((t - 114.4) / .3), track: 3 });
     }
     chip(t, 'Schuh, Shy & Stavins · Federal Reserve Bank of Boston · 2010', 106.0, 125.8);
     stamp(t, '2010 DATA', 116.5, W / 2 + 420, 430, C.red, 96, -.1);
@@ -900,6 +954,10 @@ function overlay(t) {
       txt('Which money trap should I investigate next?', W / 2, 650, { size: 48, weight: 700, align: 'center', alpha: a * clamp((t - 170.9) / .3) });
       txt('Tell me in the comments ↓', W / 2, 720, { size: 38, weight: 600, align: 'center', color: C.gold, alpha: a * clamp((t - 171.4) / .3) });
     }
+    if (t > 168.4 && LEXIMG.naturalWidth) {      // Lex signs off
+      const k = spring(t, 168.6, .7), a = clamp((t - 168.5) / .35), h = 840 * (1 + Math.sin(t * 2.3) * .01), w = h * LEXIMG.naturalWidth / LEXIMG.naturalHeight;
+      ctx.save(); ctx.globalAlpha = a; ctx.shadowColor = 'rgba(0,0,0,.55)'; ctx.shadowBlur = 40; ctx.drawImage(LEXIMG, 60 - (1 - k) * 300, H - h + 40, w, h); ctx.restore();
+    }
     stamp(t, 'CASE CLOSED', 174.6, W / 2, 470, C.red, 130, -.08);
     if (t > 175.5) txt('FOLLOW THE MONEY.', W / 2, 760, { size: 70, font: FONT.black, weight: 400, align: 'center', color: C.gold, alpha: clamp((t - 175.6) / .4), track: 4 });
   }
@@ -919,9 +977,15 @@ function sway(t, amp = 1) { return [Math.sin(t * .63) * .06 * amp + Math.sin(t *
 window.render = function (t) {
   let st = SETS[0]; for (const s of SETS) { s.g.visible = false; if (t >= s.t0) st = s; }
   st.g.visible = true;
+  for (const P of PLATES) P.mesh.visible = false;
+  if (st.plate && !st.plate.placed) placePlate(st.plate);
   const r = st.update(t) || {};
+  if (st.plate) { st.plate.mesh.visible = true; r.bg = 'none'; }
+  const _post = st.post;
   const sw = sway(t);
-  camera.position.set(r.cp[0] + sw[0], r.cp[1] + sw[1], r.cp[2]); camera.lookAt(r.ct[0], r.ct[1], r.ct[2]);
+  camera.position.set(r.cp[0] + sw[0], r.cp[1] + sw[1], r.cp[2]); camera.lookAt(r.ct[0], r.ct[1], r.ct[2]); camera.updateMatrixWorld();
+  if (_post) _post(t);
+  if (st.plate && st.plate.o.follow) placePlate(st.plate, { cp: camera.position.toArray(), ct: camera.position.clone().add(camera.getWorldDirection(new THREE.Vector3())).toArray() });
   if (r.light) { key.intensity = r.light.int ?? 300; key.position.set(...r.light.pos); key.target.position.set(...r.light.target); rim.position.set(-r.light.pos[0], r.light.pos[1] * .6, -r.light.pos[2]); }
   scene.fog.density = r.fog ?? .018;
   const E = r.env && ENV[r.env];

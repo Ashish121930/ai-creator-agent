@@ -102,7 +102,7 @@ def riser(d):
 
 
 # ---------- cue sheet (seconds; same timeline as main.js) ----------
-CUTS = [21.0, 41.8, 72.8, 89.3, 104.9, 126.0, 146.0]
+CUTS = [21.0, 41.8, 72.8, 74.8, 89.3, 104.9, 109.3, 116.2, 126.0, 146.0, 152.6, 157.0]
 for c in CUTS: put(whoosh(.6), c - .3, .55, rng.uniform(-.4, .4))
 put(whoosh(.9, 200, 2500), .1, .35)                     # open
 put(swish(.5), 1.6, .5, .3)                              # card moves in

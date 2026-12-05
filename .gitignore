@@ -3,3 +3,4 @@ __pycache__/
 *.pyc
 .venv/
 studio/projects/*/node_modules
+studio/projects/swipe3d/assets/plates
