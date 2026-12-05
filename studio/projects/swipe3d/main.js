@@ -265,9 +265,9 @@ const S2 = set(21.0, 41.8, g => {
 const _m4 = new THREE.Matrix4(), _q = new THREE.Quaternion(), _v = new THREE.Vector3(), _s = new THREE.Vector3(1, 1, 1);
 S2.update = (t) => {
   const s = S2; let n = 0;
-  const grow = prog(t, 21.2, 6.6);
+  const grow = prog(t, 20.4, 6.8);
   for (const tw of s.towers) {
-    const hh = Math.floor(tw.h * eout(clamp((grow * 1.6) - tw.d)));
+    const hh = Math.floor(tw.h * eout(clamp((grow * 1.6) - tw.d + .12)));
     for (let k = 0; k < hh; k++) {
       _v.set(tw.x + Math.sin(k * 1.7 + tw.x) * .03, .05 + k * .095, tw.z + Math.cos(k * 2.3) * .03);
       _q.setFromAxisAngle(_v.clone().set(0, 1, 0), k * .7); _m4.compose(_v, _q, _s); s.inst.setMatrixAt(n++, _m4);
@@ -373,6 +373,9 @@ const S4 = set(72.8, 89.3, g => {
   const wheel = new THREE.Group(); for (let i = 0; i < 3; i++) { const sp = new THREE.Mesh(new THREE.CylinderGeometry(.09, .09, 3.4, 16), M.gold); sp.rotation.z = i * Math.PI / 3; wheel.add(sp); }
   const hub = new THREE.Mesh(new THREE.CylinderGeometry(.45, .45, .4, 32), M.gold); hub.rotation.x = Math.PI / 2; wheel.add(hub);
   wheel.position.set(3.2, 0, .55); door.add(wheel); g.add(door);
+  const frame = new THREE.Mesh(new THREE.TorusGeometry(3.45, .32, 24, 96), new THREE.MeshStandardMaterial({ color: 0x5d6168, metalness: 1, roughness: .3 })); frame.position.set(0, 4.2, -3.35); g.add(frame);
+  for (let i = 0; i < 16; i++) { const b = new THREE.Mesh(new THREE.SphereGeometry(.13, 16, 12), M.gold); const a = i / 16 * Math.PI * 2; b.position.set(3.2 + Math.cos(a) * 2.7, Math.sin(a) * 2.7, .42); door.add(b); }
+  const rings = new THREE.Mesh(new THREE.TorusGeometry(2.2, .05, 12, 96), new THREE.MeshStandardMaterial({ color: 0x6d7178, metalness: 1, roughness: .35 })); rings.position.set(3.2, 0, .41); door.add(rings);
   const glow = new THREE.PointLight(0xffc46b, 0, 18); glow.position.set(0, 4.2, -2.4); g.add(glow);
   const tokens = []; const kinds = ['dollar', 'plane', 'bed', 'dollar', 'plane', 'dollar', 'bed', 'dollar', 'plane', 'dollar', 'bed', 'dollar'];
   kinds.forEach((k, i) => {
@@ -391,7 +394,7 @@ S4.update = (t) => {
   const s = S4;
   s.wheel.rotation.z = keys(t, [[73.6, 0], [75.0, Math.PI * 1.5]]);
   s.door.rotation.y = -keys(t, [[74.9, 0], [76.2, 1.75]], eback);
-  s.glow.intensity = keys(t, [[74.9, 0], [76.0, 260]]);
+  s.glow.intensity = keys(t, [[74.9, 0], [76.0, 150]]);
   const cardsIn = t > 81.6;
   for (const k of s.tokens) {
     const u = prog(t, 76.3 + k.d, 2.4);
@@ -514,11 +517,11 @@ const S7 = set(126.0, 146.0, g => {
 });
 S7.update = (t) => {
   const s = S7;
-  for (const [c, a] of [[s.cD, 128.8], [s.cC, 129.2]]) { const k = spring(t, a, .8) * (1 - eio(prog(t, 134.4, .6))); c.visible = k > .01; c.scale.setScalar(Math.max(.001, k) * .85); c.rotation.set(-.15, Math.sin(t * .7) * .2, 0); }
+  for (const [c, a] of [[s.cD, 126.3], [s.cC, 126.7]]) { const k = spring(t, a, .8) * (1 - eio(prog(t, 134.4, .6))); c.visible = k > .01; c.scale.setScalar(Math.max(.001, k) * .85); c.rotation.set(-.15, Math.sin(t * .7) * .2, 0); }
   s.rD.position.y = keys(t, [[134.9, -3.2], [136.2, 2.8]], eout); s.rC.position.y = keys(t, [[138.2, -3.2], [139.6, 2.8]], eout);
   s.rD.rotation.z = keys(t, [[134.9, .2], [136.6, -.04]], eback); s.rC.rotation.z = keys(t, [[138.2, -.2], [139.9, .04]], eback);
-  const cp = keys(t, [[126, [0, 6, 14]], [130.5, [-.5, 4.6, 12]], [134.6, [-1.0, 3.4, 10.4]], [138.0, [-.6, 3.3, 10.6]], [141.6, [1.0, 3.2, 10.8]], [146, [0, 3.4, 11.6]]]);
-  const ct = keys(t, [[126, [0, 3, 0]], [130.5, [0, 2.8, 0]], [134.6, [-1.6, 2.8, 0]], [138.0, [-1.2, 2.8, 0]], [141.6, [1.6, 2.8, 0]], [146, [0, 2.8, 0]]]);
+  const cp = keys(t, [[126, [0, 6, 14]], [130.5, [-.5, 4.6, 12]], [134.6, [-1.0, 3.0, 11.2]], [138.0, [-.6, 3.0, 11.4]], [141.6, [1.0, 3.0, 11.6]], [146, [0, 3.2, 12.4]]]);
+  const ct = keys(t, [[126, [0, 3, 0]], [130.5, [0, 2.8, 0]], [134.6, [-1.6, 2.6, 0]], [138.0, [-1.2, 2.6, 0]], [141.6, [1.2, 2.6, 0]], [146, [0, 2.6, 0]]]);
   return { cp, ct, light: { pos: [0, 10, 8], target: [0, 2, 0], int: 170 } };
 };
 
@@ -653,7 +656,7 @@ function overlay(t) {
   if (t > 72.8 && t < 89.4) {
     headline(t, [['IT', 75.34], ['PAYS', 75.36], ['YOU', 75.56, C.gold]], 0, W / 2, 190, { align: 'center', size: 110, alpha: fadeIO(t, 75.3, 79.3, .3) });
     if (t > 76.4 && t < 81.5) {
-      const a = fadeIO(t, 76.4, 81.5, .3);
+      const a = fadeIO(t, 76.4, 81.5, .3); ctx.save(); ctx.globalAlpha = a * .6; const lg = ctx.createLinearGradient(0, 0, 900, 0); lg.addColorStop(0, 'rgba(8,9,12,.9)'); lg.addColorStop(1, 'rgba(8,9,12,0)'); ctx.fillStyle = lg; ctx.fillRect(0, 300, 900, 480); ctx.restore();
       [['CASH BACK', 76.5], ['MILES', 77.4], ['POINTS', 78.4]].forEach(([s, tt], i) => txt(s, 160, 420 + i * 92, { size: 64, font: FONT.black, weight: 400, color: [C.gold, '#8fd3ff', '#f2a7c3'][i], alpha: a * clamp((t - tt) / .25), scale: .9 + .1 * spring(t, tt) }));
       txt('funded largely by swipe fees', 160, 720, { size: 36, weight: 600, color: C.dim, alpha: a * clamp((t - 80.4) / .3) });
     }
@@ -673,7 +676,7 @@ function overlay(t) {
       const a = fadeIO(t, 97.6, 104.9, .3);
       [['CASH', -4.2, 99.1], ['DEBIT', 0, 100.7], ['CREDIT', 4.2, 101.9]].forEach(([n, x, tt]) => {
         const [sx, sy] = scr(new THREE.Vector3(x, 0, 5.5)); txt(n, sx, Math.min(sy + 60, 1000), { size: 46, align: 'center', alpha: a, color: n === 'CREDIT' ? C.teal : C.ink });
-        txt('pays the sliver', sx, Math.min(sy + 106, 1046), { size: 28, weight: 600, align: 'center', color: C.red, alpha: a * clamp((t - tt - .6) / .3) });
+        txt('pays the sliver', sx, Math.min(sy + 106, 1046), { size: 32, weight: 800, align: 'center', color: '#ff7a63', alpha: a * clamp((t - tt - .6) / .3) });
       });
       if (t > 103.4) { const [sx, sy] = scr(new THREE.Vector3(4.2, 4.9, 5.5)); txt('+ CASH BACK', sx, sy - 30, { size: 46, align: 'center', color: C.gold, alpha: a * clamp((t - 103.5) / .3) }); }
     }
@@ -683,8 +686,8 @@ function overlay(t) {
     if (t > 109.3 && t < 116.1) {
       const a = fadeIO(t, 109.4, 116.1, .3); const [x1, y1] = scr(new THREE.Vector3(3.2, 2.3, -1.2)), [x2, y2] = scr(new THREE.Vector3(7.4, 2.3, -1.2));
       txt('CASH HOUSEHOLD', x1, y1 - 70, { size: 34, align: 'center', alpha: a }); txt('CARD HOUSEHOLD', x2, y2 - 70, { size: 34, align: 'center', alpha: a, color: C.teal });
-      txt(counter(t, 112.6, 113.8, 0, 149, x => '$' + Math.round(x)), (x1 + x2) / 2, Math.min(y1, y2) - 150, { size: 120, font: FONT.black, weight: 400, align: 'center', color: C.gold, alpha: a * clamp((t - 112.5) / .3) });
-      txt('PER YEAR (EST.)', (x1 + x2) / 2, Math.min(y1, y2) - 100, { size: 30, weight: 700, align: 'center', color: C.dim, alpha: a * clamp((t - 114.4) / .3), track: 3 });
+      txt(counter(t, 112.6, 113.8, 0, 149, x => '$' + Math.round(x)), (x1 + x2) / 2, Math.min(y1, y2) - 210, { size: 120, font: FONT.black, weight: 400, align: 'center', color: C.gold, alpha: a * clamp((t - 112.5) / .3) });
+      txt('PER YEAR (EST.)', (x1 + x2) / 2, Math.min(y1, y2) - 160, { size: 30, weight: 700, align: 'center', color: C.dim, alpha: a * clamp((t - 114.4) / .3), track: 3 });
     }
     chip(t, 'Schuh, Shy & Stavins · Federal Reserve Bank of Boston · 2010', 106.0, 125.8);
     stamp(t, '2010 DATA', 116.5, W / 2 + 420, 430, C.red, 96, -.1);
@@ -695,8 +698,8 @@ function overlay(t) {
     headline(t, [['DEBIT', 128.88, C.teal], ['PLAYS', 129.24], ['BY', 129.66], ['DIFFERENT', 129.86], ['RULES', 130.14]], 0, W / 2, 170, { align: 'center', size: 84, alpha: fadeIO(t, 128.8, 134.6, .3) });
     if (t > 131.3 && t < 135) txt('federal cap on big-bank debit fees', W / 2, 260, { size: 40, weight: 600, align: 'center', color: C.dim, alpha: fadeIO(t, 131.4, 134.8, .3) });
     chip(t, 'Federal Reserve Regulation II: 21¢ + 0.05% (+1¢ fraud adj.) · MPC avg. credit 2.36%', 131.4, 145.8);
-    txt('ON A $100 PURCHASE', W / 2, 150, { size: 40, weight: 700, align: 'center', color: C.dim, alpha: fadeIO(t, 135.2, 145.9, .3), track: 4 });
-    if (t > 143.6) txt('≈ 9×', W / 2, 980, { size: 150, font: FONT.black, weight: 400, align: 'center', color: C.red, alpha: fadeIO(t, 143.6, 145.9, .25), scale: .85 + .15 * spring(t, 143.96) });
+    scrim(fadeIO(t, 135.2, 145.9, .3), 0, 50, W, 110); txt('ON A $100 PURCHASE', W / 2, 122, { size: 40, weight: 700, align: 'center', color: C.dim, alpha: fadeIO(t, 135.2, 145.9, .3), track: 4 });
+    if (t > 143.6) txt('≈ 9×', W / 2, 880, { size: 150, font: FONT.black, weight: 400, align: 'center', color: C.red, alpha: fadeIO(t, 143.6, 145.9, .25), scale: .85 + .15 * spring(t, 143.96) });
   }
   // ---- S8
   if (t > 146) {
