@@ -131,6 +131,10 @@ for k in range(8): put(FX, block(), 152.8 + k * .32, .3)
 for tt in (157.4, 159.1, 163.4): put(FX, pop(), tt, .6); put(FX, ding(2800), tt + .1, .35)
 put(FX, pop(), 168.5, .6); put(FX, ding(3000), 169.8, .45)
 put(FX, thump(), 174.62, 1.0); put(FX, slide(400, 1200, .5), 175.7, .3)
+for c in [6.8, 9.6, 13.3, 16.2, 31.3, 37.7, 47.3, 64.7, 109.7, 116.4, 152.6, 157.0, 168.4]: put(FX, zip_(), c - .2, .3)   # whip-pan swishes
+put(FX, slide(600, 1500, .35), 2.0, .25)                                   # card flips in
+for k in range(1, 5): put(FX, ding(2000 + 200 * k), 43.0 + .68 * k, .35)  # map pins light up
+put(FX, slide(900, 300, .3), 159.4, .25); put(FX, thump(), 160.55, .7); put(FX, boing(110, .6), 161.85, .6)   # interest monster sneaks, chomps, burps
 
 
 # ---------- ambience beds per location ----------

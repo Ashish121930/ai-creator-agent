@@ -29,10 +29,12 @@ const NAMES = ['bg_cafe', 'bg_cafe_d', 'bg_vault', 'bg_plaza', 'lex_p1', 'lex_p2
   'card_walkA', 'card_walkB', 'bg_store', 'bg_econ', 'bg_gas', 'bg_office', 'bg_houses', 'debit_wave', 'debit_walkA', 'debit_walkB', 'gold_arms', 'gold_coin',
   'cashier_1', 'cashier_2', 'econ_1', 'econ_2', 'lex_stamp', 'lex_clip', 'lex_thumb',
   'prop_tag', 'prop_receipt', 'prop_plane', 'prop_key', 'prop_stars', 'prop_gift', 'prop_paper', 'prop_clip', 'prop_bag',
+  'monster_sneak', 'monster_chomp', 'monster_full', 'bg_map',
+  'bg_cafe_far', 'bg_cafe_mid', 'bg_cafe_near', 'bg_vault_far', 'bg_vault_mid', 'bg_vault_near', 'bg_plaza_far', 'bg_plaza_mid', 'bg_plaza_near', 'bg_store_far', 'bg_store_mid', 'bg_store_near', 'bg_econ_far', 'bg_econ_mid', 'bg_econ_near', 'bg_office_far', 'bg_office_mid', 'bg_office_near', 'bg_gas_far', 'bg_gas_mid', 'bg_gas_near', 'bg_houses_far', 'bg_houses_mid', 'bg_houses_near', 'bg_map_far', 'bg_map_mid', 'bg_map_near',
   'lexhead_1', 'lexhead_2', 'lexhead_3', 'lexhead_4', 'lexhead_5', 'lexhead_6', 'lexhead_7', 'lexhead_8'];
 function loadImg(n) {
   return new Promise(res => {
-    const tries = [`assets/plates/rh/${n}.png`, `assets/plates/rh/${n}.jpg`]; let i = 0;
+    const tries = n.endsWith('_far') ? [`assets/plates/rh/${n}.jpg`] : [`assets/plates/rh/${n}.png`, `assets/plates/rh/${n}.jpg`]; let i = 0;
     const im = new Image(); im.onload = () => { IMG[n] = im; res(); }; im.onerror = () => { if (++i < tries.length) im.src = tries[i]; else res(); }; im.src = tries[0];
   });
 }
@@ -53,7 +55,15 @@ function withCam(par, f) {
   ctx.save(); ctx.translate(W / 2, H / 2); ctx.rotate(CAM.r); const z = Math.pow(CAM.z, par);
   ctx.scale(z, z); ctx.translate(-(960 + (CAM.x - 960) * par), -(540 + (CAM.y - 540) * par)); f(); ctx.restore();
 }
+const COUNTER = new Set(['bg_cafe', 'bg_store', 'bg_econ', 'bg_office']);
+let DOF = 1.4;
 function drawBG(name, near = true) {
+  const F = IMG[name + '_far'], M = IMG[name + '_mid'], N = IMG[name + '_near'];
+  if (F && M) {
+    withCam(.86, () => { ctx.filter = DOF > .1 ? `blur(${DOF}px)` : 'none'; ctx.drawImage(F, -90, -54, W + 180, H + 108); ctx.filter = 'none'; });
+    withCam(1, () => { ctx.drawImage(M, -40, -24, W + 80, H + 48); if (!COUNTER.has(name) && N) ctx.drawImage(N, -40, -24, W + 80, H + 48); });
+    ambient(name); return;
+  }
   const im = IMG[name];
   withCam(1, () => { if (im) ctx.drawImage(im, -40, -24, W + 80, H + 48); else { ctx.fillStyle = '#2a2a2c'; ctx.fillRect(-40, -24, W + 80, H + 48); } });
 }
@@ -62,7 +72,22 @@ function makeNearRows(name, y0) {
   g.drawImage(bg, 0, 0, W, H); g.globalCompositeOperation = 'destination-in'; const gr = g.createLinearGradient(0, y0 - 4, 0, y0 + 4); gr.addColorStop(0, 'rgba(0,0,0,0)'); gr.addColorStop(1, '#000'); g.fillStyle = gr; g.fillRect(0, 0, W, H); NEAR[name] = c;
 }
 const NEARPAR = { bg_cafe: 1.0, bg_vault: 1.05, bg_plaza: 1.05 };
-function drawNear(name) { const n = NEAR[name]; if (n) withCam(NEARPAR[name] ?? 1.05, () => ctx.drawImage(n, -40, -24, W + 80, H + 48)); }
+function drawNear(name) {
+  if (IMG[name + '_near'] && COUNTER.has(name)) { withCam(1.07, () => ctx.drawImage(IMG[name + '_near'], -40, -24, W + 80, H + 48)); return; }
+  if (IMG[name + '_far']) return; const n = NEAR[name]; if (n) withCam(NEARPAR[name] ?? 1.05, () => ctx.drawImage(n, -40, -24, W + 80, H + 48)); }
+
+const LAMPS = { bg_cafe: [[470, 330], [1590, 330]], bg_vault: [[1150, 150], [850, 260], [1500, 260]], bg_store: [[560, 200], [1380, 200]], bg_econ: [[600, 520]],
+  bg_office: [[370, 560], [1040, 120]], bg_gas: [[330, 320], [560, 320], [1400, 230]], bg_plaza: [[160, 280], [1790, 280]], bg_map: [[330, 120]], bg_houses: [[1600, 120]] };
+function ambient(name) {
+  const L = LAMPS[name] || []; const t = T;
+  withCam(1, () => {
+    for (const [x, y] of L) glow(x, y + 40, 280, .10 + .035 * Math.sin(t * 2.1 + x));
+    ctx.fillStyle = 'rgba(255,236,190,.55)';
+    for (const [x, y] of L) for (let i = 0; i < 16; i++) { const ph = i * 2.399 + x * .01, r = 30 + ((i * 53) % 190);
+      const px = x + Math.sin(t * .23 + ph) * r * .6 + Math.cos(ph) * 40, py = y + 60 + ((t * (8 + i % 5) + i * 37) % 300);
+      ctx.globalAlpha = .25 + .25 * Math.sin(t * 1.3 + ph); ctx.beginPath(); ctx.arc(px, py, 1.4 + (i % 3) * .8, 0, 7); ctx.fill(); }
+    ctx.globalAlpha = 1; });
+}
 
 // ---------------- sprites ----------------
 // x,y = feet point in world px; h = height in px; o: {flip, bob, ph, pop, popD, rot, alpha, sq}
@@ -94,7 +119,10 @@ function coin(x, y, r, spin = 0, o = {}) {
   const c = Math.cos(spin), ew = Math.max(.12, Math.abs(c));
   ctx.save(); ctx.translate(x, y); ctx.globalAlpha = o.alpha ?? 1;
   ctx.beginPath(); ctx.ellipse(r * .12, r * .1, r * ew, r, 0, 0, 7); ctx.fillStyle = INK; ctx.fill();
-  const g = ctx.createLinearGradient(-r, -r, r, r); g.addColorStop(0, GOLD2); g.addColorStop(.55, GOLD); g.addColorStop(1, '#9a6a1c');
+  const th = r * .22 * Math.sin(spin), rx = Math.max(r * ew, 1);           // rim seen edge-on
+  if (Math.abs(th) > 1) { ctx.fillStyle = '#8a5a14'; ctx.beginPath(); ctx.ellipse(th, 0, rx, r, 0, 0, 7); ctx.fill(); ctx.lineWidth = Math.max(2, r * .1); ctx.strokeStyle = INK; ctx.stroke();
+    ctx.fillStyle = '#b07a22'; ctx.fillRect(Math.min(0, th), -r, Math.abs(th), 2 * r); }
+  const g = ctx.createLinearGradient(-r, -r, r, r); const hl = .2 + .3 * (1 + Math.sin(spin * 1.3)) / 2; g.addColorStop(0, GOLD2); g.addColorStop(hl, '#fff1c4'); g.addColorStop(Math.min(.95, hl + .25), GOLD); g.addColorStop(1, '#9a6a1c');
   ctx.beginPath(); ctx.ellipse(0, 0, r * ew, r, 0, 0, 7); ctx.fillStyle = g; ctx.fill(); ctx.lineWidth = Math.max(2, r * .12); ctx.strokeStyle = INK; ctx.stroke();
   if (ew > .45) { ctx.beginPath(); ctx.ellipse(0, 0, r * ew * .74, r * .74, 0, 0, 7); ctx.lineWidth = Math.max(1.5, r * .06); ctx.stroke();
     ctx.scale(ew, 1); ctx.fillStyle = INK; ctx.font = `${r * 1.05}px ${FONT.slab}`; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.fillText(o.label ?? '$', 0, r * .06); }
@@ -196,7 +224,7 @@ function tapInsert(t) {                        // close-up: card comes down, tap
     const ok = t > 2.48; if (ok) { ctx.fillStyle = `rgba(255,215,122,${.85 * fade(t, 2.48, 3.5, .06)})`; ctx.beginPath(); ctx.roundRect(SCR[0] - 52, SCR[1] - 20, 104, 40, 6); ctx.fill();
       ctx.strokeStyle = INK; ctx.lineWidth = 7; ctx.lineCap = 'round'; ctx.beginPath(); ctx.moveTo(SCR[0] - 14, SCR[1]); ctx.lineTo(SCR[0] - 3, SCR[1] + 10); ctx.lineTo(SCR[0] + 16, SCR[1] - 12); ctx.stroke(); }
     waves(TERM[0] + 10, TERM[1] - 120, t, 2.42, .8); sparkle(TERM[0], TERM[1] - 100, 60, t, 2.5);
-    inkCard(TERM[0] + 20, cy, 150, -.35 + u * .2);
+    const flip = Math.cos(Math.PI * 2 * (1 - eout(prog(t, 2.0, .42)))); ctx.save(); ctx.translate(TERM[0] + 20, cy); ctx.scale(Math.max(.08, Math.abs(flip)), 1 + .08 * (1 - Math.abs(flip))); inkCard(0, 0, 150, -.35 + u * .2); ctx.restore();
   });
   drawNear('bg_cafe');
 }
@@ -299,7 +327,9 @@ scene(21.0, 31.3, t => {
     // one lonely coin, then it rains coins
     coin(960, 900 - spring(t, 21.1) * 40, 34 * spring(t, 21.1), t * 3, { label: '12¢' });
     if (t > 23.4) { seed = 42; for (let i = 0; i < 140; i++) { const st = 23.4 + rnd() * 4.2, x = 120 + rnd() * 1680, sp = 900 + rnd() * 500; if (t < st) continue;
-      const y = Math.min(-60 + (t - st) * sp, 1000 - (i % 9) * 18); coin(x, y, 22, (t - st) * 9 + i); } }
+      const fy = 1000 - (i % 9) * 18, tl = (fy + 60) / sp; let y = -60 + (t - st) * sp, sp2 = (t - st) * 9 + i;
+      if (t - st > tl) { const dt2 = t - st - tl; y = fy - Math.abs(Math.sin(dt2 * 9)) * 60 * Math.exp(-dt2 * 4); sp2 = tl * 9 + i + dt2 * 3 * Math.exp(-dt2 * 3); }
+      coin(x, y, 22, sp2); } }
     if (t > 28.0) sprite('card_2', 1500, 1020, 520, { t: tq, pop: 28.0, shadow: false });
   });
   drawNear('bg_vault');
@@ -336,7 +366,30 @@ scene(37.7, 42.0, t => {
 });
 
 // 10. PLAZA — the swipe races out; stop 1 processor; stop 2 network (42.0 - 61.0)
-scene(42.0, 64.7, t => {
+// 10a. MAP — the swipe races across the country and back (42.0 - 47.3)
+const PINS = [[1415, 597], [1140, 411], [453, 289], [559, 620], [902, 761], [1415, 597]];
+function pathPt(u) { const n = PINS.length - 1, f = Math.min(n - 1e-6, u * n), i = Math.floor(f), k = f - i; const [ax, ay] = PINS[i], [bx, by] = PINS[i + 1];
+  return [lerp(ax, bx, k), lerp(ay, by, k) - Math.sin(k * Math.PI) * 60]; }
+scene(42.0, 47.3, t => {
+  const p = eio(prog(t, 43.0, 3.4)); const [hx, hy] = pathPt(p);
+  CAM = t < 43.0 ? { x: keys(t, [[42, 1380], [43, 1250]]), y: keys(t, [[42, 600], [43, 560]]), z: keys(t, [[42, 1.9], [43, 1.5]]), r: 0 }
+                 : { x: lerp(1250, 960, eio(prog(t, 43.0, 1.2))) * .5 + hx * .5, y: lerp(560, 540, eio(prog(t, 43, 1.2))) * .6 + hy * .4, z: keys(t, [[43, 1.5], [44.2, 1.15], [46.6, 1.15], [47.3, 1.3]]), r: keys(t, [[42, -.02], [47.3, .015]]) };
+  drawBG('bg_map');
+  withCam(1, () => {
+    // pulse at the cafe pin when you tap
+    if (t > 42.24) { const u = prog(t, 42.24, .8); ctx.strokeStyle = GOLD2; ctx.lineWidth = 6 * (1 - u); ctx.beginPath(); ctx.arc(PINS[0][0], PINS[0][1] - 20, 20 + u * 90, 0, 7); ctx.stroke(); }
+    if (t > 43.0) { ctx.save(); ctx.lineCap = 'round'; const N = 90;
+      ctx.beginPath(); for (let i = 0; i <= N * p; i++) { const [x, y] = pathPt(i / N); i ? ctx.lineTo(x, y) : ctx.moveTo(x, y); } ctx.lineTo(hx, hy);
+      ctx.strokeStyle = INK; ctx.lineWidth = 12; ctx.stroke(); ctx.setLineDash([18, 14]); ctx.lineDashOffset = -t * 90; ctx.strokeStyle = GOLD2; ctx.lineWidth = 6; ctx.stroke(); ctx.restore();
+      for (let k = 0; k < 8; k++) { const [x, y] = pathPt(Math.max(0, p - k * .01)); coin(x, y - 10, 26 - k * 2.4, t * 8, { alpha: 1 - k * .1 }); } }
+    PINS.slice(1, 5).forEach(([x, y], i) => { const hit = p * 5 > i + 1; if (hit) sparkle(x, y - 20, 50, t, 43.0 + 3.4 * eio((i + 1) / 5) * 0 + (i + 1) * .68); });
+  });
+  inkText('YOU TAP', 960, 160, 96, { color: GOLD, alpha: fade(t, 42.1, 44.2, .15), scale: .85 + .15 * spring(t, 42.1) });
+  inkText('…it races across the country and back', 960, 960, 50, { font: FONT.type, alpha: fade(t, 43.6, 47.2, .2) });
+  inkText('in a couple of seconds', 960, 160, 64, { alpha: fade(t, 44.3, 47.2, .2) });
+});
+
+scene(47.3, 64.7, t => {
   const focus = t < 47.3 ? [960, 560, 1.0] : t < 53.8 ? [520, 560, 1.55] : [960, 520, 1.5];
   const prev = t < 47.3 ? focus : t < 53.8 ? [960, 560, 1.0] : [520, 560, 1.55];
   const tc = t < 47.3 ? 42 : t < 53.8 ? 47.3 : 53.8; const u = eio(prog(t, tc, .9));
@@ -569,8 +622,11 @@ scene(157.0, 168.4, t => {
     ctx.textAlign = 'left'; ctx.font = `40px ${FONT.type}`; ctx.fillStyle = INK; ctx.globalAlpha = clamp((t - t0 + .6) / .3); ctx.fillText(s0, -230, y + 8); ctx.globalAlpha = 1;
     if (t > t0 + .4) { const u = eout(prog(t, t0 + .4, .3)); ctx.strokeStyle = '#1f7a4a'; ctx.lineWidth = 12; ctx.lineCap = 'round'; ctx.beginPath(); ctx.moveTo(-318, y - 5); ctx.lineTo(-318 + 22 * Math.min(1, u * 2), y + 18 * Math.min(1, u * 2)); if (u > .5) ctx.lineTo(-296 + 50 * (u - .5) * 2, y + 18 - 60 * (u - .5) * 2); ctx.stroke(); } });
   ctx.restore();
-  withCam(1, () => sprite('lex_clip', 1600, 1060, 640, { t: twos(t), pop: 157.2 }));
-  inkText('interest wipes out the rewards fast', 960, 1000, 44, { font: FONT.type, alpha: fade(t, 160.5, 162.9, .2) });
+  withCam(1, () => { const tq = twos(t);
+    if (t > 159.4 && t < 163.0) { const m = t < 160.5 ? 'monster_sneak' : t < 161.8 ? 'monster_chomp' : 'monster_full'; sprite(m, 1600, 1040, 520, { t: tq, pop: 159.4, walk: t < 160.5 ? 8 : 0, bpm: 200 });
+      if (t < 160.5) sprite('prop_stars', 1330, 760, 120, { t: tq, still: true, shadow: false }); }
+    else sprite('lex_clip', 1600, 1060, 640, { t: tq, pop: t < 160 ? 157.2 : 163.0 }); });
+  inkText('INTEREST eats the rewards — fast', 960, 1000, 50, { font: FONT.type, alpha: fade(t, 160.5, 162.9, .2) });
   inkText('= the swipe fee, finally out in the open', 960, 1000, 44, { font: FONT.type, color: GOLD, alpha: fade(t, 165.6, 168.5, .2) });
 });
 
@@ -597,15 +653,20 @@ scene(168.4, 178.0, t => {
   if (t > 177.0) { const u = prog(t, 177.0, 1.0); const r = Math.hypot(W, H) * .55 * (1 - eio(u)); ctx.fillStyle = INK; ctx.beginPath(); ctx.rect(0, 0, W, H); ctx.arc(1450, 520, Math.max(.1, r), 0, 7); ctx.fill('evenodd'); }
 });
 
+const tmp = document.createElement('canvas'); tmp.width = W; tmp.height = H; const tctx = tmp.getContext('2d');
 // ---------------- render ----------------
 const CUTS = SC.slice(1).map(s => s.t0);
 const IRIS = [3.3, 21.0, 42.0, 73.1, 89.5, 105.2, 126.3, 146.2];
+const WHIP = CUTS.filter(c => !IRIS.some(i => Math.abs(i - c) < .05) && c !== 2.0);
 window.render = function (t) {
   T = t; ctx.setTransform(1, 0, 0, 1, 0, 0); ctx.fillStyle = INK; ctx.fillRect(0, 0, W, H);
   let s = SC[0]; for (const q of SC) if (t >= q.t0 && t < q.t1) s = q;
   // gentle gate weave (old projector)
   const f = Math.floor(t * 24); const gx = Math.sin(f * 1.7) * 1.2, gy = Math.sin(f * 2.3) * 1.5;
   ctx.save(); ctx.translate(gx, gy); s.draw(t); ctx.restore();
+  let wm = 0; for (const c of WHIP) { const d = Math.abs(t - c); if (d < .15) wm = Math.max(wm, 1 - d / .15); }
+  if (wm > .03) { tctx.clearRect(0, 0, W, H); tctx.drawImage(cv, 0, 0); ctx.fillStyle = INK; ctx.fillRect(0, 0, W, H);
+    for (let i = 0; i < 8; i++) { ctx.globalAlpha = 1 / (i + 1.15); ctx.drawImage(tmp, (i - 4) * wm * 45, 0); } ctx.globalAlpha = 1; }
   for (const c of IRIS) iris(t, c);
   filmFX(t);
 };
