@@ -22,7 +22,7 @@ const twos = t => Math.floor(t * 12) / 12;           // classic "animated on two
 let seed = 7; const rnd = () => (seed = (seed * 16807) % 2147483647) / 2147483647;
 
 // ---------------- assets ----------------
-const IMG = {};
+const IMG = {}; let T = 0;
 const NAMES = ['bg_cafe', 'bg_cafe_d', 'bg_vault', 'bg_plaza', 'lex_p1', 'lex_p2', 'lex_p3', 'lex_p4', 'bld_1', 'bld_2', 'bld_3',
   'cust_1', 'cust_2', 'cust_3', 'card_1', 'card_2', 'card_3', 'cash_1', 'cash_2',
   'lexhead_1', 'lexhead_2', 'lexhead_3', 'lexhead_4', 'lexhead_5', 'lexhead_6', 'lexhead_7', 'lexhead_8'];
@@ -53,7 +53,12 @@ function drawBG(name, near = true) {
   const im = IMG[name];
   withCam(1, () => { if (im) ctx.drawImage(im, -40, -24, W + 80, H + 48); else { ctx.fillStyle = '#2a2a2c'; ctx.fillRect(-40, -24, W + 80, H + 48); } });
 }
-function drawNear(name) { const n = NEAR[name]; if (n) withCam(1.14, () => ctx.drawImage(n, -40, -24, W + 80, H + 48)); }
+function makeNearRows(name, y0) {
+  const bg = IMG[name]; if (!bg) return; const c = document.createElement('canvas'); c.width = W; c.height = H; const g = c.getContext('2d');
+  g.drawImage(bg, 0, 0, W, H); g.globalCompositeOperation = 'destination-in'; const gr = g.createLinearGradient(0, y0 - 4, 0, y0 + 4); gr.addColorStop(0, 'rgba(0,0,0,0)'); gr.addColorStop(1, '#000'); g.fillStyle = gr; g.fillRect(0, 0, W, H); NEAR[name] = c;
+}
+const NEARPAR = { bg_cafe: 1.0, bg_vault: 1.05, bg_plaza: 1.05 };
+function drawNear(name) { const n = NEAR[name]; if (n) withCam(NEARPAR[name] ?? 1.05, () => ctx.drawImage(n, -40, -24, W + 80, H + 48)); }
 
 // ---------------- sprites ----------------
 // x,y = feet point in world px; h = height in px; o: {flip, bob, ph, pop, popD, rot, alpha, sq}
@@ -61,7 +66,8 @@ function sprite(name, x, y, h, o = {}) {
   const im = IMG[name]; if (!im) return null;
   const tq = o.t ?? 0;
   let sx = 1, sy = 1, yo = 0;
-  if (o.bob) { const s = Math.abs(Math.sin(Math.PI * 2 * (tq * (o.bpm ?? 100) / 120) + (o.ph ?? 0))); yo = -s * o.bob; sy = 1 + .035 * s - .02; sx = 1 - .025 * s + .015; }
+  if (o.walk) { const s = Math.abs(Math.sin(Math.PI * 2 * (tq * (o.bpm ?? 100) / 120) + (o.ph ?? 0))); yo = -s * o.walk; sy = 1 + .03 * s - .015; sx = 1 - .02 * s + .01; }
+  else if (o.still !== true) { const b = Math.sin(Math.PI * 2 * .38 * (o.tt ?? T) + (o.ph ?? 0)); sy = 1 + .008 * b; sx = 1 - .004 * b; }
   if (o.pop != null) { const k = spring(o.tt ?? tq, o.pop, o.popD ?? .5); if (k <= 0) return null; sx *= k * (1 + .18 * (1 - k)); sy *= k; }
   if (o.sq) { sx *= 1 + o.sq; sy *= 1 - o.sq; }
   const w = h * im.width / im.height;
@@ -74,7 +80,7 @@ function sprite(name, x, y, h, o = {}) {
 
 // Lex talking: mouth from the voice track, blinks every few seconds
 function mouthAt(t) { const M = window.MOUTH || []; const i = Math.floor(t * 12); let m = M[i] ?? 1; const bt = t % 3.7; if (m === 1 && bt > 3.55) m = 7; return m; }
-function lexTalk(x, y, h, t, o = {}) { return sprite('lex_p1', x, y, h, { t: twos(t), bob: 5, shadow: false, ...o, head: o.head ?? mouthAt(t) }); }
+function lexTalk(x, y, h, t, o = {}) { return sprite('lex_p1', x, y, h, { t: twos(t), shadow: false, ...o, head: o.head ?? mouthAt(t) }); }
 
 // ---------------- props (drawn in the same ink + gold style) ----------------
 function coin(x, y, r, spin = 0, o = {}) {
@@ -162,23 +168,42 @@ function iris(t, tc, d = .38) {        // classic iris wipe closing into tc and 
 // =====================================================================
 // SCENES (each: t0, t1, draw(t))
 // =====================================================================
-const TERM = [330, 830];                      // terminal screen point in cafe bg (world px)
+const TERM = [330, 830], SCR = [300, 797];                      // terminal screen point in cafe bg (world px)
 const SC = [];
 const scene = (t0, t1, draw) => SC.push({ t0, t1, draw });
 
+function inkCard(x, y, w, rot) {            // the customer's card, drawn in the house style
+  const h = w * .63; ctx.save(); ctx.translate(x, y); ctx.rotate(rot);
+  ctx.fillStyle = INK; ctx.beginPath(); ctx.roundRect(-w / 2 + 8, -h / 2 + 8, w, h, w * .07); ctx.fill();
+  ctx.fillStyle = '#1b1b1e'; ctx.beginPath(); ctx.roundRect(-w / 2, -h / 2, w, h, w * .07); ctx.fill(); ctx.lineWidth = w * .025; ctx.strokeStyle = PAPER; ctx.stroke();
+  ctx.fillStyle = GOLD; ctx.beginPath(); ctx.roundRect(-w * .36, -h * .18, w * .17, h * .26, 6); ctx.fill(); ctx.lineWidth = 3; ctx.strokeStyle = INK; ctx.stroke();
+  ctx.strokeStyle = PAPER; ctx.lineWidth = w * .018; for (let i = 0; i < 3; i++) { ctx.beginPath(); ctx.arc(w * .26, -h * .05, w * (.05 + i * .045), -.8, .8); ctx.stroke(); }
+  ctx.fillStyle = PAPER; for (let i = 0; i < 12; i++) { ctx.beginPath(); ctx.arc(-w * .34 + i * w * .055, h * .22, w * .012, 0, 7); ctx.fill(); }
+  ctx.restore();
+}
+function tapInsert(t) {                        // close-up: card comes down, taps, terminal approves
+  CAM = { x: TERM[0] + 40, y: TERM[1] - 70, z: keys(t, [[2.0, 2.9], [3.3, 3.1]]), r: 0 };
+  drawBG('bg_cafe');
+  withCam(1, () => {
+    const u = eio(prog(t, 2.0, .42)); const cy = lerp(TERM[1] - 320, TERM[1] - 95, u) - (t > 2.6 ? eout(prog(t, 2.6, .5)) * 60 : 0);
+    const ok = t > 2.48; if (ok) { ctx.fillStyle = `rgba(255,215,122,${.85 * fade(t, 2.48, 3.5, .06)})`; ctx.beginPath(); ctx.roundRect(SCR[0] - 52, SCR[1] - 20, 104, 40, 6); ctx.fill();
+      ctx.strokeStyle = INK; ctx.lineWidth = 7; ctx.lineCap = 'round'; ctx.beginPath(); ctx.moveTo(SCR[0] - 14, SCR[1]); ctx.lineTo(SCR[0] - 3, SCR[1] + 10); ctx.lineTo(SCR[0] + 16, SCR[1] - 12); ctx.stroke(); }
+    waves(TERM[0] + 10, TERM[1] - 120, t, 2.42, .8); sparkle(TERM[0], TERM[1] - 100, 60, t, 2.5);
+    inkCard(TERM[0] + 20, cy, 150, -.35 + u * .2);
+  });
+  drawNear('bg_cafe');
+}
+
 // 1. CAFE — the tap (0 - 3.3)
 scene(0, 3.3, t => {
-  CAM = { x: keys(t, [[0, 900], [3.3, 760]]), y: keys(t, [[0, 520], [3.3, 600]]), z: keys(t, [[0, 1.02], [3.3, 1.22]]), r: 0 };
+  if (t >= 2.0) return tapInsert(t);
+  CAM = { x: keys(t, [[0, 900], [2.0, 820]]), y: keys(t, [[0, 520], [2.0, 560]]), z: keys(t, [[0, 1.02], [2.0, 1.12]]), r: 0 };
   drawBG('bg_cafe');
   withCam(1, () => { rainOver(640, 120, 1390, 600, t); glow(470, 330, 260, .18 + .04 * Math.sin(t * 9)); glow(1590, 330, 260, .16 + .04 * Math.sin(t * 7 + 1));
     const tq = twos(t); const x = keys(t, [[0, -200], [1.4, 560]], eout);
-    sprite('cust_1', x, 1010, 620, { t: tq, bob: x < 600 ? 22 : 6, bpm: x < 600 ? 220 : 100 });
-    if (t > 2.2) { const a = fade(t, 2.2, 3.4, .1); ctx.save(); ctx.globalAlpha = a; ctx.setLineDash([14, 14]); ctx.lineDashOffset = -t * 120; ctx.strokeStyle = GOLD2; ctx.lineWidth = 6;
-      ctx.beginPath(); ctx.moveTo(x + 120, 590); ctx.quadraticCurveTo(x - 60, 640, TERM[0] + 20, TERM[1] - 70); ctx.stroke(); ctx.restore(); }
-    waves(x + 125, 580, t, 2.3, .9); waves(TERM[0] + 30, TERM[1] - 40, t, 2.5, .9); sparkle(TERM[0], TERM[1] - 20, 70, t, 2.45);
-    if (t > 2.55) { ctx.fillStyle = `rgba(255,215,122,${.55 * fade(t, 2.55, 3.4, .1)})`; ctx.fillRect(250, 680, 110, 50); } });
+    sprite('cust_1', x, 1000, 620, { t: tq, walk: x < 559 ? 18 : 0, bpm: 200 }); });
   drawNear('bg_cafe');
-  bannerText('EVERY  TAP', 960, 150, 84, t, 1.0, 3.5);
+  bannerText('EVERY  TAP', 960, 150, 84, t, 0.9, 2.05);
 });
 
 // 2. PLAZA — three companies take a cut (3.3 - 6.8)
@@ -190,7 +215,7 @@ scene(3.3, 6.8, t => {
   withCam(1, () => {
     const tq = twos(t);
     BLD.forEach(([n, x, y, h], i) => { const hit = t > 4.9 + i * .1 ? Math.max(0, Math.sin((t - 4.9) * 20) * Math.exp(-(t - 4.9) * 3)) * .05 : 0;
-      sprite(n, x, y, h, { t: tq, pop: 3.64 + i * .18, popD: .55, bob: 5, ph: i, sq: hit }); });
+      sprite(n, x, y, h, { t: tq, pop: 3.64 + i * .18, popD: .55, still: true, sq: hit }); });
     const src = [960, 980]; if (t > 3.5 && t < 4.6) coin(src[0], src[1] - spring(t, 3.5) * 60, 70 * spring(t, 3.5), t * 5, { label: '$5' });
     // coins split into three streams — the bank takes the most
     if (t > 4.3) for (const [bi, n] of SHARE) for (let k = 0; k < n; k++) {
@@ -198,17 +223,17 @@ scene(3.3, 6.8, t => {
       const x = lerp(src[0], bx, u), y = lerp(src[1] - 60, by - bh * .35, u) - Math.sin(u * Math.PI) * 260; coin(x, y, 24 * (1 - .3 * u), u * 14, { alpha: u > .9 ? (1 - u) * 10 : 1 });
     }
   });
-  withCam(1, () => { if (t > 5.0) sprite('card_3', 1760, 1010, 330, { t: twos(t), bob: 14, bpm: 170, pop: 5.0 }); });
+  withCam(1, () => { if (t > 5.0) sprite('card_3', 1760, 1010, 330, { t: twos(t), pop: 5.0 }); });
   drawNear('bg_plaza');
   bannerText('3 COMPANIES TAKE A CUT', 960, 130, 70, t, 4.3, 6.9);
-  if (t > 5.6) sprite('lex_p2', 140 + (1 - spring(t, 5.6)) * -260, 1100, 520, { t: twos(t), bob: 6, shadow: false });
+  if (t > 5.6) sprite('lex_p2', 140 + (1 - spring(t, 5.6)) * -260, 1100, 520, { t: twos(t), shadow: false });
 });
 
 // 3. CAFE — the $5 coffee (6.8 - 9.6)
 scene(6.8, 9.6, t => {
   CAM = { x: keys(t, [[6.8, 700], [9.6, 640]]), y: 640, z: keys(t, [[6.8, 1.35], [9.6, 1.45]]), r: 0 };
   drawBG('bg_cafe');
-  withCam(1, () => { glow(470, 330, 260, .2); sprite('cust_2', 620, 1000, 640, { t: twos(t), bob: 6 }); });
+  withCam(1, () => { glow(470, 330, 260, .2); sprite('cust_2', 620, 1000, 640, { t: twos(t) }); });
   drawNear('bg_cafe');
   inkText('$5.00', 1360, 420, 170 * (.8 + .2 * spring(t, 6.92)), { color: GOLD, alpha: fade(t, 6.92, 9.7, .15) });
   inkText('ONE COFFEE', 1360, 545, 54, { alpha: fade(t, 7.2, 9.7, .2) });
@@ -218,7 +243,7 @@ scene(6.8, 9.6, t => {
 // 4. TERMINAL — 12 cents gone before the shop sees it (9.6 - 13.3)
 scene(9.6, 13.3, t => {
   CAM = { x: keys(t, [[9.6, 420], [13.3, 470]]), y: keys(t, [[9.6, 760], [13.3, 740]]), z: keys(t, [[9.6, 2.0], [13.3, 1.85]]), r: 0 };
-  drawBG('bg_cafe');
+  drawBG('bg_cafe'); drawNear('bg_cafe');
   withCam(1, () => {
     const tq = twos(t);
     const pop = spring(t, 9.86, .5); const cx = keys(t, [[9.86, TERM[0]], [11.0, TERM[0] + 120], [12.6, 900]]), cy = keys(t, [[9.86, TERM[1] - 40], [10.4, TERM[1] - 170], [11.0, TERM[1] - 120], [12.6, TERM[1] - 160]]);
@@ -226,11 +251,10 @@ scene(9.6, 13.3, t => {
     sparkle(TERM[0], TERM[1] - 60, 60, t, 9.9);
     // the card sneaks in and grabs it
     const vx = keys(t, [[10.6, 1250], [11.0, 520], [12.6, 900]]);
-    if (t > 10.6) sprite(t < 11.0 ? 'card_1' : 'card_2', vx, 845, 300, { t: tq, bob: t < 11 ? 16 : 6, bpm: t < 11 ? 240 : 100 });
+    if (t > 10.6) sprite(t < 11.0 ? 'card_1' : 'card_2', vx, 845, 300, { t: tq, walk: t < 11 || t > 12.2 ? 12 : 0, bpm: 240 });
   });
-  drawNear('bg_cafe');
-  inkText('12¢', 1500, 300, 150, { color: GOLD, alpha: fade(t, 9.86, 13.4, .15), scale: .8 + .2 * spring(t, 9.86) });
-  inkText('GONE before the shop sees it', 1500, 420, 44, { alpha: fade(t, 11.0, 13.4, .2) });
+  inkText('12¢', 560, 230, 150, { color: GOLD, alpha: fade(t, 9.86, 13.4, .15), scale: .8 + .2 * spring(t, 9.86) });
+  inkText('GONE before the shop sees it', 560, 345, 44, { alpha: fade(t, 11.0, 13.4, .2) });
   sourceCard('Merchants Payments Coalition', 'avg. credit card swipe fee ≈ 2.36% (2025)', t, 10.0, 13.3);
 });
 
@@ -239,7 +263,7 @@ scene(13.3, 16.2, t => {
   CAM = { x: 960, y: 560, z: keys(t, [[13.3, 1.0], [16.2, 1.1]]), r: 0 };
   drawBG('bg_cafe'); ctx.fillStyle = 'rgba(0,0,0,.35)'; ctx.fillRect(0, 0, W, H);
   withCam(1, () => { const tq = twos(t);
-    if (t < 14.8) sprite('card_3', 960, 1010, 640, { t: tq, bob: 16, bpm: 160, pop: 13.3, shadow: false });
+    if (t < 14.8) sprite('card_3', 960, 1000, 640, { t: tq, pop: 13.3, shadow: false });
     else lexTalk(960, 1090, 780, t, { pop: 14.8, head: t > 15.0 && t < 15.5 ? 8 : undefined }); });
   drawNear('bg_cafe');
   inkText('SOMETIMES MORE', 960, 160, 80, { color: GOLD, alpha: fade(t, 13.42, 14.8, .15) });
@@ -251,8 +275,8 @@ scene(16.2, 21.0, t => {
   CAM = { x: keys(t, [[16.2, 1000], [21, 900]]), y: 600, z: keys(t, [[16.2, 1.15], [21, 1.25]]), r: 0 };
   drawBG('bg_cafe');
   withCam(1, () => { const tq = twos(t);
-    sprite('cust_1', 520, 1000, 600, { t: tq, bob: 5 });
-    sprite('cash_1', 1180, 1010, 640, { t: tq, bob: 5, ph: 1.3, pop: 16.36 });
+    sprite('cust_1', 520, 1000, 600, { t: tq });
+    sprite('cash_1', 1180, 1000, 640, { t: tq, ph: 1.3, pop: 16.36 });
     // a little coin hops from the cash payer's hand toward the card fee
     if (t > 18.6) { const u = ((t - 18.6) / 1.1) % 1; coin(lerp(1120, 640, u), 640 - Math.sin(u * Math.PI) * 180, 20, u * 12); } });
   drawNear('bg_cafe');
@@ -269,7 +293,7 @@ scene(21.0, 31.3, t => {
     coin(960, 900 - spring(t, 21.1) * 40, 34 * spring(t, 21.1), t * 3, { label: '12¢' });
     if (t > 23.4) { seed = 42; for (let i = 0; i < 140; i++) { const st = 23.4 + rnd() * 4.2, x = 120 + rnd() * 1680, sp = 900 + rnd() * 500; if (t < st) continue;
       const y = Math.min(-60 + (t - st) * sp, 1000 - (i % 9) * 18); coin(x, y, 22, (t - st) * 9 + i); } }
-    if (t > 28.0) sprite('card_2', 1500, 1020, 520, { t: tq, bob: 10, pop: 28.0, shadow: false });
+    if (t > 28.0) sprite('card_2', 1500, 1020, 520, { t: tq, pop: 28.0, shadow: false });
   });
   drawNear('bg_vault');
   bannerText('12¢ × EVERY SWIPE', 960, 140, 72, t, 23.6, 26.3);
@@ -298,7 +322,7 @@ scene(37.7, 42.0, t => {
   CAM = { x: keys(t, [[37.7, 900], [42, 1100]]), y: 560, z: 1.12, r: 0 };
   drawBG('bg_cafe');
   withCam(1, () => { const tq = twos(t); 
-    if (t < 39.9) lexTalk(960, 1090, 760, t); else sprite('lex_p3', lerp(960, 1700, prog(t, 40.3, 1.6)), 1060, 720, { t: tq, bob: 24, bpm: 210, shadow: false }); });
+    if (t < 39.9) lexTalk(960, 1090, 760, t); else sprite('lex_p3', lerp(960, 1700, prog(t, 40.3, 1.6)), 1060, 720, { t: tq, walk: 18, bpm: 200, shadow: false }); });
   drawNear('bg_cafe');
   inkText('WHERE DOES IT GO?', 960, 170, 84, { color: GOLD, alpha: fade(t, 38.1, 40.0, .15) });
   inkText("LET'S FOLLOW ONE SWIPE", 960, 170, 80, { alpha: fade(t, 40.05, 42.1, .15) });
@@ -312,7 +336,7 @@ scene(42.0, 61.0, t => {
   CAM = { x: lerp(prev[0], focus[0], u), y: lerp(prev[1], focus[1], u), z: lerp(prev[2], focus[2], u), r: 0 };
   drawBG('bg_plaza', false);
   withCam(1, () => { const tq = twos(t);
-    BLD.forEach(([n, x, y, h], i) => { const eat = i === 0 && t > 51.9 && t < 53 ? Math.sin((t - 51.9) * 18) * .05 : 0; sprite(n, x, y, h, { t: tq, bob: 5, ph: i, sq: eat }); });
+    BLD.forEach(([n, x, y, h], i) => { const eat = i === 0 && t > 51.9 && t < 53 ? Math.sin((t - 51.9) * 18) * .05 : 0; sprite(n, x, y, h, { t: tq, still: true, sq: eat }); });
     // the swipe: a gold comet racing from the cafe card to the processor
     if (t > 42.1 && t < 47.6) { const p = prog(t, 43.0, 3.6); const x = lerp(-80, 470, eio(p)), y = 700 - Math.sin(p * Math.PI) * 420;
       for (let k = 0; k < 10; k++) { const pp = Math.max(0, p - k * .012); coin(lerp(-80, 470, eio(pp)), 700 - Math.sin(pp * Math.PI) * 420, 30 - k * 2.4, t * 8, { alpha: 1 - k * .09 }); } }
@@ -334,7 +358,7 @@ scene(42.0, 61.0, t => {
 const CUTS = SC.slice(1).map(s => s.t0);
 const IRIS = [3.3, 21.0, 42.0];
 window.render = function (t) {
-  ctx.setTransform(1, 0, 0, 1, 0, 0); ctx.fillStyle = INK; ctx.fillRect(0, 0, W, H);
+  T = t; ctx.setTransform(1, 0, 0, 1, 0, 0); ctx.fillStyle = INK; ctx.fillRect(0, 0, W, H);
   let s = SC[0]; for (const q of SC) if (t >= q.t0 && t < q.t1) s = q;
   // gentle gate weave (old projector)
   const f = Math.floor(t * 24); const gx = Math.sin(f * 1.7) * 1.2, gy = Math.sin(f * 2.3) * 1.5;
@@ -350,6 +374,6 @@ window.render = function (t) {
     ['Inter', 'node_modules/@fontsource/inter/files/inter-latin-700-normal.woff2']];
   await Promise.all(fonts.map(async ([fam, u]) => { const ff = new FontFace(fam, `url(${u})`); await ff.load(); document.fonts.add(ff); }));
   await Promise.all(NAMES.map(loadImg));
-  makeNear('bg_cafe'); makeNear('bg_vault', .7); makeNear('bg_plaza', .72);
+  makeNearRows('bg_cafe', 796); makeNear('bg_vault', .7); makeNear('bg_plaza', .72);
   window.render(0); window.READY = true;
 })();

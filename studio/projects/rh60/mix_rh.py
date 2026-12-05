@@ -42,7 +42,7 @@ def kick(): n = sec(.2); t = np.arange(n) / SR; return np.sin(2 * np.pi * (60 + 
 def xylo(f, d=.4): n = sec(d); t = np.arange(n) / SR; return (np.sin(2 * np.pi * f * t) + .3 * np.sin(2 * np.pi * 4 * f * t) * np.exp(-t * 40)) * np.exp(-t / .12)
 
 # ---------- score: sneaky minor swing, 132 bpm ----------
-BPM = 132; B = 60 / BPM; SW = .64           # swing ratio
+BPM = 100; B = 60 / BPM; SW = .64           # swing ratio
 NOTE = lambda m: 440 * 2 ** ((m - 69) / 12)
 prog_ = [('Dm', [50, 53, 57, 60], [38, 41, 45, 43]), ('Dm', [50, 53, 57, 60], [38, 45, 41, 40]),
          ('Gm', [55, 58, 62, 65], [43, 46, 50, 46]), ('A7', [57, 61, 64, 67], [45, 49, 52, 49])]
@@ -55,10 +55,10 @@ while t < DUR:
         put(M, pluck(NOTE(bass[beat]), .9, .45), tb, .55)               # walking upright bass
         if beat in (1, 3): put(M, piano([NOTE(m) for m in ch[1:]], .35), tb, .32)   # stride chord stabs
         else: put(M, piano([NOTE(ch[0] - 12)], .3), tb, .25)
-        put(M, ride(), tb, .10); put(M, ride(), tb + B * SW, .07)       # swung ride
+        put(M, ride(), tb, .06); put(M, ride(), tb + B * SW, .035)      # soft swung ride
         if beat in (1, 3): put(M, brush(), tb, .16)
-        if beat == 0: put(M, kick(), tb, .25)
-    if bar % 4 in (0, 2):
+        if beat == 0: put(M, kick(), tb, .15)
+    if bar % 8 == 0:
         for k, m in enumerate(mel[(bar % 4) * 4:(bar % 4) * 4 + 8]):
             if m: put(M, xylo(NOTE(m)), t + (k // 2) * B + (k % 2) * B * SW, .16)
     t += 4 * B; bar += 1
@@ -83,7 +83,7 @@ def beep():
 def comet(d=3.6): n = sec(d); t = np.arange(n) / SR; return bp(rng.standard_normal(n), 400, 5000) * np.sin(np.pi * t / d) ** 2 * .6 + slide(300, 1200, d) * .25
 
 for k in range(6): put(FX, block(), .3 + k * .22, .5)                 # hop-walk in
-put(FX, beep(), 2.45, .6); put(FX, ding(3000), 2.6, .4)
+put(FX, beep(), 2.48, .6); put(FX, ding(3000), 2.62, .35)
 put(FX, zip_(), 3.0, .6)
 for i, tt in enumerate([3.64, 3.82, 4.0]): put(FX, boing(160 + i * 50), tt, .6)
 for k in range(9): put(FX, ding(2200 + 150 * (k % 4)), 4.4 + k * .13, .35)
@@ -101,7 +101,7 @@ for k in range(40): put(FX, ding(1800 + rng.uniform(0, 1600)), 23.5 + rng.unifor
 for k in range(16): put(FX, block(), 26.5 + k * .1, .35)
 put(FX, thump(), 28.15, .9)
 put(FX, thump(), 31.45, .8); put(FX, thump(), 34.15, .7)
-for k in range(10): put(FX, block(), 38.0 + k * .38, .4)
+for k in range(6): put(FX, block(), 40.3 + k * .27, .35)
 put(FX, zip_(), 41.7, .6)
 put(FX, comet(), 43.0, .7)
 put(FX, pop(), 47.4, .7); put(FX, ding(2400), 52.15, .5); put(FX, thump(), 52.3, .4)
@@ -111,8 +111,8 @@ put(FX, slide(800, 200, .7), 60.05, .45)
 # ---------- voice + ducking ----------
 vo = readwav(sys.argv[1])[:N]; V = np.zeros(N); V[:len(vo)] = vo
 V[sec(60.6):] *= np.linspace(1, 0, N - sec(60.6))
-envv = lp(np.abs(V), 6); duck = 1 - .55 * np.clip(envv / (envv.max() * .25 + 1e-9), 0, 1)
-mix = V * 1.0 + M * .55 * duck + FX * .8
+envv = lp(np.abs(V), 6); duck = 1 - .6 * np.clip(envv / (envv.max() * .25 + 1e-9), 0, 1)
+mix = V * 1.0 + M * .26 * duck + FX * .6
 mix[-sec(.6):] *= np.linspace(1, 0, sec(.6))
 mix = mix / (np.abs(mix).max() + 1e-9) * .9
 w = wave.open(sys.argv[2], 'w'); w.setnchannels(1); w.setsampwidth(2); w.setframerate(SR)
