@@ -5,3 +5,5 @@ __pycache__/
 studio/projects/*/node_modules
 studio/projects/swipe3d/assets/plates
 studio/projects/rh60/assets/plates
+studio/projects/rhfull/assets/plates
+studio/projects/rhfull/node_modules
