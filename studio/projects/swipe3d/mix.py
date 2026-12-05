@@ -102,13 +102,13 @@ def riser(d):
 
 
 # ---------- cue sheet (seconds; same timeline as main.js) ----------
-CUTS = [21.0, 41.8, 72.8, 74.8, 89.3, 104.9, 109.3, 116.2, 126.0, 146.0, 152.6, 157.0]
+CUTS = [3.3, 6.8, 21.0, 41.8, 72.8, 74.8, 89.3, 104.9, 109.3, 116.2, 126.0, 146.0, 152.6, 157.0]
 for c in CUTS: put(whoosh(.6), c - .3, .55, rng.uniform(-.4, .4))
 put(whoosh(.9, 200, 2500), .1, .35)                     # open
 put(swish(.5), 1.6, .5, .3)                              # card moves in
 put(click(), 2.42, .9); put(beep(), 2.62, .8, .2)        # tap + approved
 put(thump(70, .4, .45), 3.64)                            # "three"
-put(coin(2300), 10.15, .9, .5); put(whoosh(.5, 800, 6000), 10.3, .3, .6)   # 12 cents leaves
+put(coin(2300), 10.15, .9, .5); [put(coin(1800 + 200 * i), 4.3 + i * .18, .35, rng.uniform(-.6, .6)) for i in range(6)]; put(whoosh(.5, 800, 6000), 10.3, .3, .6)   # 12 cents leaves
 put(swish(.45), 16.6, .55, -.5)                          # cash bill lifts
 for k in range(34): put(tick(), 26.4 + k * .058, .5 + .5 * k / 34)          # counter
 put(thump(48, .9, .9), 28.3)                             # $198B lands

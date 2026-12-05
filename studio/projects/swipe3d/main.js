@@ -354,6 +354,58 @@ S1.update = (t) => {
 let _scr = '';
 function drawScreenOnce(tx, mode, amt) { const k = mode + amt; if (k !== _scr) { _scr = k; drawScreen(tx, mode, amt); } }
 
+
+// ---------- S1T THREE COMPANIES (3.3 - 6.8) : the swipe splits into 3 cuts ----------
+function windowTex(col, rows = 48, cols = 16) {
+  return ctex(512, 1024, (c, w, h) => { c.fillStyle = '#04070a'; c.fillRect(0, 0, w, h);
+    for (let r = 0; r < rows; r++) for (let k = 0; k < cols; k++) { const v = Math.sin(r * 12.9898 + k * 78.233) * 43758.5453, f = v - Math.floor(v), on = f > .38; c.fillStyle = on ? col : '#0b1219'; c.globalAlpha = on ? .25 + f * .6 : 1; c.fillRect(k * w / cols + 4, r * h / rows + 5, w / cols - 8, h / rows - 9); }
+    c.globalAlpha = 1; });
+}
+const S1T = set(3.3, 6.8, g => {
+  const plaza = new THREE.Mesh(new THREE.BoxGeometry(120, .4, 80), MARBLE); plaza.position.y = -.2; plaza.receiveShadow = true; g.add(plaza);
+  // processor: glass tech tower with teal windows + antenna
+  const proc = new THREE.Group(); proc.position.set(-8.5, 0, -1); g.add(proc);
+  const wt = windowTex('#7fe8da');
+  const pt = new THREE.Mesh(new RoundedBoxGeometry(4.2, 9, 4.2, 3, .15), new THREE.MeshStandardMaterial({ color: 0x0e1a22, metalness: .85, roughness: .15, emissive: 0xffffff, emissiveMap: wt, emissiveIntensity: .7 })); pt.position.y = 4.5; pt.castShadow = true; proc.add(pt);
+  const ant = new THREE.Mesh(new THREE.CylinderGeometry(.06, .1, 2.4, 12), M.dark); ant.position.y = 10.2; proc.add(ant);
+  const blink = new THREE.Mesh(new THREE.SphereGeometry(.16, 16, 12), new THREE.MeshBasicMaterial({ color: 0xff4a3a })); blink.position.y = 11.45; proc.add(blink);
+  // network: round tower with a glowing wire globe
+  const net = new THREE.Group(); net.position.set(0, 0, -3); g.add(net);
+  const nt = new THREE.Mesh(new THREE.CylinderGeometry(1.9, 2.3, 10.5, 48), new THREE.MeshStandardMaterial({ color: 0x0c1426, metalness: .85, roughness: .15, emissive: 0xffffff, emissiveMap: windowTex('#9cc4ff', 56, 30), emissiveIntensity: .7 })); nt.position.y = 5.25; nt.castShadow = true; net.add(nt);
+  const globe = new THREE.Group(); globe.position.y = 12.4; net.add(globe);
+  globe.add(new THREE.Mesh(new THREE.SphereGeometry(1.75, 48, 32), new THREE.MeshStandardMaterial({ color: 0x10306a, metalness: .3, roughness: .3, emissive: 0x1b4bb0, emissiveIntensity: .6 })));
+  globe.add(new THREE.Mesh(new THREE.SphereGeometry(1.8, 24, 12), new THREE.MeshBasicMaterial({ color: 0x8fc4ff, wireframe: true, transparent: true, opacity: .55 })));
+  // bank: photo cut-out of the classical bank
+  const bank = lexBill(g, 'P1_bank', 8.2, [8.8, 0, -1]); bank.userData.shadow.visible = false;
+  // the $5 swipe and the coin streams
+  const src = makeCoin(1.3, .2); src.rotation.x = Math.PI / 2; g.add(src);
+  const share = [[proc, 5, new THREE.Vector3(-8.5, 1.4, 1.3)], [net, 2, new THREE.Vector3(0, 1.4, -.6)], [bank, 16, new THREE.Vector3(8.8, 1.2, .6)]];
+  const streams = []; share.forEach(([b, n, to], j) => { for (let i = 0; i < n; i++) { const c = makeCoin(.5, .09); g.add(c); streams.push({ c, to, j, d: i / n }); } });
+  const glow = new THREE.PointLight(0xffc46b, 0, 14); glow.position.set(0, 3, 9); g.add(glow);
+  return { proc, net, bank, globe, blink, src, streams, glow };
+});
+S1T.update = t => {
+  const s = S1T;
+  [[s.proc, 3.64], [s.net, 3.82]].forEach(([b, a]) => { const k = spring(t, a, .55); b.scale.set(1, Math.max(.001, k), 1); });
+  s.globe.rotation.y = t * .8; s.blink.visible = Math.floor(t * 2.5) % 2 === 0;
+  const kb = spring(t, 4.0, .55); s._kb = kb;
+  const src0 = new THREE.Vector3(0, 2.4 + Math.sin(t * 3) * .08, 16);
+  const ks = spring(t, 3.4, .5); s.src.position.copy(src0); s.src.scale.setScalar(Math.max(.001, ks * (t > 4.3 ? 1 - .35 * clamp((t - 4.3) / .5) : 1))); s.src.rotation.set(Math.PI / 2, 0, t * 2);
+  s.glow.intensity = t > 4.3 ? 60 : 0;
+  for (const q of s.streams) {
+    const u = t < 4.3 ? -1 : ((t - 4.3) / 1.25 + q.d * (q.j === 2 ? 1 : 1)) % 1;
+    q.c.visible = u >= 0 && t > 4.3;
+    if (!q.c.visible) continue;
+    const h = q.j === 1 ? 5.5 : 3.6;
+    q.c.position.set(lerp(src0.x, q.to.x, u), lerp(src0.y, q.to.y, u) + Math.sin(u * Math.PI) * h, lerp(src0.z, q.to.z, u));
+    q.c.rotation.set(u * 8, u * 3, Math.PI / 2); q.c.scale.setScalar(u > .92 ? (1 - u) / .08 : 1);
+  }
+  const cp = keys(t, [[3.3, [-2, 7.5, 46]], [6.8, [1.5, 6.4, 37]]]);
+  const ct = keys(t, [[3.3, [0, 7.2, 0]], [6.8, [0, 6.8, 0]]]);
+  return { cp, ct, light: { pos: [14, 22, 16], target: [0, 0, 0], int: 700 }, env: 'sunset', envI: .9, fog: .004, ap: .0003 };
+};
+plate(S1T, 'B1_skyline', { follow: true, dist: 95, over: 1.12, amt: .08, int: 1.15 });
+S1T.post = t => { const k = S1T._kb ?? 0; lexLive(S1T.bank, 0, 1); S1T.bank.scale.y = S1T.bank.userData.h * Math.max(.001, k); S1T.bank.userData.shadow.visible = false; };
 // ---------- S2 COIN TOWERS (21 - 41.8) ----------
 const S2 = set(21.0, 41.8, g => {
   g.add(floor(80, 60, CONCRETE));
@@ -842,6 +894,11 @@ function overlay(t) {
   // ---- S1
   if (t < 21.2) {
     headline(t, [['EVERY', 1.0], ['TAP', 2.42, C.teal], ['=', 3.4], ['3', 3.64, C.gold], ['CUTS', 4.3]], 0, W / 2, 190, { align: 'center', size: 110, alpha: fadeIO(t, 1.0, 6.6, .4) });
+    if (t > 4.3 && t < 6.8) {
+      label(t, new THREE.Vector3(-7.5, 1.2, 1.2), 'PAYMENT PROCESSOR', 4.4, 6.75, { dx: 40, dy: 150, size: 34, sub: 'a small markup', color: C.teal });
+      label(t, new THREE.Vector3(1.9, 8.5, -3), 'CARD NETWORK', 4.6, 6.75, { dx: 90, dy: -70, size: 34, sub: '≈ 0.1% — tiny', color: '#8fc4ff' });
+      label(t, new THREE.Vector3(12, 4.2, -1), 'YOUR BANK', 4.8, 6.75, { dx: 70, dy: 70, size: 34, sub: 'the biggest cut', color: C.gold });
+    }
     if (t > 6.9 && t < 13.6) {
       const a = fadeIO(t, 6.9, 13.6, .3);
       scrim(a, W / 2 + 250, 300, 720, 420);
@@ -968,14 +1025,14 @@ const grains = [...Array(6)].map(() => { const c = document.createElement('canva
   for (let i = 0; i < im.data.length; i += 4) { const v = 128 + (Math.random() - .5) * 90; im.data[i] = im.data[i + 1] = im.data[i + 2] = v; im.data[i + 3] = 255; } g.putImageData(im, 0, 0); return c; });
 const vig = (() => { const c = document.createElement('canvas'); c.width = W; c.height = H; const g = c.getContext('2d'); const r = g.createRadialGradient(W / 2, H / 2, H * .35, W / 2, H / 2, H * .95); r.addColorStop(0, 'rgba(0,0,0,0)'); r.addColorStop(1, 'rgba(0,0,0,.62)'); g.fillStyle = r; g.fillRect(0, 0, W, H); return c; })();
 SETS.sort((a, b) => a.t0 - b.t0);
-const CUTS = SETS.slice(1).map(s => s.t0);
+const CUTS = [...SETS.slice(1).map(s => s.t0), 6.8];
 function whipAmt(t) { let m = 0; for (const c of CUTS) { const d = Math.abs(t - c); if (d < .32) m = Math.max(m, 1 - d / .32); } return m; }
 const tmp = document.createElement('canvas'); tmp.width = W; tmp.height = H; const tctx = tmp.getContext('2d');
 
 function sway(t, amp = 1) { return [Math.sin(t * .63) * .06 * amp + Math.sin(t * 1.37) * .025 * amp, Math.sin(t * .51 + 1) * .04 * amp, 0]; }
 
 window.render = function (t) {
-  let st = SETS[0]; for (const s of SETS) { s.g.visible = false; if (t >= s.t0) st = s; }
+  let st = SETS[0]; for (const s of SETS) { s.g.visible = false; if (t >= s.t0 && t < s.t1) st = s; }
   st.g.visible = true;
   for (const P of PLATES) P.mesh.visible = false;
   if (st.plate && !st.plate.placed) placePlate(st.plate);
