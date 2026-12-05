@@ -1,0 +1,28 @@
+name: Money Census (thousands of US money videos, evergreen gain, autocomplete)
+on:
+  workflow_dispatch:
+    inputs:
+      skip_ac: { description: "skip autocomplete (yes/no)", default: "no" }
+permissions:
+  contents: write
+jobs:
+  census:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.11" }
+      - run: pip install -q requests
+      - env:
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python -m lex_tools.money_census --out census ${{ inputs.skip_ac == 'yes' && '--skip_ac' || '' }}
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: census, path: census/ }
+      - if: always()
+        run: |
+          git config user.name "lex-bot"; git config user.email "lex-bot@users.noreply.github.com"
+          mkdir -p reports && cp census/report.md "reports/money_census_$(date +%F_%H%M).md" 2>/dev/null
+          git add reports lex_tools/census_snapshots && git commit -m "Money Census snapshot" && git pull --rebase -q && git push -q || true
