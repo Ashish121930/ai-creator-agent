@@ -26,7 +26,7 @@ GRAB = "t=>{render(t);return document.getElementById('c').toDataURL('image/jpeg'
 
 def part(lo, hi, path):
     with sync_playwright() as p:
-        br = p.chromium.launch(args=["--disable-gpu-vsync"])
+        br = p.chromium.launch(args=["--disable-gpu-vsync", "--use-angle=swiftshader", "--enable-unsafe-swiftshader", "--ignore-gpu-blocklist"])
         W, H = 1920, 1080
         pg = br.new_page(viewport={'width': W, 'height': H})
         errs = []

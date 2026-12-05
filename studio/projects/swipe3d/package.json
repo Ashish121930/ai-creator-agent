@@ -1,0 +1,13 @@
+{
+  "name": "swipe3d",
+  "version": "1.0.0",
+  "private": true,
+  "dependencies": {
+    "three": "0.170.0",
+    "topojson-client": "3.1.0",
+    "us-atlas": "3.0.1",
+    "@fontsource/inter": "5.1.0",
+    "@fontsource/archivo-black": "5.1.0",
+    "@fontsource/jetbrains-mono": "5.1.0"
+  }
+}
