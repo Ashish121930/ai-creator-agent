@@ -5,7 +5,12 @@ offsets, low media resolution), then writes one synthesis. Metadata/chapters fro
 import argparse, json, os, re, time
 import requests
 from . import ai
-from .channel_analyzer import yt, dur
+from .channel_analyzer import yt
+
+
+def dur(s):
+    m = re.match(r"P(?:(\d+)D)?T?(?:(\d+)H)?(?:(\d+)M)?(?:(\d+)S)?", s or "")
+    return sum(int(x or 0) * k for x, k in zip(m.groups(), (86400, 3600, 60, 1))) if m else 0
 
 SEG_PROMPT = ("You are analysing a segment ({a}-{b}) of a long tutorial/course video for a faceless YouTube creator who makes "
               "US personal-finance explainer videos with AI (scripts, AI voice, AI images/video, motion graphics, editing). "
