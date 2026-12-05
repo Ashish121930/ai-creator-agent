@@ -571,7 +571,7 @@ scene(126.3, 146.2, t => {
     inkText('A CLUE MOST PEOPLE MISS', 960, 150, 70, { color: GOLD, alpha: fade(t, 126.3, 128.8, .15) });
     inkText('DEBIT PLAYS BY DIFFERENT RULES', 960, 150, 64, { alpha: fade(t, 128.9, 135.0, .15) });
     inkText('federal rules CAP the debit fee', 960, 235, 46, { font: FONT.type, alpha: fade(t, 131.3, 135.0, .2) });
-    sourceCard('Federal Reserve Regulation II', 'big-bank debit cap: 21¢ + 0.05% (+1¢ fraud adj.)', t, 131.4, 135.0);
+    sourceCard('Federal Reserve Regulation II — debit cap 21¢ + 0.05% (+1¢)', 'note: a federal appeals court struck this cap down in Oct 2026 — it may change', t, 131.4, 135.0);
   } else {
     inkText('ON A $100 PURCHASE', 960, 150, 64, { alpha: fade(t, 135.1, 142.7, .15) });
     if (t > 142.8) { inkText('SAME GROCERIES', 960, 150, 64, { alpha: clamp((t - 142.8) / .2) }); inkText('≈ 9× THE FEE', 960, 250, 110, { color: GOLD, scale: .8 + .2 * spring(t, 143.6) }); }
