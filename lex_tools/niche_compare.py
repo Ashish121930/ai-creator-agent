@@ -30,7 +30,9 @@ def main():
     ap = argparse.ArgumentParser(); ap.add_argument("--out", default="ncmp"); a = ap.parse_args(); os.makedirs(a.out, exist_ok=True)
     after = (dt.datetime.utcnow() - dt.timedelta(days=90)).strftime("%Y-%m-%dT%H:%M:%SZ")
     now = dt.datetime.now(dt.timezone.utc); vids = {}
+    only = [x.strip() for x in os.environ.get("ONLY", "").split(",") if x.strip()]
     for niche, qs in NICHES.items():
+        if only and not any(o in niche for o in only): continue
         for q in qs:
             r = yt("search", part="snippet", q=q, type="video", regionCode="US", relevanceLanguage="en", order="viewCount",
                    maxResults=50, publishedAfter=after)
