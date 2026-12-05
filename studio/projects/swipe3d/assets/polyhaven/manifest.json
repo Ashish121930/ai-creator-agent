@@ -1,0 +1,164 @@
+[
+ {
+  "id": "brown_photostudio_02",
+  "type": "hdris",
+  "cat": "urban",
+  "name": "Brown Photostudio 02"
+ },
+ {
+  "id": "studio_small_09",
+  "type": "hdris",
+  "cat": "urban",
+  "name": "Studio Small 09"
+ },
+ {
+  "id": "the_sky_is_on_fire",
+  "type": "hdris",
+  "cat": "urban",
+  "name": "The Sky Is On Fire"
+ },
+ {
+  "id": "lilienstein",
+  "type": "hdris",
+  "cat": "sunrise-sunset",
+  "name": "Lilienstein"
+ },
+ {
+  "id": "the_sky_is_on_fire",
+  "type": "hdris",
+  "cat": "sunrise-sunset",
+  "name": "The Sky Is On Fire"
+ },
+ {
+  "id": "spruit_sunrise",
+  "type": "hdris",
+  "cat": "sunrise-sunset",
+  "name": "Spruit Sunrise"
+ },
+ {
+  "id": "moonless_golf",
+  "type": "hdris",
+  "cat": "night",
+  "name": "Moonless Golf"
+ },
+ {
+  "id": "dikhololo_night",
+  "type": "hdris",
+  "cat": "night",
+  "name": "Dikhololo Night"
+ },
+ {
+  "id": "satara_night",
+  "type": "hdris",
+  "cat": "night",
+  "name": "Satara Night"
+ },
+ {
+  "id": "brown_photostudio_02",
+  "type": "hdris",
+  "cat": "indoor",
+  "name": "Brown Photostudio 02"
+ },
+ {
+  "id": "studio_small_09",
+  "type": "hdris",
+  "cat": "indoor",
+  "name": "Studio Small 09"
+ },
+ {
+  "id": "studio_small_08",
+  "type": "hdris",
+  "cat": "indoor",
+  "name": "Studio Small 08"
+ },
+ {
+  "id": "kloofendal_48d_partly_cloudy_puresky",
+  "type": "hdris",
+  "cat": "skies",
+  "name": "Kloofendal 48d Partly Cloudy (Pure Sky)"
+ },
+ {
+  "id": "moonless_golf",
+  "type": "hdris",
+  "cat": "skies",
+  "name": "Moonless Golf"
+ },
+ {
+  "id": "lilienstein",
+  "type": "hdris",
+  "cat": "skies",
+  "name": "Lilienstein"
+ },
+ {
+  "id": "laminate_floor_02",
+  "type": "textures",
+  "cat": "floor",
+  "name": "Laminate Floor 02"
+ },
+ {
+  "id": "concrete_floor_worn_001",
+  "type": "textures",
+  "cat": "floor",
+  "name": "Concrete Floor Worn 001"
+ },
+ {
+  "id": "asphalt_02",
+  "type": "textures",
+  "cat": "floor",
+  "name": "Asphalt 02"
+ },
+ {
+  "id": "marble_01",
+  "type": "textures",
+  "cat": "floor",
+  "name": "Marble 01"
+ },
+ {
+  "id": "beige_wall_001",
+  "type": "textures",
+  "cat": "wall",
+  "name": "Beige Wall 001"
+ },
+ {
+  "id": "marble_01",
+  "type": "textures",
+  "cat": "wall",
+  "name": "Marble 01"
+ },
+ {
+  "id": "painted_plaster_wall",
+  "type": "textures",
+  "cat": "wall",
+  "name": "Painted Plaster Wall"
+ },
+ {
+  "id": "weathered_brown_planks",
+  "type": "textures",
+  "cat": "wall",
+  "name": "Weathered Brown Planks"
+ },
+ {
+  "id": "plywood",
+  "type": "textures",
+  "cat": "wood",
+  "name": "Plywood"
+ },
+ {
+  "id": "laminate_floor_02",
+  "type": "textures",
+  "cat": "wood",
+  "name": "Laminate Floor 02"
+ },
+ {
+  "id": "wood_table_001",
+  "type": "textures",
+  "cat": "wood",
+  "name": "Wood Table 001"
+ },
+ {
+  "id": "oak_veneer_01",
+  "type": "textures",
+  "cat": "wood",
+  "name": "Oak Veneer 01"
+ }
+]
