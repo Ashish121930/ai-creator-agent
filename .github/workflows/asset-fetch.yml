@@ -1,0 +1,18 @@
+name: Asset Fetch (CC0 3D assets)
+on: { workflow_dispatch: { inputs: { out: { default: "studio/projects/swipe3d/assets" } } } }
+permissions: { contents: write }
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install -q requests
+      - run: python -u -m lex_tools.asset_fetch --out "${{ inputs.out }}"
+      - run: |
+          du -sh "${{ inputs.out }}"; find "${{ inputs.out }}" -type f | head -400 > asset_list.txt; wc -l asset_list.txt
+          git config user.name "lex-bot"; git config user.email "lex-bot@users.noreply.github.com"
+          git add "${{ inputs.out }}" && git commit -qm "CC0 assets (Kenney, Poly Haven, Quaternius)" && git pull --rebase --autostash -q && git push -q || true
+      - uses: actions/upload-artifact@v4
+        with: { name: asset-list, path: asset_list.txt }
