@@ -3,6 +3,7 @@ on:
   workflow_dispatch:
     inputs:
       lines: { description: "lines json in repo", default: "jobs/case09_lines.json" }
+      ref_asset: { description: "optional voice ref path in lex-assets (wav + same-name .txt); blank = designed Lex voice", default: "" }
 permissions: { contents: read }
 jobs:
   ref:
@@ -17,7 +18,15 @@ jobs:
       - run: |
           pip install -q torch torchaudio --index-url https://download.pytorch.org/whl/cpu
           pip install -q "qwen-tts>=0.1.1" soundfile
-      - run: python -m lex_tools.qwen_vo ref --out vo
+      - if: ${{ inputs.ref_asset != '' }}
+        uses: actions/checkout@v4
+        with: { repository: Ashish121930/lex-assets, token: "${{ secrets.LEX_ASSETS_TOKEN }}", path: _assets, persist-credentials: false, sparse-checkout: voice }
+      - if: ${{ inputs.ref_asset != '' }}
+        run: |
+          mkdir -p vo && cp "_assets/${{ inputs.ref_asset }}" vo/ref.wav && cp "_assets/${{ inputs.ref_asset }}" vo/ref_src.wav
+          cp "_assets/$(echo '${{ inputs.ref_asset }}' | sed 's/\.wav$/.txt/')" vo/ref.txt && rm -rf _assets
+      - if: ${{ inputs.ref_asset == '' }}
+        run: python -m lex_tools.qwen_vo ref --out vo
       - uses: actions/upload-artifact@v4
         with: { name: ref, path: vo/ }
   shard:
