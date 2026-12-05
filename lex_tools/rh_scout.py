@@ -41,8 +41,8 @@ def main():
         for it in r.get("items", []):
             v = vids[it["id"]]; sn = it["snippet"]
             v.update(title=sn["title"], ch=sn["channelId"], chname=sn["channelTitle"], pub=sn["publishedAt"],
-                     views=int(it["statistics"].get("viewCount", 0)), dur=dur(it["contentDetails"]["duration"]),
-                     thumb=(sn["thumbnails"].get("medium") or sn["thumbnails"].get("default"))["url"])
+                     views=int(it.get("statistics", {}).get("viewCount", 0)), dur=dur(it.get("contentDetails", {}).get("duration")),
+                     thumb=(sn.get("thumbnails", {}).get("medium") or {}).get("url"))
     vids = {k: v for k, v in vids.items() if "views" in v}
     chans = {}
     for v in vids.values(): chans.setdefault(v["ch"], []).append(v)
@@ -61,8 +61,8 @@ def main():
         I = info[c]; pl = yt("playlistItems", part="contentDetails", playlistId=I["uploads"], maxResults=30)
         vid = [x["contentDetails"]["videoId"] for x in pl.get("items", [])]
         rv = yt("videos", part="snippet,statistics,contentDetails", id=",".join(vid)) if vid else {}
-        recent = [(int(x["statistics"].get("viewCount", 0)), dur(x["contentDetails"]["duration"]), x["snippet"]["title"], x["id"],
-                   (x["snippet"]["thumbnails"].get("medium") or {}).get("url")) for x in rv.get("items", [])]
+        recent = [(int(x.get("statistics", {}).get("viewCount", 0)), dur(x.get("contentDetails", {}).get("duration")), x["snippet"]["title"], x["id"],
+                   (x["snippet"].get("thumbnails", {}).get("medium") or {}).get("url")) for x in rv.get("items", [])]
         longs = [r for r in recent if r[1] >= 180]; shorts = [r for r in recent if r[1] < 180]
         med = st.median([r[0] for r in longs]) if longs else 0; meds = st.median([r[0] for r in shorts]) if shorts else 0
         best = max(recent, key=lambda r: r[0]) if recent else None
