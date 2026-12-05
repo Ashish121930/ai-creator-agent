@@ -1,0 +1,24 @@
+name: Accent VC test (private voice)
+on: { workflow_dispatch: { inputs: { ref_asset: { default: "voice/ashish_ref.wav" } } } }
+permissions: { contents: read }
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+        with: { persist-credentials: false }
+      - uses: actions/checkout@v4
+        with: { repository: Ashish121930/lex-assets, token: "${{ secrets.LEX_ASSETS_TOKEN }}", path: _assets, persist-credentials: false, sparse-checkout: voice }
+      - run: |
+          mkdir -p voice_in && cp "_assets/${{ inputs.ref_asset }}" voice_in/ && cp "_assets/$(echo '${{ inputs.ref_asset }}' | sed 's/\.wav$/.txt/')" voice_in/ && rm -rf _assets
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.11" }
+      - run: sudo apt-get install -y -q sox libsox-dev ffmpeg >/dev/null
+      - run: |
+          pip install -q torch torchaudio --index-url https://download.pytorch.org/whl/cpu
+          pip install -q "qwen-tts>=0.1.1" soundfile huggingface_hub librosa unidecode inflect eng_to_ipa cn2an jieba pypinyin
+          pip install -q --no-deps git+https://github.com/myshell-ai/OpenVoice.git
+      - run: python -u -m lex_tools.accent_vc --ref "voice_in/$(basename '${{ inputs.ref_asset }}')" --out acc
+      - uses: actions/upload-artifact@v4
+        with: { name: acc, path: acc/, retention-days: 1 }
