@@ -4,3 +4,4 @@ __pycache__/
 .venv/
 studio/projects/*/node_modules
 studio/projects/swipe3d/assets/plates
+studio/projects/rh60/assets/plates
