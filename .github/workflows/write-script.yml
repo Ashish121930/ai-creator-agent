@@ -61,4 +61,4 @@ jobs:
           git add scripts/ latest_script.md || true
           git diff --cached --quiet && exit 0
           git commit -m "Script: $(ls -t scripts/*.md | head -1 | xargs basename)"
-          git pull --rebase -q && git push
+          git pull --rebase --autostash -q && git push

@@ -43,4 +43,4 @@ jobs:
           git add research.md research/
           git diff --cached --quiet && exit 0
           git commit -m "Research $(date -u +%F)"
-          git pull --rebase -q && git push
+          git pull --rebase --autostash -q && git push

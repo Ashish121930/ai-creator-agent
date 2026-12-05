@@ -43,4 +43,4 @@ jobs:
       - name: Save report
         run: |
           git config user.name "lex-bot"; git config user.email "lex-bot@users.noreply.github.com"
-          git add style/report.md && git commit -m "Style Scout report" && git pull --rebase -q && git push -q || true
+          git add style/report.md && git commit -m "Style Scout report" && git pull --rebase --autostash -q && git push -q || true

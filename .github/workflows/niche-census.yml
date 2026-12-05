@@ -26,4 +26,4 @@ jobs:
         with: { name: census, path: census/ }
       - run: |
           git config user.name "lex-bot"; git config user.email "lex-bot@users.noreply.github.com"
-          git add census/report.md && git commit -m "Niche Census report" && git pull --rebase -q && git push -q || true
+          git add census/report.md && git commit -m "Niche Census report" && git pull --rebase --autostash -q && git push -q || true

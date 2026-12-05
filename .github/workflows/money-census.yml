@@ -25,4 +25,4 @@ jobs:
         run: |
           git config user.name "lex-bot"; git config user.email "lex-bot@users.noreply.github.com"
           mkdir -p reports && cp census/report.md "reports/money_census_$(date +%F_%H%M).md" 2>/dev/null
-          git add reports lex_tools/census_snapshots && git commit -m "Money Census snapshot" && git pull --rebase -q && git push -q || true
+          git add reports lex_tools/census_snapshots && git commit -m "Money Census snapshot" && git pull --rebase --autostash -q && git push -q || true

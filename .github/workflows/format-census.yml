@@ -27,4 +27,4 @@ jobs:
         with: { name: format_census, path: format_census/ }
       - run: |
           git config user.name "lex-bot"; git config user.email "lex-bot@users.noreply.github.com"
-          git add format_census/report.md && git commit -m "Format Census report" && git pull --rebase -q && git push -q || true
+          git add format_census/report.md && git commit -m "Format Census report" && git pull --rebase --autostash -q && git push -q || true
