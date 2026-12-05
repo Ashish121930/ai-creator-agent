@@ -1,0 +1,62 @@
+name: Qwen Voiceover (Lex, consistent cloned voice)
+on:
+  workflow_dispatch:
+    inputs:
+      lines: { description: "lines json in repo", default: "jobs/case09_lines.json" }
+permissions: { contents: read }
+jobs:
+  ref:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+        with: { persist-credentials: false }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: sudo apt-get install -y -q sox libsox-dev >/dev/null
+      - run: |
+          pip install -q torch torchaudio --index-url https://download.pytorch.org/whl/cpu
+          pip install -q "qwen-tts>=0.1.1" soundfile
+      - run: python -m lex_tools.qwen_vo ref --out vo
+      - uses: actions/upload-artifact@v4
+        with: { name: ref, path: vo/ }
+  shard:
+    needs: ref
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    strategy: { matrix: { k: [0, 1, 2, 3, 4, 5] } }
+    steps:
+      - uses: actions/checkout@v4
+        with: { persist-credentials: false }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: sudo apt-get install -y -q sox libsox-dev >/dev/null
+      - run: |
+          pip install -q torch torchaudio --index-url https://download.pytorch.org/whl/cpu
+          pip install -q "qwen-tts>=0.1.1" soundfile
+      - uses: actions/download-artifact@v4
+        with: { name: ref, path: ref }
+      - run: python -m lex_tools.qwen_vo shard --lines "${{ inputs.lines }}" --ref ref/ref.wav --k ${{ matrix.k }} --n 6 --out vo
+      - uses: actions/upload-artifact@v4
+        with: { name: "lines-${{ matrix.k }}", path: vo/ }
+  merge:
+    needs: shard
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: { persist-credentials: false }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install -q numpy soundfile
+      - uses: actions/download-artifact@v4
+        with: { pattern: "lines-*", path: vo, merge-multiple: true }
+      - uses: actions/download-artifact@v4
+        with: { name: ref, path: vo }
+      - run: python -m lex_tools.qwen_vo merge --lines "${{ inputs.lines }}" --out vo && ls vo | head
+      - uses: actions/upload-artifact@v4
+        with:
+          name: voiceover
+          path: |
+            vo/vo.wav
+            vo/segs.json
+            vo/ref.wav

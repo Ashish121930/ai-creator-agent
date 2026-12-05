@@ -1,0 +1,362 @@
+[
+ {
+  "i": 0,
+  "sec": "0:00 \u2014 COLD OPEN (hook)",
+  "text": "Two people. Same store. Same cart. Same price on every shelf."
+ },
+ {
+  "i": 1,
+  "sec": "0:00 \u2014 COLD OPEN (hook)",
+  "text": "One pays cash. One taps a rewards card."
+ },
+ {
+  "i": 2,
+  "sec": "0:00 \u2014 COLD OPEN (hook)",
+  "text": "And here's the part nobody tells you \u2014 the person paying cash just chipped in for the other guy's cash back."
+ },
+ {
+  "i": 3,
+  "sec": "0:00 \u2014 COLD OPEN (hook)",
+  "text": "That's not a theory. Economists at the Federal Reserve Bank of Boston put a dollar amount on it."
+ },
+ {
+  "i": 4,
+  "sec": "0:00 \u2014 COLD OPEN (hook)",
+  "text": "By the end of this case, you'll know exactly who's paying, how much, and where the money goes \u2014 down to the cent."
+ },
+ {
+  "i": 5,
+  "sec": "0:40 \u2014 THE CASE FILE OPENS",
+  "text": "I'm Lex. I investigate the money traps hiding in plain sight."
+ },
+ {
+  "i": 6,
+  "sec": "0:40 \u2014 THE CASE FILE OPENS",
+  "text": "Today's suspect is something you use every single day: the swipe."
+ },
+ {
+  "i": 7,
+  "sec": "0:40 \u2014 THE CASE FILE OPENS",
+  "text": "Every time a card is tapped, dipped or swiped, a fee is taken \u2014 and you never see it on your receipt."
+ },
+ {
+  "i": 8,
+  "sec": "0:40 \u2014 THE CASE FILE OPENS",
+  "text": "Last year, those fees hit a record."
+ },
+ {
+  "i": 9,
+  "sec": "0:40 \u2014 THE CASE FILE OPENS",
+  "text": "According to the Merchants Payments Coalition \u2014 a group that represents retailers, so keep that in mind \u2014 U.S. stores paid about one hundred ninety-eight billion dollars in card swipe fees in 2025. Around a hundred fifty-eight billion of that came from credit cards alone."
+ },
+ {
+  "i": 10,
+  "sec": "0:40 \u2014 THE CASE FILE OPENS",
+  "text": "So who pays a fee that big? Let's follow one swipe."
+ },
+ {
+  "i": 11,
+  "sec": "1:30 \u2014 CHAPTER 1: ONE HUNDRED DOLLARS",
+  "text": "Meet our evidence: a hundred-dollar grocery run, paid with a Visa or Mastercard credit card."
+ },
+ {
+  "i": 12,
+  "sec": "1:30 \u2014 CHAPTER 1: ONE HUNDRED DOLLARS",
+  "text": "The store doesn't get a hundred dollars."
+ },
+ {
+  "i": 13,
+  "sec": "1:30 \u2014 CHAPTER 1: ONE HUNDRED DOLLARS",
+  "text": "In 2025, the average swipe fee on Visa and Mastercard credit cards was about 2.36 percent, according to the same merchant group."
+ },
+ {
+  "i": 14,
+  "sec": "1:30 \u2014 CHAPTER 1: ONE HUNDRED DOLLARS",
+  "text": "So on our hundred dollars, roughly two dollars and thirty-six cents disappears before the store ever sees it."
+ },
+ {
+  "i": 15,
+  "sec": "1:30 \u2014 CHAPTER 1: ONE HUNDRED DOLLARS",
+  "text": "Two bucks. Sounds small. But hold that number \u2014 because it's about to show up somewhere you didn't expect."
+ },
+ {
+  "i": 16,
+  "sec": "2:45 \u2014 CHAPTER 2: FOLLOW THE $2.36",
+  "text": "Most people blame Visa and Mastercard. But they keep the smallest slice."
+ },
+ {
+  "i": 17,
+  "sec": "2:45 \u2014 CHAPTER 2: FOLLOW THE $2.36",
+  "text": "The biggest piece \u2014 called interchange \u2014 goes to the bank that issued your card. Chase, Citi, Capital One, whoever's logo is on it."
+ },
+ {
+  "i": 18,
+  "sec": "2:45 \u2014 CHAPTER 2: FOLLOW THE $2.36",
+  "text": "A small assessment fee goes to the network \u2014 Visa or Mastercard \u2014 roughly a tenth of a percent."
+ },
+ {
+  "i": 19,
+  "sec": "2:45 \u2014 CHAPTER 2: FOLLOW THE $2.36",
+  "text": "And the payment processor \u2014 the company behind the card reader \u2014 takes its own markup."
+ },
+ {
+  "i": 20,
+  "sec": "2:45 \u2014 CHAPTER 2: FOLLOW THE $2.36",
+  "text": "So the bank behind your card collects most of that two-thirty-six."
+ },
+ {
+  "i": 21,
+  "sec": "2:45 \u2014 CHAPTER 2: FOLLOW THE $2.36",
+  "text": "And what does that bank do with it?"
+ },
+ {
+  "i": 22,
+  "sec": "2:45 \u2014 CHAPTER 2: FOLLOW THE $2.36",
+  "text": "It pays you."
+ },
+ {
+  "i": 23,
+  "sec": "3:45 \u2014 CHAPTER 3: THE REWARDS MACHINE",
+  "text": "Cash back. Airline miles. Hotel points. Those rewards are funded in part by the swipe fee."
+ },
+ {
+  "i": 24,
+  "sec": "3:45 \u2014 CHAPTER 3: THE REWARDS MACHINE",
+  "text": "NPR's reporting put it simply: card companies pay for rewards partly by raising swipe fees \u2014 and the fee on a fancy rewards card can be about twice what it is on an average card."
+ },
+ {
+  "i": 25,
+  "sec": "3:45 \u2014 CHAPTER 3: THE REWARDS MACHINE",
+  "text": "And retailers say premium cards can carry swipe fees as high as four percent."
+ },
+ {
+  "i": 26,
+  "sec": "3:45 \u2014 CHAPTER 3: THE REWARDS MACHINE",
+  "text": "So the better your rewards, the more the store pays."
+ },
+ {
+  "i": 27,
+  "sec": "3:45 \u2014 CHAPTER 3: THE REWARDS MACHINE",
+  "text": "Which leads to the question this whole case hangs on:"
+ },
+ {
+  "i": 28,
+  "sec": "3:45 \u2014 CHAPTER 3: THE REWARDS MACHINE",
+  "text": "if the store is paying more\u2026 where does the store get that money?"
+ },
+ {
+  "i": 29,
+  "sec": "4:45 \u2014 CHAPTER 4: THE PRICE TAG",
+  "text": "Stores almost never charge you a different price for paying with a credit card versus cash."
+ },
+ {
+  "i": 30,
+  "sec": "4:45 \u2014 CHAPTER 4: THE PRICE TAG",
+  "text": "There's one price on the shelf."
+ },
+ {
+  "i": 31,
+  "sec": "4:45 \u2014 CHAPTER 4: THE PRICE TAG",
+  "text": "So the swipe fee doesn't get charged to the person who used the card."
+ },
+ {
+  "i": 32,
+  "sec": "4:45 \u2014 CHAPTER 4: THE PRICE TAG",
+  "text": "It gets folded into the price \u2014 for everyone."
+ },
+ {
+  "i": 33,
+  "sec": "4:45 \u2014 CHAPTER 4: THE PRICE TAG",
+  "text": "The guy paying cash? He pays that sliver too."
+ },
+ {
+  "i": 34,
+  "sec": "4:45 \u2014 CHAPTER 4: THE PRICE TAG",
+  "text": "The person using debit? Same shelf, same sliver."
+ },
+ {
+  "i": 35,
+  "sec": "4:45 \u2014 CHAPTER 4: THE PRICE TAG",
+  "text": "But only one of them gets the cash back."
+ },
+ {
+  "i": 36,
+  "sec": "5:45 \u2014 CHAPTER 5: THE BOSTON FED EVIDENCE",
+  "text": "Now \u2014 is this just a clever story? I wanted proof."
+ },
+ {
+  "i": 37,
+  "sec": "5:45 \u2014 CHAPTER 5: THE BOSTON FED EVIDENCE",
+  "text": "In 2010, three economists at the Federal Reserve Bank of Boston \u2014 Scott Schuh, Oz Shy and Joanna Stavins \u2014 studied exactly this."
+ },
+ {
+  "i": 38,
+  "sec": "5:45 \u2014 CHAPTER 5: THE BOSTON FED EVIDENCE",
+  "text": "Their finding: because stores don't charge card users more, there's a hidden transfer from people who don't use credit cards to people who do."
+ },
+ {
+  "i": 39,
+  "sec": "5:45 \u2014 CHAPTER 5: THE BOSTON FED EVIDENCE",
+  "text": "On average, they estimated each cash-using household paid about one hundred forty-nine dollars a year to card-using households\u2026"
+ },
+ {
+  "i": 40,
+  "sec": "5:45 \u2014 CHAPTER 5: THE BOSTON FED EVIDENCE",
+  "text": "\u2026and each card-using household received about eleven hundred thirty-three dollars from cash users."
+ },
+ {
+  "i": 41,
+  "sec": "5:45 \u2014 CHAPTER 5: THE BOSTON FED EVIDENCE",
+  "text": "And here's the uncomfortable part."
+ },
+ {
+  "i": 42,
+  "sec": "5:45 \u2014 CHAPTER 5: THE BOSTON FED EVIDENCE",
+  "text": "Because card spending and rewards rise with income, the study found the transfer runs, overall, from lower-income households to higher-income households."
+ },
+ {
+  "i": 43,
+  "sec": "5:45 \u2014 CHAPTER 5: THE BOSTON FED EVIDENCE",
+  "text": "Now, a fair warning from your detective: those numbers are from 2010. Fees have grown a lot since then \u2014 so treat them as the shape of the problem, not today's exact price."
+ },
+ {
+  "i": 44,
+  "sec": "7:15 \u2014 CHAPTER 6: THE 27-CENT CLUE",
+  "text": "Here's a clue most people never notice."
+ },
+ {
+  "i": 45,
+  "sec": "7:15 \u2014 CHAPTER 6: THE 27-CENT CLUE",
+  "text": "Debit cards play by different rules."
+ },
+ {
+  "i": 46,
+  "sec": "7:15 \u2014 CHAPTER 6: THE 27-CENT CLUE",
+  "text": "Since 2011, federal rules \u2014 the Durbin Amendment \u2014 have capped what large banks can collect on a debit swipe at 21 cents, plus 0.05 percent of the purchase, plus a one-cent fraud adjustment."
+ },
+ {
+  "i": 47,
+  "sec": "7:15 \u2014 CHAPTER 6: THE 27-CENT CLUE",
+  "text": "On a hundred-dollar purchase, that's about twenty-seven cents on debit \u2014 versus about two-thirty-six on an average credit card."
+ },
+ {
+  "i": 48,
+  "sec": "7:15 \u2014 CHAPTER 6: THE 27-CENT CLUE",
+  "text": "Same groceries. Nearly nine times the fee."
+ },
+ {
+  "i": 49,
+  "sec": "7:15 \u2014 CHAPTER 6: THE 27-CENT CLUE",
+  "text": "And that cap is still being fought over: in October 2026, a court ruled the Federal Reserve's debit cap was set too high, and the Fed now has to rewrite it."
+ },
+ {
+  "i": 50,
+  "sec": "8:30 \u2014 CHAPTER 7: WHO WINS, WHO LOSES",
+  "text": "Let's lay out the evidence."
+ },
+ {
+  "i": 51,
+  "sec": "8:30 \u2014 CHAPTER 7: WHO WINS, WHO LOSES",
+  "text": "Row one \u2014 you pay with a rewards card and pay it off in full every month. You pay the hidden sliver\u2026 but you get a chunk of it back as rewards."
+ },
+ {
+  "i": 52,
+  "sec": "8:30 \u2014 CHAPTER 7: WHO WINS, WHO LOSES",
+  "text": "Row two \u2014 you carry a balance. Your rewards are usually swallowed by interest. That's a whole other case file."
+ },
+ {
+  "i": 53,
+  "sec": "8:30 \u2014 CHAPTER 7: WHO WINS, WHO LOSES",
+  "text": "Row three \u2014 you pay with cash or debit. You pay the sliver\u2026 and get nothing back."
+ },
+ {
+  "i": 54,
+  "sec": "8:30 \u2014 CHAPTER 7: WHO WINS, WHO LOSES",
+  "text": "And the stores in the middle? Merchant groups say swipe fees are often their second-biggest operating cost after labor."
+ },
+ {
+  "i": 55,
+  "sec": "9:30 \u2014 CHAPTER 8: THE FIGHT IN WASHINGTON",
+  "text": "This isn't a quiet issue anymore."
+ },
+ {
+  "i": 56,
+  "sec": "9:30 \u2014 CHAPTER 8: THE FIGHT IN WASHINGTON",
+  "text": "Visa and Mastercard proposed a settlement with merchants that would trim swipe fees by about a tenth of a percentage point over five years. Retail groups are fighting it in court, calling it far too small."
+ },
+ {
+  "i": 57,
+  "sec": "9:30 \u2014 CHAPTER 8: THE FIGHT IN WASHINGTON",
+  "text": "In Congress, the Credit Card Competition Act would force more competition on credit card networks \u2014 and in 2026, President Trump publicly encouraged support for it."
+ },
+ {
+  "i": 58,
+  "sec": "9:30 \u2014 CHAPTER 8: THE FIGHT IN WASHINGTON",
+  "text": "Banks argue that cutting fees would shrink the rewards people love."
+ },
+ {
+  "i": 59,
+  "sec": "9:30 \u2014 CHAPTER 8: THE FIGHT IN WASHINGTON",
+  "text": "Retailers argue rewards would survive \u2014 pointing to Europe and Australia, where fees were cut and rewards still exist."
+ },
+ {
+  "i": 60,
+  "sec": "9:30 \u2014 CHAPTER 8: THE FIGHT IN WASHINGTON",
+  "text": "I'm not here to pick a side. I'm here to show you the receipts."
+ },
+ {
+  "i": 61,
+  "sec": "10:30 \u2014 CHAPTER 9: WHAT YOU CAN CHECK TODAY",
+  "text": "So what do you do with this evidence? That's your call \u2014 this isn't financial advice. But here's what you can check:"
+ },
+ {
+  "i": 62,
+  "sec": "10:30 \u2014 CHAPTER 9: WHAT YOU CAN CHECK TODAY",
+  "text": "One \u2014 look for cash prices. Some gas stations and small shops post a lower price for cash or debit. Now you know why it exists."
+ },
+ {
+  "i": 63,
+  "sec": "10:30 \u2014 CHAPTER 9: WHAT YOU CAN CHECK TODAY",
+  "text": "Two \u2014 if you use a rewards card, the math only works if you pay it in full. The moment you carry a balance, the interest usually costs more than the rewards are worth."
+ },
+ {
+  "i": 64,
+  "sec": "10:30 \u2014 CHAPTER 9: WHAT YOU CAN CHECK TODAY",
+  "text": "Three \u2014 read your receipts. More stores now add a separate card surcharge. That line is the swipe fee, finally out in the open."
+ },
+ {
+  "i": 65,
+  "sec": "11:15 \u2014 VERDICT",
+  "text": "Case closed."
+ },
+ {
+  "i": 66,
+  "sec": "11:15 \u2014 VERDICT",
+  "text": "The swipe fee is real. It's built into the prices everyone pays."
+ },
+ {
+  "i": 67,
+  "sec": "11:15 \u2014 VERDICT",
+  "text": "The bank behind the card keeps most of it and hands part back as rewards."
+ },
+ {
+  "i": 68,
+  "sec": "11:15 \u2014 VERDICT",
+  "text": "And people who pay with cash or debit help cover rewards they never receive."
+ },
+ {
+  "i": 69,
+  "sec": "11:15 \u2014 VERDICT",
+  "text": "Next case is already on my desk: Buy Now, Pay Later \u2014 the \"free\" loan that isn't."
+ },
+ {
+  "i": 70,
+  "sec": "11:15 \u2014 VERDICT",
+  "text": "Subscribe so you don't miss it \u2014 and tell me in the comments: which money trap should I investigate after that?"
+ },
+ {
+  "i": 71,
+  "sec": "11:15 \u2014 VERDICT",
+  "text": "I'm Lex. Follow the money."
+ }
+]
