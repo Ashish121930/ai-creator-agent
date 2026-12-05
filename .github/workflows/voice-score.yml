@@ -1,0 +1,22 @@
+name: Voice Score (DNSMOS on private candidates)
+on: { workflow_dispatch: { inputs: { folder: { default: "voicelab" } } } }
+permissions: { contents: read }
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: { persist-credentials: false }
+      - uses: actions/checkout@v4
+        with: { repository: Ashish121930/lex-assets, token: "${{ secrets.LEX_ASSETS_TOKEN }}", path: _assets, persist-credentials: false, sparse-checkout: "${{ inputs.folder }}" }
+      - run: mkdir -p lab && cp _assets/${{ inputs.folder }}/*.wav lab/ && rm -rf _assets
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.11" }
+      - run: sudo apt-get install -y -q ffmpeg >/dev/null
+      - run: |
+          pip install -q torch --index-url https://download.pytorch.org/whl/cpu
+          pip install -q soundfile "torchmetrics[audio]" onnxruntime librosa requests numpy
+          pip uninstall -y -q torchvision || true
+      - run: python -u -c "import glob,os,json; from lex_tools import voice_lab as v; v.NAMES=[os.path.basename(p)[:-4] for p in sorted(glob.glob('lab/*.wav'))]; v.stage_score('lab','')"
+      - uses: actions/upload-artifact@v4
+        with: { name: scores, path: lab/scores.json, retention-days: 3 }

@@ -21,6 +21,9 @@ DESIGN = ("An American man in his late twenties, national TV news anchor and doc
           "accent. Deep, full, warm baritone, confident and engaging. Dry, close-miked studio recording, no echo, no room, no noise.")
 
 
+NAMES = ["L0", "A0", "A1", "X1", "X1_sr", "X2", "X2_sr", "U1", "U1_sr", "U2", "U2_sr"]
+
+
 def load16(p):
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", p, "-ac", "1", "-ar", "16000", "/tmp/_s.wav"], check=True)
     a, _ = sf.read("/tmp/_s.wav"); return a.astype(np.float32)
@@ -98,7 +101,7 @@ def stage_score(o, d):
     import torch
     from torchmetrics.functional.audio.dnsmos import deep_noise_suppression_mean_opinion_score as dnsmos
     rows = []
-    for n in ("L0", "A0", "A1", "X1", "X1_sr", "X2", "X2_sr", "U1", "U1_sr", "U2", "U2_sr"):
+    for n in NAMES:
         x = load16(f"{o}/{n}.wav")
         s = dnsmos(torch.tensor(x), 16000, False).numpy().tolist()
         dms, cnt = decay_ms(x)
