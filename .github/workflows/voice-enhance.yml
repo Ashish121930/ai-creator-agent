@@ -1,0 +1,22 @@
+name: Voice Enhance (studio, private input)
+on: { workflow_dispatch: { inputs: { asset: { default: "voice/us_final_test.wav" } } } }
+permissions: { contents: read }
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+        with: { persist-credentials: false }
+      - uses: actions/checkout@v4
+        with: { repository: Ashish121930/lex-assets, token: "${{ secrets.LEX_ASSETS_TOKEN }}", path: _assets, persist-credentials: false, sparse-checkout: voice }
+      - run: mkdir -p voice_in && cp "_assets/${{ inputs.asset }}" voice_in/in.wav && rm -rf _assets
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.10" }
+      - run: |
+          pip install -q torch torchaudio --index-url https://download.pytorch.org/whl/cpu
+          pip install -q clearvoice
+      - run: python -u -m lex_tools.voice_enhance --inp voice_in/in.wav --out enh
+      - if: always()
+        uses: actions/upload-artifact@v4
+        with: { name: enh, path: enh/, retention-days: 1 }
