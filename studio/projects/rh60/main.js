@@ -25,6 +25,7 @@ let seed = 7; const rnd = () => (seed = (seed * 16807) % 2147483647) / 214748364
 const IMG = {}; let T = 0;
 const NAMES = ['bg_cafe', 'bg_cafe_d', 'bg_vault', 'bg_plaza', 'lex_p1', 'lex_p2', 'lex_p3', 'lex_p4', 'bld_1', 'bld_2', 'bld_3',
   'cust_1', 'cust_2', 'cust_3', 'card_1', 'card_2', 'card_3', 'cash_1', 'cash_2',
+  'cust_tap', 'cust_walkA', 'cust_walkB', 'cust_wave', 'lex_walkA', 'lex_walkB', 'lex_pointL', 'lex_think',
   'lexhead_1', 'lexhead_2', 'lexhead_3', 'lexhead_4', 'lexhead_5', 'lexhead_6', 'lexhead_7', 'lexhead_8'];
 function loadImg(n) {
   return new Promise(res => {
@@ -80,6 +81,9 @@ function sprite(name, x, y, h, o = {}) {
 
 // Lex talking: mouth from the voice track, blinks every few seconds
 function mouthAt(t) { const M = window.MOUTH || []; const i = Math.floor(t * 12); let m = M[i] ?? 1; const bt = t % 3.7; if (m === 1 && bt > 3.55) m = 7; return m; }
+function walker(a, b, x, y, h, t, o = {}) {      // two-frame walk cycle on twos with a light step bounce
+  const f = Math.floor(t * (o.rate ?? 6)) % 2; return sprite(f ? b : a, x, y, h, { t: twos(t), walk: o.hop ?? 10, bpm: (o.rate ?? 6) * 60, ...o });
+}
 function lexTalk(x, y, h, t, o = {}) { return sprite('lex_p1', x, y, h, { t: twos(t), shadow: false, ...o, head: o.head ?? mouthAt(t) }); }
 
 // ---------------- props (drawn in the same ink + gold style) ----------------
@@ -201,7 +205,7 @@ scene(0, 3.3, t => {
   drawBG('bg_cafe');
   withCam(1, () => { rainOver(640, 120, 1390, 600, t); glow(470, 330, 260, .18 + .04 * Math.sin(t * 9)); glow(1590, 330, 260, .16 + .04 * Math.sin(t * 7 + 1));
     const tq = twos(t); const x = keys(t, [[0, -200], [1.4, 560]], eout);
-    sprite('cust_1', x, 1000, 620, { t: tq, walk: x < 559 ? 18 : 0, bpm: 200 }); });
+    if (t < 1.4) walker('cust_walkA', 'cust_walkB', x, 1000, 560, t); else sprite('cust_tap', 560, 955, 560, { t: tq }); });
   drawNear('bg_cafe');
   bannerText('EVERY  TAP', 960, 150, 84, t, 0.9, 2.05);
 });
@@ -322,7 +326,7 @@ scene(37.7, 42.0, t => {
   CAM = { x: keys(t, [[37.7, 900], [42, 1100]]), y: 560, z: 1.12, r: 0 };
   drawBG('bg_cafe');
   withCam(1, () => { const tq = twos(t); 
-    if (t < 39.9) lexTalk(960, 1090, 760, t); else sprite('lex_p3', lerp(960, 1700, prog(t, 40.3, 1.6)), 1060, 720, { t: tq, walk: 18, bpm: 200, shadow: false }); });
+    if (t < 39.9) lexTalk(960, 1090, 760, t); else walker('lex_walkA', 'lex_walkB', lerp(960, 1750, prog(t, 40.0, 1.9)), 1060, 600, t, { shadow: false }); });
   drawNear('bg_cafe');
   inkText('WHERE DOES IT GO?', 960, 170, 84, { color: GOLD, alpha: fade(t, 38.1, 40.0, .15) });
   inkText("LET'S FOLLOW ONE SWIPE", 960, 170, 80, { alpha: fade(t, 40.05, 42.1, .15) });
@@ -341,12 +345,16 @@ scene(42.0, 61.0, t => {
     if (t > 42.1 && t < 47.6) { const p = prog(t, 43.0, 3.6); const x = lerp(-80, 470, eio(p)), y = 700 - Math.sin(p * Math.PI) * 420;
       for (let k = 0; k < 10; k++) { const pp = Math.max(0, p - k * .012); coin(lerp(-80, 470, eio(pp)), 700 - Math.sin(pp * Math.PI) * 420, 30 - k * 2.4, t * 8, { alpha: 1 - k * .09 }); } }
     if (t > 52.1 && t < 53.6) coin(470, 600 - spring(t, 52.1) * 80, 30, t * 6, { label: '¢' });
+    if (t < 47.3) walker('lex_walkA', 'lex_walkB', lerp(-160, 260, prog(t, 43.0, 4.0)), 1010, 430, t);
+    else if (t < 53.8) sprite('lex_pointL', 960, 890, 430, { t: tq, pop: 47.5 });
+    else if (t < 60.0) sprite('lex_think', 640, 875, 420, { t: tq, pop: 54.2 });
+    else lexTalk(640, 880, 470, t, { head: 8 });
   });
   inkText('YOU TAP', 960, 160, 90, { color: GOLD, alpha: fade(t, 42.1, 44.2, .15) });
   inkText('…it races across the country and back', 960, 250, 46, { font: FONT.type, alpha: fade(t, 43.6, 47.0, .2) });
-  bannerText('STOP 1 · PAYMENT PROCESSOR', 1240, 170, 60, t, 47.4, 53.7);
-  inkText('the company behind the card reader', 1240, 270, 40, { font: FONT.type, alpha: fade(t, 49.9, 53.7, .2) });
-  inkText('takes a small markup', 1240, 330, 52, { color: GOLD, alpha: fade(t, 52.1, 53.7, .2) });
+  bannerText('STOP 1 · PAYMENT PROCESSOR', 1150, 170, 60, t, 47.4, 53.7);
+  inkText('the company behind the card reader', 1150, 270, 40, { font: FONT.type, alpha: fade(t, 49.9, 53.7, .2) });
+  inkText('takes a small markup', 1150, 330, 52, { color: GOLD, alpha: fade(t, 52.1, 53.7, .2) });
   bannerText('STOP 2 · CARD NETWORK', 1300, 170, 60, t, 54.0, 61.2);
   inkText('Visa or Mastercard', 1300, 270, 44, { font: FONT.type, alpha: fade(t, 56.1, 61.2, .2) });
   if (t > 57.8) { const pile = t < 60.04 ? spring(t, 57.8) : 1 - spring(t, 60.04, .35);  // "most people think they keep the most" — then "They don't."
