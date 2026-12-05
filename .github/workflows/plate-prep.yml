@@ -1,0 +1,23 @@
+name: Plate Prep (depth + cutouts, private)
+on: { workflow_dispatch: {} }
+permissions: { contents: read }
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+        with: { persist-credentials: false }
+      - uses: actions/checkout@v4
+        with: { repository: Ashish121930/lex-assets, token: "${{ secrets.LEX_ASSETS_TOKEN }}", path: _assets, persist-credentials: false, sparse-checkout: plates }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.11" }
+      - run: |
+          pip install -q torch --index-url https://download.pytorch.org/whl/cpu
+          pip install -q transformers pillow numpy "rembg[cpu]" onnxruntime
+      - run: python -u -m lex_tools.plate_prep --inp _assets/plates --out _assets/plates/prepped
+      - name: push results (token only in this step)
+        env: { TK: "${{ secrets.LEX_ASSETS_TOKEN }}" }
+        run: |
+          cd _assets && git config user.name lex-bot && git config user.email lex-bot@users.noreply.github.com
+          git add plates/prepped && git commit -qm "prepped plates (depth + cutouts)" && git push -q "https://x-access-token:${TK}@github.com/Ashish121930/lex-assets.git" HEAD:main
