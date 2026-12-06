@@ -1,105 +1,111 @@
 # 🔍 Competitor deep-dive — 2026-12-06
 
 ## 🧭 Master playbook (all channels)
-**Master Playbook: The Detective Lex**
+**MASTER PLAYBOOK: THE DETECTIVE LEX**
 
-**1. Winning Formula:** The "Financial Autopsy." Frame every corporate collapse as a noir murder mystery where the victim is the balance sheet and the killer is ego.
+**1. Winning Formula: The Financial Noir Investigation**
+Treat every market collapse or corporate fraud as a "Crime Scene." Combine the chronological urgency of *The Infographics Show* with a gritty, investigative narrative. Lex doesn’t just report facts; he "follows the money" to find the "smoking gun."
 
-**2. Hook Template (0-30s):** Start *in media res* at the moment of total liquidation. Lex: "They called him a visionary; I call him a suspect." Immediately name the "Fatal Flaw" (the Curse) that made the downfall inevitable.
+**2. Hook Template (First 30 Seconds)**
+*   **Visual:** Lex in a rain-slicked alley, lighting a digital cigar.
+*   **Audio:** "The money didn't just vanish; it was murdered."
+*   **The Hook:** Present the "Corpse" (e.g., $40B lost) and the "Ticking Clock" (T-minus 48 hours until the crash).
 
-**3. Beat Sheet (14-18 min):**
-*   **0:00-2:00:** The Crime Scene (The peak of the crash/arrest).
-*   **2:00-5:00:** The Dossier (Origin story and the "First Lie").
-*   **5:00-10:00:** The Paper Trail (Successes fueled by the fatal flaw).
-*   **10:00-14:00:** The Sting (The investigation/whistleblowers).
-*   **14:00-16:00:** The Bust (The final collapse and legal fallout).
-*   **16:00-18:00:** The Verdict (Financial wisdom for the audience).
+**3. Script Beat Sheet (14–18 Min)**
+*   **0:00-2:00: The Crime Scene.** The immediate aftermath of the financial disaster.
+*   **2:00-6:00: The Suspects.** Profiling the CEOs or entities involved.
+*   **6:00-12:00: The Paper Trail.** Chronological "Day-by-Day" breakdown of the deception.
+*   **12:00-15:00: The Smoking Gun.** The specific systemic flaw Lex uncovers.
+*   **15:00-18:00: The Debrief.** How the viewer can protect their "assets" from similar "heists."
 
-**4. Title + Thumbnail Rules:**
-*   **Title:** "[Shocking Action]: The [Name] Case Files." 
-*   **Thumbnail:** High-contrast noir (Yellow/Black/Red). Lex’s paw holding a "red-stamped" evidence photo of the subject. Use gritty textures.
+**4. Title + Thumbnail Rules**
+*   **Title:** [The Scandal] + [The Detective’s Verdict]. Example: *The FTX Heist: Lex’s Final Audit.*
+*   **Thumbnail:** High-contrast noir lighting. Lex’s paw holding a "Top Secret" file or a glowing, glitching ledger.
 
-**5. Visual/Motion Rules:** Use parallax comic panels to avoid "static puppet" syndrome. Deploy "Case File" pop-ups to define complex jargon (e.g., "Short Squeeze") as "Evidence" without breaking the noir immersion.
+**5. Visuals/Motion Rules**
+*   **Spotlight Effect:** Darken the screen, illuminating only the "Evidence" (data/quotes).
+*   **Parallax Motion:** Give comic-noir stills depth.
+*   **Evidence Overlays:** Use "Case File" stamps and "Classified" red tape for key numbers.
 
-**6. 3 Biggest Mistakes:**
-1.  **The Professor Trap:** Becoming too educational; Lex must remain a cynical detective, not a teacher.
-2.  **Static Scenes:** Failing to use motion graphics to simulate "action" in financial data.
-3.  **Hero Worship:** Making the "suspect" too sympathetic before the "Fatal Flaw" reveal.
+**6. 3 Biggest Mistakes to Avoid**
+*   **Breaking Character:** Lex must remain a detective, never a generic narrator.
+*   **Static Graphics:** Avoid "corporate" flat art; keep the gritty, hand-drawn noir aesthetic.
+*   **Data Overload:** Don’t drown the viewer in jargon; keep the "whodunnit" tension alive.
 
-**7. 8 Video Ideas:**
-1.  **FTX:** The Kid Who Stole the Future.
-2.  **Elizabeth Holmes:** The Silicon Valley Vampire.
-3.  **WeWork:** The Billion-Dollar Yoga Cult.
-4.  **2008 Crash:** The Ghost Who Haunted Wall Street.
-5.  **Wirecard:** The Two-Billion Dollar Magic Trick.
-6.  **GameStop:** The Day the Pawn Shop Broke the Bank.
-7.  **LuLaRoe:** The Pyramid Built on Leggings.
-8.  **Bernie Madoff:** The Architect of the $65 Billion Mirage.
+**7. 8 Video Ideas (US/UK/EU Focus)**
+1.  **The Wirecard Ghost:** How €1.9 billion vanished from Germany’s tech darling.
+2.  **The London Laundromat:** Tracing "dirty money" through UK real estate.
+3.  **The Nickel Squeeze:** The day the London Metal Exchange "broke."
+4.  **The 2010 Flash Crash:** The mystery of the trillion-dollar algorithm.
+5.  **The Elizabeth Holmes Files:** A forensic look at the Theranos "blood heist."
+6.  **The LIBOR Sting:** How bankers "fixed" the world’s interest rates.
+7.  **The 1MDB Heist:** The "Wolf of Wall Street" connection.
+8.  **The Lehman Autopsy:** A minute-by-minute breakdown of the 2008 collapse.
 
 | Channel | Subs | Videos | Median long views | Median length | Upload every | Shorts median |
 |---|---|---|---|---|---|---|
-| Maya Effects | 329,000 | 57 | 111,793 | 15.5 min | 2.0 d | 150,878 (42) |
+| The Infographics Show | 15,500,000 | 6426 | 584,912 | 17.8 min | 1 d | 0 (0) |
 
-## Maya Effects (@maya_effects.official) · IN · since 2025-03-28
+## The Infographics Show (@TheInfographicsShow) · US · since 2011-02-26
 **Top videos:**
-- What Ravana Told Lakshmana Before He Died | रावण की पूरी कहानी — 728,296 views · 11:44 · 6.51x  
-  _chapters: मंदोदरी का सवाल | Mandodari's Question → दारुण घड़ी में जन्म | Born at a Cruel Hour → दस हज़ार साल की तपस्या | Ten Thousand Years of Penance → ब्रह्मा का वरदान | Brahma's Boon → लंका और पुष्पक | Lanka and the Pushpaka → नंदी का श्राप और कैलाश | Nandi's Curse and Kailash → शिव ने दिया नाम रावण | Shiva Names Him Ravana → चार श्राप | Four Curses → सीता हरण | Sita Taken → हनुमान ने लंका जलाई | Hanuman Burns Lanka_
-- The Sage Who Kicked Vishnu | जब ऋषि ने विष्णु को लात मारी — 356,385 views · 12:23 · 3.19x  
-  _chapters: एक ऋषि, एक लात | A Sage Kicks Vishnu → भृगु कौन थे? | Who Was Bhrigu? → विष्णु को श्राप | The Curse on Vishnu → कौन सा देव श्रेष्ठ? | Which God Is Greatest? → ब्रह्मा को श्राप | Brahma's Curse → शिव को श्राप | Shiva's Curse → विष्णु की छाती पर लात | The Kick → भगवान ने माफ़ी माँगी | God Says Sorry → लक्ष्मी चली गईं | Lakshmi Leaves → धरती पर विष्णु | Vishnu Comes to Earth_
-- The Universe Was Born From a Golden Egg? | सोने के अंडे से जन्मा ब्रह्मांड — 170,025 views · 15:23 · 1.52x  
-  _chapters: जब कुछ नहीं था | When There Was Nothing → सोने का अंडा | The Golden Egg → कमल पर ब्रह्मा | Brahma on the Lotus → कान से जन्मे असुर | Born From the Ear → असुरों की चुनौती | The Challenge → भगवान को कौन जगाए? | Who Can Wake God? → पाँच हज़ार साल का युद्ध | Five Thousand Years of War → असुरों का वरदान | The Asuras' Boon → जो बचा रहा | What Remained → आपको किसने बनाया? | Who Made You?_
-- Who Made Hanuman Bleed? | हनुमान का सबसे कठिन दिन — 154,056 views · 12:40 · 1.38x  
-  _chapters: सबसे कठिन युद्ध | The Hardest Battle → सूरज को फल समझा | The Sun Mistaken for a Fruit → कुम्भकर्ण का जन्म | Kumbhakarna Is Born → ऋषियों का श्राप | The Sages' Curse → तपस्या और नींद का वरदान | The Penance and the Boon of Sleep → श्री राम से मिलन | Meeting Shri Rama → जाम्बवान ने याद दिलाया | Jambavan Reminds Him → कुम्भकर्ण को जगाओ | Wake Kumbhakarna → दो प्रण | Two Vows → आमने-सामने | Face to Face_
-- The Ramayana Hero Who Walked Into the Mahabharata | राम के बाद, कृष्ण के साथ — 149,269 views · 15:31 · 1.34x  
-  _chapters: पाताल से लौटे हनुमान | Back From Patala → जो रह गए | The Ones Who Stayed → रावण के ससुर | Ravana's Father-in-Law → रास्ते में बूढ़ा वानर | The Old Monkey on the Path → महाभारत के भीतर रामायण | The Ramayana Inside the Mahabharata → ध्वज पर वानर | The Monkey on the Banner → लंका से आए शब्द | Words From Lanka → जलता हुआ रथ | The Chariot Burns → कथा जो चलती रही | The Story That Went On_
-- Why Was Shiva Born Crying? | Creation, Part 2 | शिव रोते हुए क्यों जन्मे? — 141,709 views · 16:25 · 1.27x  
-  _chapters: सवाल | The Question → रोता हुआ बालक | The Child Who Cried → अमर सेना | The Deathless Army → दस महर्षि | Ten Sages, Still Nothing → अंडे से पहले | Before the Egg → आग का खंभा | The Pillar of Fire → अर्धनारीश्वर | Half Shiva, Half Shakti → ब्रह्मा बने दो | Brahma Becomes Two → हम कहाँ रहेंगे? | Where Will We Live?_
-**🎬 Watched by Gemini: What Ravana Told Lakshmana Before He Died | रावण की पूरी कहानी**
-**1) HOOK (00:00–00:30)**
-Mandodari mourns fallen Ravana while Rama and Lakshmana stand silent. The narrator asks how Shiva's greatest devotee was *"swallowed by his own ego,"* framing the epic as an origin mystery. It works by starting *in media res* at the climax to drive emotional curiosity.
+- What an AI Crash Would Look Like, Day by Day — 4,921,191 views · 32:05 · 8.41x  
+  _chapters: T-12 Hours: CoreWeave’s Debt Time Bomb → The GPU Collateral Machine → The $600 Billion AI Revenue Problem → Day 1: CoreWeave Misses a Payment → The GPU Collateral Collapse → Day 2: The Servers Get Repossessed → NVIDIA’s $33 Billion Accounts Receivable Problem → Day 4: The S&P 500 Starts Crashing → Day 5: The AI Layoffs Begin → The Crash Hits the Real Economy_
+- The AI bubble is about to pop... — 4,887,859 views · 20:02 · 8.36x  
+  _chapters: Why America’s Power Grid Can’t Keep Up With AI → Big Tech Keeps Spending Billions on Data Centers It Can’t Power → The Transformer Shortage Choking the AI Boom → Texas Hits the Breaking Point as AI Power Demand Explodes → How Data Centers Are Driving Up Electricity Bills → Michael Burry Warns of a Massive AI Accounting Illusion → How Big Tech Is Hiding Debt and Financing Its Own Customers → Why the AI Boom Is Starting to Look Like Past Financial Bubbles_
+- What Lethal Radiation Does to Your Body (Hour by Hour) — 3,333,856 views · 18:08 · 5.7x  
+  _chapters: The Cecil Kelley Criticality Accident → The First Signs of Massive Radiation Exposure → How Radiation Destroyed Kelley’s Body → Doctors Fight to Stabilize a Fatal Dose → The Deceptive Calm Before the Storm → When His Blood and Bone Marrow Began to Fail → The Final Collapse of His Body → The Autopsy, Missing Organs and the Lawsuit_
+- VLC Took 33 Seconds To Load, So Developers Investigated Windows. — 2,970,375 views · 14:43 · 5.08x  
+  _chapters: Why VLC Suddenly Became Painfully Slow on Windows → How Microsoft Defender Started Breaking VLC → What Windows Is Doing Behind the Scenes → Why Open-Source Apps Keep Taking the Blame → The Linux Test That Pointed Straight at Windows → How Microsoft Pushes Users Toward Its Own Software → The Windows Update That Started Crashing PCs → Why Microsoft’s Control Over Windows Creates an Unfair Advantage_
+- History Is Repeating. This Is Where It Goes Wrong. — 2,939,961 views · 18:42 · 5.03x  
+  _chapters: America’s Debt Crisis and the $4.1 Trillion Refinancing Wall → The Commercial Real Estate Crisis Hitting Regional Banks → Why Collapsing Trust Makes the Next Crisis More Dangerous → How Algorithmic Trading Could Accelerate a Market Collapse → The Strauss-Howe Theory and the 80-Year Crisis Cycle → How America Moved From the Postwar High to the Unraveling → Why the Fourth Turning Is Creating a Generational Wealth Crisis → Why the Next Reset Could Mean Dollar Devaluation    Prilepljeno besedi_
+- He started his new job at 7:30 AM. By 9:45 AM, he grounded America. — 2,875,032 views · 32:42 · 4.92x  
+  _chapters: Ben Sliney Starts His First Day → Flight 11 Goes Silent → Fighter Jets Are Scrambled → Flight 175 Hits the South Tower → Nationwide Ground Stop → Clear the Skies → Flight 93 Passengers Fight Back → U.S. Airspace Is Cleared_
+**🎬 Watched by Gemini: What an AI Crash Would Look Like, Day by Day**
+As a YouTube retention analyst, here is the breakdown of the video:
 
-**2) BEATS**
-- **00:30–01:54:** Sumali’s ambition and Kaikesi’s sons born under a cruel hour.
-- **01:55–03:04:** Dashagriva’s severe penance and Brahma’s boon of invincibility (omitting humans).
-- **03:05–05:04:** Lifting Kailash, creating the *Shiva Tandava Stotram*, and being named Ravana.
-- **05:05–06:31:** World conquests and incurring four key curses (Nandi, Vedavati, Anaranya, Nalakuvara).
-- **06:32–09:09:** Sita’s abduction, Lanka burning, war, and Ravana’s fall to Rama’s arrow.
-- **09:10–11:37:** Final life lessons to Lakshmana and last rites.
+**HOOK**
+The video opens by calling Nvidia the “most dangerous safe stock,” highlighting that $33 billion in chips “just haven’t been paid for.” This works by subverting the popular narrative of Nvidia’s invincibility, creating immediate "financial FOMO" and urgency.
 
-**3) VISUALS**
-Styled like traditional Indian puppet theater on a framed stage. Features smooth 2D puppet animation, rhythmic cuts (2–5s shots), stylized light effects, and Sanskrit script pop-ups with word-for-word English translations.
+**BEATS**
+*   **0:00-1:40:** The Nvidia/CoreWeave connection and unpaid receivables.
+*   **1:40-4:00:** CoreWeave’s high debt-to-equity ratio and the GPU collateral loop.
+*   **4:00-7:02:** Nvidia’s customer concentration and the $600B spending gap.
+*   **7:02-10:53:** **Day 1:** The hypothetical missed payment and market crash.
+*   **10:53-15:04:** **Day 2-4:** GPU repossession and the collapse of index funds.
+*   **15:04-20:05:** **Day 5:** Mass layoffs and the "secondary shock" to the economy.
 
-**4) RE-HOOKS**
-Pacing is sustained by introducing specific curses early, creating tension as viewers watch each prediction progressively come true during his reign.
+**VISUALS**
+The video uses a signature 2D vector animation style. Shots are short (3-5 seconds) with constant kinetic motion (zooming/panning). Key data points and dramatic quotes are emphasized with bold, centered text overlays to maintain focus.
 
-**5) ENDING/CTA (11:33–11:43)**
-The theatrical curtain falls, drawing a poetic full circle back to the opening scene. A clean end-card displays *"Subscribe to Maya Effects"* alongside spoken audio encouraging viewers to subscribe for more mythological stories.
+**RE-HOOKS**
+The narrator uses a "ticking clock" structure ("T-12 Hours," "Day 1") to create narrative momentum. Frequent rhetorical questions like "What does that mean?" act as transitions that simplify complex financial concepts, keeping the viewer from feeling overwhelmed.
+
+**ENDING/CTA**
+The video concludes with a grim summary: "The gains are concentrated, the losses are distributed." It ends with an end-card CTA directing viewers to a related video about the AI "burn rate."
 
 
 **TOPIC FORMULA**
-High-stakes origin stories and "Final Moments" of legendary figures. They transform religious myths into character-driven tragedies focusing on ego, consequences, and redemption.
+Systemic failures, "Day-by-Day" catastrophes, and hidden financial scandals that threaten the global economy or personal wealth.
 
 **TITLE FORMULA**
-[Provocative Question] or [The Hero Who X]. They always pair a specific, shocking action with a famous name. 
+[Shocking Statement] + [Time-Based Progression] or [The Secret Audit/Leak] + [Consequence].
 
 **HOOK PATTERN**
-Starts *in media res* at a moment of defeat or high emotion. 
-*Example:* "How was Shiva’s greatest devotee swallowed by his own ego?"
+Subvert a popular belief immediately to create "Financial FOMO." Example: "Nvidia is the most dangerous safe stock." It uses dread to force a "must-watch" reaction.
 
 **SCRIPT STRUCTURE**
-1. **The Tragic Climax:** Start at the end to build curiosity.
-2. **The Origin:** Birth or early ambition.
-3. **The Turning Point:** A "curse" or fatal flaw is introduced.
-4. **The Escalation:** Successes that lead toward the inevitable downfall.
-5. **The Resolution:** Final wisdom or a "full circle" ending.
+1. **The Hidden Flaw:** Identify a secret weakness in a giant company.
+2. **The Trigger:** The specific event that breaks the system.
+3. **The Escalation:** A chronological "Day 1, Day 2" breakdown of the chaos.
+4. **The Aftermath:** How the viewer’s life is affected.
 
 **RETENTION TRICKS**
-"Ticking clock" narrative devices (like prophecies that must come true), rhythmic 2-5 second visual cuts, and bilingual text pop-ups that act as visual anchors.
+Ticking clock countdowns (T-minus 12 hours), rhetorical questions to bridge complex topics, and bold text overlays for key data points.
 
 **WEAKNESS**
-The "puppet theater" visual frame is repetitive and limits the scale of action scenes, making epic battles feel static.
+Generic "corporate" vector art lacks soul. The narration is informative but lacks a distinct character or emotional depth.
 
 **STEAL FOR LEX**
-*   **The "Fatal Flaw" Hook:** Start at the moment of bankruptcy, asking what specific ego-driven choice caused the collapse.
-*   **Evidence Pop-ups:** Use on-screen "Case File" text to define complex financial terms, mirroring Maya’s visual translations.
-*   **The "Curse" Mechanic:** Frame a bad business decision early as a "curse" that haunts the protagonist until the end.
+1. **Chronological Case Files:** Use "Day 1, Day 2" beats to track how a financial scam collapses.
+2. **The Ticking Clock:** Start stories at "T-minus 24 hours" before a market crash to build noir tension.
+3. **Evidence Overlays:** Use bold, centered text for "Key Evidence" (numbers/quotes) to anchor your motion graphics.
