@@ -1,0 +1,33 @@
+name: Lex Style Lab (train house-style LoRA on Kaggle)
+on:
+  workflow_dispatch:
+    inputs:
+      data: { description: "folder in lex-assets with jpg + metadata.jsonl", default: "lora/lexink_v1" }
+      slug: { default: "lexink-v1" }
+      steps: { default: "1200" }
+      queue_min: { default: "20" }
+permissions: { contents: read }
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 200
+    steps:
+      - uses: actions/checkout@v4
+        with: { persist-credentials: false }
+      - uses: actions/checkout@v4
+        with:
+          repository: Ashish121930/lex-assets
+          token: ${{ secrets.LEX_ASSETS_TOKEN }}
+          path: la
+          sparse-checkout: ${{ inputs.data }}
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install -q "kaggle>=1.7.4" six requests
+      - env:
+          KAGGLE_API_TOKEN: ${{ secrets.KAGGLE_API_TOKEN }}
+          KAGGLE_USERNAME: thedetectivelex
+        run: mkdir -p out && python3 lex_tools/style_lab.py la/${{ inputs.data }} --slug ${{ inputs.slug }} --steps ${{ inputs.steps }} --queue-min ${{ inputs.queue_min }} --out out | tee out/report.txt
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: style-lab, path: out, retention-days: 7 }
