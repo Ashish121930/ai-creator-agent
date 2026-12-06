@@ -1,5 +1,5 @@
 name: Niche Compare (US niches, new channels)
-on: { workflow_dispatch: { inputs: { only: { description: "niche name parts, comma separated (blank = all)", default: "" } } } }
+on: { workflow_dispatch: { inputs: { only: { description: "niche name parts, comma separated (blank = all)", default: "" }, niches_file: { description: "json file of niches (blank = built-in US list)", default: "" }, region: { default: "US" }, lang: { default: "en" } } } }
 permissions: { contents: read }
 jobs:
   run:
@@ -11,7 +11,7 @@ jobs:
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
       - run: pip install -q requests
-      - env: { YOUTUBE_API_KEY: "${{ secrets.YOUTUBE_API_KEY }}", GEMINI_API_KEY: "", ONLY: "${{ inputs.only }}" }
+      - env: { YOUTUBE_API_KEY: "${{ secrets.YOUTUBE_API_KEY }}", GEMINI_API_KEY: "", ONLY: "${{ inputs.only }}", NICHES_FILE: "${{ inputs.niches_file }}", REGION: "${{ inputs.region }}", LANG_CODE: "${{ inputs.lang }}" }
         run: python -u -m lex_tools.niche_compare --out ncmp
       - uses: actions/upload-artifact@v4
         with: { name: ncmp, path: ncmp/, retention-days: 5 }

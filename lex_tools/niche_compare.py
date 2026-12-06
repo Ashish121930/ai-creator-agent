@@ -31,10 +31,14 @@ def main():
     after = (dt.datetime.utcnow() - dt.timedelta(days=90)).strftime("%Y-%m-%dT%H:%M:%SZ")
     now = dt.datetime.now(dt.timezone.utc); vids = {}
     only = [x.strip() for x in os.environ.get("ONLY", "").split(",") if x.strip()]
+    global NICHES
+    nf = os.environ.get("NICHES_FILE", "")
+    if nf: NICHES = json.load(open(nf))
+    region = os.environ.get("REGION", "US") or "US"; lang = os.environ.get("LANG_CODE", "en") or "en"
     for niche, qs in NICHES.items():
         if only and not any(o in niche for o in only): continue
         for q in qs:
-            r = yt("search", part="snippet", q=q, type="video", regionCode="US", relevanceLanguage="en", order="viewCount",
+            r = yt("search", part="snippet", q=q, type="video", regionCode=region, relevanceLanguage=lang, order="viewCount",
                    maxResults=50, publishedAfter=after)
             if not r: print("search failed (quota?)", q); continue
             for it in r.get("items", []):
@@ -57,7 +61,7 @@ def main():
         v["age_ch_days"] = (now - dt.datetime.fromisoformat(c.get("created", "2000-01-01") + "T00:00:00+00:00")).days
         rows.append(v)
     json.dump(rows, open(f"{a.out}/videos.json", "w"))
-    L = ["# Niche Compare (US, last 90 days, long videos)", "",
+    L = [f"# Niche Compare ({region}/{lang}, last 90 days, long videos)", "",
          "| niche | videos | median views | small-ch (<50K) videos >=100K | NEW-ch (<12 mo) videos >=100K | distinct new channels winning |", "|---|---|---|---|---|---|"]
     ex = []
     for n in NICHES:
