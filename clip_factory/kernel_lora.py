@@ -22,7 +22,7 @@ cmd = ["accelerate", "launch", "--num_processes", "1", "--mixed_precision", "fp1
        "--train_batch_size", "1", "--gradient_accumulation_steps", "2", "--gradient_checkpointing",
        "--learning_rate", "1e-4", "--lr_scheduler", "constant", "--lr_warmup_steps", "0",
        "--max_train_steps", str(STEPS), "--rank", "32", "--mixed_precision", "fp16", "--use_8bit_adam",
-       "--cache_latents", "--checkpointing_steps", "100000", "--seed", "7", "--output_dir", "lora_out", "--report_to", "tensorboard"]
+       "--checkpointing_steps", "100000", "--seed", "7", "--output_dir", "lora_out", "--report_to", "tensorboard"]
 t1 = time.time(); log("training", STEPS, "steps ...")
 p = subprocess.Popen(cmd, stdout=subprocess.PIPE, stderr=subprocess.STDOUT, text=True)
 last = 0
