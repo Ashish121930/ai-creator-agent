@@ -34,7 +34,11 @@ def main():
     json.dump({"id": f"{USER}/{slug}", "title": slug, "code_file": f"{slug}.py", "language": "python", "kernel_type": "script",
                "is_private": True, "enable_gpu": True, "enable_internet": True, "dataset_sources": [f"{USER}/{a.slug}"],
                "competition_sources": [], "kernel_sources": []}, open(f"{d}/kernel-metadata.json", "w"))
-    out = sh("kaggle", "kernels", "push", "-p", d); print(out, flush=True)
+    out = sh("kaggle", "kernels", "push", "-p", d, "--accelerator", "NvidiaTeslaT4"); print(out, flush=True)
+    if "session count" in out.lower():
+        # our own stuck test notebook holds a queued GPU slot (it asked for the retired P100); remove it and retry
+        print(sh("kaggle", "kernels", "delete", "-y", f"{USER}/lex-gpu-check"), flush=True); time.sleep(20)
+        out = sh("kaggle", "kernels", "push", "-p", d, "--accelerator", "NvidiaTeslaT4"); print(out, flush=True)
     if "error" in out.lower(): return 3
     state = watch(slug, a.queue_min, a.run_min, poll=30); print("STATE:", state, flush=True)
     fetch(slug, a.out); return 0 if state == "COMPLETE" else 2

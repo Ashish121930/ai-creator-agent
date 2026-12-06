@@ -26,7 +26,7 @@ def push(slug, code):
     json.dump({"id": f"{USER}/{slug}", "title": slug, "code_file": f"{slug}.py", "language": "python", "kernel_type": "script",
                "is_private": True, "enable_gpu": True, "enable_internet": True, "dataset_sources": [],
                "competition_sources": [], "kernel_sources": []}, open(f"{d}/kernel-metadata.json", "w"))
-    out = sh("kaggle", "kernels", "push", "-p", d); print(out, flush=True)
+    out = sh("kaggle", "kernels", "push", "-p", d, "--accelerator", "NvidiaTeslaT4"); print(out, flush=True)
     if "error" in out.lower():
         if "session count" in out.lower():
             print("BLOCKED: Kaggle already has its 2 GPU job slots taken by older jobs (often stuck in the queue). "
