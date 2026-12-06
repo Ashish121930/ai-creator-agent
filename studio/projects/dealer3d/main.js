@@ -296,8 +296,16 @@ function coinsAt(t) {
 
 // ---------- Lex billboards ----------
 const LEXTEX = {};
-function lexTex(n) { const p = TL.loadAsync(`assets/plates/dealer3d/lex_${n}.png`).then(t => { t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = 8; LEXTEX[n] = t; }); TEXP.push(p); }
-['stand', 'magnifier', 'point', 'shocked'].forEach(lexTex);
+function lexTex(n) { const p = TL.loadAsync(`assets/plates/dealer3d/${n}.png`).then(t => { t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = 8; LEXTEX[n] = t; }); TEXP.push(p); }
+['lexa_idle0','lexa_idle1','lexa_idle2','lexa_point0','lexa_point1','lexa_finger','lexa_explain','lexa_shock','lexa_blink','jenna_key','jenna_shock','jenna_won'].forEach(lexTex);
+const POSTERS = [0,1,2,3].map(i => { const p = TL.loadAsync(`assets/plates/dealer3d/poster${i}.jpg`); TEXP.push(p); return p; });
+const MOUTH = window.MOUTH || [];
+const mouthAt = t => MOUTH[Math.max(0, Math.min(MOUTH.length - 1, Math.round(t * 30)))] || 0;
+const blinkAt = t => (t % 3.3) < .13;
+function lexFrame(base, t, talk = true) { const m = talk ? mouthAt(t) : 0;
+  if (base === 'point') return m ? 'lexa_point1' : 'lexa_point0';
+  if (base === 'idle') return blinkAt(t) && !m ? 'lexa_blink' : 'lexa_idle' + m;
+  return 'lexa_' + base; }
 function lexBill(pose, h, pos) {
   const m = new THREE.MeshBasicMaterial({ transparent: true, alphaTest: .08, fog: false, toneMapped: false, color: 0xe8e2d4 });
   const geo = new THREE.PlaneGeometry(1, 1); geo.translate(0, .5, 0);
@@ -313,7 +321,7 @@ function lexLive(b, t, vis, pose) {
   b.scale.set(h * ar * pop * (2 - br), h * pop * br, 1);
   b.rotation.set(0, Math.atan2(camera.position.x - b.position.x, camera.position.z - b.position.z), Math.sin(t * 1.2) * .015);
 }
-let LEX1, LEX2;
+let LEX1, LEX2, JENNA;
 
 // ---------- camera choreography (reel time) ----------
 // 0-4.6  drone over lot -> hero car ; 4.6-7.4 orbit ; 7.4-13.4 coins ; 13.4-15.6 hook ; 15.6-21 fly inside -> hallway ; 21-26.4 office ; 26.4-29 end
@@ -467,8 +475,9 @@ window.render = function (t) {
   officeFill.intensity = 22 * dopen; underGlow.material.opacity = .9 * (1 - dopen * .5);
   coinsAt(t);
   // Lex
-  lexLive(LEX1, t, prog(t, 4.9, .45) * (1 - prog(t, 12.4, .3)), t < 9.4 ? 'point' : 'magnifier');
-  lexLive(LEX2, t, prog(t, 23.0, .45), t < 25.6 ? 'shocked' : 'stand');
+  lexLive(LEX1, t, prog(t, 4.9, .45) * (1 - prog(t, 12.4, .3)), t < 7.5 ? lexFrame('point', t) : (t < 9.0 ? lexFrame('idle', t) : lexFrame(mouthAt(t) ? 'explain' : 'idle', t)));
+  lexLive(JENNA, t, prog(t, 8.9, .4) * (1 - prog(t, 13.6, .3)), t < 11.5 ? 'jenna_key' : 'jenna_shock');
+  lexLive(LEX2, t, prog(t, 23.0, .45), t < 25.4 ? 'lexa_shock' : (t < 26.4 ? lexFrame(mouthAt(t) ? 'explain' : 'idle', t) : lexFrame('idle', t, false)));
   // environment intensity: outside vs inside
   const inside = prog(t, 17.6, 1.2);
   scene.environmentIntensity = lerp(.55, .35, inside);
@@ -484,7 +493,7 @@ window.render = function (t) {
   source(t, 3.0, 7.2, 'StoneEagle · June 2026 · $532/deal');
   chip(t, 10.05, 11.9, STACK.clone().setY(1.05), [-230, -300], '$2,000', "Jenna's discount");
   chip(t, 24.1, 26.4, PILE_R.clone().setY(3.0), [150, -170], '≈ 4×', 'finance office', { bigSize: 84 });
-  chip(t, 25.7, 26.4, PILE_L.clone().setY(1.2), [20, 330], 'THE CAR', null, { bigSize: 46, col: INK });
+  chip(t, 24.9, 26.4, PILE_L.clone().setY(1.2), [20, 330], 'THE CAR', null, { bigSize: 46, col: INK });
   source(t, 24.1, 26.4, 'StoneEagle · H1 2026 · ~8 of 10 profit $');
   // BAIT flash
   const fl = Math.max(0, 1 - Math.abs(t - 15.2) / .25); if (fl > 0) { ctx.fillStyle = `rgba(255,214,140,${fl * .22})`; ctx.fillRect(0, 0, W, H); }
@@ -508,8 +517,13 @@ window.render = function (t) {
   const rl = new RGBELoader(); const tx = await rl.loadAsync('assets/polyhaven/satara_night.hdr'); tx.mapping = THREE.EquirectangularReflectionMapping;
   scene.environment = pmrem.fromEquirectangular(tx).texture; scene.environmentIntensity = .55;
   await loadModels(); placeCars(); await Promise.all(TEXP);
-  LEX1 = lexBill('point', 1.9, [-.7, 0, 13.4]);
-  LEX2 = lexBill('shocked', 1.3, [.88, 0, -34.25]);
+  LEX1 = lexBill('lexa_point0', 2.0, [-.7, 0, 13.4]);
+  LEX2 = lexBill('lexa_shock', 1.35, [.88, 0, -34.25]);
+  JENNA = lexBill('jenna_key', 1.7, [2.1, 0, 10.3]);
+  const pp = await Promise.all(POSTERS); pp.forEach(t => t.colorSpace = THREE.SRGBColorSpace);
+  const pmat = i => new THREE.MeshStandardMaterial({ map: pp[i], emissive: 0xffffff, emissiveMap: pp[i], emissiveIntensity: .35, roughness: .5 });
+  for (const [i, x, z, ry] of [[0, -10.78, -3.6, Math.PI / 2], [1, -10.78, -8.2, Math.PI / 2], [2, 10.78, -3.6, -Math.PI / 2], [3, 10.78, -8.2, -Math.PI / 2], [3, -5.4, -11.78, 0], [0, 5.4, -11.78, 0]]) {
+    mesh(new THREE.PlaneGeometry(1.7, 2.55), pmat(i), [x, 3.2, z], [0, ry, 0], false); }
   for (const t of [1, 8, 14, 19, 24, 27]) window.render(t);
   window.render(0);
   window.READY = true;
