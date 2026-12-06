@@ -62,6 +62,14 @@ def fetch(slug, out):
         if os.path.exists(p): print(f"--- {f}\n" + open(p).read())
 
 
+def status_all(a):
+    out = sh("kaggle", "kernels", "list", "--mine", "--page-size", "50"); print(out, flush=True)
+    for line in out.splitlines()[2:]:
+        slug = line.split()[0] if line.strip() else ""
+        if "/" in slug: print(slug, "->", sh("kaggle", "kernels", "status", slug).splitlines()[-1], flush=True)
+    return 0
+
+
 def gpu_check(a):
     code = ("import subprocess,time;t=time.time();print(subprocess.run(['nvidia-smi','-L'],capture_output=True,text=True).stdout);"
             "open('gpu.txt','w').write('ok')")
@@ -99,5 +107,6 @@ if __name__ == "__main__":
     c.add_argument("--queue-min", type=float, default=5); c.add_argument("--run-min", type=float, default=60)
     fe = sp.add_parser("fetch"); fe.add_argument("slug"); fe.add_argument("--out", default="out")
     f = sp.add_parser("flow"); f.add_argument("outfile"); f.add_argument("clips", nargs="+")
+    sp.add_parser("status")
     a = p.parse_args()
-    sys.exit({"gpu-check": gpu_check, "clips": clips, "flow": flow, "fetch": fetch_cmd}[a.cmd](a))
+    sys.exit({"gpu-check": gpu_check, "clips": clips, "flow": flow, "fetch": fetch_cmd, "status": status_all}[a.cmd](a))
