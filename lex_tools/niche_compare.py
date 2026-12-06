@@ -43,7 +43,7 @@ def main():
     ids = list(vids)
     for i in range(0, len(ids), 50):
         for it in yt("videos", part="statistics,contentDetails,snippet", id=",".join(ids[i:i+50])).get("items", []):
-            v = vids[it["id"]]; v["views"] = int(it["statistics"].get("viewCount", 0)); v["dur"] = dur(it["contentDetails"]["duration"])
+            v = vids[it["id"]]; v["views"] = int(it["statistics"].get("viewCount", 0)); v["dur"] = dur(it.get("contentDetails", {}).get("duration", ""))
             v["title"] = it["snippet"]["title"]; v["chname"] = it["snippet"]["channelTitle"]; v["pub"] = it["snippet"]["publishedAt"]
     chs = list({v["ch"] for v in vids.values()}); cinfo = {}
     for i in range(0, len(chs), 50):
