@@ -10,7 +10,7 @@ subprocess.run([sys.executable, "-m", "pip", "install", "-q", "diffusers==0.34.0
 import torch
 log("GPU:", torch.cuda.get_device_name(0), "count", torch.cuda.device_count(), "| setup", round(time.time() - t0), "s")
 src = glob.glob("/kaggle/input/*/metadata.jsonl")[0]; ds = os.path.dirname(src)
-work = "/kaggle/temp/ds"; shutil.copytree(ds, work, dirs_exist_ok=True)
+work = "/kaggle/temp/ds"; shutil.copytree(ds, work, dirs_exist_ok=True, ignore=shutil.ignore_patterns("*.txt", "dataset-metadata.json"))
 log("images:", len(glob.glob(work + "/*.jpg")))
 subprocess.run(["wget", "-q", "-O", "train.py",
                 "https://raw.githubusercontent.com/huggingface/diffusers/v0.34.0/examples/dreambooth/train_dreambooth_lora_sdxl.py"], check=True)
