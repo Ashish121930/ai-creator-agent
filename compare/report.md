@@ -1,108 +1,105 @@
 # 🔍 Competitor deep-dive — 2026-12-06
 
 ## 🧭 Master playbook (all channels)
-### **The Detective Lex: Master Playbook**
+**Master Playbook: The Detective Lex**
 
-**1. Winning Video Formula: The Financial Whodunnit**
-Transform dry business analysis into a "Financial Forensic Audit." Every video is a case where Lex investigates why a seemingly "rich" business is actually "bleeding out."
+**1. Winning Formula:** The "Financial Autopsy." Frame every corporate collapse as a noir murder mystery where the victim is the balance sheet and the killer is ego.
 
-**2. Hook Template (First 30s)**
-*   **Visual:** Lex in a rain-slicked alley, looking at a neon storefront. 
-*   **Dialogue:** "They see a line out the door. I see a robbery." 
-*   **The Hook:** "This [Business Name] clears [Revenue] a month, but the owner’s bank account is a ghost town. Let’s find the body."
+**2. Hook Template (0-30s):** Start *in media res* at the moment of total liquidation. Lex: "They called him a visionary; I call him a suspect." Immediately name the "Fatal Flaw" (the Curse) that made the downfall inevitable.
 
-**3. Script Beat Sheet (14-18 Mins)**
-*   **0:00-2:00: The Crime Scene.** Establish the "Dream" (high revenue/glamour).
-*   **2:00-6:00: The Usual Suspects.** Break down obvious costs (Labor, COGS).
-*   **6:00-12:00: The Forensic Audit.** Lex unmasks the "Hidden Culprits" (Depreciation, Merchant fees, "The Landlord’s Cut").
-*   **12:00-15:00: The Unmasking.** Reveal the "Real Killer"—the specific inefficiency or middleman taking the profit.
-*   **15:00-18:00: The Verdict.** How to "solve" the business model to ensure survival.
+**3. Beat Sheet (14-18 min):**
+*   **0:00-2:00:** The Crime Scene (The peak of the crash/arrest).
+*   **2:00-5:00:** The Dossier (Origin story and the "First Lie").
+*   **5:00-10:00:** The Paper Trail (Successes fueled by the fatal flaw).
+*   **10:00-14:00:** The Sting (The investigation/whistleblowers).
+*   **14:00-16:00:** The Bust (The final collapse and legal fallout).
+*   **16:00-18:00:** The Verdict (Financial wisdom for the audience).
 
-**4. Title + Thumbnail Rules**
-*   **Titles:** [High Revenue] + [Business Type] + [The Skeptical Twist]. *Ex: "$400k/Year Coffee Shop: Why is the Owner Broke?"*
-*   **Thumbnails:** High-contrast noir art. A "Case File" folder with a red "DENIED" stamp over a pile of cash.
+**4. Title + Thumbnail Rules:**
+*   **Title:** "[Shocking Action]: The [Name] Case Files." 
+*   **Thumbnail:** High-contrast noir (Yellow/Black/Red). Lex’s paw holding a "red-stamped" evidence photo of the subject. Use gritty textures.
 
-**5. Visuals/Motion Rules**
-*   **The Evidence Board:** Use parallax motion on comic panels to "zoom" into receipts and spreadsheets.
-*   **The Lynx Narrator:** Lex should interact with the data—slapping a "Suspect" photo over a line item.
+**5. Visual/Motion Rules:** Use parallax comic panels to avoid "static puppet" syndrome. Deploy "Case File" pop-ups to define complex jargon (e.g., "Short Squeeze") as "Evidence" without breaking the noir immersion.
 
-**6. 3 Mistakes to Avoid**
-*   **The Spreadsheet Trap:** Never show a raw Excel sheet; it must be an "Evidence Log."
-*   **Breaking Character:** Lex must remain a cynical detective, not a "Finance Guru."
-*   **No Villain:** Every story needs a culprit (e.g., "The Ghost of Inflation").
+**6. 3 Biggest Mistakes:**
+1.  **The Professor Trap:** Becoming too educational; Lex must remain a cynical detective, not a teacher.
+2.  **Static Scenes:** Failing to use motion graphics to simulate "action" in financial data.
+3.  **Hero Worship:** Making the "suspect" too sympathetic before the "Fatal Flaw" reveal.
 
-**7. 8 Video Ideas (US/UK/EU Focus)**
-1.  **The Laundromat Lie:** High volume, but the utility bills are "The Silent Thief."
-2.  **The Car Wash Con:** Why $20 per car barely covers the "Chemical Tax."
-3.  **The Airbnb Arson:** How cleaning fees and insurance "Murder the Margin."
-4.  **The Ghost Kitchen Mystery:** High sales, but "The Delivery Apps" take the ransom.
-5.  **The Gym Franchise Trap:** Why you need 1,000 members just to "Pay the Rent."
-6.  **The Amazon FBA Heist:** Unmasking the "Storage Fee" assassin.
-7.  **The Vending Machine Myth:** The "Fuel and Labor" costs that kill passive income.
-8.  **The Boutique Hotel Horror:** Why high occupancy doesn't mean "The Owner is Rich."
+**7. 8 Video Ideas:**
+1.  **FTX:** The Kid Who Stole the Future.
+2.  **Elizabeth Holmes:** The Silicon Valley Vampire.
+3.  **WeWork:** The Billion-Dollar Yoga Cult.
+4.  **2008 Crash:** The Ghost Who Haunted Wall Street.
+5.  **Wirecard:** The Two-Billion Dollar Magic Trick.
+6.  **GameStop:** The Day the Pawn Shop Broke the Bank.
+7.  **LuLaRoe:** The Pyramid Built on Leggings.
+8.  **Bernie Madoff:** The Architect of the $65 Billion Mirage.
 
 | Channel | Subs | Videos | Median long views | Median length | Upload every | Shorts median |
 |---|---|---|---|---|---|---|
-| Paisa Decode | 49,200 | 64 | 4,334 | 11.5 min | 1 d | 0 (0) |
+| Maya Effects | 329,000 | 57 | 111,793 | 15.5 min | 2.0 d | 150,878 (42) |
 
-## Paisa Decode (@paisadecodehq) · IN · since 2026-09-04
+## Maya Effects (@maya_effects.official) · IN · since 2025-03-28
 **Top videos:**
-- ₹1,200/Hour Turf Business: Weekend Full, Phir Bhi Profit Kahan Gaya? — 1,554,771 views · 10:50 · 358.74x
-- Petrol Pump Se Log Ameer Kaise Bante Hain? — 1,536,632 views · 12:18 · 354.55x
-- ₹100/Hour PS5 Gaming Café: Owner Ke Paas Asli Mein Kitna Bachta Hai? — 1,217,887 views · 11:34 · 281.01x
-- 5 Boring Businesses That Quietly Make People Rich in India — 561,355 views · 10:02 · 129.52x
-- Yeh Tin Ka Shed Crore Kaise Kamata Hai? — 354,510 views · 15:23 · 81.8x
-- ₹43,200 From One Sleeper Bus Trip — How Much Does the Owner Keep? — 257,499 views · 18:48 · 59.41x
-**🎬 Watched by Gemini: ₹1,200/Hour Turf Business: Weekend Full, Phir Bhi Profit Kahan Gaya?**
-This analysis breaks down the retention strategy for the "Turf Business" breakdown:
+- What Ravana Told Lakshmana Before He Died | रावण की पूरी कहानी — 728,296 views · 11:44 · 6.51x  
+  _chapters: मंदोदरी का सवाल | Mandodari's Question → दारुण घड़ी में जन्म | Born at a Cruel Hour → दस हज़ार साल की तपस्या | Ten Thousand Years of Penance → ब्रह्मा का वरदान | Brahma's Boon → लंका और पुष्पक | Lanka and the Pushpaka → नंदी का श्राप और कैलाश | Nandi's Curse and Kailash → शिव ने दिया नाम रावण | Shiva Names Him Ravana → चार श्राप | Four Curses → सीता हरण | Sita Taken → हनुमान ने लंका जलाई | Hanuman Burns Lanka_
+- The Sage Who Kicked Vishnu | जब ऋषि ने विष्णु को लात मारी — 356,385 views · 12:23 · 3.19x  
+  _chapters: एक ऋषि, एक लात | A Sage Kicks Vishnu → भृगु कौन थे? | Who Was Bhrigu? → विष्णु को श्राप | The Curse on Vishnu → कौन सा देव श्रेष्ठ? | Which God Is Greatest? → ब्रह्मा को श्राप | Brahma's Curse → शिव को श्राप | Shiva's Curse → विष्णु की छाती पर लात | The Kick → भगवान ने माफ़ी माँगी | God Says Sorry → लक्ष्मी चली गईं | Lakshmi Leaves → धरती पर विष्णु | Vishnu Comes to Earth_
+- The Universe Was Born From a Golden Egg? | सोने के अंडे से जन्मा ब्रह्मांड — 170,025 views · 15:23 · 1.52x  
+  _chapters: जब कुछ नहीं था | When There Was Nothing → सोने का अंडा | The Golden Egg → कमल पर ब्रह्मा | Brahma on the Lotus → कान से जन्मे असुर | Born From the Ear → असुरों की चुनौती | The Challenge → भगवान को कौन जगाए? | Who Can Wake God? → पाँच हज़ार साल का युद्ध | Five Thousand Years of War → असुरों का वरदान | The Asuras' Boon → जो बचा रहा | What Remained → आपको किसने बनाया? | Who Made You?_
+- Who Made Hanuman Bleed? | हनुमान का सबसे कठिन दिन — 154,056 views · 12:40 · 1.38x  
+  _chapters: सबसे कठिन युद्ध | The Hardest Battle → सूरज को फल समझा | The Sun Mistaken for a Fruit → कुम्भकर्ण का जन्म | Kumbhakarna Is Born → ऋषियों का श्राप | The Sages' Curse → तपस्या और नींद का वरदान | The Penance and the Boon of Sleep → श्री राम से मिलन | Meeting Shri Rama → जाम्बवान ने याद दिलाया | Jambavan Reminds Him → कुम्भकर्ण को जगाओ | Wake Kumbhakarna → दो प्रण | Two Vows → आमने-सामने | Face to Face_
+- The Ramayana Hero Who Walked Into the Mahabharata | राम के बाद, कृष्ण के साथ — 149,269 views · 15:31 · 1.34x  
+  _chapters: पाताल से लौटे हनुमान | Back From Patala → जो रह गए | The Ones Who Stayed → रावण के ससुर | Ravana's Father-in-Law → रास्ते में बूढ़ा वानर | The Old Monkey on the Path → महाभारत के भीतर रामायण | The Ramayana Inside the Mahabharata → ध्वज पर वानर | The Monkey on the Banner → लंका से आए शब्द | Words From Lanka → जलता हुआ रथ | The Chariot Burns → कथा जो चलती रही | The Story That Went On_
+- Why Was Shiva Born Crying? | Creation, Part 2 | शिव रोते हुए क्यों जन्मे? — 141,709 views · 16:25 · 1.27x  
+  _chapters: सवाल | The Question → रोता हुआ बालक | The Child Who Cried → अमर सेना | The Deathless Army → दस महर्षि | Ten Sages, Still Nothing → अंडे से पहले | Before the Egg → आग का खंभा | The Pillar of Fire → अर्धनारीश्वर | Half Shiva, Half Shakti → ब्रह्मा बने दो | Brahma Becomes Two → हम कहाँ रहेंगे? | Where Will We Live?_
+**🎬 Watched by Gemini: What Ravana Told Lakshmana Before He Died | रावण की पूरी कहानी**
+**1) HOOK (00:00–00:30)**
+Mandodari mourns fallen Ravana while Rama and Lakshmana stand silent. The narrator asks how Shiva's greatest devotee was *"swallowed by his own ego,"* framing the epic as an origin mystery. It works by starting *in media res* at the climax to drive emotional curiosity.
 
-**HOOK**
-The video starts with a relatable Sunday night scenario at a football turf. It poses a financial riddle: **"Is this ₹1,200 his full profit or half?"** This creates an immediate curiosity gap, challenging the viewer's assumptions about a popular business model.
+**2) BEATS**
+- **00:30–01:54:** Sumali’s ambition and Kaikesi’s sons born under a cruel hour.
+- **01:55–03:04:** Dashagriva’s severe penance and Brahma’s boon of invincibility (omitting humans).
+- **03:05–05:04:** Lifting Kailash, creating the *Shiva Tandava Stotram*, and being named Ravana.
+- **05:05–06:31:** World conquests and incurring four key curses (Nandi, Vedavati, Anaranya, Nalakuvara).
+- **06:32–09:09:** Sita’s abduction, Lanka burning, war, and Ravana’s fall to Rama’s arrow.
+- **09:10–11:37:** Final life lessons to Lakshmana and last rites.
 
-**BEATS**
-*   **0:00-0:58:** The Hook & The ROI Myth (12-18 months).
-*   **0:58-2:38:** The Dream: Investing ₹20 Lakhs and the "Easy Cash" illusion.
-*   **2:38-3:38:** The Tuesday Slump: Understanding peak hours vs. dead time.
-*   **3:38-5:07:** The Math: Break-even analysis and the "Jhatka" (Rainy Season).
-*   **5:07-7:31:** The Real Winner: Why the landlord makes more than the owner.
-*   **7:31-9:44:** The Solution: Monetizing "empty" hours through coaching.
-*   **9:44-End:** Final Summary & Gaming Cafe Teaser.
+**3) VISUALS**
+Styled like traditional Indian puppet theater on a framed stage. Features smooth 2D puppet animation, rhythmic cuts (2–5s shots), stylized light effects, and Sanskrit script pop-ups with word-for-word English translations.
 
-**VISUALS**
-The style is a clean, minimalist 2D animation with a dark aesthetic. Shot lengths are short (2-5 seconds), featuring constant motion like filling jars of money or ticking clocks. Bold, large text on screen highlights key financial figures to reinforce the data-heavy narration.
+**4) RE-HOOKS**
+Pacing is sustained by introducing specific curses early, creating tension as viewers watch each prediction progressively come true during his reign.
 
-**RE-HOOKS**
-The narrator maintains engagement by introducing "The Jhatka" (the rainy season reality check) and the mystery of who actually hits the 12-month ROI target. He constantly shifts the perspective from "Owner" to "Landlord" to keep the narrative fresh.
-
-**ENDING/CTA**
-The video concludes with a final comparison of profit margins. It asks for a "Hype" (like) to support the channel and provides a teaser for the next video: the economics of a Gaming Cafe.
+**5) ENDING/CTA (11:33–11:43)**
+The theatrical curtain falls, drawing a poetic full circle back to the opening scene. A clean end-card displays *"Subscribe to Maya Effects"* alongside spoken audio encouraging viewers to subscribe for more mythological stories.
 
 
 **TOPIC FORMULA**
-"The Hidden Math of Visible Businesses." They analyze common, high-traffic ventures (cafes, gas stations, transport) to reveal the "real" take-home pay versus the perceived wealth.
+High-stakes origin stories and "Final Moments" of legendary figures. They transform religious myths into character-driven tragedies focusing on ego, consequences, and redemption.
 
 **TITLE FORMULA**
-[Specific Hourly/Daily Revenue] + [Business Name] + [Skeptical Profit Question]. 
-Example: *“₹1,200/Hour Turf Business: Weekend Full, Phir Bhi Profit Kahan Gaya?”*
+[Provocative Question] or [The Hero Who X]. They always pair a specific, shocking action with a famous name. 
 
 **HOOK PATTERN**
-Sets a relatable scene followed by a "Financial Riddle" to create a curiosity gap. 
-Example: "Is this ₹1,200 his full profit or half?"
+Starts *in media res* at a moment of defeat or high emotion. 
+*Example:* "How was Shiva’s greatest devotee swallowed by his own ego?"
 
 **SCRIPT STRUCTURE**
-1. **The Dream:** The allure of the business and ROI myths.
-2. **The Reality:** Hidden "dead time" and operational slumps.
-3. **The Math:** Hard break-even analysis and "The Jhatka" (The Shock/Reality Check).
-4. **The Twist:** Revealing who actually gets rich (e.g., the landlord).
-5. **The Pivot:** How to actually make the model work.
+1. **The Tragic Climax:** Start at the end to build curiosity.
+2. **The Origin:** Birth or early ambition.
+3. **The Turning Point:** A "curse" or fatal flaw is introduced.
+4. **The Escalation:** Successes that lead toward the inevitable downfall.
+5. **The Resolution:** Final wisdom or a "full circle" ending.
 
 **RETENTION TRICKS**
-Constant visual motion (filling money jars, ticking clocks) and "Perspective Shifts"—moving the viewer’s focus from the Owner to the Landlord to keep the narrative fresh.
+"Ticking clock" narrative devices (like prophecies that must come true), rhythmic 2-5 second visual cuts, and bilingual text pop-ups that act as visual anchors.
 
 **WEAKNESS**
-The content is purely analytical and dry; it lacks emotional stakes or a compelling "villain" beyond the spreadsheet.
+The "puppet theater" visual frame is repetitive and limits the scale of action scenes, making epic battles feel static.
 
 **STEAL FOR LEX**
-1. **The Profit Mystery:** Frame every business breakdown as a "Case of the Missing Margin."
-2. **The Shadowy Antagonist:** Cast non-obvious costs (like depreciation or rent) as the "Hidden Culprits" Lex must unmask.
-3. **Evidence Folders:** Use your noir style to display financial data inside "Case Files" rather than plain on-screen text.
+*   **The "Fatal Flaw" Hook:** Start at the moment of bankruptcy, asking what specific ego-driven choice caused the collapse.
+*   **Evidence Pop-ups:** Use on-screen "Case File" text to define complex financial terms, mirroring Maya’s visual translations.
+*   **The "Curse" Mechanic:** Frame a bad business decision early as a "curse" that haunts the protagonist until the end.
