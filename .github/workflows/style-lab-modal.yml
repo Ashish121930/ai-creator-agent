@@ -1,0 +1,55 @@
+name: Lex Style Lab on Modal (no queue)
+on:
+  workflow_dispatch:
+    inputs:
+      data: { description: "folder in lex-assets with jpg + metadata.jsonl", default: "lora/lexink_v1" }
+      slug: { default: "lexink-v1" }
+      steps: { default: "1000" }
+      gpu: { description: "T4 | L4 | A10G", default: "L4" }
+      check_only: { description: "yes = only a 1-minute GPU check", default: "no" }
+permissions: { contents: read }
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 100
+    env:
+      MODAL_TOKEN_ID: ${{ secrets.MODAL_TOKEN_ID }}
+      MODAL_TOKEN_SECRET: ${{ secrets.MODAL_TOKEN_SECRET }}
+      MODAL_GPU: ${{ inputs.gpu }}
+      DATA_DIR: la/${{ inputs.data }}
+    steps:
+      - uses: actions/checkout@v4
+        with: { persist-credentials: false }
+      - uses: actions/checkout@v4
+        with:
+          repository: Ashish121930/lex-assets
+          token: ${{ secrets.LEX_ASSETS_TOKEN }}
+          path: la
+          sparse-checkout: ${{ inputs.data }}
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.11" }
+      - run: pip install -q modal
+      - name: GPU check
+        if: inputs.check_only == 'yes'
+        run: |
+          cat > /tmp/chk.py <<'PY'
+          import modal, os
+          app = modal.App("lex-gpu-check")
+          @app.function(gpu=os.environ.get("MODAL_GPU", "T4"), timeout=300)
+          def chk():
+              import subprocess; return subprocess.run(["nvidia-smi"], capture_output=True, text=True).stdout
+          @app.local_entrypoint()
+          def main(): print(chk.remote())
+          PY
+          modal run /tmp/chk.py
+      - name: Train + render
+        if: inputs.check_only != 'yes'
+        run: |
+          ls $DATA_DIR | head; modal run lex_tools/modal_lora.py --slug ${{ inputs.slug }} --steps ${{ inputs.steps }} 2>&1 | tee train.log || true
+      - name: Fetch outputs
+        if: always() && inputs.check_only != 'yes'
+        run: mkdir -p out && modal volume get lex-cache out/${{ inputs.slug }} out/ --force || true; ls -la out out/* || true
+      - uses: actions/upload-artifact@v4
+        if: always() && inputs.check_only != 'yes'
+        with: { name: style-lab-modal, path: out, retention-days: 7 }
