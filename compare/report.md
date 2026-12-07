@@ -1,80 +1,113 @@
 # 🔍 Competitor deep-dive — 2026-12-07
 
 ## 🧭 Master playbook (all channels)
-### 1. Winning Video Formula
-Merge high-stakes financial crime with gritty noir detective work. Frame macro-economic fraud, art heists, and corporate corruption as cold-case files investigated by an AI lynx. Drive retention through human tragedy, moral decay, and sensory historical detail rather than dry economic data.
+### 1. The Winning Video Formula
+Treat financial corruption, banking collapses, and white-collar heists as high-stakes global detective case files. Combine gritty comic-noir art, motion graphics, and a sharp AI lynx detective narrator driving an investigative timeline.
 
 ### 2. Hook Template (First 30 Seconds)
-*   **0:00–0:05:** Jarring comic-noir visual of a luxury item backed by crime scene tape.
-*   **0:05–0:15:** State an unsettling, high-stakes financial paradox: *"In 1980, this man stole a country's lunch money—and the police helped him."*
-*   **0:15–0:30:** Establish the stakes and introduce the lynx detective opening the case file.
+*“Billions vanished, three continents panicked, and the paper trail stopped here.”* Follow with an impossible paradox, then cut to a ticking-clock crime scene. 
 
-### 3. Script Beat Sheet (14–18 Min)
-*   **0:00–1:00:** Cold Open & Case File Intro (Paradox + crime scene setup).
-*   **1:00–3:30:** The Setup (Sensory daily life context of the victims/era).
-*   **3:30–7:00:** The Rot (Systemic failure and initial clues uncovered).
-*   **7:00–11:00:** The Heist/Fraud (Step-by-step breakdown of the financial crime).
-*   **11:00–14:30:** The Closing Net (Moral dilemmas and emotional climax).
-*   **14:30–16:30:** The Aftermath & Legacy (Who paid the price and what changed).
+### 3. Script Beat Sheet (14–18 Min Video)
+- **0:00–0:45:** The Paradox Hook & Case File Opening.
+- **0:45–3:30:** The Setup (The Target & The Vulnerability).
+- **3:30–7:00:** Act I: The Scheme Unfolds.
+- **7:00–11:00:** Act II: The Investigation & Cover-Up.
+- **11:00–15:00:** Act III: The Climax & Collapse.
+- **15:00–17:30:** The Aftermath & Detective's Final Verdict.
 
-### 4. Title + Thumbnail Rules
-*   **Titles:** Use provocative economic questions and hidden truths: `[Financial Crime]? [Shocking Cover-up] | [Descriptive Noir Phrase]`.
-*   **Thumbnails:** High-contrast comic-noir art featuring split-screen tension, glowing evidence markers, and the lynx detective's amber eyes in shadow.
+### 4. Title & Thumbnail Rules
+- **Titles:** `[Time/Amount] of [Target] Fraud in [Minutes] [NO AI]`. Use caps for bold emotional anchors (*ENTIRE*).
+- **Thumbnails:** High-contrast comic-noir art featuring the AI lynx under a desk lamp examining physical evidence, next to a glowing red redacted document and massive numbers.
 
 ### 5. Visuals & Motion Rules
-*   Use stylized comic-noir illustrations paired with kinetic motion graphics (newspaper clippings sliding, ledger numbers bleeding red). Avoid generic stock footage.
+- Use expressive comic-noir paneling with subtle motion graphics (flickering lights, sliding documents).
+- Display a physical "case file progress tracker" on-screen to gamify the investigation.
+- Rapid visual changes every 3 seconds to sustain retention.
 
-### 6. Three Biggest Mistakes to Avoid
-1. Relying on dry macroeconomic explanations instead of personal stakes.
-2. Forgetting the detective persona (sounding like a textbook narrator).
-3. Using bright, modern visuals that kill the dark noir atmosphere.
+### 6. The 3 Biggest Mistakes to Avoid
+1. Getting bogged down in dry financial jargon instead of human greed and deception.
+2. Static, lifeless comic panels that lack dynamic motion graphics.
+3. Breaking character—the lynx detective must maintain the noir tone throughout.
 
-### 7. Eight Video Ideas (US/UK/EU Audience)
-1. The 19th-century counterfeit ring that almost crashed the Bank of England.
-2. The phantom art dealer who looted post-war Parisian aristocracy.
-3. The gilded-age railroad tycoon who robbed his own investors blind.
-4. The North Sea oil heist: How millions vanished into thin air.
-5. The Medici bank collapse: Inside history's first corporate cover-up.
-6. The Great Diamond Syndicate's forgotten 1920s blackmail scheme.
-7. The fake Swiss vault that fooled Europe’s elite for a decade.
-8. The 17th-century tulip speculator who faked his own execution to escape debt.
+### 7. 8 Video Ideas (US/UK/EU Audience)
+1. The 48-Hour Collapse of Silicon Valley Bank: A Detective's Log.
+2. How One Man Robbed the Bank of England in Plain Sight.
+3. The Art Forgery Syndicate That Fooled the Louvre.
+4. Wirecard: The Multi-Billion Euro Ghost Company.
+5. The Crypto King Who Faked His Own Death in Bahamas.
+6. Inside the London Real Estate Laundromat.
+7. The Swiss Bank Account That Funded an Empire of Shadows.
+8. Wall Street’s Greatest Phantom Trade of the 90s.
 
 | Channel | Subs | Videos | Median long views | Median length | Upload every | Shorts median |
 |---|---|---|---|---|---|---|
-| 𝗨𝗻𝗸𝗻𝗼𝘄𝗻 𝗜𝘁𝗶𝗵𝗮𝗮𝘀 | 90,600 | 31 | 980,056 | 20.5 min | 4 d | 0 (0) |
+| Animated History  | 109,000 | 26 | 505,238 | 24.8 min | 14.0 d | 391,494 (1) |
 
-## 𝗨𝗻𝗸𝗻𝗼𝘄𝗻 𝗜𝘁𝗶𝗵𝗮𝗮𝘀 (@its_unknown_itihaas) · IN · since 2026-05-22
+## Animated History  (@animatedhistoryy) · NL · since 2025-10-05
 **Top videos:**
-- ताजमहल कैसे बना? 400 साल पुराना वो सच जो आपको कभी नहीं बताया गया | Full Documentary — 6,507,373 views · 21:39 · 6.64x
-- दादा-दादी के जमाने में ऐसी होती थी शादी! जब कई दिनों तक रुकते थे बाराती | Full Documentary — 6,254,459 views · 18:56 · 6.38x
-- 150 साल पहले भारत में ऐसी ज़िंदगी थी, देखकर यकीन नहीं होगा! | Life in India 1876 😱 — 5,518,627 views · 17:38 · 5.63x
-- 1947: किसी को आज़ादी मिली, किसी को मौत | भारत के बँटवारे की पूरी कहानी | Full Documentary — 5,071,983 views · 26:10 · 5.18x
-- 1877 का महा अकाल | जब भारत भूख से मर रहा था और अनाज इंग्लैंड भेजा जा रहा था! — 4,145,642 views · 12:02 · 4.23x
-- भारत में इंसानों के बीच ऊँच-नीच कैसे पैदा हुई? जाति और छुआछूत का संपूर्ण इतिहास — 3,909,515 views · 27:57 · 3.99x
+- 2000 Years of Israel History in 35 Minutes [NO AI] — 1,454,325 views · 35:59 · 2.88x  
+  _chapters: Intro → 70 The Temple That Burned → 135 The Name Was a Punishment → 326 The Most Wanted Land on Earth → 691 Three Religions, One Rock → 1187 The Knights and the Sultan → 1517 The Land That Went Quiet → 1896 The Idea That Built a City → 1917 The Promise Made Three Times → 1948 A State Is Born, a People Is Displaced_
+- 1500 Years of Russian History in 27 Minutes [NO AI] — 1,275,368 views · 27:27 · 2.52x  
+  _chapters: Intro → 988 The Vikings Who Started Russia → 1237 The Mongols Smash Everything → 1547 Ivan the Terrible Goes Insane → 1703 Peter the Great → 1812 Catherine, Napoleon, and the Great Freeze → 1894 The Tsar Who Broke Russia → 1917 Lenin and the Bolsheviks → 1929 Stalin and the War That Saved the World → 1945 The Superpower That Broke in Half_
+- 4000 Years of Chinese History in 25 Minutes [NO AI] — 1,235,373 views · 25:56 · 2.45x  
+  _chapters: Intro → 3000 (BC) Messages to the Dead → ad → 221 (BC) The Emperor Who Feared Death → 202 (BC) Silk, Spies, and the First Golden Age → 690 The Woman Who Became Emperor → 755 Fireworks and the End of the World → 1368 From Beggar to Emperor → 1644 Slamming the Door → 1912 The Fall of the Last Emperor_
+- The ENTIRE American Civil War Explained in 23 Minutes [NO AI] — 1,102,922 views · 23:06 · 2.18x
+- 2000 Years of North Korea History in 14 Minutes [NO AI] — 963,295 views · 14:28 · 1.91x
+- 1600 Years of Chaotic British History in 17 Minutes [NO AI] — 942,708 views · 17:32 · 1.87x
+**🎬 Watched by Gemini: 2000 Years of Israel History in 35 Minutes [NO AI]**
+This analysis breaks down the video’s high-retention strategy:
 
-### TOPIC FORMULA
-Hidden historical truths and everyday life from bygone eras outperform major political events. Focus on sensory details of the past, like old weddings or daily survival, rather than textbook dates.
+**1) HOOK**
+The video highlights the improbable return of Jewish people to their homeland after two millennia. Quote: **“Somehow, after nearly 2,000 years, they came back.”** This works by framing a complex geopolitical conflict as an “unbelievable” historical mystery, immediately establishing high stakes and curiosity.
 
-### TITLE FORMULA
-Provocative questions combined with hidden knowledge reveals. Format: "[Surprising Past Event]? [Shocking Hidden Truth] | [Descriptive Phrase]" using high-curiosity Hindi captions that promise untold secrets.
+**2) BEATS**
+*   **0:00-2:23:** Roman Judea, Herod’s projects, and the 66 AD revolt.
+*   **2:24-7:12:** Destruction of the Temple, Masada, and the Jewish Diaspora.
+*   **7:13-11:25:** Christianization of Rome, Helena’s pilgrimage, and Persian wars.
+*   **11:26-14:42:** Rise of Islam, Caliph Umar, and the Dome of the Rock.
+*   **14:43-17:44:** The Crusades, Saladin, and King Richard.
+*   **17:45-21:05:** Mongol invasion, Mamluk defense, and Ottoman rule.
+*   **21:06-24:44:** Zionism, WWI, and the British Mandate.
+*   **24:45-27:30:** The Holocaust, 1948 War, and the Nakba.
+*   **27:31-28:44:** 1967 Six-Day War and Jerusalem’s reunification.
+*   **28:45-5:59:** Modern conflict, peace attempts, and current status.
 
-### HOOK PATTERN
-Open with a jarring visual contrast or an emotional tragedy from the past within the first 5 seconds, followed immediately by a high-stakes question. Example: "In 1876, people starved while ships sailed to England. How did this happen?"
+**3) VISUALS**
+The style uses simple 2D "stick-man" animations with expressive faces. Shot lengths are extremely short (3-5 seconds), maintaining high visual kineticism. Motion includes panning across historical maps and character-driven skits. Text is limited to essential dates, names, and locations.
 
-### SCRIPT STRUCTURE
-1. Shocking historical paradox. 
-2. Daily life context of ordinary people. 
-3. The hidden crime or systemic failure. 
-4. Human cost and emotional climax. 
-5. Legacy left behind.
+**4) RE-HOOKS**
+The video uses a "scroll" graphic to track chronological progress. It maintains engagement by revealing "twists" (e.g., the Roman ramp still existing at 5:05) and connecting ancient history to modern landmarks like Tel Aviv’s beaches.
 
-### RETENTION TRICKS
-Pacing heavy archives with emotional human tragedy. They contrast grand historical structures with the harsh, forgotten realities of common citizens.
+**5) ENDING/CTA**
+The video concludes by noting the unresolved nature of the conflict. The CTA is a verbal teaser for a future video: “Wait until you hear about those crazy coots in Japan.”
 
-### WEAKNESS
-Videos lack a consistent, distinct host personality, relying entirely on general narrator voices. 
 
-### STEAL FOR LEX
-1. Apply the "everyday life in a past era" angle to financial history.
-2. Use high-stakes moral dilemmas (theft, betrayal) as the central spine of monetary case files.
-3. Frame macro-economic crimes as personal detective mysteries for the AI lynx narrator.
+**TOPIC FORMULA**
+Massive, sprawling national or empire histories condensed into tight, bingeable timelines (e.g., centuries of conflict in under 30 minutes).
+
+**TITLE FORMULA**
+`[Time Span] of [Region] History in [Minutes] [NO AI]` (Capitalizing bold phrases like *ENTIRE* creates high perceived value).
+
+**HOOK PATTERN**
+Starts with an impossible-sounding paradox in the first 10 seconds, then zooms into a dramatic human struggle. Example: *"Somehow, after nearly 2,000 years, they came back."*
+
+**SCRIPT STRUCTURE**
+1. Hook (The paradox)
+2. Origin & First Collapse 
+3. The Dark Era / Foreign Invasion
+4. The Golden Age
+5. The Modern Rebirth / Final Crisis
+6. Outro
+
+**RETENTION TRICKS**
+- Rapid 3-second visual changes using expressive 2D characters.
+- On-screen chronological "scrolls" that act as progress bars.
+- High-stakes chapter titles that sound like crime thrillers ("The Emperor Who Feared Death").
+
+**WEAKNESS**
+Visuals can feel repetitive due to constant stick-man animation, and long deep-dives lack personal, character-driven narrative intimacy.
+
+**STEAL FOR LEX**
+1. Frame financial crimes as geopolitical scale epics using ticking-clock chapter titles.
+2. Use a physical "case file progress tracker" on screen to mimic their chronological scroll.
+3. Drop the AI lynx into high-stakes historical turning points as the lead investigator.
