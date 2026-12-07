@@ -6,9 +6,9 @@
 - English-speaking viewers in the **US, UK and Europe**
 - Adults interested in personal finance, business stories, investing and the economy
 
-## Channel numbers (public, 2026-12-02)
-- YouTube: **1 subscribers**, 92 total views, 9 videos
-- Average views (last 9 uploads): **11**
+## Channel numbers (public, 2026-12-07)
+- YouTube: **1 subscribers**, 69 total views, 11 videos
+- Average views (last 0 uploads): **0**
 - Instagram @thedetectivelex: ___ followers, ___ avg reel views  ← fill in from Instagram Insights
 
 ## Content pillars
