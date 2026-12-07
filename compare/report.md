@@ -2,99 +2,85 @@
 
 ## 🧭 Master playbook (all channels)
 ### 1. The Winning Video Formula
-Treat financial crimes as high-stakes homicides. Combine high-production comic-noir art, motion-graphics crime boards, and gritty documentary pacing. The AI lynx narrator investigates white-collar crime like a gritty homicide detective, making complex financial fraud feel like a manhunt.
+Frame financial crimes as high-stakes detective case files. Combine gritty comic-noir art with an authoritative AI lynx detective narrator. Treat white-collar criminals and scams not as dry math, but as intense survival narratives and personal tragedies of greed, betrayal, and downfall.
 
 ### 2. Hook Template (First 30 Seconds)
-* **0:00–0:05 (Visual Jolt):** Camera slams into a 3D detective board smeared with red thread and currency. AI lynx voiceover states the crime’s staggering scale.
-* **0:05–0:15 (The Stakes):** Quick-cut archival bank records and comic-noir close-ups. *"They thought they’d vanished with the money. They forgot about me."*
-* **0:15–0:30 (The Mystery):** Tease the exact fatal flaw that doomed the perpetrators. 
+*   **0:00–0:05:** Open mid-crime with a visceral sensory detail (e.g., sirens echoing, offshore servers burning).
+*   **0:05–0:15:** State the staggering stakes and the exact identity the viewer is tracking.
+*   **0:15–0:30:** Flash the case file stamp, introduce the AI lynx detective, and promise the hidden truth behind the headline.
 
 ### 3. Script Beat Sheet (14–18 Min Video)
-* **0:00–1:30** – The Case File (Hook, crime scene layout, victim impact)
-* **1:30–4:30** – The Blueprint (How the scam/heist was meticulously constructed)
-* **4:30–8:00** – The Infiltration (Following the money trail, initial red flags)
-* **8:00–12:00** – The Pivot (The mistake, law enforcement or the lynx closing in)
-* **12:00–15:30** – The Trap (The climax, confrontation, or sudden raid)
-* **15:30–17:30** – The Fallout (Asset seizure, prison sentences, final detective sign-off)
+*   **0:00–1:00 (Prologue):** The Crime Scene / Initial discovery.
+*   **1:00–3:30 (Chapter I):** The Genesis / Early motives and humble beginnings.
+*   **3:30–7:00 (Chapter II–III):** The Rise / Scaling the operation, building trust.
+*   **7:00–11:00 (Chapter IV–V):** The Crack / First mistakes, paranoia, and internal betrayal.
+*   **11:00–15:00 (Chapter VI–VII):** The Hunt / Law enforcement closing in, assets freezing.
+*   **15:00–17:30 (Finale):** The Reckoning / Prison, disappearance, or ruin.
+*   **17:30–18:00 (Outro):** Detective's final verdict and lesson.
 
 ### 4. Title + Thumbnail Rules
-* **Titles:** Use "The Hunt For [X]", "How [Person] Stole [Amount]", or "[Group] Built An Empire on Lies". Keep under 55 characters.
-* **Thumbnails:** One dominant, high-contrast comic-noir focal point (e.g., a shadowed figure burning cash), bright accent color (red/amber), zero clutter, no duplicated title text.
+*   **Titles:** Use psychological triggers and identity framing (e.g., "Why This Genius Thought He Could Outsmart the FBI").
+*   **Thumbnails:** High-contrast comic-noir art, glowing evidence boards, red string connecting clues, and the silhouette of the lynx detective. Max three focal elements; zero clutter.
 
 ### 5. Visuals & Motion Rules
-* **Art Style:** High-contrast comic-noir with subtle motion graphics (breathing animations, flickering neon).
-* **Pacing:** Camera pans or zooms every 3-5 seconds. Inject real-world documents (court PDFs, wire transfers) during peak investigation moments to ground the fiction.
+*   Use stylistic comic-noir panels paired with dynamic motion graphics (panning maps, zooming ledger entries, pulsing red stamps). 
+*   Incorporate heavy kinetic captions for silent viewers. Maintain strict visual progression matching the chapter markers.
 
-### 6. 3 Biggest Mistakes to Avoid
-1. **Dry Explanations:** Never lecture on finance; dramatize the movement of stolen cash as a physical chase.
-2. **Static Visuals:** Avoid holding on a single comic panel for longer than 4 seconds.
-3. **Cold Tone:** Never let the AI lynx sound like a robot; infuse world-weary, hard-boiled personality.
+### 6. Three Biggest Mistakes to Avoid
+1.  **Dry financial jargon:** Explaining complex tax evasion without human stakes kills retention.
+2.  **Lack of visual text:** Ignoring silent viewers limits global reach; always use kinetic captions.
+3.  **Wandering chronology:** Straying from a strict chapter-by-chapter investigation breaks narrative momentum.
 
-### 7. 8 Video Ideas (US/UK/EU Audience)
-1. The Fake Swiss Banker Who Laundered Cartel Billions
-2. Hunting the London Ghost Who Embezzled a Crown Estate
-3. The Silicon Valley Phantom: Inside the Ultimate VC Sting
-4. The Offshore Syndicate That Bought a European Bank
-5. Tracking the Crypto Hacker Who Blew $500M in Vegas
-6. The Art Forger Who Fooled Mayfair and Wall Street
-7. Operation Dark Ledger: Taking Down the City of London’s Dirty Shell Companies
-8. The Fake Heir Who Looted a German Industrial Dynasty
+### 7. 8 Video Ideas
+1.  The Art Dealer Who Sold Fake Monets to Mayfair Elites.
+2.  Silicon Valley’s Phantom Startup: The Billion-Dollar Empty Office.
+3.  The Jersey Shore Insider Who Bought Wall Street.
+4.  The Crypto Queen of Zurich Who Vanished with the Vault.
+5.  The London Banker Who Faked His Own Death on a Jet Ski.
+6.  The Manhattan Socialite Who Bilked High Society’s Inner Circle.
+7.  The Monaco Yacht Broker's Offshore Ponzi Scheme.
+8.  The Berlin Museum Heist: Inside the Great Gold Coin Caper.
 
 | Channel | Subs | Videos | Median long views | Median length | Upload every | Shorts median |
 |---|---|---|---|---|---|---|
-| fern | 5,750,000 | 151 | 4,408,104 | 20.3 min | 7 d | 0 (0) |
+| Born in Lore | 70,700 | 13 | 694,492 | 11.2 min | 3.0 d | 19,725 (2) |
 
-## fern (@fern-tv) · NL · since 2020-09-24
+## Born in Lore (@borninlore) · US · since 2026-10-28
 **Top videos:**
-- Mapping the Trump Shooting — 22,146,320 views · 6:12 · 5.02x
-- The Kids Who Hacked The CIA — 20,524,971 views · 23:05 · 4.66x
-- The Hunt for the King of the Dark Web — 17,103,691 views · 18:50 · 3.88x
-- How an FBI Agent Infiltrated the KKK — 16,342,406 views · 41:05 · 3.71x
-- The Hunt for America's Smartest Killer — 13,620,285 views · 28:10 · 3.09x
-- The Only Nazi Hitler Feared — 12,716,813 views · 18:51 · 2.88x
-**🎬 Watched by Gemini: Mapping the Trump Shooting**
-As a YouTube retention analyst, here is the breakdown of Fern’s reconstruction of the Trump assassination attempt:
+- What If You Were Born as Ghost? | Call of Duty — 6,784,181 views · 13:18 · 9.77x  
+  _chapters: Prologue: The Rileys → I · Manchester → II · Day of the Dead → III · Unbreakable → IV · Home → V · Christmas Eve → VI · What Was Left → VII · One Man Army → VIII · Loose Ends → IX · Second Life_
+- What If You Were Born as CJ? | GTA San Andreas — 2,775,007 views · 11:14 · 4.0x  
+  _chapters: Prologue: Grove Street → I · Here We Go Again → II · Grove Street 4 Life → III · The Green Sabre → IV · Exile → V · The Snake → VI · Black Project → VII · Breaking the Bank → VIII · Home Coming → IX · End of the Line_
+- What If You Were Born as Kratos? | God of War — 1,636,602 views · 8:06 · 2.36x  
+  _chapters: Prologue: The Boy from Sparta → I · The Oath to Ares → II · Ten Years of Nightmares → III · Brothers → IV · Father → V · The Fall of Olympus → VI · A New World → VII · The Highest Peak → VIII · Ragnarök → IX · Valhalla_
+- What If You Were Born as Master Chief? | Halo — 1,508,231 views · 12:55 · 2.17x  
+  _chapters: Prologue: Born to Win → I · The Covenant → II · Cortana → III · Halo → IV · Finishing This Fight → V · Wake Me → VI · Welcome Home → VII · The Created → VIII · Zeta Halo → IX · The Game_
+- What If You Were Born as Arthur Morgan? | Red Dead Redemption 2 — 716,414 views · 9:18 · 1.03x  
+  _chapters: Prologue: The Wildest Kid → I · Blackwater → II · The Debt → III · One Last Job → IV · Guarma → V · The Cough → VI · A Good Man → VII · The Rat → VIII · Go, John → IX · The Hat_
+- What If You Were Born as Tommy Vercetti? | GTA Vice City — 694,492 views · 14:17 · 1.0x  
+  _chapters: Prologue: Liberty City → I · The Harwood Butcher → II · An Old Friend → III · Mr. Coke → IV · The Stinking Mafia → V · Rub Out → VI · Remember the Name → VII · The Print Works → VIII · Keep Your Friends Close… → IX · All Down South_
 
-**1) HOOK:** The video opens with a 3D reconstruction of the rally, stating, *"Someone tried to assassinate him in broad daylight. Here is how it unfolded."* This works by leveraging a high-stakes, global news event and promising a "forensic" clarity that chaotic news clips lack.
+TOPIC FORMULA
+Life stories of famous video game characters framed as personal destinies. High-stakes emotional journeys with tragedy and survival outperform pure gameplay recaps.
 
-**2) BEATS:**
-*   **0:00-0:50:** The Hook & Intro.
-*   **0:50-1:50:** Context: Butler, PA, and the security/crowd layout.
-*   **1:50-2:15:** The crowd notices the gunman.
-*   **2:15-3:00:** The first shots and the bullet’s trajectory.
-*   **3:00-4:30:** The Secret Service response, shooter neutralization, and Trump’s exit.
-*   **4:30-6:12:** Aftermath, shooter profile, and security failure analysis.
+TITLE FORMULA
+"What If You Were Born as [Iconic Character]?" Directly targets identity, fantasy, and deep lore curiosity.
 
-**3) VISUALS:** The style is a minimalist 3D reconstruction—clean, white environments with red highlights for the shooter and Trump. Shot lengths are short (3-5 seconds), featuring constant camera motion (zooms and pans) to maintain momentum. On-screen text provides timestamps, names, and locations.
+HOOK PATTERN
+Immerse the viewer instantly into a high-stakes life-or-death moment before birth or in early childhood. Example: "You take your first breath in a smoky Detroit alley, knowing bullets await."
 
-**4) RE-HOOKS:** The video maintains engagement by transitioning from 3D models to raw, shaky cell phone footage at critical moments. It uses "unanswered questions" about security breakdowns to keep viewers curious about the "why" after explaining the "how."
+SCRIPT STRUCTURE
+1. Prologue: Origin and birth.
+2. Chapters I-VIII: Chronological life struggles, betrayal, and losses.
+3. Finale: Redemption, sacrifice, or a tragic end.
 
-**5) ENDING/CTA:** The video ends on the iconic image of Trump’s defiance, summarizing the event's political significance and global reactions. There is no verbal CTA, allowing the gravity of the investigation to linger.
+RETENTION TRICKS
+Using Roman-numeral chapters creates forward momentum and a countdown feel. Pacing matches major life milestones to maintain high curiosity.
 
+WEAKNESS
+No captions or visual text cues limit accessibility for silent viewers. Zero on-screen text makes early engagement harder.
 
-**TOPIC FORMULA**  
-High-stakes crime, dark web hacks, undercover ops, and forensic reconstructions of massive news events or notorious figures.
-
-**TITLE FORMULA**  
-"The Hunt for [X]", "The [Group] Who [Action]", or "How [Person] Infiltrated [Target]".
-
-**HOOK PATTERN**  
-Opens instantly inside a 3D environment with a high-stakes thesis: *"Someone tried to assassinate him in broad daylight."* Immediately establishes physical locations and key players within 15 seconds.
-
-**SCRIPT STRUCTURE**  
-1. High-stakes thesis hook  
-2. Spatial layout & context  
-3. Trigger event & escalation  
-4. Forensic execution/Climax  
-5. Aftermath & systemic breakdown  
-
-**RETENTION TRICKS**  
-Minimalist graphic maps with bright color accents (red highlights), visual camera pans every 3-5 seconds, and sudden cuts to raw archival footage during key beats.
-
-**WEAKNESS**  
-3D environments can feel cold and detached; relies heavily on famous news headlines rather than building original narrative IP.
-
-**STEAL FOR LEX**  
-1. **Financial Scene Maps:** Open money stories by mapping out the scam's paper trail on an interactive, 3D detective evidence board in the first 10 seconds.  
-2. **Document Injections:** Cut from comic-noir art to real bank records or court filings during climax moments to boost credibility.  
-3. **Forensic Timestamps:** Use noir-styled timestamp and location overlays when shifting narrative beats to give case files a relentless pace.
+STEAL FOR LEX
+1. Frame money crimes as chronological detective case files with strict chapter markers.
+2. Adopt a dramatic "life destiny" narrative arc for financial criminals.
+3. Structure case investigations with cinematic pacing mirroring survival journeys.
