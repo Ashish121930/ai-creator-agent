@@ -2,77 +2,99 @@
 
 ## 🧭 Master playbook (all channels)
 ### 1. The Winning Video Formula
-High-stakes financial investigations framed as elite detective case files, balancing dark economic crime with redemptive justice, narrated by an AI lynx detective.
+Treat financial crimes as high-stakes homicides. Combine high-production comic-noir art, motion-graphics crime boards, and gritty documentary pacing. The AI lynx narrator investigates white-collar crime like a gritty homicide detective, making complex financial fraud feel like a manhunt.
 
-### 2. Hook Template (First 30s)
-Start mid-crime-scene. *“The ledger was clean. Too clean.”* Introduce the missing millions, the victim’s ruin, and Lex’s paw on the trigger in 15 seconds.
+### 2. Hook Template (First 30 Seconds)
+* **0:00–0:05 (Visual Jolt):** Camera slams into a 3D detective board smeared with red thread and currency. AI lynx voiceover states the crime’s staggering scale.
+* **0:05–0:15 (The Stakes):** Quick-cut archival bank records and comic-noir close-ups. *"They thought they’d vanished with the money. They forgot about me."*
+* **0:15–0:30 (The Mystery):** Tease the exact fatal flaw that doomed the perpetrators. 
 
-### 3. Script Beat Sheet (14–18 Min)
-* **0:00–1:30** The Crime Scene & Hook (The impossible money disappearance).
-* **1:30–4:30** The Suspect’s Web (Exposing the elaborate fraud).
-* **4:30–8:30** The Paper Trail (Micro-discoveries, tracking hidden assets).
-* **8:30–12:30** The Trap (Lex corners the mastermind).
-* **12:30–15:30** The Confession (Motive and emotional fallout).
-* **15:30–17:30** The Resolution & Ledger Stamp (Justice served, thematic takeaway).
+### 3. Script Beat Sheet (14–18 Min Video)
+* **0:00–1:30** – The Case File (Hook, crime scene layout, victim impact)
+* **1:30–4:30** – The Blueprint (How the scam/heist was meticulously constructed)
+* **4:30–8:00** – The Infiltration (Following the money trail, initial red flags)
+* **8:00–12:00** – The Pivot (The mistake, law enforcement or the lynx closing in)
+* **12:00–15:30** – The Trap (The climax, confrontation, or sudden raid)
+* **15:30–17:30** – The Fallout (Asset seizure, prison sentences, final detective sign-off)
 
-### 4. Title & Thumbnail Rules
-* **Titles:** [Action Verb] + [Financial Crime] + [Unexpected Twist]. Use lowercase grit and high-contrast currency motifs.
-* **Thumbnails:** Comic-noir lighting, split-screen (luxurious scam vs. ruined victim), with the AI lynx silhouette inspecting a glowing ledger.
+### 4. Title + Thumbnail Rules
+* **Titles:** Use "The Hunt For [X]", "How [Person] Stole [Amount]", or "[Group] Built An Empire on Lies". Keep under 55 characters.
+* **Thumbnails:** One dominant, high-contrast comic-noir focal point (e.g., a shadowed figure burning cash), bright accent color (red/amber), zero clutter, no duplicated title text.
 
 ### 5. Visuals & Motion Rules
-* High-contrast comic-noir art paired with dynamic motion graphics (pulsing red ledger lines, zooming magnifying glasses).
-* Use symbolic objects (a rigged roulette wheel, a forged signature) as persistent visual anchors.
+* **Art Style:** High-contrast comic-noir with subtle motion graphics (breathing animations, flickering neon).
+* **Pacing:** Camera pans or zooms every 3-5 seconds. Inject real-world documents (court PDFs, wire transfers) during peak investigation moments to ground the fiction.
 
-### 6. Three Biggest Mistakes to Avoid
-1. Relying on thin melodrama without actual financial crime logic.
-2. Forgetting the wholesome/justice payoff (viewers need to feel the fix).
-3. Static visuals that fail to leverage motion graphics during exposition dumps.
+### 6. 3 Biggest Mistakes to Avoid
+1. **Dry Explanations:** Never lecture on finance; dramatize the movement of stolen cash as a physical chase.
+2. **Static Visuals:** Avoid holding on a single comic panel for longer than 4 seconds.
+3. **Cold Tone:** Never let the AI lynx sound like a robot; infuse world-weary, hard-boiled personality.
 
-### 7. Eight Video Ideas (US/UK/EU Audience)
-1. **The Phantom Pensioner:** A ghost in the London Registry drains a dead diplomat's estate.
-2. **Silicon Syndicate:** A fake Silicon Valley SaaS startup launders €10M through luxury art.
-3. **The Heirloom Heist:** An offshore tax haven strips a rural family farm of its legacy.
-4. **Counterfeit Crescendo:** A fake charity in Zurich steals disaster relief funds.
-5. **The Midnight Wire:** A rogue broker executes a flash-crash insider trade in New York.
-6. **The Golden Shroud:** A funeral home conglomerate runs a massive prepaid-plan Ponzi scheme.
-7. **Billion-Dollar Bluff:** A fake crypto-mining rig in Berlin fools Wall Street investors.
-8. **The Emerald Ledger:** A corrupted diamond syndicate in Antwerp hides millions in untraceable gems.
+### 7. 8 Video Ideas (US/UK/EU Audience)
+1. The Fake Swiss Banker Who Laundered Cartel Billions
+2. Hunting the London Ghost Who Embezzled a Crown Estate
+3. The Silicon Valley Phantom: Inside the Ultimate VC Sting
+4. The Offshore Syndicate That Bought a European Bank
+5. Tracking the Crypto Hacker Who Blew $500M in Vegas
+6. The Art Forger Who Fooled Mayfair and Wall Street
+7. Operation Dark Ledger: Taking Down the City of London’s Dirty Shell Companies
+8. The Fake Heir Who Looted a German Industrial Dynasty
 
 | Channel | Subs | Videos | Median long views | Median length | Upload every | Shorts median |
 |---|---|---|---|---|---|---|
-| HalfTheMan | 19,200 | 10 | 604,796 | 10.0 min | 2 d | 10,030 (8) |
+| fern | 5,750,000 | 151 | 4,408,104 | 20.3 min | 7 d | 0 (0) |
 
-## HalfTheMan (@halfthemanstory) · TR · since 2023-04-13
+## fern (@fern-tv) · NL · since 2020-09-24
 **Top videos:**
-- He Swapped Bodies With an Abusive Husband — 854,551 views · 11:40 · 1.41x  
-  _chapters: He wakes up in another man's body → The first morning → "Stay Right Here" – the song → Did he just ask for permission? → The ointment and the doll → "She called me Daddy" → Fixing this body, rebuilding this home → Two million likes overnight → The phone store → A gift for Ashley_
-- He Swapped Bodies With an Abusive Husband (Part 2) — 355,042 views · 8:21 · 0.59x  
-  _chapters: The matching shirts → A bank account in her name → "Is that your husband? You're lucky." → The navy suit → Ashley goes outside for the first time in years → Spaghetti with two eggs → "I love you the most, Daddy!" → Princess Snow → The bedtime story → Morning run_
+- Mapping the Trump Shooting — 22,146,320 views · 6:12 · 5.02x
+- The Kids Who Hacked The CIA — 20,524,971 views · 23:05 · 4.66x
+- The Hunt for the King of the Dark Web — 17,103,691 views · 18:50 · 3.88x
+- How an FBI Agent Infiltrated the KKK — 16,342,406 views · 41:05 · 3.71x
+- The Hunt for America's Smartest Killer — 13,620,285 views · 28:10 · 3.09x
+- The Only Nazi Hitler Feared — 12,716,813 views · 18:51 · 2.88x
+**🎬 Watched by Gemini: Mapping the Trump Shooting**
+As a YouTube retention analyst, here is the breakdown of Fern’s reconstruction of the Trump assassination attempt:
 
-**TOPIC FORMULA**
-High-concept "What If" scenarios centered on moral redemption. They focus on extreme identity shifts where a protagonist fixes a broken life or rights a major wrong.
+**1) HOOK:** The video opens with a 3D reconstruction of the rally, stating, *"Someone tried to assassinate him in broad daylight. Here is how it unfolded."* This works by leveraging a high-stakes, global news event and promising a "forensic" clarity that chaotic news clips lack.
 
-**TITLE FORMULA**
-[Dramatic Action] + [Extreme Moral Contrast]. Example: "He Swapped Bodies" (Action) + "With an Abusive Husband" (Contrast).
+**2) BEATS:**
+*   **0:00-0:50:** The Hook & Intro.
+*   **0:50-1:50:** Context: Butler, PA, and the security/crowd layout.
+*   **1:50-2:15:** The crowd notices the gunman.
+*   **2:15-3:00:** The first shots and the bullet’s trajectory.
+*   **3:00-4:30:** The Secret Service response, shooter neutralization, and Trump’s exit.
+*   **4:30-6:12:** Aftermath, shooter profile, and security failure analysis.
 
-**HOOK PATTERN**
-The video starts mid-crisis to establish the "New Reality" instantly. It triggers immediate curiosity by showing the protagonist’s confusion. 
-*Example:* "I woke up in a stranger's bed. His wife was terrified of me."
+**3) VISUALS:** The style is a minimalist 3D reconstruction—clean, white environments with red highlights for the shooter and Trump. Shot lengths are short (3-5 seconds), featuring constant camera motion (zooms and pans) to maintain momentum. On-screen text provides timestamps, names, and locations.
 
-**SCRIPT STRUCTURE**
-1. **The Shock:** Immediate inciting incident.
-2. **The Horror:** Realizing the damage the previous "owner" caused.
-3. **The Pivot:** Deciding to change the outcome.
-4. **Micro-Wins:** Small emotional payoffs (e.g., buying a gift).
-5. **The Transformation:** A final emotional peak or cliffhanger.
+**4) RE-HOOKS:** The video maintains engagement by transitioning from 3D models to raw, shaky cell phone footage at critical moments. It uses "unanswered questions" about security breakdowns to keep viewers curious about the "why" after explaining the "how."
 
-**RETENTION TRICKS**
-They use "wholesome triggers"—specific acts of kindness (like making pancakes) to balance a dark premise. This keeps viewers emotionally invested in the character’s "fix-it" mission.
+**5) ENDING/CTA:** The video ends on the iconic image of Trump’s defiance, summarizing the event's political significance and global reactions. There is no verbal CTA, allowing the gravity of the investigation to linger.
 
-**WEAKNESS**
-The narrative logic is thin and relies heavily on melodrama. The visual style is likely generic, lacking a unique "world-build" or distinct narrator personality.
 
-**STEAL FOR LEX**
-1.  **The "Fixer" Lens:** Frame money cases as Lex "cleaning up" a financial crime scene, focusing on the restoration of justice.
-2.  **Symbolic Objects:** Use specific items (like a "princess dollhouse") as visual anchors for the stakes of a scam.
-3.  **The "Before/After" Contrast:** Use your motion graphics to show the "before" (the scammer's lie) versus the "after" (the detective's truth).
+**TOPIC FORMULA**  
+High-stakes crime, dark web hacks, undercover ops, and forensic reconstructions of massive news events or notorious figures.
+
+**TITLE FORMULA**  
+"The Hunt for [X]", "The [Group] Who [Action]", or "How [Person] Infiltrated [Target]".
+
+**HOOK PATTERN**  
+Opens instantly inside a 3D environment with a high-stakes thesis: *"Someone tried to assassinate him in broad daylight."* Immediately establishes physical locations and key players within 15 seconds.
+
+**SCRIPT STRUCTURE**  
+1. High-stakes thesis hook  
+2. Spatial layout & context  
+3. Trigger event & escalation  
+4. Forensic execution/Climax  
+5. Aftermath & systemic breakdown  
+
+**RETENTION TRICKS**  
+Minimalist graphic maps with bright color accents (red highlights), visual camera pans every 3-5 seconds, and sudden cuts to raw archival footage during key beats.
+
+**WEAKNESS**  
+3D environments can feel cold and detached; relies heavily on famous news headlines rather than building original narrative IP.
+
+**STEAL FOR LEX**  
+1. **Financial Scene Maps:** Open money stories by mapping out the scam's paper trail on an interactive, 3D detective evidence board in the first 10 seconds.  
+2. **Document Injections:** Cut from comic-noir art to real bank records or court filings during climax moments to boost credibility.  
+3. **Forensic Timestamps:** Use noir-styled timestamp and location overlays when shifting narrative beats to give case files a relentless pace.
