@@ -1,5 +1,8 @@
 name: Sponsor Niches (which niches get paid sponsors)
-on: { workflow_dispatch: {} }
+on:
+  workflow_dispatch:
+    inputs:
+      niches: { description: "json file of niches (blank = built-in)", default: "" }
 permissions: { contents: read }
 jobs:
   run:
@@ -12,6 +15,6 @@ jobs:
         with: { python-version: "3.12" }
       - run: pip install -q requests
       - env: { YOUTUBE_API_KEY: "${{ secrets.YOUTUBE_API_KEY }}", GEMINI_API_KEY: "" }
-        run: python -u -m lex_tools.sponsor_niches --out spn
+        run: python -u -m lex_tools.sponsor_niches --out spn ${{ inputs.niches && format('--niches {0}', inputs.niches) || '' }}
       - uses: actions/upload-artifact@v4
         with: { name: spn, path: spn/, retention-days: 7 }

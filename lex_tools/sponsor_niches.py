@@ -32,7 +32,9 @@ PAT = re.compile(r"(sponsored by|thanks to ([A-Z][\w.]+) for sponsoring|today'?s
 
 
 def main():
-    ap = argparse.ArgumentParser(); ap.add_argument("--out", default="spn"); a = ap.parse_args(); os.makedirs(a.out, exist_ok=True)
+    global NICHES
+    ap = argparse.ArgumentParser(); ap.add_argument("--out", default="spn"); ap.add_argument("--niches", default=""); a = ap.parse_args(); os.makedirs(a.out, exist_ok=True)
+    if a.niches: NICHES = json.load(open(a.niches))
     after = (dt.datetime.utcnow() - dt.timedelta(days=120)).strftime("%Y-%m-%dT%H:%M:%SZ")
     md = ["# Sponsor Niches (US/en, last 120 days, long videos, public descriptions)", "", "| niche | videos | median views | % with sponsor | sponsored channels <100K subs | top brands |", "|---|---|---|---|---|---|"]
     detail = []; allrows = {}
