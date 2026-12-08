@@ -55,6 +55,15 @@ def stamp(img, t, t0, s, col):
     d.rounded_rectangle([20, 30, 880, 270], radius=26, outline=col, width=16); d.text((450, 152), s, font=font, fill=col, anchor="mm")
     lay = lay.rotate(-8, expand=True, resample=Image.BICUBIC); lay = lay.resize((int(lay.width * sc * .8), int(lay.height * sc * .8)))
     lay.putalpha(lay.getchannel("A").point(lambda v: int(v * al))); img.alpha_composite(lay, (int(W / 2 - lay.width / 2), int(780 - lay.height / 2)))
+# punch-in micro-cuts on speech beats (zoom, focus x, focus y); shot changes reset to 1.0
+SHOTS = [0, 3.6, 12.4, 14.35, 25.0, 31.6, 42.3, 99]
+CUTS = [1.56, 4.72, 6.16, 7.6, 9.6, 11.2, 13.04, 15.68, 17.15, 18.88, 20.72, 22.36, 23.68, 26.32, 27.92, 29.52, 32.0, 33.76, 35.68, 37.36, 38.92, 40.32, 41.24, 43.84]
+ZL = [1.12, 1.0, 1.15, 1.06]
+def punch(t):
+    seg = max(i for i, a in enumerate(SHOTS) if t >= a); cs = [c for c in CUTS if SHOTS[seg] < c <= t]
+    if not cs: return 1.0, .5, .5
+    n = len(cs); z = ZL[(n - 1) % len(ZL)]
+    return z, .5, .46
 def sepia(im, amt):
     g = im.convert("L"); sep = Image.merge("RGB", [g.point(lambda v: min(255, int(v * 1.07 + 18))), g.point(lambda v: int(v * .9 + 8)), g.point(lambda v: int(v * .68))])
     return Image.blend(im, sep, amt)
@@ -65,6 +74,10 @@ def vignette():
 VIG = vignette(); BLACK = Image.new("RGB", (W, H), (0, 0, 0))
 def frame(f):
     t = (f - 1) / FPS; base = Image.open(os.path.join(FR, f"f_{f:04d}.jpg")).convert("RGB")
+    z, fx, fy = punch(t)
+    if z > 1.001:
+        cw, chh = W / z, H / z; x0 = min(max(fx * W - cw / 2, 0), W - cw); y0 = min(max(fy * H - chh / 2, 0), H - chh)
+        base = base.crop((int(x0), int(y0), int(x0 + cw), int(y0 + chh))).resize((W, H), Image.LANCZOS)
     if 31.6 <= t < 42.3: base = sepia(base, .78); base = ImageEnhance.Contrast(base).enhance(1.08)
     base = Image.composite(base, BLACK, VIG.point(lambda v: min(255, v + 120)))
     img = base.convert("RGBA"); d = ImageDraw.Draw(img, "RGBA")
