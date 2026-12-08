@@ -48,9 +48,9 @@ def label(img, t, a, b, s, xy, txy, col="#FFD23F"):
     if p >= 1:
         font = F(58); w = d.textlength(s, font=font) + 50; x0 = txy[0] - w / 2
         d.rounded_rectangle([x0, txy[1] - 46, x0 + w, txy[1] + 46], radius=46, fill=(12, 14, 20, int(220 * al)), outline=col, width=5); d.text((txy[0], txy[1] + 2), s, font=font, fill=col, anchor="mm")
-def stamp(img, t, t0, s, col):
-    if not (t0 <= t < t0 + 1.3): return
-    u = k(t, t0, t0 + .18); sc = 1.9 - .9 * u; al = 1 - k(t, t0 + 1.0, t0 + 1.3)
+def stamp(img, t, t0, s, col, dur=1.3):
+    if not (t0 <= t < t0 + dur): return
+    u = k(t, t0, t0 + .18); sc = 1.9 - .9 * u; al = 1 - k(t, t0 + dur - .3, t0 + dur)
     lay = Image.new("RGBA", (900, 300), (0, 0, 0, 0)); d = ImageDraw.Draw(lay); font = F(150)
     d.rounded_rectangle([20, 30, 880, 270], radius=26, outline=col, width=16); d.text((450, 152), s, font=font, fill=col, anchor="mm")
     lay = lay.rotate(-8, expand=True, resample=Image.BICUBIC); lay = lay.resize((int(lay.width * sc * .8), int(lay.height * sc * .8)))
@@ -95,7 +95,7 @@ def frame(f):
     label(img, t, 15.6, 20.6, "GOVERNOR", (480, 960), (540, 560))
     label(img, t, 20.8, 22.5, "FLYWEIGHTS", (330, 960), (640, 560), "#FF6B5B"); label(img, t, 22.5, 24.0, "RATCHET", (300, 900), (430, 560))
     label(img, t, 25.4, 27.3, "LEVER", (430, 980), (360, 600)); label(img, t, 27.4, 30.7, "SAFETY WEDGES", (650, 990), (620, 580), "#FF9A3C")
-    stamp(img, t, 24.1, "LOCKED", "#E8453C"); stamp(img, t, 30.8, "STOPPED", "#3FD27A"); stamp(img, t, 36.55, "CUT!", "#E8453C")
+    stamp(img, t, 24.1, "LOCKED", "#E8453C"); stamp(img, t, 30.75, "STOPPED", "#3FD27A", .8); stamp(img, t, 36.55, "CUT!", "#E8453C")
     if 39.85 <= t < 42.3:
         al = k(t, 39.85, 40.15) * (1 - k(t, 42.0, 42.3)); fk = FK(70)
         lay = Image.new("RGBA", img.size, (0, 0, 0, 0)); dl = ImageDraw.Draw(lay)
