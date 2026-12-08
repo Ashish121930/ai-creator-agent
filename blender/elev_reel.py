@@ -123,11 +123,12 @@ for k2 in range(3): box(f"dspk{k2}", (.72, 1.5, .16), (0, 0, 0), RED, .01, rot=(
 GOVB = empty("GOVBASE", (-1.95, -.6, TOP + .2))
 box("gstand", (.5, .8, 1.1), (0, 0, .55), YEL, .03, parent=GOVB)
 GOV = empty("GOV", (0, 0, 1.55), parent=GOVB)
-cyl("gsheave", .62, .14, (0, 0, 0), STEEL, rot=(0, math.radians(90), 0), v=64, parent=GOV)
+cyl("gsheave", .62, .18, (0, 0, 0), STEEL, rot=(0, math.radians(90), 0), v=64, parent=GOV)
 cyl("gring", .78, .1, (-.05, 0, 0), DARK, rot=(0, math.radians(90), 0), v=64, parent=GOVB.children[0] if False else GOVB).location = (-.05, 0, 1.55)
+GLIGHT = light('govKey', 'AREA', (-3.6, -3.4, TOP + 3.4), 900, (1, .86, .7), 1.6, rot=(math.radians(50), 0, math.radians(-45)))
 RATCH = []
 for i in range(16):
-    a = i / 16 * 2 * math.pi; t_ = box(f"tooth{i}", (.12, .1, .14), (-.05, math.cos(a) * .8, 1.55 + math.sin(a) * .8), DARK, .005, rot=(a, 0, 0), parent=GOVB); RATCH.append(t_)
+    a = i / 16 * 2 * math.pi; t_ = box(f"tooth{i}", (.12, .1, .14), (-.05, math.cos(a) * .8, 1.55 + math.sin(a) * .8), DARK, .005, rot=(a, 0, 0), parent=GOVB); t_.data.materials[0] = IRON; RATCH.append(t_)
 FLY = []
 for s in (1, -1):
     pv = empty(f"flypiv{s}", (.1, 0, s * .22), parent=GOV)
@@ -139,6 +140,7 @@ L_KEY = light("keyA", 'AREA', (-7, -11, 18), 9000, (1, .78, .55), 5, rot=(math.r
 L_RIM = light("rimA", 'AREA', (6, -2, 30), 6000, (.45, .65, 1), 4, rot=(math.radians(-25), math.radians(40), 0))
 L_CAR = light("carSpot", 'SPOT', (0, -9, 14), 6000, (1, .85, .65), .6, rot=(math.radians(60), 0, 0), spot=math.radians(28))
 L_MR = light("mrLamp", 'POINT', (-.5, -1.6, TOP + 4.2), 900, (1, .75, .45), .5)
+L_UND = light('under', 'AREA', (0, 0, 0), 700, (1, .85, .7), 1.5, rot=(math.radians(-60), 0, 0))
 L_WARN = light("warnL", 'POINT', (0, 0, 0), 0, (1, .08, .03), .3)
 L_SPK = light("sparkL", 'POINT', (0, 0, 0), 0, (1, .55, .15), .2)
 # sparks (reused everywhere)
@@ -170,10 +172,11 @@ for i in range(14):
     if i % 3 == 0: cyl(f"crhat{i}", .11, .3, (xx, -6.5 - (i % 2) * .7, hh * .78), SIL)
 box("glassback", (40, .3, 20), (OX, 12, 10), mat("gb", (.25, .3, .32), .2, .15, emit=(.9, .7, .45), es=.6), 0)
 for i in range(12): box(f"arch{i}", (.25, .35, 20), (OX - 18 + i * 3.3, 11.7, 10), IRON, 0)
-L_B1 = light("keyB", 'AREA', (OX - 6, -8, 12), 5500, (1, .7, .42), 6, rot=(math.radians(60), 0, math.radians(-35)))
+L_B1 = light("keyB", 'AREA', (OX - 6, -8, 12), 9000, (1, .7, .42), 6, rot=(math.radians(60), 0, math.radians(-35)))
+L_B3 = light('platB', 'SPOT', (OX + 2.5, -5, 11), 3500, (1, .82, .55), .4, rot=(math.radians(50), 0, math.radians(25)), spot=math.radians(35))
 L_B2 = light("rimB", 'AREA', (OX + 5, 6, 14), 3000, (1, .55, .3), 4, rot=(math.radians(-50), math.radians(25), 0))
 # ---------------- world ----------------
-w = bpy.data.worlds.new("w"); S.world = w; w.use_nodes = True; bg = w.node_tree.nodes["Background"]; bg.inputs[0].default_value = (.008, .01, .016, 1); bg.inputs[1].default_value = 1
+w = bpy.data.worlds.new("w"); S.world = w; w.use_nodes = True; bg = w.node_tree.nodes["Background"]; bg.inputs[0].default_value = (.02, .025, .035, 1); bg.inputs[1].default_value = 1
 # ---------------- camera ----------------
 bpy.ops.object.camera_add(); CAM = bpy.context.object; S.camera = CAM; CAM.data.sensor_width = 36
 TGT = empty("tgt"); tc = CAM.constraints.new('TRACK_TO'); tc.target = TGT; tc.track_axis = 'TRACK_NEGATIVE_Z'; tc.up_axis = 'UP_Y'
@@ -274,12 +277,12 @@ def camera(t, cz):
     elif t < 14.35:   # ALL FAIL: dramatic low angle looking up as the car drops toward camera
         u = k(t, 12.4, 14.35); put(Vector((2.2, -6.0, 2.0)) + shake(.06 * u, 40), Vector((0, 0, cz + 2.5)), 18, 6)
     elif t < 25.0:   # GOVERNOR: machine room, orbit + push in on the governor
-        u = ease(k(t, 14.35, 25.0)); g = Vector((GOVB.location.x, GOVB.location.y, GOVB.location.z + 1.55)); a = lerp(-.9, -.35, u); r = lerp(5.2, 2.4, u)
-        put(Vector((g.x + math.sin(a) * r - .8, g.y - math.cos(a) * r, g.z + lerp(1.4, .25, u))) + (shake(.05, 45) * math.exp(-(t - 24.1) * 4) if t >= 24.1 else Vector()), g, lerp(26, 34, u), 2.4)
+        u = ease(k(t, 14.35, 25.0)); g = Vector((GOVB.location.x, GOVB.location.y, GOVB.location.z + 1.55)); a = lerp(-1.25, -1.05, u); r = lerp(6.0, 3.6, u)
+        put(Vector((g.x - math.cos(a) * r * .0 - abs(math.sin(a)) * r, g.y - abs(math.cos(a)) * r, g.z + lerp(1.6, .5, u))) + (shake(.05, 45) * math.exp(-(t - 24.1) * 4) if t >= 24.1 else Vector()), g, lerp(26, 34, u), 2.4)
     elif t < 31.6:   # WEDGES: tracking beside the car's safety gear, then settle
-        u = ease(k(t, 25.0, 31.6)); put(Vector((lerp(5.0, 4.0, u), lerp(-4.5, -3.2, u), cz + lerp(.6, .1, u))) + (shake(.035, 50) if 27.5 <= t < 30.8 else Vector()), Vector((lerp(1.0, 2.0, u), 0, cz - .2)), 26, 2.2)
+        u = ease(k(t, 25.0, 31.6)); put(Vector((lerp(.6, 1.2, u), lerp(-4.6, -3.6, u), cz - lerp(1.9, 1.4, u))) + (shake(.035, 50) if 27.5 <= t < 30.8 else Vector()), Vector((lerp(.6, 1.7, u), 0, cz - .15)), lerp(20, 26, u), 3.2)
     elif t < 42.3:   # 1854: wide → push toward platform
-        u = ease(k(t, 31.6, 42.3)); put(Vector((OX + lerp(-6.5, -3.4, u), lerp(-15, -9.5, u), lerp(4.0, 6.8, u))) + (shake(.04, 38) if 36.5 <= t < 37.1 else Vector()), Vector((OX, 0, lerp(7.5, 7.2, u))), lerp(26, 32, u), 5.6)
+        u = ease(k(t, 31.6, 42.3)); put(Vector((OX + lerp(-5.0, -1.6, u), lerp(-12, -6.2, u), lerp(5.0, 7.6, u))) + (shake(.04, 38) if 36.5 <= t < 37.1 else Vector()), Vector((OX, 0, lerp(8.0, 7.6, u))), lerp(24, 30, u), 6.5)
     else:   # OUTRO: full cutaway, car rides up safely
         u = ease(k(t, 42.3, 46)); put(Vector((lerp(9, 7, u), lerp(-26, -22, u), lerp(9, 16, u))), Vector((0, 0, lerp(10, 15, u))), 20, 11)
 for f in range(FS, FE + 1):
@@ -287,6 +290,7 @@ for f in range(FS, FE + 1):
     # light balance per world
     inA = not (31.6 <= t < 42.3)
     for l in (L_KEY, L_RIM, L_CAR, L_MR): l.hide_render = not inA
-    for l in (L_B1, L_B2): l.hide_render = inA
+    for l in (L_B1, L_B2, L_B3): l.hide_render = inA
     L_CAR.location = (0, -9, cz + 6); L_CAR.rotation_euler = (math.radians(62), 0, 0)
+    L_UND.location = (1.2, -3.0, cz - 2.2); L_UND.hide_render = not (25 <= t < 31.6); GLIGHT.hide_render = not (14.35 <= t < 25.0)
     S.render.filepath = f"{OUT}/f_{f:04d}"; bpy.ops.render.render(write_still=True); print("rendered", f, flush=True)
