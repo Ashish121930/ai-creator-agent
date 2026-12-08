@@ -72,6 +72,18 @@ def main():
         L.append(f"| {n} | {len(R)} | {int(st.median([r['views'] for r in R])):,} | {len(small)} | {len(new)} | {len({r['ch'] for r in new})} |")
         for r in sorted(new, key=lambda r: -r["views"])[:5]:
             ex.append(f"| {n} | {r['chname'][:24]} | {r.get('subs',0):,} | {r.get('created','')} | {r['views']:,} | {r['dur']//60}m | {r['title'][:70]} |")
+    B = [("0-6 mo", 0, 183), ("6-12 mo", 183, 365), ("1-2 yr", 365, 730), ("2+ yr", 730, 10**6)]
+    L += ["", "## Channel age vs views (videos from last 90 days, all niches)", "| channel age | videos | median views | videos >=100K | videos >=500K | median subs |", "|---|---|---|---|---|---|"]
+    for nm, lo, hi in B:
+        R = [r for r in rows if lo <= r["age_ch_days"] < hi]
+        if R: L.append(f"| {nm} | {len(R)} | {int(st.median([r['views'] for r in R])):,} | {len([r for r in R if r['views'] >= 100000])} | {len([r for r in R if r['views'] >= 500000])} | {int(st.median([r.get('subs', 0) for r in R])):,} |")
+    L += ["", "## Per niche: views from small channels (<100K subs) by age", "| niche | small ch 0-12mo videos>=100K | small ch 1-2yr videos>=100K | small ch 2yr+ videos>=100K |", "|---|---|---|---|"]
+    for n in NICHES:
+        R = [r for r in rows if r["niche"] == n and r.get("subs", 0) < 100000 and r["views"] >= 100000]
+        if R: L.append(f"| {n} | {len([r for r in R if r['age_ch_days'] < 365])} | {len([r for r in R if 365 <= r['age_ch_days'] < 730])} | {len([r for r in R if r['age_ch_days'] >= 730])} |")
+    old = sorted([r for r in rows if r["age_ch_days"] >= 365 and r.get("subs", 0) < 100000 and r["views"] >= 100000], key=lambda r: -r["views"])[:25]
+    L += ["", "## Older small channels (1yr+, <100K subs) still getting 100K+ views", "| niche | channel | subs | created | views | len | title |", "|---|---|---|---|---|---|---|"]
+    L += [f"| {r['niche']} | {r['chname'][:24]} | {r.get('subs',0):,} | {r.get('created','')} | {r['views']:,} | {r['dur']//60}m | {r['title'][:70]} |" for r in old]
     L += ["", "## New channels (<12 months) with 100K+ views videos", "| niche | channel | subs | created | views | len | title |", "|---|---|---|---|---|---|---|"] + ex
     open(f"{a.out}/report.md", "w").write("\n".join(L)); print("\n".join(L))
 
