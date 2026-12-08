@@ -1,0 +1,24 @@
+name: Reel Assemble (from a render run)
+on:
+  workflow_dispatch:
+    inputs:
+      run_id: { description: "render run id", required: true }
+permissions: { contents: read, actions: read }
+jobs:
+  assemble:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with: { path: frames, pattern: "part-*", merge-multiple: true, run-id: "${{ inputs.run_id }}", github-token: "${{ github.token }}" }
+      - run: |
+          sudo apt-get -qq update && sudo apt-get -qq install -y ffmpeg >/dev/null; pip install -q pillow numpy scipy
+          curl -sSL --retry 5 -o reel_elevator/Anton-Regular.ttf https://github.com/google/fonts/raw/main/ofl/anton/Anton-Regular.ttf
+          curl -sSL --retry 5 -o reel_elevator/Kalam-Bold.ttf https://github.com/google/fonts/raw/main/ofl/kalam/Kalam-Bold.ttf
+          cd reel_elevator && DUR=46.5 python music.py && cd .. && cp reel_elevator/music.wav reel_elevator/sfx.wav .
+          ls frames | wc -l; python reel_elevator/overlay.py frames Elevator_Reel.mp4 && ls -la Elevator_Reel.mp4
+          python reel_elevator/overlay.py frames checks "60,200,300,330,500,560,640,700,760,850,960,1060"
+      - uses: actions/upload-artifact@v4
+        with: { name: reel, path: "Elevator_Reel.mp4" }
+      - uses: actions/upload-artifact@v4
+        with: { name: checks, path: "checks/" }
