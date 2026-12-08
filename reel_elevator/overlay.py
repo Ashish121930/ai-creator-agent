@@ -48,16 +48,26 @@ def label(img, t, a, b, s, xy, txy, col="#FFD23F"):
     if p >= 1:
         font = F(58); w = d.textlength(s, font=font) + 50; x0 = txy[0] - w / 2
         d.rounded_rectangle([x0, txy[1] - 46, x0 + w, txy[1] + 46], radius=46, fill=(12, 14, 20, int(220 * al)), outline=col, width=5); d.text((txy[0], txy[1] + 2), s, font=font, fill=col, anchor="mm")
+PJ = {}; TPX = (1.0, 0, 0)
+def lab(img, t, a, b, s, name, col="#FFD23F"):
+    if not (a <= t < b): return
+    p = PJ.get(name)
+    if not p: return
+    z, x0, y0 = TPX; x = (p[0] - x0) * z; y = (p[1] - y0) * z
+    if not (90 < x < W - 90 and 480 < y < 1330): return
+    ty = y - 300 if y - 300 > 560 else y + 300
+    label(img, t, a, b, s, (x, y), (min(max(x, 300), 780), min(ty, 1250)), col)
 def stamp(img, t, t0, s, col, dur=1.3):
     if not (t0 <= t < t0 + dur): return
     u = k(t, t0, t0 + .18); sc = 1.9 - .9 * u; al = 1 - k(t, t0 + dur - .3, t0 + dur)
     lay = Image.new("RGBA", (900, 300), (0, 0, 0, 0)); d = ImageDraw.Draw(lay); font = F(150)
     d.rounded_rectangle([20, 30, 880, 270], radius=26, outline=col, width=16); d.text((450, 152), s, font=font, fill=col, anchor="mm")
-    lay = lay.rotate(-8, expand=True, resample=Image.BICUBIC); lay = lay.resize((int(lay.width * sc * .8), int(lay.height * sc * .8)))
-    lay.putalpha(lay.getchannel("A").point(lambda v: int(v * al))); img.alpha_composite(lay, (int(W / 2 - lay.width / 2), int(780 - lay.height / 2)))
+    lay = lay.rotate(-8, expand=True, resample=Image.BICUBIC); lay = lay.resize((int(lay.width * sc * .66), int(lay.height * sc * .66)))
+    lay.putalpha(lay.getchannel("A").point(lambda v: int(v * al))); img.alpha_composite(lay, (int(W / 2 - lay.width / 2), int(640 - lay.height / 2)))
 # punch-in micro-cuts on speech beats (zoom, focus x, focus y); shot changes reset to 1.0
-SHOTS = [0, 3.6, 12.4, 14.35, 25.0, 31.6, 42.3, 99]
+SHOTS = [0, 3.6, 6.1, 7.6, 9.6, 12.4, 13.3, 14.35, 16.3, 17.9, 18.9, 20.5, 22.4, 23.7, 25.0, 25.6, 27.0, 28.6, 29.5, 30.7, 31.6, 33.2, 35.7, 37.2, 38.6, 39.9, 41.5, 42.3, 99]
 CUTS = [1.56, 4.72, 6.16, 7.6, 9.6, 11.2, 13.04, 15.68, 17.15, 18.88, 20.72, 22.36, 23.68, 26.32, 27.92, 29.52, 32.0, 33.76, 35.68, 37.36, 38.92, 40.32, 41.24, 43.84]
+CUTS = [c for c in CUTS if min(abs(c - sh) for sh in SHOTS) > .6]
 ZL = [1.12, 1.0, 1.15, 1.06]
 def punch(t):
     seg = max(i for i, a in enumerate(SHOTS) if t >= a); cs = [c for c in CUTS if SHOTS[seg] < c <= t]
@@ -74,9 +84,10 @@ def vignette():
 VIG = vignette(); BLACK = Image.new("RGB", (W, H), (0, 0, 0))
 def frame(f):
     t = (f - 1) / FPS; base = Image.open(os.path.join(FR, f"f_{f:04d}.jpg")).convert("RGB")
-    z, fx, fy = punch(t)
+    z, fx, fy = punch(t); global PJ, TPX
+    jp = os.path.join(FR, f"f_{f:04d}.json"); PJ = json.load(open(jp)) if os.path.exists(jp) else {}; TPX = (1.0, 0, 0)
     if z > 1.001:
-        cw, chh = W / z, H / z; x0 = min(max(fx * W - cw / 2, 0), W - cw); y0 = min(max(fy * H - chh / 2, 0), H - chh)
+        cw, chh = W / z, H / z; x0 = min(max(fx * W - cw / 2, 0), W - cw); y0 = min(max(fy * H - chh / 2, 0), H - chh); TPX = (z, x0, y0)
         base = base.crop((int(x0), int(y0), int(x0 + cw), int(y0 + chh))).resize((W, H), Image.LANCZOS)
     if 31.6 <= t < 42.3: base = sepia(base, .78); base = ImageEnhance.Contrast(base).enhance(1.08)
     base = Image.composite(base, BLACK, VIG.point(lambda v: min(255, v + 120)))
@@ -92,9 +103,9 @@ def frame(f):
     chip(img, t, 14.5, 25.0, "SAFETY LAYER #1 · THE GOVERNOR", "#FFFFFF", 300, "#111111", 52)
     chip(img, t, 25.05, 31.6, "SAFETY LAYER #2 · THE WEDGES", "#FFFFFF", 300, "#111111", 52)
     chip(img, t, 31.7, 42.2, "1854 · NEW YORK CRYSTAL PALACE", "#E9D3A6", 300, "#2A1D10", 52)
-    label(img, t, 15.6, 20.6, "GOVERNOR", (480, 960), (540, 560))
-    label(img, t, 20.8, 22.5, "FLYWEIGHTS", (330, 960), (640, 560), "#FF6B5B"); label(img, t, 22.5, 24.0, "RATCHET", (300, 900), (430, 560))
-    label(img, t, 25.4, 27.3, "LEVER", (430, 980), (360, 600)); label(img, t, 27.4, 30.7, "SAFETY WEDGES", (650, 990), (620, 580), "#FF9A3C")
+    lab(img, t, 15.6, 20.6, "GOVERNOR", "gov")
+    lab(img, t, 20.8, 22.4, "FLYWEIGHTS", "fly", "#FF6B5B"); lab(img, t, 22.5, 24.0, "RATCHET", "ratchet")
+    lab(img, t, 25.7, 27.0, "LEVER", "lever"); lab(img, t, 27.4, 30.7, "SAFETY WEDGES", "wedge", "#FF9A3C")
     stamp(img, t, 24.1, "LOCKED", "#E8453C"); stamp(img, t, 30.75, "STOPPED", "#3FD27A", .8); stamp(img, t, 36.55, "CUT!", "#E8453C")
     if 39.85 <= t < 42.3:
         al = k(t, 39.85, 40.15) * (1 - k(t, 42.0, 42.3)); fk = FK(70)
@@ -103,10 +114,10 @@ def frame(f):
         dl.text((W / 2, 830), "— Elisha Otis", font=FK(44), fill="#E9D3A6", anchor="mm", stroke_width=4, stroke_fill="#2A1D10")
         lay.putalpha(lay.getchannel("A").point(lambda v: int(v * al))); img.alpha_composite(lay)
     if t >= 42.4:
-        al = k(t, 42.4, 42.8); lay = Image.new("RGBA", img.size, (0, 0, 0, 0)); dl = ImageDraw.Draw(lay)
+        al = k(t, 42.4, 42.8); img.alpha_composite(Image.new("RGBA", img.size, (0, 0, 0, int(90 * al)))); lay = Image.new("RGBA", img.size, (0, 0, 0, 0)); dl = ImageDraw.Draw(lay)
         dl.rounded_rectangle([170, 230, 910, 380], radius=75, fill=(232, 69, 60, 245)); dl.text((540, 307), "FOLLOW FOR MORE", font=F(78), fill="#FFFFFF", anchor="mm")
-        dl.text((540, 470), "What should I crack open next? 👇".replace("👇", ""), font=F(54), fill="#FFD23F", anchor="mm", stroke_width=8, stroke_fill="#101010")
-        dl.text((540, 1840), "Sources: HowStuffWorks · Otis · Britannica · ASME A17.1", font=FK(30), fill="#DDDDDD", anchor="mm", stroke_width=3, stroke_fill="#000000")
+        dl.text((540, 480), "COMMENT WHAT I SHOULD CRACK OPEN NEXT", font=F(50), fill="#FFD23F", anchor="mm", stroke_width=8, stroke_fill="#101010")
+        dl.text((540, 1840), "Sources: HowStuffWorks · Otis · Britannica · ASME A17.1", font=FK(34), fill="#EEEEEE", anchor="mm", stroke_width=4, stroke_fill="#000000")
         lay.putalpha(lay.getchannel("A").point(lambda v: int(v * al))); img.alpha_composite(lay)
     caption(ImageDraw.Draw(img, "RGBA"), t)
     for c in (3.6, 12.4, 14.35, 25.0, 31.6, 42.3):   # flash cuts
