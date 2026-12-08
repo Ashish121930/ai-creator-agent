@@ -1,0 +1,59 @@
+name: Blender Render
+on:
+  workflow_dispatch:
+    inputs:
+      script: { description: "blender/<file>.py", default: "blender/elevator.py" }
+      mode: { description: "preview or full", default: "preview" }
+      frames: { description: "preview frames, comma separated", default: "1,60,110,144" }
+      samples: { description: "Cycles samples", default: "64" }
+      total: { description: "total frames (full)", default: "144" }
+permissions: { contents: read }
+jobs:
+  preview:
+    if: ${{ inputs.mode == 'preview' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - name: Blender
+        run: |
+          curl -sSL -o b.tar.xz https://download.blender.org/release/Blender4.2/blender-4.2.3-linux-x64.tar.xz
+          tar -xf b.tar.xz && mv blender-4.2.3-linux-x64 blender_app
+          sudo apt-get -qq update && sudo apt-get -qq install -y libxi6 libxxf86vm1 libxfixes3 libxrender1 libgl1 libxkbcommon0 libsm6 >/dev/null
+      - name: Render preview frames
+        run: |
+          mkdir -p out
+          for f in $(echo "${{ inputs.frames }}" | tr ',' ' '); do ./blender_app/blender -b -P ${{ inputs.script }} -- $f $f $PWD/out ${{ inputs.samples }} 2>&1 | grep -E "rendered|Error|Traceback|File" | tail -5; done
+          ls out
+      - uses: actions/upload-artifact@v4
+        with: { name: preview, path: out/ }
+  render:
+    if: ${{ inputs.mode == 'full' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    strategy: { matrix: { part: [0,1,2,3,4,5,6,7,8,9,10,11] } }
+    steps:
+      - uses: actions/checkout@v4
+      - name: Blender
+        run: |
+          curl -sSL -o b.tar.xz https://download.blender.org/release/Blender4.2/blender-4.2.3-linux-x64.tar.xz
+          tar -xf b.tar.xz && mv blender-4.2.3-linux-x64 blender_app
+          sudo apt-get -qq update && sudo apt-get -qq install -y libxi6 libxxf86vm1 libxfixes3 libxrender1 libgl1 libxkbcommon0 libsm6 >/dev/null
+      - name: Render part
+        run: |
+          N=${{ inputs.total }}; P=${{ matrix.part }}; per=$(( (N + 11) / 12 )); s=$(( P * per + 1 )); e=$(( s + per - 1 )); [ $e -gt $N ] && e=$N
+          mkdir -p out && ./blender_app/blender -b -P ${{ inputs.script }} -- $s $e $PWD/out ${{ inputs.samples }} 2>&1 | grep -E "rendered|Error|Traceback" | tail -20
+      - uses: actions/upload-artifact@v4
+        with: { name: "part-${{ matrix.part }}", path: out/ }
+  assemble:
+    if: ${{ inputs.mode == 'full' }}
+    needs: render
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/download-artifact@v4
+        with: { path: parts, pattern: "part-*", merge-multiple: true }
+      - run: |
+          sudo apt-get -qq install -y ffmpeg >/dev/null
+          ffmpeg -y -loglevel error -framerate 24 -i parts/f_%04d.png -c:v libx264 -preset slow -crf 18 -pix_fmt yuv420p render.mp4 && ls -la render.mp4
+      - uses: actions/upload-artifact@v4
+        with: { name: video, path: render.mp4 }
