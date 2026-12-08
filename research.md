@@ -1,114 +1,116 @@
-# 🔎 YouTube Research — Mon, Dec 07 2026
-_English money videos from the last 48 hours · 236 videos analysed · ~887 quota units_
+# 🔎 YouTube Research — Tue, Dec 08 2026
+_English money videos from the last 48 hours · 252 videos analysed · ~885 quota units_
 
 ## What's winning right now
 
-* **Billionaire Curiosities & Wealth Contrasts:** "Billionaire" is dominating engagement (23 videos in the dataset, averaging 5,917 VPH; search queries like *"how do billionaires pay for things"* and *"how do billionaires think"* are trending). Audiences are fascinated by how ultra-wealthy financial mechanics differ from regular life.
-* **Systemic "How It Broke / How It Works" Deep Dives:** Explanatory economic content with high intrigue is outperforming standard market reporting—e.g., Firstpost’s video on Germany’s economy (10,235 VPH, 519x channel outlier) and Bloomberg’s report on 23-hour Wall Street trading (9,713 VPH).
-* **High-Stakes Narrative Hooks:** Highly dramatized, narrative-driven stories about hidden money, sudden bank instability (Fox Business at 18,384 VPH), or gold reserves (60 Minutes at 10,360 VPH) are capturing massive attention span when framed as a story rather than a lecture.
+* **Billionaire Accountability & Legal Reckonings:** Dramatic court appearances and elite pushback are exploding (e.g., multiple outlets covering the Vincent Bolloré courtroom incident, with Guardian News peaking at over 175,000 VPH and hot-topic terms averaging 42,000+ VPH). Viewers want to see the ultra-wealthy scrutinized.
+* **Political Insider Trading & Power Plays:** Content exposing how figures of authority leverage positions to profit (e.g., Trump stock trading debates logging nearly 10,000 VPH) is driving high engagement and viewer outrage.
+* **Curiosity-Driven Wealth Mechanics:** High evergreen search volume around billionaire lifestyle logistics ("how do billionaires pay for things", "how do billionaires make money") alongside top-performing parables exploring the friction between regular workers and the ultra-rich.
+* **Everyday Affordability Frustration:** Strong search pressure centered on "why are prices so high" and "why is everything so expensive," contrasting with sensational macro headlines about economic slowdowns and market crashes.
 
 ---
 
 ## 5 video ideas for Lex
 
-### 1. How Billionaires Pay For Things Without Spending Cash
-* **Why it will work:** Capitalizes on the #1 trending topic in the dataset ("billionaire" averaging 5,917 VPH) and directly answers top search query *"how do billionaires pay for things"*.
-* **The angle competitors missed:** Most videos rely on dramatic fictional stories or dry tax lectures. Detective Lex uses animated case files to break down "Buy-Borrow-Die" and securities-backed lending as a visual heist/loophole investigation without giving financial advice.
-* **Hook line:** "If a billionaire wants a $100 million yacht, they almost never spend actual cash to get it. So, where does the money come from?"
-* **Thumbnail text:** ZERO CASH SPENT?
+### 1. Case File: How Billionaires Hide Illicit Cash
+* **Why it will work:** The "French billionaire / corruption trial" keyword cluster is the single largest viral outlier in the dataset (Guardian News at 175,470 VPH; "court" topic at 17,747 VPH). 
+* **Angle competitors missed:** Instead of focusing on sensational courtroom skirmishes, Lex acts as the forensic investigator—tracing the exact mechanics of shell companies, nominee directors, and offshore jurisdictions that prosecutors spend years untangling.
+* **Hook line:** "When a billionaire gets hauled into court, don't watch the cameras—watch the paper trail. I’m Detective Lex, and today we're untangling a multi-million-dollar shell game."
+* **Thumbnail text:** THE SHELL GAME
 
-### 2. Why Everything Got So Expensive (Follow The Money)
-* **Why it will work:** Hits the top organic search queries *"why is everything so expensive"* and *"why are prices so high"*, while riding the high demand for consumer economy explanations.
-* **The angle competitors missed:** News media channels use fear-mongering and political blame. Lex approaches price hikes strictly as a neutral detective, tracing a single product's supply chain to expose hidden markups and shipping tolls.
-* **Hook line:** "A simple box of cereal costs 40% more than it did a few years ago. I tracked every single dollar from the farm to the store to find out who took the cut."
-* **Thumbnail text:** FOLLOW THE PRICE
+### 2. Case File: How Politicians Beat Wall Street
+* **Why it will work:** Directly taps into the viral interest surrounding political stock trading (moneycontrol’s clash video at 9,724 VPH) and the frequent search query *"is the stock market a scam"*.
+* **Angle competitors missed:** Competitors default to partisan yelling and clickbait accusations. Lex provides an objective, brand-safe breakdown of the STOCK Act, reporting delay loopholes, and statistical proof of how non-public briefings translate into portfolio alpha.
+* **Hook line:** "How do public servants consistently beat the top hedge funds on Wall Street? Put down the news feed—Detective Lex is auditing Congress's portfolio."
+* **Thumbnail text:** UNFAIR ADVANTAGE?
 
-### 3. Where Does Your Money Go When a Bank Fails?
-* **Why it will work:** Bank collapse stories are generating massive outlier views right now (Fox Business clocking 18,384 VPH, a 64x outlier).
-* **The angle competitors missed:** Competitors trigger panic with "financial collapse" doom-bait. Lex provides a brand-safe, reassuring "behind-the-vault-door" case file, walking through FDIC reserve mechanics and ledger settlements step-by-step.
-* **Hook line:** "When a major bank shuts its doors, your account balance doesn't just vanish into thin air. Here is where the money actually goes."
-* **Thumbnail text:** INSIDE THE VAULT
+### 3. Case File: How Billionaires Buy Without Cash
+* **Why it will work:** Matches top search queries (*"how do billionaires pay for things"*, *"how do billionaires make money"*) and capitalizes on billionaire curiosity without relying on tired motivational clichés.
+* **Angle competitors missed:** Most creators frame ultra-wealth purely as hoarding cash or generic tax evasion. Lex breaks down the forensic puzzle of the "Buy, Borrow, Die" strategy, illustrating how asset-backed collateral loans allow zero taxable income while funding lavish lifestyles.
+* **Hook line:** "They buy private islands, but their tax return says zero income. How is that possible? Let’s inspect the ledger of 'Buy, Borrow, Die'."
+* **Thumbnail text:** ZERO CASH SPENT
 
-### 4. The Case of Wall Street's New 23-Hour Market
-* **Why it will work:** Wall Street's market shift is exploding in interest (Bloomberg's coverage hit 9,713 VPH with a 31x outlier ratio).
-* **The angle competitors missed:** Financial news covers this for professional day traders. Lex investigates *who* profits from middle-of-the-night trades and how dark pools and global algorithms handle midnight liquidity.
-* **Hook line:** "Wall Street is officially moving to 23-hour trading. But who is actually trading stocks at 3:00 AM—and why?"
-* **Thumbnail text:** TRADING AT 3AM
+### 4. Case File: Who Made Everything So Expensive?
+* **Why it will work:** Directly targets the top search demand for *"why is everything so expensive"* and *"why are prices so high"*, while riding high viewer interest in macro-economic stories (5,000+ VPH across economic news).
+* **Angle competitors missed:** Avoids political blame-games or doom-mongering. Lex investigates modern price-tag engineering—examining corporate algorithmic pricing, shrinkflation, and supply-chain margin markups like a detective inspecting evidence at a grocery store checkout.
+* **Hook line:** "Inflation cooled down, so why does your grocery receipt still feel like a robbery? Detective Lex is checking the store receipts."
+* **Thumbnail text:** WHO RIGGED PRICES?
 
-### 5. Why Central Banks Are Secretly Hoarding Gold
-* **Why it will work:** Gold is trending across legacy media and search (60 Minutes gold piece at 10,360 VPH; search queries for asset safety spiking).
-* **The angle competitors missed:** Gold bugs use apocalypse narrative to sell physical bullion. Lex looks at central bank balance sheets objectively, investigating international reserve transfers like a global spy thriller.
-* **Hook line:** "Central banks around the world are buying up physical gold at the fastest rate in decades. What do they know that we don't?"
-* **Thumbnail text:** SECRET GOLD TRAIL
+### 5. Case File: The Mystery of Market "Crashes"
+* **Why it will work:** Taps into search demand for *"is the stock market crashing"* and *"is the stock market in a bubble"*, alongside trending market-warning commentary (BNN Bloomberg's Schiff interview).
+* **Angle competitors missed:** Most financial media weaponizes fear to predict imminent disaster. Lex takes the opposite approach: treating market pullbacks as structured liquidity events, explaining who triggers sell-offs, who absorbs the margin calls, and why institutions quietly buy the panic.
+* **Hook line:** "Every headline says a market crash will ruin everyone. But who actually wins when the red candles drop? Let’s follow the smart money."
+* **Thumbnail text:** BEHIND THE CRASH
 
 ---
 
 ## Avoid
 
-* **Sensationalist Bank-Crash Doom-Bait:** Avoid titles using ALL-CAPS "SYSTEMIC COLLAPSE" or panic triggers. While Fox Business pulled high numbers, brand-safe animated channels risk advertiser demonetization and trust loss by pushing financial fear.
-* **Low-Quality Narrative Slop (Mini-Drama Clones):** The gap data shows huge VPH on hyper-dramatized low-budget stories ("A Poor Boy Scratched a Billionaire's Shoes"). Avoid copying this emotional clickbait style—Lex's strength is logical detective investigations of *real-world finance*, not soap operas.
+* **Sensational Physical Altercations:** Videos showing billionaires getting slapped or assaulted are driving raw traffic, but leaning into physical violence or humiliation violates brand safety and diverges from an analytical, forensic detective format.
+* **Apocalyptic Doomerism:** Headwinds like "'Europe is Lost'" or "'Very close to collapse'" pull fleeting views through anxiety. Lex’s core brand relies on calm, objective, educational breakdown—fear-bait destroys long-term authority.
+* **Spammy "Billionaire Grindset" Clichés:** Content with tags like `#billionairemindset` or fake moral soap-opera parables ("homeless man saves billionaire") is heavily saturated and does not align with a thoughtful follow-the-money investigative channel.
 
 ## 🚀 Viral right now (views per hour)
-1. **A Poor Boy Scratched a Billionaire’s $350K Shoes — His Sister Changed His Life | Full Movie** — Fate Comes Back · 1.4M views in 42h (33.8K/h) · 9.8× their usual · [watch](https://www.youtube.com/watch?v=4xM0u0HeYxw)
-2. **I'm a private chef for a billionaire, and tonight he asked me to taste everything first.** — Joet · 1.3M views in 46h (29.1K/h) · 8.9× their usual · [watch](https://www.youtube.com/watch?v=Q-00ebBNbN4)
-3. **'MASSIVE COLLAPSE': Major bank failure could be HUGE warning of what's to come** — Fox Business · 743.6K views in 40h (18.4K/h) · 64.4× their usual · [watch](https://www.youtube.com/watch?v=DgNRusub0AY)
-4. **Trump’s Floor Just DROPPED OUT** — MeidasTouch · 649.9K views in 36h (18.1K/h) · 1.7× their usual · [watch](https://www.youtube.com/watch?v=iFGEYIeRnTo)
-5. **Why the Yen is Crashing (Again)** — TLDR News Global · 768.3K views in 47h (16.4K/h) · 1.4× their usual · [watch](https://www.youtube.com/watch?v=KCmjoIyuhKw)
-6. **Hegseth successors, Iran threatens economic crisis & more | Anderson Cooper 360 this week** — CNN · 594.6K views in 43h (13.7K/h) · 12.6× their usual · [watch](https://www.youtube.com/watch?v=1S24Mm-xbWQ)
-7. **DeSantis gives BLUNT response to Jeffries' amnesty plan** — Fox News Clips · 455.9K views in 37h (12.3K/h) · 48.7× their usual · [watch](https://www.youtube.com/watch?v=VT0Rdf0t2Eo)
-8. **Hobbies That Made People Billionaires 🤔** — hxsain · 130.2K views in 11h (11.9K/h) · 0.7× their usual · [watch](https://www.youtube.com/watch?v=U1bh9phfUik)
-9. **Stories About Gold | 60 Minutes Full Episodes** — 60 Minutes · 470.9K views in 45h (10.4K/h) · 56.0× their usual · [watch](https://www.youtube.com/watch?v=0sjw7er4UCU)
-10. **How Germany Destroyed Its Own Economy | Germany's Economic Collapse Reason Explained | The Blueprint** — Firstpost · 450.3K views in 44h (10.2K/h) · 519.0× their usual · [watch](https://www.youtube.com/watch?v=qsZ5559AoNw)
-11. **Wall Street Moves to 23-Hour Trading** — Bloomberg Television · 171.5K views in 18h (9.7K/h) · 31.1× their usual · [watch](https://www.youtube.com/watch?v=YxFwkUw7pmo)
-12. **What Happens to the AI Economy When Trust Runs Out?** — Kyla Scanlon · 135.4K views in 14h (9.4K/h) · 1.5× their usual · [watch](https://www.youtube.com/watch?v=n2MmLSC1FtY)
+1. **French billionaire slapped as he arrives for corruption trial** — Guardian News · 2.8M views in 16h (175.5K/h) · 236.5× their usual · [watch](https://www.youtube.com/watch?v=k4sl-pJjRmA)
+2. **French billionaire slapped as he arrives in court.** — Brut America · 603.7K views in 18h (33.3K/h) · 60.3× their usual · [watch](https://www.youtube.com/watch?v=spDjLYkZkSg)
+3. **How fast billionaire earn 1 crore❤️ #BusinessFacts #ViralReels #factsinhindi #trendingnow #factofix** — The Facto Fix · 1.3M views in 46h (28.5K/h) · 7.6× their usual · [watch](https://www.youtube.com/watch?v=GAWd6vMgx5g)
+4. **I Accidentally Bought a $9 Million Painting** — ShiftHappensStories · 372.5K views in 14h (27.4K/h) · 0.4× their usual · [watch](https://www.youtube.com/watch?v=gT04oE9qzIw)
+5. **French billionaire Vincent Bolloré slapped as he enters court for trial • FRANCE 24 English** — FRANCE 24 English · 462.7K views in 21h (21.7K/h) · 469.5× their usual · [watch](https://www.youtube.com/watch?v=81x4UvoqXZ0)
+6. **A Homeless Man Told a Billionaire Her Son Wasn't Hers—10 Minutes Later, a Young Cook Saved Her Life** — Hearthside Drama · 817.9K views in 44h (18.4K/h) · 137.1× their usual · [watch](https://www.youtube.com/watch?v=FXDf1mCM0TU)
+7. **A Lonely Billionaire Ate Alone Every Christmas-Until a Little Girl Sat at His Table** — Meeting the Future · 274.5K views in 19h (14.7K/h) · 1.1× their usual · [watch](https://www.youtube.com/watch?v=Cd0uO7gj_MQ)
+8. **I Thought Damon Was Rich Until I Met This Guy......** — DailyDrivenExotics · 266.1K views in 20h (13.4K/h) · 0.6× their usual · [watch](https://www.youtube.com/watch?v=7jua_3GtYX4)
+9. **🚨 Trump gets economic news he FEARED from Canada!** — Scott MacFarlane Reports · 258.2K views in 21h (12.5K/h) · 3.6× their usual · [watch](https://www.youtube.com/watch?v=uQLL4t4rHvM)
+10. **French billionaire gets slapped on way into court** — Channel 4 News · 189.1K views in 18h (10.5K/h) · 8.7× their usual · [watch](https://www.youtube.com/watch?v=QaU4Y-I6_MQ)
+11. **Billionaire Asks Waitress for Financial Advice as a Joke, Her First Words Leave Him Speechless** — TAD Studio · 326.9K views in 32h (10.2K/h) · 37.2× their usual · [watch](https://www.youtube.com/watch?v=hlp5tl1sdS8)
+12. **Trump DEFENDS war and economy in DEFIANT, RAMBLING speech** — MS NOW · 248.3K views in 25h (10.0K/h) · 10.3× their usual · [watch](https://www.youtube.com/watch?v=w1BN3lxofTc)
 
 ## 🎯 Breakout videos (beat their own channel's normal)
-1. **Nirmala Sitharaman Exclusive: Finance Minister On Economy | Delimitation | Nari Shakti | N18V** — CNBC-TV18 (5.3M subs) · **4211.0×** · 292.7K views · [watch](https://www.youtube.com/watch?v=G35iFo0-B0U)
-2. **EXCLUSIVE | 'Absolutely, Without A Doubt’: FM Confident Of Meeting FY27 Fiscal Deficit Target | N18S** — CNBC-TV18 (5.3M subs) · **992.5×** · 69.0K views · [watch](https://www.youtube.com/watch?v=ftAw8c306fc)
-3. **How Germany Destroyed Its Own Economy | Germany's Economic Collapse Reason Explained | The Blueprint** — Firstpost (9.9M subs) · **519.0×** · 450.3K views · [watch](https://www.youtube.com/watch?v=qsZ5559AoNw)
-4. **US billionaire investor Warren Buffett, former CEO of Berkshire Hathaway, has died aged 96.** — CEO Deep Dive (31 subs) · **444.9×** · 139.0K views · [watch](https://www.youtube.com/watch?v=XisnY2_IzIU)
-5. **No One Could Save the Billionaire's Daughter... Until a Hospital Janitor Did the Unthinkable!** — Patchwork Home (60.6K subs) · **274.9×** · 122.5K views · [watch](https://www.youtube.com/watch?v=pIsA9x6QV4I)
-6. **'MASSIVE COLLAPSE': Major bank failure could be HUGE warning of what's to come** — Fox Business (3.4M subs) · **64.4×** · 743.6K views · [watch](https://www.youtube.com/watch?v=DgNRusub0AY)
-7. **Stories About Gold | 60 Minutes Full Episodes** — 60 Minutes (4.3M subs) · **56.0×** · 470.9K views · [watch](https://www.youtube.com/watch?v=0sjw7er4UCU)
-8. **DeSantis gives BLUNT response to Jeffries' amnesty plan** — Fox News Clips (881.0K subs) · **48.7×** · 455.9K views · [watch](https://www.youtube.com/watch?v=VT0Rdf0t2Eo)
-9. **Terrible News for Nvidia Stock Investors! | NVDA Stock Analysis** — Parkev Tatevosian, CFA (912.0K subs) · **42.9×** · 90.1K views · [watch](https://www.youtube.com/watch?v=m_X6G9MPn7Q)
-10. **A Homeless Man Told a Billionaire Her Son Wasn't Hers—10 Minutes Later, a Young Cook Saved Her Life** — Hearthside Drama (3.3K subs) · **40.8×** · 73.4K views · [watch](https://www.youtube.com/watch?v=FXDf1mCM0TU)
+1. **'EUROPE IS LOST': France's Leader Marine Le Pen Slams Von der Leyen's EU Degrowth Policy | N18G** — CNBC-TV18 (5.3M subs) · **4688.0×** · 166.4K views · [watch](https://www.youtube.com/watch?v=Lwzst9oI27s)
+2. **French billionaire gets slapped in the face as he arrives in court** — AnewZ (55.2K subs) · **2392.2×** · 120.8K views · [watch](https://www.youtube.com/watch?v=dsaU2wyGrIc)
+3. **Trump Stock Trading Clash: 'He Is Enriching Himself By Taking Advantage Of His Position'** — moneycontrol (2.6M subs) · **485.3×** · 247.0K views · [watch](https://www.youtube.com/watch?v=NVX8mil988A)
+4. **French billionaire Vincent Bolloré slapped as he enters court for trial • FRANCE 24 English** — FRANCE 24 English (3.7M subs) · **469.5×** · 462.7K views · [watch](https://www.youtube.com/watch?v=81x4UvoqXZ0)
+5. **'Very close to collapse': Iran showing signs of weakness as nation faces economic disaster** — News24 (6.3M subs) · **449.1×** · 141.2K views · [watch](https://www.youtube.com/watch?v=eRIZ2T6Suvo)
+6. **French billionaire slapped as he arrives for corruption trial** — Guardian News (4.1M subs) · **236.5×** · 2.8M views · [watch](https://www.youtube.com/watch?v=k4sl-pJjRmA)
+7. **The secret billionaire** — DreamReel (1.1K subs) · **201.9×** · 106.8K views · [watch](https://www.youtube.com/watch?v=jKN7yzWmZso)
+8. **A Homeless Man Told a Billionaire Her Son Wasn't Hers—10 Minutes Later, a Young Cook Saved Her Life** — Hearthside Drama (9.1K subs) · **137.1×** · 817.9K views · [watch](https://www.youtube.com/watch?v=FXDf1mCM0TU)
+9. **Australia faces rising unemployment and economic slowdown | 7NEWS** — 7NEWS Australia (2.3M subs) · **124.7×** · 121.3K views · [watch](https://www.youtube.com/watch?v=kdUoKO_n914)
+10. **French billionaire slapped as he arrives in court.** — Brut America (699.0K subs) · **60.3×** · 603.7K views · [watch](https://www.youtube.com/watch?v=spDjLYkZkSg)
 
 ## 🔥 Hot topics (many creators + big views)
-- **billionaire** — 23 videos, avg 5.9K views/h · e.g. _A Poor Boy Scratched a Billionaire’s $350K Shoes — His Sister Changed His Life | Full Movie_
-- **poor** — 4 videos, avg 10.0K views/h · e.g. _How Poor vs Rich People Do Christmas Shopping #shorts_
-- **movie** — 7 videos, avg 7.4K views/h · e.g. _A Poor Boy Scratched a Billionaire’s $350K Shoes — His Sister Changed His Life | Full Movie_
-- **first** — 4 videos, avg 7.3K views/h · e.g. _I'm a private chef for a billionaire, and tonight he asked me to taste everything first._
-- **economic** — 5 videos, avg 5.7K views/h · e.g. _Hegseth successors, Iran threatens economic crisis & more | Anderson Cooper 360 this week_
-- **economy** — 8 videos, avg 3.8K views/h · e.g. _The Price of Money Explained | Why Money Loses Value and How the Economy Works | Rob Dix_
-- **week** — 5 videos, avg 4.3K views/h · e.g. _The US Stock Market is set to be open for 23 hours a day, 5 days a week starting today, Dec 6th!_
-- **come** — 4 videos, avg 4.6K views/h · e.g. _'MASSIVE COLLAPSE': Major bank failure could be HUGE warning of what's to come_
-- **bank** — 5 videos, avg 3.7K views/h · e.g. _A Bank Tried to Take Their House. They Took the Bank #animation_
-- **son** — 4 videos, avg 4.1K views/h · e.g. _Poor Janitor Saves a Billionaire’s Deaf Son, Unaware His Evil Fiancée Is Behind It All! | Full Movie_
-- **people** — 4 videos, avg 3.5K views/h · e.g. _He Spent 30 YEARS Helping Ordinary People Build Wealth_
-- **gold** — 4 videos, avg 3.2K views/h · e.g. _Banks are selling you gold 🚨#gold #goldloan #personalfinance #finance #investing_
+- **french billionaire** — 6 videos, avg 42.7K views/h · e.g. _French billionaire slapped as he arrives for corruption trial_
+- **slapped** — 6 videos, avg 42.7K views/h · e.g. _French billionaire slapped as he arrives for corruption trial_
+- **court** — 4 videos, avg 17.7K views/h · e.g. _French billionaire slapped as he arrives in court._
+- **trump** — 5 videos, avg 7.0K views/h · e.g. _Trump Stock Trading Clash: 'He Is Enriching Himself By Taking Advantage Of His Position'_
+- **life** — 4 videos, avg 6.5K views/h · e.g. _A Homeless Man Told a Billionaire Her Son Wasn't Hers—10 Minutes Later, a Young Cook Saved Her Life_
+- **minutes** — 4 videos, avg 6.0K views/h · e.g. _The ENTIRE History of Money Explained in 15 Minutes_
+- **economic** — 5 videos, avg 5.0K views/h · e.g. _🚨 Trump gets economic news he FEARED from Canada!_
+- **economy** — 9 videos, avg 3.3K views/h · e.g. _Trump DEFENDS war and economy in DEFIANT, RAMBLING speech_
+- **every** — 7 videos, avg 3.4K views/h · e.g. _Every Way YOU Lose Money Without Realizing_
+- **rich** — 4 videos, avg 4.1K views/h · e.g. _7 Things Rich People NEVER Buy 🤫 #personalfinance_
+- **news** — 4 videos, avg 3.8K views/h · e.g. _🚨 Trump gets economic news he FEARED from Canada!_
+- **financial** — 8 videos, avg 2.6K views/h · e.g. _Caleb Hammer Calls Out Socialist Couple For THIS 😳 In Heated Exchange | Financial Audit_
 
 ## 💎 Gaps (big views, few videos → best openings)
-- **sister changed** — 1 video(s), avg 33.8K views/h · _A Poor Boy Scratched a Billionaire’s $350K Shoes — His Sister Changed His Life | Full Movie_
-- **poor boy** — 1 video(s), avg 33.8K views/h · _A Poor Boy Scratched a Billionaire’s $350K Shoes — His Sister Changed His Life | Full Movie_
-- **changed life** — 1 video(s), avg 33.8K views/h · _A Poor Boy Scratched a Billionaire’s $350K Shoes — His Sister Changed His Life | Full Movie_
-- **$350k shoes** — 1 video(s), avg 33.8K views/h · _A Poor Boy Scratched a Billionaire’s $350K Shoes — His Sister Changed His Life | Full Movie_
-- **billionaire $350k** — 1 video(s), avg 33.8K views/h · _A Poor Boy Scratched a Billionaire’s $350K Shoes — His Sister Changed His Life | Full Movie_
-- **shoes sister** — 1 video(s), avg 33.8K views/h · _A Poor Boy Scratched a Billionaire’s $350K Shoes — His Sister Changed His Life | Full Movie_
-- **boy scratched** — 1 video(s), avg 33.8K views/h · _A Poor Boy Scratched a Billionaire’s $350K Shoes — His Sister Changed His Life | Full Movie_
-- **life movie** — 1 video(s), avg 33.8K views/h · _A Poor Boy Scratched a Billionaire’s $350K Shoes — His Sister Changed His Life | Full Movie_
-- **scratched billionaire** — 1 video(s), avg 33.8K views/h · _A Poor Boy Scratched a Billionaire’s $350K Shoes — His Sister Changed His Life | Full Movie_
-- **taste everything** — 1 video(s), avg 29.1K views/h · _I'm a private chef for a billionaire, and tonight he asked me to taste everything first._
+- **arrives corruption** — 1 video(s), avg 175.5K views/h · _French billionaire slapped as he arrives for corruption trial_
+- **corruption trial** — 1 video(s), avg 175.5K views/h · _French billionaire slapped as he arrives for corruption trial_
+- **slapped arrives** — 2 video(s), avg 104.4K views/h · _French billionaire slapped as he arrives for corruption trial_
+- **viralreels factsinhindi** — 1 video(s), avg 28.5K views/h · _How fast billionaire earn 1 crore❤️ #BusinessFacts #ViralReels #factsinhindi #trendingnow #factofix_
+- **factsinhindi trendingnow** — 1 video(s), avg 28.5K views/h · _How fast billionaire earn 1 crore❤️ #BusinessFacts #ViralReels #factsinhindi #trendingnow #factofix_
+- **crore businessfacts** — 1 video(s), avg 28.5K views/h · _How fast billionaire earn 1 crore❤️ #BusinessFacts #ViralReels #factsinhindi #trendingnow #factofix_
+- **billionaire earn** — 1 video(s), avg 28.5K views/h · _How fast billionaire earn 1 crore❤️ #BusinessFacts #ViralReels #factsinhindi #trendingnow #factofix_
+- **earn crore** — 1 video(s), avg 28.5K views/h · _How fast billionaire earn 1 crore❤️ #BusinessFacts #ViralReels #factsinhindi #trendingnow #factofix_
+- **trendingnow factofix** — 1 video(s), avg 28.5K views/h · _How fast billionaire earn 1 crore❤️ #BusinessFacts #ViralReels #factsinhindi #trendingnow #factofix_
+- **fast billionaire** — 1 video(s), avg 28.5K views/h · _How fast billionaire earn 1 crore❤️ #BusinessFacts #ViralReels #factsinhindi #trendingnow #factofix_
 
 ## 🌱 Small channels punching above their weight (study the format)
-- **US billionaire investor Warren Buffett, former CEO of Berkshire Hathaway, has died aged 96.** — CEO Deep Dive (31 subs) · 139.0K views · [watch](https://www.youtube.com/watch?v=XisnY2_IzIU)
-- **Ex-Navy SEAL Had His Trident Tossed Like Trash by a Billionaire's Son—Grandpa Read the Name on Back** — My Story Movies (1.7K subs) · 232.2K views · [watch](https://www.youtube.com/watch?v=lFnHygBrsz0)
-- **PART 2 Wronged by Her Family, Saved by a Billionaire! #minidrama #shorts** — WHY STOP  (2.9K subs) · 144.7K views · [watch](https://www.youtube.com/watch?v=YQsRJsT0ClI)
-- **A Poor Boy Scratched a Billionaire’s $350K Shoes — His Sister Changed His Life | Full Movie** — Fate Comes Back (56.8K subs) · 1.4M views · [watch](https://www.youtube.com/watch?v=4xM0u0HeYxw)
-- **A Homeless Man Told a Billionaire Her Son Wasn't Hers—10 Minutes Later, a Young Cook Saved Her Life** — Hearthside Drama (3.3K subs) · 73.4K views · [watch](https://www.youtube.com/watch?v=FXDf1mCM0TU)
-- **Billionaire Came Home for Mom's 60th—Found Her & His Sister Eating on the Garage Steps | Full Movie** — Everline Cinema Studio (7.1K subs) · 130.0K views · [watch](https://www.youtube.com/watch?v=v_RGVIngk9g)
-- **Good News For Salaried Employees! #personalfinance #epfo #finance** — Chandralekha MR (14.0K subs) · 232.2K views · [watch](https://www.youtube.com/watch?v=xhqXODagajA)
-- **A BILLIONAIRE’s Grandma Chose the WAITRESS! | Full Movie 4K** — Touching Movies (10.6K subs) · 147.3K views · [watch](https://www.youtube.com/watch?v=lT9Y-36lmt4)
+- **Billionaire's mindset 📈💯 #nikhilkamath #zerodha #mindset #billionairemindset #kumarmangalambirla** — ELITEBUSINESS (195 subs) · 189.7K views · [watch](https://www.youtube.com/watch?v=PboRMy202ic)
+- **How fast billionaire earn 1 crore❤️ #BusinessFacts #ViralReels #factsinhindi #trendingnow #factofix** — The Facto Fix (6.8K subs) · 1.3M views · [watch](https://www.youtube.com/watch?v=GAWd6vMgx5g)
+- **Billionaire Asks Waitress for Financial Advice as a Joke, Her First Words Leave Him Speechless** — TAD Studio (2.1K subs) · 326.9K views · [watch](https://www.youtube.com/watch?v=hlp5tl1sdS8)
+- **The secret billionaire** — DreamReel (1.1K subs) · 106.8K views · [watch](https://www.youtube.com/watch?v=jKN7yzWmZso)
+- **A Homeless Man Told a Billionaire Her Son Wasn't Hers—10 Minutes Later, a Young Cook Saved Her Life** — Hearthside Drama (9.1K subs) · 817.9K views · [watch](https://www.youtube.com/watch?v=FXDf1mCM0TU)
+- **A Lonely Billionaire Ate Alone Every Christmas-Until a Little Girl Sat at His Table** — Meeting the Future (4.8K subs) · 274.5K views · [watch](https://www.youtube.com/watch?v=Cd0uO7gj_MQ)
+- **A Homeless Man Told a Billionaire Her Son Wasn't Hers—10 Minutes Later, a Young Cook Saved Her Life** — Hearthside Drama (9.1K subs) · 250.5K views · [watch](https://www.youtube.com/watch?v=PXsJbsV5uzE)
+- **A Billionaire Gave a Poor Girl His Unlimited Black Card—He Had No Idea Who She Really Was** — Karma Drama TV (5.0K subs) · 118.7K views · [watch](https://www.youtube.com/watch?v=JFzYSHCaW54)
 
 ## 🔍 What people type into YouTube search
 - _why is money…_ → why is money so important · why is money important · why is money so hard to get · why is money worthless · why is moneyball so good · why is money valuable
@@ -116,8 +118,8 @@ _English money videos from the last 48 hours · 236 videos analysed · ~887 quot
 - _how do billionaires…_ → how do billionaires live · how do billionaires think · how do billionaires become billionaires · how do billionaires spend their money · how do billionaires use astrology · how do billionaires make money
 - _is the stock market…_ → is the stock market crashing · is the stock market overvalued · is the stock market going to crash · is the stock market a scam · is the stock market in a bubble · is the stock market open today
 - _should i pay off…_ → should i pay off my mortgage early · should i pay off my car loan early · should i pay off my mortgage or invest · should i pay off my house · should i pay off my student loans early · should i pay off debt or invest
-- _how to save money…_ → how to save money · how to save money as a teenager · how to save money fast · how to save money on groceries · how to save money as a kid · how to save money for a house
-- _why is everything…_ → why is everything phonk · why is everything chrome · why is everything so heavy · why is everything so expensive · why is everything funk · why is everything in america orange
-- _what happens if…_ → what happens if you participate in safe word gta 6 · what happens if · what happens if you help mattia · what happens if you trust halifax · what happens if you wear 1000 pounds for 10 years · what happens if you kill halifax
+- _how to save money…_ → how to save money · how to save money as a teenager · how to save money fast · how to save money on groceries · how to save money as a kid · how to save money with low income
+- _why is everything…_ → why is everything chrome · why is everything so heavy · why is everything so expensive · why is everything phonk · why is everything in america orange · why is everything made in china
+- _what happens if…_ → what happens if you delete the app store · what happens if you abuse a robot · what happens if you drink too much water · what happens if you don't sleep · what happens if · what happens if you don't brush your teeth
 
 _Use this to pick the topic; then make it better: real sources, a sharper angle, Lex's case format. Never copy titles or scripts._
