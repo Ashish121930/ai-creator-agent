@@ -79,9 +79,9 @@ def frame(f):
     chip(img, t, 14.5, 25.0, "SAFETY LAYER #1 · THE GOVERNOR", "#FFFFFF", 300, "#111111", 52)
     chip(img, t, 25.05, 31.6, "SAFETY LAYER #2 · THE WEDGES", "#FFFFFF", 300, "#111111", 52)
     chip(img, t, 31.7, 42.2, "1854 · NEW YORK CRYSTAL PALACE", "#E9D3A6", 300, "#2A1D10", 52)
-    label(img, t, 15.6, 20.6, "GOVERNOR", (540, 960), (540, 560))
-    label(img, t, 20.8, 22.5, "FLYWEIGHTS", (590, 880), (760, 560), "#FF6B5B"); label(img, t, 22.5, 24.0, "RATCHET", (430, 990), (330, 560))
-    label(img, t, 25.4, 27.3, "LEVER", (430, 980), (360, 600)); label(img, t, 27.4, 30.7, "SAFETY WEDGES", (760, 960), (620, 580), "#FF9A3C")
+    label(img, t, 15.6, 20.6, "GOVERNOR", (480, 960), (540, 560))
+    label(img, t, 20.8, 22.5, "FLYWEIGHTS", (330, 960), (640, 560), "#FF6B5B"); label(img, t, 22.5, 24.0, "RATCHET", (300, 900), (430, 560))
+    label(img, t, 25.4, 27.3, "LEVER", (430, 980), (360, 600)); label(img, t, 27.4, 30.7, "SAFETY WEDGES", (650, 990), (620, 580), "#FF9A3C")
     stamp(img, t, 24.1, "LOCKED", "#E8453C"); stamp(img, t, 30.8, "STOPPED", "#3FD27A"); stamp(img, t, 36.55, "CUT!", "#E8453C")
     if 39.85 <= t < 42.3:
         al = k(t, 39.85, 40.15) * (1 - k(t, 42.0, 42.3)); fk = FK(70)
