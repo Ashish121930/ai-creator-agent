@@ -1,148 +1,292 @@
 {
- "generated": "2026-12-08T00:47:34.779109+00:00",
+ "generated": "2026-12-08T22:38:08.844697+00:00",
  "stories": [
   {
    "rank": 1,
-   "score": 48.1,
+   "score": 53.1,
    "type": "prices",
    "outlets": [
-    "BigGo Finance",
-    "Birmingham Live",
-    "Financial Reporter",
+    "Biz New Orleans",
+    "FinanceBuzz",
     "Forbes",
-    "Global Banking & Finance Review",
-    "IFA Magazine",
-    "Luxurious Magazine",
-    "Mortgage Professional America",
-    "PropertyWire",
-    "This is Money",
-    "Traders Union",
-    "Yahoo Finance UK",
-    "what MORTGAGE"
+    "Las Vegas Sun",
+    "Nevada Globe",
+    "Newsweek",
+    "Pasadena Now",
+    "Puerto Vallarta News",
+    "Quantisnow",
+    "Yahoo Finance",
+    "kalkine.ca"
    ],
    "trend": false,
    "headlines": [
     {
-     "title": "House Prices Nudge Higher In November But Remain Down On 2025 Levels \u2013 Lloyds",
-     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQWjJ5eHRDdFVkNkVldjJJR3FqRVlTdTVMc3VEN3NPbzRPYUlMY29SYW1iY05feGZuX2FRcGpDQUJXVUxtUkNaeDNRTXMtRDdZLXB3eXhNXzFfZXJHLW5mdThpZEkyVWlQVGtoN2d6aVBLd0tYQUVodWVaNVhFcWZucE5DeDBuandDeXVF?oc=5",
+     "title": "Las Vegas Median Home Price Dips 2.7% Year-Over-Year to $476,000 as Condo Prices Fall 13%, Report Shows",
+     "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQNEs3ang5aThrT2kyQW5MbEk0NGlvUXhqZFNmSDI5RGE1RHFTQVJzT19BYWNMQjFSQ0d0LTlXM3FpdWtUT3U2cDAzV0VhMGdsb0ZsbWNkSnZ0NE9ObWU2R0tOLU1nWXpIX2o4ZjUzdzdyZ2J5MXQ4RHI4aF84dmNZa3R3dy1HdlNuNE5pYkREcUFRb3pXVHFsSFpXUU93UnIwVEhHa0tWTFpFN3pBMWlMTmRYb0ZGdkdFeG03Z0R5QkVRQ3hjcEtHTVF3RTkyUEFG?oc=5",
+     "outlet": "Nevada Globe",
+     "date": "2026-12-08T19:09:46+00:00"
+    },
+    {
+     "title": "Home Prices Slip as Sales Fall to Lowest Level in Over a Decade",
+     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOUkd6U3l2cEZodzF1RW1JSkZCak1xTUd1dF9Gam5EdzVNMFQxSUo5ekUyV1ZybmwyZXdzcmJaZG9lQnRCVUE3alVFM3N0dmU2OFNuTDdjSm5aX3JMWHBBc2pYTC1hRjhUSWxuTHRlOEY0cmhKcjFFSi0xeXkyRDhGY0tJZXhlbTNQZDRySlRNMEtOOEs0dHBz?oc=5",
+     "outlet": "Quantisnow",
+     "date": "2026-12-08T18:25:21+00:00"
+    },
+    {
+     "title": "Is Odyssey Therapeutics (NASDAQ:ODTX) Holding Over Its USD 18 IPO Price Following a 6.28% Fall?",
+     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQSGFiQzcxbXAyc3B6a1QzVnJnQ3VFOXBsM3JUOVJCVWYwWHNrTFFwRlBsZjhUSUdSR2FpdmdTRkFNNTh4ZTByN2stQWl1bUZFSzlfUEtqUkdyYVlaNVZzcTJSRld3SzcwM2lMdmV5bmdkWGRLLXdTbUp2VXRjMmU0bXpCTDlQTUcwMUNLdmpnTmMyMlhBQkFZTjY0TVJvTENhNHZ2dHVWMXdxQWJja19mQlljczBkVGxvOEp4N3otUjdkdw?oc=5",
+     "outlet": "kalkine.ca",
+     "date": "2026-12-08T16:50:00+00:00"
+    },
+    {
+     "title": "Billionaire Walmart Heiress Nancy Walton Could Win Ownership Of New Las Vegas NBA Team, Report Says",
+     "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNLXdRRXJPZk51OUFYWWlrSmk1SVNJelRHVk5talVmaGVKaE41M0tqcnM1cWpvLWFXeXFnSFBkSE5XbXNZeXdiczIweWFJZlV3eVBLNm5FOEUwMHpKR0ROSzVIUHRvdmRSSUp1enZzSzhmeG9MUjhBN1FUdEtzUlVyVnBXZE5fRGJDRlNfRC02Mi0tNmZsbUZSWENPXzA0cHpTaHVDbXdhSXNWNjRuNEtjX0VVUG5SN3RZUDgzLWpHdDJMNVpaVUJScXc5QTB6WjJ4Z1kyUGlXYmxqUmI1SW5YYnNKZWtKZw?oc=5",
      "outlet": "Forbes",
-     "date": "2026-12-07T17:33:00+00:00"
+     "date": "2026-12-08T15:47:16+00:00"
     },
     {
-     "title": "Lloyds Bank issues warning to UK businesses after November update",
-     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPWldoVENyWDhpOUZzZFZjQmNHWUZrTzdXLU4weVlOVlh1eGQ4Y3ZmU2lFX3pwV3d5R1dRYlk1YmJtRzk2UGdGNmc0WlZkS2doM3d6Nnlfd1gwZE9PV2VEcl95R05xVV83WWVnTV8wTC1RclN6dFpjejUyQnI3QkdkdFJaakZSRU5na2hZRUJjUmdxMXZ0QnfSAZsBQVVfeXFMTUFPV3VCSE8xZDhtaDg4c2tKcHhuQTYzNm9YUHc0ZW5qWXhaNUxOM2lnLUI0MmFQdEZDeElIYkUyekZaLWw5Z1JFSWd3a2RYTlNHbzdPMWc3ZnJKWFk5YjRvZEdjQTJnMEFyUGdqM2FIc2Zxd3phS1RWWlhZVHZiNUlyeFhFQ3ZRVHVybU5rRFVaOFlQcUVHNHRtZGs?oc=5",
-     "outlet": "Birmingham Live",
-     "date": "2026-12-07T15:49:00+00:00"
+     "title": "Home Prices Fall at Fastest Rate in Years: Why Buyers Are Still Paying More",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPcnZBaUhxTTYycXhJTjdWQjVqcm02Y3R0eUoxNkZYejZic0twY3ZYNzdxdk5VV2xqS2xxX3JXOHBrVnNJYTgyRXNtRnJONHZuODRSakZzVlNsenZObVNfUFB0Qkc2UGhRWkZxRFV2N3ZRZjZ6YU90TFAta3JpMGNJd1hOenM3TFZ1NGZHOGx4NElsTHZSajdhSml0SGdtT0VhS3BVYWxtR3BRRG16?oc=5",
+     "outlet": "Newsweek",
+     "date": "2026-12-08T15:37:00+00:00"
     },
     {
-     "title": "UK house prices rise 0.2% in November, Lloyds says",
-     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPbmVXWXZLX1J5bkgzTnF0S2pEZTVVWUV2Q2d3eV9ROTBTT21DcW1RS2lOekNNaHRJVFhnUElTY3pCY1V6M1dFRHVBVUtZWk5qN21YbVNoT1JnU05VUXMwbTA0X3Jka1lKOVg3RDI4dUdrOEtZTXg3RDFXalNVSmtfdlQyRTBBeXNuMlpj?oc=5",
-     "outlet": "PropertyWire",
-     "date": "2026-12-07T12:32:15+00:00"
+     "title": "Pasadena Home Asking Prices Fall 12.7% as National Housing Market Slows",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPeXZpMElnVk1aNlR4MTh2Mm8yZC1uN0pTQmJaQ0liUTU1U2haQmhTamdkMGx5eGtDaEtlNm5yTFFPR0N4RDJlRVRnWEpYUHFkM2ZEcVlKeDNtWWI5czU1Vjh1SHZuSFN2RTVJcTc4Q0R3TWgtcUU4SFlKdVg1SUZmRHkyMFlKbWd5RXJvSXRaek4xZkFuelAxUVJvNmlHUXJ6OHFlN1piTU5hSHdj?oc=5",
+     "outlet": "Pasadena Now",
+     "date": "2026-12-08T13:17:51+00:00"
     },
     {
-     "title": "House prices inch up in November but market remains slow",
-     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQaTZYZlNPM25CLUJOX0QzZzNkTjhYRmktYkFWQng3bmhiUUhTdXRaWjN3VVJoblFfSUZ3c1I2Y2g1R2lIZTNfcTVPT1JsNl9mNVNjLWJBWmdVYkJBVmpPYWQ4b3FkMlB0dkc2NU42UWU4WWlNRENXSmxnVVlMUzRTUWp0VkZhbm5GT2Nza1JtYjMwYkpZOXZjSw?oc=5",
-     "outlet": "what MORTGAGE",
-     "date": "2026-12-07T11:45:22+00:00"
+     "title": "Las Vegas home prices down 2.7% year over year; condos fall 13%",
+     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPLXJJbVJCQktpdmlyOXEtRG8xR0tQRWdUSk5nVTJUQUZQYUlic08ySTBlLXV2d0paVmJpVGVWdE5FVXVzMFZtQWR4RzBuRHl0SWVHTjl4UHhKODJHMEo5bkNrMXFpS1YwX28zaGVtaWpIMEpLRi12dUFlZkFQWXpkaGR6MnllLW53OU1MeTVFZ2c3MjFDQUJMZExKSXNIOGpwU25F?oc=5",
+     "outlet": "Las Vegas Sun",
+     "date": "2026-12-08T13:03:45+00:00"
     },
     {
-     "title": "House prices rise for first time since June - but Lloyds says property market will be sluggish until mid-2027",
-     "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxObzhscUQ1TDVaTzlXWE41dWF0d3RKX3d5TW9iMFRMcnlmc2xKcFFidG9qVmpqMUZ2VHpEbmpfazVKb29nVV9qcGM2RHJBZ0VEN0dOaTdLRmVlaEFfUTM1OWRNaVFXaHM2VnFDUTVCYjRFMjhBdUxtN2ZnMlhiWjAxR3Nmdm1heVo1U2RhQnZmZkFmLVIzdHFlb0RYb0cwZktzdmdYNUt4M0s2NDhTTUg5S2h0Wkx0cjBzZGlKVjNfa1BxSHRZY2RRVTBNaWtEVEdnMnJ1NloxbGZVZDVFTkHSAeMBQVVfeXFMTktSSXVZQmRIODYtak5RYnJqcDZOTVE3UmxMYmtzWGtIdE9ra3owZkdzSEpEenpNU3VaTThPOUVZMVZ3ajFtU3ZNQXlDZ2F2b3BJWkxGaDF4SUgtUXZNMldBSGQtTWliTHBoMGRHdHk1SFAwRTBXV0JaXy00SU9iSlBIMGxNeDQ5TFg4QnBuM3lmOVFIXzE0d2lZRXoyaU84QVB6RGxISzBtdTNtTU5PQXA2aWEwZ1JwdWZ4ZTJiaDBBYjVjWlVYZWR1eWF1NUJXaXBnanhLREtjOWFYa2hTNUU0bm8?oc=5",
-     "outlet": "This is Money",
-     "date": "2026-12-07T10:41:17+00:00"
-    },
-    {
-     "title": "Lloyds House Price Index | Housing market shows signs of stabilisation as buyer confidence remains fragile",
-     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5SYTJmampXd0ZCSEoxczlkc2JqWkRKYjRXWk0wdXhrWWJBUFhIUmJIak1Fdm1McEVUU2ZfVkdWNzk0dFJBbldJUUJVR01OampjQlR0UkFPRTZtRFpSdDVmZTNrVlF1S3Z2Qlo2THduZktzQQ?oc=5",
-     "outlet": "IFA Magazine",
-     "date": "2026-12-07T10:27:04+00:00"
-    },
-    {
-     "title": "UK house prices edge up in November after four monthly falls - Lloyds",
-     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPeEk1YUE0WnFoRFFLM2RMWnBFd2ludnR6LTJKRXVBczhmd1hCWU0yUHJBLVdhRU9sbmI3V0hXNmNrV3dyUDZoVHNpbm1haWVtUzNVWENGMjIzVWRmZHRTMVZKdUk1VWpDSXFLX1JNRDdaaGllNV9FeWVHR2Q0ME5HV1hhaXduM2VzOElpci1PSDdlcVM0ZkNCQTR6WDYtcTltbE5xUE16YnlfelQ2MXRhMXBDRExEV2t4ekFrSXZvOW96aWVnTUE?oc=5",
-     "outlet": "Mortgage Professional America",
-     "date": "2026-12-07T10:18:03+00:00"
-    },
-    {
-     "title": "UK House Prices: Behind November 2026's Modest Rise",
-     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1MYXYzWFVaX1RlNHlPR01RM3J3RVhZbHBKaThISmtwbzl3Q1hGUllLek90WmZ6TXBFRG9pbThMZHZjalhvZ0hYZ285bVo5Zzc3ejRuaGt1S2Jmc21EbS10Skg5ZmVjWm9nOHd2MVo5UWVhaEJncXJvWVB1aDk2Z9IBgwFBVV95cUxNSnNUb1M0QjFjZjNUbkJLekV5dThrcmExeU4yLWJ4aEhXRFFpZ24wdDRqS0VRUlptX0k3RWlkTDNmTzZMeTFrZDBRX1hOclBzX2dqSUVtcy1fNHRIREtLNGFneXVJeUlEMW10cnVaR08wbVdsLTFLeEFPdHBHSDlJcXlDdw?oc=5",
-     "outlet": "Luxurious Magazine",
-     "date": "2026-12-07T09:53:18+00:00"
+     "title": "Las Vegas home prices lower than last year as November 2025 spike skews comparisons",
+     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNLUpBeTAxN0llUHdwb0hNNFk3WVQybmFMZkJVTUdDalphZnJMZmRSSkxtdU1tU1A2TE1wbHo1S3QtbUl1Wk5ua3NIYVROeXltR1h5YnVidWstamc3TEpOTzVZd1ZWcllNSU84Y1hwU3FBemZWTzdqRy1uRFlERkZoNGQxN3NRUVFtaTU3c0VSbHM4cHM?oc=5",
+     "outlet": "Yahoo Finance",
+     "date": "2026-12-08T13:00:00+00:00"
     }
    ],
    "angle": {
     "n": 1,
-    "case_title": "UK Housing Market Trapped Until 2027?",
-    "hook": "UK house prices nudged up slightly, but banks warn a real recovery is years away.",
-    "why_viewers_care": "Property values and mortgage choices will remain sluggish for UK families looking to buy or sell over the medium term.",
-    "format": "short",
+    "case_title": "Why Falling Home Prices Are Costing Buyers More",
+    "hook": "Home prices are dropping at record speed, but buying a house just got more expensive.",
+    "why_viewers_care": "Lower home prices do not help families when higher borrowing costs keep overall monthly mortgage payments unaffordable.",
+    "format": "both",
     "evergreen": false,
     "verify": [
-     "Lloyds November house price report showing 0.2% rise",
-     "Lloyds forecast of property market sluggishness until mid-2027",
-     "Comparison of late 2026 house prices against 2025 baseline levels"
+     "Home sales falling to the lowest level in over a decade",
+     "Las Vegas median home price dropping 2.7% year-over-year to $476,000",
+     "Las Vegas condo prices falling 13%"
     ],
-    "risk": ""
+    "risk": "Avoid giving personalized real estate or mortgage advice."
    }
   },
   {
    "rank": 2,
-   "score": 44.6,
-   "type": "family_money",
+   "score": 49.5,
+   "type": "markets",
    "outlets": [
-    "FF News",
-    "JournalArta",
-    "NDTV Profit",
-    "NerdWallet",
-    "TaxGuru",
-    "The Motley Fool",
-    "Wisevoter",
-    "Yahoo Finance Singapore"
+    "BBC Business",
+    "Beinsure",
+    "CNBC Top",
+    "Crypto Briefing",
+    "Fortune",
+    "Reuters",
+    "Yahoo Finance",
+    "news.sbs.co.kr"
    ],
    "trend": false,
    "headlines": [
     {
-     "title": "US Credit Card Debt Surges by $9 Billion as Fed Rate Hike Looms",
-     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxObTlnYXFGS2xjQ1I0eXl2Mm9CVlVkdEp4cTZRQVF0aEFDcTJCZWpYTGd2bzNMZDBQX0xhWXNUUUdKem5hQUlzc0Z5M3hXellyb1JwWmpXdW92ZkoyclNMdHh6dk1VM1FPUEpObTV3N1o5eDNBeHh2QnJsalJWaDdFcVh2eENLLUVZazFseDhRa21Bbl84eVJMUmxmcndCTWZDQzdvdHJacmEyLThKVlRnZkYxZw?oc=5",
-     "outlet": "FF News",
-     "date": "2026-12-07T22:09:43+00:00"
+     "title": "Cboe Volatility Index (VIX) eases above 22 as Wall Street awaits December Fed rate decision",
+     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxObmJaNWllV093N29UY2lIUmlRVThrdjhjZW9XZjhUUmFKNVc5MnFIY2ZmSVVCM01HSFVyVmNYS2ZyNUxzeEdjTnR3NnpQVVFPZXJZaWFGTWRpTWpzeVZNakx1TXR3Y3o1dVpKVWZLRE5aQjVCdUhiOTZrWTlFc3BOcldR?oc=5",
+     "outlet": "Beinsure",
+     "date": "2026-12-08T21:58:09+00:00"
+    },
+    {
+     "title": "Wall Street indexes advance as tech rebounds, investors await Fed decision",
+     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOX1FneVpBMk4tTDlmeVlqeWFZRkZfMFBlMnBmUFZlQkZ6cXFpQzRldDBweGVrWVlkYnF6UDA1bHJFbGdWSENkZTFyeDNrVFlqVUlfQXNYMmZwY0ZlVWtFNTYzWHpYUFo3Yy1BYkNJQ1ZpeVNXVVFuVTZXdEc3eWZ3WjV5X0xqRlZuM0FLMlNZMTZqSzVHRGFZR0Ywaw?oc=5",
+     "outlet": "Reuters",
+     "date": "2026-12-08T21:01:40+00:00"
+    },
+    {
+     "title": "5 US States, Including Washington, Ask to Delay Anthropic Index Inclusions Over Volatility Risks to Pension Funds",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9wWDZJdExnTTVIN3dsSXFhWWdfNE82RkhRVjB2QlE4SDMtRUNMME1jNTlHbUpuZk5WYmljeTBCV3pobV85bU54T2lYbDJEckJLYnpiRmN4T2tQbURoR1lldERDNENQMXBUcnJTQV93?oc=5",
+     "outlet": "news.sbs.co.kr",
+     "date": "2026-12-08T19:51:15+00:00"
+    },
+    {
+     "title": "Kalshi and Wall Street are building sports indexes, claiming that hedging helps manage risk",
+     "link": "https://www.cnbc.com/2026/12/08/sports-indexes-kalshi-cme-nba.html",
+     "outlet": "CNBC Top",
+     "date": "2026-12-08T16:48:19+00:00"
+    },
+    {
+     "title": "Wall Street sees only a modest IPO bump in 2027 after a record 2026",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4wU3p2dlVNSmNBOFFueDZ3LWVwb2pmNUR6QjdWbFVoaVZUWmgtZHQwaFhja2FxNW9sRXgwVzBHRnN0N1BLZHBxdTNGbjJnOEtTYlp0dnZ3TEF6cFhVbTctSy1xMmRrNkNkd0kyYQ?oc=5",
+     "outlet": "Crypto Briefing",
+     "date": "2026-12-08T10:47:42+00:00"
+    },
+    {
+     "title": "Wall Street\u2019s 2027 IPO outlook: More deals, no boom",
+     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPYVIzWG9tU0l5bG44Wkw4OThvWEZrelZTaG85bnhCb2N6ZUVmSHRmY3BWT3FNOXBTQkhwUEJFR0Z0NklpOUtwZ2VoTDdDZGpDR0tnbWc5QUtmTnYySVhVQk8yanVmMVRPYjR1UG1xQ1dPT09VS0lEbDBXLUo4d0pEajBtQjJuZw?oc=5",
+     "outlet": "Fortune",
+     "date": "2026-12-08T10:19:00+00:00"
+    },
+    {
+     "title": "Wall Street still can\u2019t price AI after Anthropic\u2019s $81 billion IPO, Brainstorm AI panel says",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPcDZjSEpxcW1DR0RjUzEtN18yTHhxdzlQUzdDZFlTS1lEX0FROHZzcXR5NnlQeFJIb1hNYXYxeWR2ZlpTYkZ0ZU81OV83V1ZJOHlDMnBZWi01SDY2WklhZURKVkdxUlROa3FLdXphamZaeEJQV0hETW9Rd3Y2anJtYThwSVMtOTBHSHV4Tkd1Y0p6ZnBvS2QzcWJ4ZnVCN2lZZlJxVEN6ZzJKV1VmeUxuV0Vjdw?oc=5",
+     "outlet": "Fortune",
+     "date": "2026-12-07T20:39:00+00:00"
+    },
+    {
+     "title": "New 23-hour-a-day Wall Street trading kicks off",
+     "link": "https://www.bbc.co.uk/news/articles/cm7025epy6n3o?at_medium=RSS&at_campaign=rss",
+     "outlet": "BBC Business",
+     "date": "2026-12-07T11:56:44+00:00"
+    }
+   ],
+   "angle": {
+    "n": 2,
+    "case_title": "Wall Street's New 23-Hour Trap for Your Pension",
+    "hook": "Wall Street now trades twenty-three hours a day, but state pensions are waving red flags.",
+    "why_viewers_care": "Pension fund volatility directly threatens the retirement nest eggs of millions of public workers and regular savers.",
+    "format": "short",
+    "evergreen": false,
+    "verify": [
+     "Identity of the 5 US states asking to delay Anthropic index inclusions",
+     "Cboe Volatility Index (VIX) level easing above 22",
+     "Launch details and regulations around 23-hour-a-day Wall Street trading"
+    ],
+    "risk": "Do not give speculative stock trading or index investing advice."
+   }
+  },
+  {
+   "rank": 3,
+   "score": 48.1,
+   "type": "markets",
+   "outlets": [
+    "Coinpedia",
+    "Forbes",
+    "JournalArta",
+    "Morningstar",
+    "Norada Real Estate Investments",
+    "Realtor.com",
+    "The Motley Fool",
+    "WSJ",
+    "Yahoo Finance"
+   ],
+   "trend": false,
+   "headlines": [
+    {
+     "title": "FOMC Meeting Today: FED Expected to Raise Interest Rates by 25 BPS",
+     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPQ0RueDVrTDQteTJEY05MWXY5dEtOZ3BnSWpIZmdHVDVlUXgwd2ZaajBRRG0ybVJHUkdNejItVmU3cFNWRVNoRWZjQjZpNHZKRGFYQ1BwSGNkNE1UREdjblRieDQxYURRc3dvSTB0cko4bnNzTkdTNUEybFJkYU1KQlEwa05zcnZNQUN3T0J4bEg5dlVSSHhSMdIBngFBVV95cUxOMk9Dc0lyVnRGVWlfZFZBeDJzWVA0UjJJWEJlcmttVWxjYTlrVnFLdkNyMlJsNnNBdGdCbno3dExtdGlxOHBldEZuNC0zWl9VMURZS2Njb3pmQjAxbTJkX29Ma0sxSEM2Si1sQnc0aGZMakpSRnNhYnkxc3Y5bmZCRUxEaktuUm1vcEJVc0N6UUx4MUNvSHNGQk5DQnhuUQ?oc=5",
+     "outlet": "Coinpedia",
+     "date": "2026-12-08T19:42:33+00:00"
+    },
+    {
+     "title": "The Fed Could Raise Rates on Dec. 9. Here's What That Has Historically Meant for Silver.",
+     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOSXo1eFBqVXI3aTlRM0QwbnhCTzdaX1BZZkEtak52TkdNRVN3dk1ybkIxVkpELTU5ZGo5LWZNOGQycG5TSGdncEIzTHNoOE5Xbm1uWnVDUWxuaGlrclphaGhiYkx2SkhsLWNsQkpCb0xfRFRxRWZ6ZkR3RFJfcHVrYUpGVUFLMjZnZGNlckRVb2pxZWdyRXdlSXlaeGpRazlzU09Ec0xmcFhsdzhjY191VWlKTHRHS3FyTEJqTGltZjNlUjJoYjgw?oc=5",
+     "outlet": "The Motley Fool",
+     "date": "2026-12-08T19:30:01+00:00"
+    },
+    {
+     "title": "The Fed Will Decide on Interest Rates Tomorrow: Here\u2019s What to Expect",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQMmVoLUR4Tjk3VF85c2FpVFdfWXRDdi1uWW9iWUF1T2dPaGxvajRSRVhHMlBndHJ4U2pPdjRsTjRFVmlJYjdISmNXVDFFbEFmeGc0elNaNmhBbTNjT1VqNEpkS1UxR29SeUVwYmV4cTlMY25xaU5GNHRsMjI1WkgxSXo1Wi1QVzVEcUVDNE84Snl1cEYwV2k3eDhzeXBzdXpf?oc=5",
+     "outlet": "Yahoo Finance",
+     "date": "2026-12-08T19:16:03+00:00"
+    },
+    {
+     "title": "Mortgage Rates Expected to Drop to 6.95% by the End of 2027",
+     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOZGtJdVhUeWJFSnNORVg2Sjk3ZDhETFowSWhldE1mZS1hZ2Rac1UxaTBTbE0zWk9sRzFUSWpCWmJKNzRHek1nel96RFY2ajBBUUpnUlhrM1RuZV9QV0Y3RFJtQVlpdXFQbVUyOElHWmNQUTZXNWp3WnpzYkpRcGNPT2xDb3VZelZ3R2lldWJTdnRyTE0?oc=5",
+     "outlet": "Norada Real Estate Investments",
+     "date": "2026-12-08T17:59:44+00:00"
+    },
+    {
+     "title": "Raising Interest Rates Demonstrates The Fed\u2019s Ignorance Of Inflation",
+     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNR1BMTHJwemRLOEVmY2F2bjlkOVpiTFhqQ3JYbEFGUGNrSGdKLVFOMHZOS1ZFVDEwUlN4Q1V1dXdoTm1qZEk3b0pmVHV6OEhKZ1lsOWpPN1l0WUxoTnM1S3N2eFBYQThHSDZMLVc0cWRpRVdwOE5UTklOMGtqMWZkOU1EaFdULU5VNWl1TjNJOXc4SmJTQlZkNDZQMUtZeWIxWlNTUXpYRUY1NVpmUFFzX1VsYmZIQ2xLcnpfbw?oc=5",
+     "outlet": "Forbes",
+     "date": "2026-12-08T11:00:00+00:00"
+    },
+    {
+     "title": "The Fed Is Set to Raise Rates. The Bigger Question Is by How Much More.",
+     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPVXVOQzRFR1N4UDN2QmdLaTJfUEpTaW5iQ09PMlVaMnhWaGpwLWQzMml2TWREQjNsNE9LQ1VENmR4Mlh4ODJvZHBJYm9FMUNmSm92NW1md2tvSjhrQk5aN2VFb3hIckw1TXBOVDRSVTFoaUxBRGY4VzZpNS1zNzhhZldrOVFUd2RLczZB?oc=5",
+     "outlet": "WSJ",
+     "date": "2026-12-08T10:30:00+00:00"
+    },
+    {
+     "title": "Fed Expected To Hike Interest Rates Despite Trump\u2019s Latest Call for a \u2018Giant\u2019 Cut",
+     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPVUVvUTdCc0VpVWxBeUktNG1VSktJNnNwMExWdjlHRTh6S25iSWNBdVdIdHdTUzI4RTdjeXJfVWwxUk9MZlZ3NzVKZldsc2pIajdIWFpRbG1iZlVRdFIwLVNDeUhZZDFPUEFzQ2hna1NEOS1RNkVrU2xCdFM5c0RxRm1sUmo4V2hxeGRHaTE1RERuVTNxS1UwV3pXOU9yUEhBTUE?oc=5",
+     "outlet": "Realtor.com",
+     "date": "2026-12-08T10:00:00+00:00"
+    },
+    {
+     "title": "Will the ECB Raise Interest Rates Again in 2027?",
+     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPa3g5TmNlQVRXU2luUFdjU0YzdjZsUGVSY3QwWGowYTBXS0treEVsU2VMZlhMRHcxdTZPOEZnYkRkNi1FZjFSMXBKb0hVOFBwLXBNNmNLX0J0ZXE4TlJzX284ZVhHcmNCUFl2a1NRbkZHNjBJM2pKZ0xOQ3BudWRYTGdGdkl3ZXlZVkprWnN3?oc=5",
+     "outlet": "Morningstar",
+     "date": "2026-12-08T06:00:00+00:00"
+    }
+   ],
+   "angle": {
+    "n": 3,
+    "case_title": "The Fed Rate Hike Hitting Your Credit Cards",
+    "hook": "The Fed is poised to hike rates again, quietly raising costs on your credit cards.",
+    "why_viewers_care": "Another rate hike immediately increases the cost of carrying debt on family credit cards and auto loans.",
+    "format": "long 12-18 min",
+    "evergreen": false,
+    "verify": [
+     "Federal Reserve expected 25 basis point rate hike consensus",
+     "Details of Donald Trump's call for a giant rate cut",
+     "Mortgage rate forecast projecting a drop to 6.95% by end of 2027"
+    ],
+    "risk": "Maintain strict political neutrality regarding pressure on the central bank."
+   }
+  },
+  {
+   "rank": 4,
+   "score": 46.4,
+   "type": "billionaire",
+   "outlets": [
+    "24/7 Wall St.",
+    "Disruption Banking",
+    "FF News",
+    "Wisevoter",
+    "Yahoo Finance"
+   ],
+   "trend": false,
+   "headlines": [
+    {
+     "title": "Landlords' Eviction Moratorium Lawsuit Against U.S. Heads Toward Settlement Near $1 Billion",
+     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQSWJzN2xkMV9HakQzeFVJRU9UOUZITmE1cWFsdzFNS0ZtV2V5WEJrR3FBeG9vbThzOGRrOVVNSDFzbzNzX185U0ZrUjNtVFFyOVZ6aHlNOFNFd2dOSHZGSWJSMTIyeWhKMGRhVXB6ZlZtT2YzX1IyN1dJQnptV01PTjRDYVo3VnpkUEMyeWpNOHNVc2pw?oc=5",
+     "outlet": "Wisevoter",
+     "date": "2026-12-08T21:26:00+00:00"
+    },
+    {
+     "title": "Anthropic Pays Bloomsbury \u00a37.2 Million in Record $1.5 Billion Copyright Settlement",
+     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQQzlRX0M1YXVCSjZSUEFOX2hSVWhtbWxXeGRmWjNsYVdXbzd2ckxJemdJSnF2NWF0aEF0b1ZNQVJCMXFYNmc2OXBRVGk3d3IyNXlnc2laZGd3NElIUlpXRUl5d200dXBJT1pjU2pCVllMVGJOQ09uNk9nblhhY1dPTXBaRkpyb0c0ek91UXltNVNCU0Y3aW9ERw?oc=5",
+     "outlet": "Yahoo Finance",
+     "date": "2026-12-08T18:39:58+00:00"
+    },
+    {
+     "title": "PhonePe Revives $1 Billion Secondary IPO as Walmart Prepares Partial Exit",
+     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOVS1BeGE1eGs3cGM4UVVLcUZ1ZkpUeHVtM0xSWGhXaTdFRHZEWVV0M0pMODBVNWdOVEpqdVdmb3JmVG54YmJVbERYNHphWHNxVDk2NmNsRUVwYWlfU2hRWVAyRlI5cjBVQkx4bHg0dG1pSmFISU9mbEczMTNaU0dFX2g2a3FtY0hqTlhWSHZabjlLMkQ0czU2YWhELURCRlhmWEdta2xBOGM2T2hGbzE2cjl6ZVNEeHloTXc?oc=5",
+     "outlet": "Disruption Banking",
+     "date": "2026-12-08T13:34:46+00:00"
+    },
+    {
+     "title": "Copying Billionaires, He Borrows $500,000 Against $1 Million of One Tech Stock at 68. If It Plunges 60% Overnight, the Lender Can Sue Him for $100,000 but Can't Touch His $3,100 Social Security Check",
+     "link": "https://news.google.com/rss/articles/CBMi7wJBVV95cUxOUFFYSS1IVlhHcS01R3F2M3B3VG1qZ2l2Njc3b2xMaE13QVFROG9RbWY4VlFpS212SElJVDBSTzRkcElzT29ybmRLLVB2aEpwNVFPWmgwTEpsUUpnZWltbHU2QWEyNlh0RV90UDYzQ2hNMDVyX0hLTF90dEYtc1ZHUC1VMXljc1IzZEwxN2hnQ3Y3dDhNbXVseHhfYW10a2lXVnZEZmpxV2xPSTk4LWttNEc3cHhiSEFjNm8xa1pJdndhV3lBT1pDakpZNTU0Ymc0aGloeWNYWlcwbFlkUEE2QWZzVXJaRjVkQlFWMXBKTGJnQ1MzejhRa2UyM21jMkMxSVdEek1mdHplTGRYVlRham51MmVGTHBWbTJIWGx0bUxjbHV0LWJYT19fYi13eVRvdmZFTGJtNXY2R0p4VG1ZTzdGU2pHODBEaWp4OE1EdXhENllOaGR4YjhOcVFXNU1sOG14VFc0ZnZJeERmbkp3?oc=5",
+     "outlet": "24/7 Wall St.",
+     "date": "2026-12-08T10:05:00+00:00"
     },
     {
      "title": "U.S. Credit Card Debt Rises $9 Billion in Q3",
      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNQzljb1ZlT214UzVqME9QSzRNV3p1YmhoRVAzNXZKbjB3dUVpdEhiRFJ1LTJGeklmRWFzNjcyV2pKQ08wazRPd1B2Wmw0d21DdmFnVV81bWhIZkFPZDJUdjhWMWZmTkNXRG5LbUVUdDVFYnZCbHJUUTltSEx0LW1semRfZGREX2R4?oc=5",
      "outlet": "Wisevoter",
      "date": "2026-12-07T22:09:00+00:00"
-    },
-    {
-     "title": "Chexy: Is It Worth It for Paying Bills by Credit Card?",
-     "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE43Q2NPUjZaR1k2V2x5RGFScWpFMTBYcHZLckZIQ3BidFJOdE92Y2pyTWZ1MGFNQkplWldpQXR1WkRaQWtxRl9YN2d0TW5xSWw1YXlFVmxnNnRPTUdITXhVaWhLWVBCOTI1ZWZpSmZpR181X2FTd01qZg?oc=5",
-     "outlet": "NerdWallet",
-     "date": "2026-12-07T17:15:59+00:00"
-    },
-    {
-     "title": "Standard Asset Provisions, Credit Card Bad Debts and ESOP Expenses Allowed: ITAT Mumbai",
-     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOdFNENlFlRFFIYXh0RTNhY1dMQmRPWnNjamZ6U1ptcFhvMnQyMUZ0OFdkX3hyaVRTelJiXy1DSkZDWmJHb1ZHZjNGNUhCMGdpV3dKa09FbXN3OVM1ZGR0al84cXlIeDNjbzVtM0U2SjFJLWZjdDZnNG5HRGlrNkx2QkoycVVuaHZPSjVJZHpXNWpRMXJ0VEdZdkZ5em55aF8tZUZ3Z3FKVkRTNXgzc2hpTkgtZy1STXM?oc=5",
-     "outlet": "TaxGuru",
-     "date": "2026-12-07T16:59:27+00:00"
-    },
-    {
-     "title": "Fed Expected to Raise Rates, Adding to Credit Card Debt Costs",
-     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNbm1lcFFOVHdaMHU4WlNuSUdZR1VjMWRmYnRxQi1RNllJSWtIZEZoMFJxcUQ1aE5tRzUzZE5xcFFyVlMxTkpxMHVIQUt5Nk83T21KMDkxaGp5VUdvTnd2WkpyczFDN0psRjNvd1VjYXZCSm0tUFVZRkQyQ3NPWUVnYnBhS1N0VnJHTmt3aHl3ZU50MEk?oc=5",
-     "outlet": "JournalArta",
-     "date": "2026-12-07T14:16:24+00:00"
-    },
-    {
-     "title": "Best Credit Card for People Paying Off Debt: December 2026",
-     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNM2ZITF9Gd2QwZTVwcXNfQ3huYWRRbjRpdl94bzkzd0RfRzNPNUxQdUNyeDdNbjA0TkxaRGxiX3dwMW0zSERoYWd5U3VGMGU3RUR2cUl4VDFUVDlub2lOUTNQNThtQ2ROclZqd2lBSk1DSXk1bExUN1hVVy1lRndMQjdoVlE5YjhONk9HSzNZR0xhenVLMTR5VF92clRtaGVjVElMdDJPbXVtbk0?oc=5",
-     "outlet": "The Motley Fool",
-     "date": "2026-12-07T12:03:17+00:00"
-    },
-    {
-     "title": "September UK Credit Card Data Will Ring Alarm Bells for Risk Teams Ahead of Festive Season",
-     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQZTBNZXZmdS04MGJFT2I5NXgxS1AyZGQyMFdoVzNBWFhRakJyZEJIZHpORXJKMHpudEdjMFNtTm5MUlhfN1ZsU1FfdnFfajRyTVZqbDVOTlZCMEtNZVFJWlBDdWtGY2ZaRGJBRjRMZ3NZRlFaS3BJUzdfTDhqdWFXVWdVaDc?oc=5",
-     "outlet": "Yahoo Finance Singapore",
-     "date": "2026-12-07T09:00:00+00:00"
     },
     {
      "title": "WalletHub Projects $15 Billion Surge in U.S. Credit Card Debt for Q3 2026",
@@ -152,608 +296,591 @@
     }
    ],
    "angle": {
-    "n": 2,
-    "case_title": "Why Your Credit Card Balance Is Getting Deadlier",
-    "hook": "Central bank rate hikes are quietly pushing consumer credit card interest and debt costs to dangerous levels.",
-    "why_viewers_care": "Higher benchmark interest rates immediately raise monthly minimum payments and interest charges on everyday family debt.",
-    "format": "both",
+    "n": 4,
+    "case_title": "The Billionaire Borrowing Hack That Traps Regular Folks",
+    "hook": "Borrowing against stocks works for billionaires, but a 60% drop could wipe out your savings.",
+    "why_viewers_care": "Copying high-risk billionaire leverage strategies can trigger devastating margin calls on regular household savings.",
+    "format": "long 12-18 min",
     "evergreen": true,
     "verify": [
-     "Federal Reserve interest rate hike announcement details",
-     "September UK credit card delinquency risk statistics",
-     "Chexy transaction fees for paying bills via credit cards"
+     "U.S. credit card debt rising $9 billion in Q3",
+     "Legal protections for Social Security benefits against unsecured lender lawsuits",
+     "Landlords' eviction moratorium lawsuit settlement figure approaching $1 billion"
     ],
-    "risk": "Avoid providing personalized financial advice or specific balance transfer suggestions."
+    "risk": "Do not frame leverage against stock portfolios as financial advice."
    }
   },
   {
-   "rank": 3,
-   "score": 42.9,
-   "type": "company_story",
+   "rank": 5,
+   "score": 45.3,
+   "type": "scam",
    "outlets": [
-    "BBC Business",
+    "Adgully",
+    "Arise News",
+    "BigGo Finance",
     "CNBC Top",
-    "Electrek",
-    "FXStreet",
-    "Livemint",
-    "MarketWatch",
-    "Moneycontrol.com",
-    "NDTV Profit",
-    "The Korea Daily",
+    "Facebook",
+    "Gazeta Express",
+    "Operativ M\u0259lumat M\u0259rk\u0259zi",
+    "The Coin Republic",
+    "The Cryptonomist",
     "TradingView"
    ],
    "trend": false,
    "headlines": [
     {
-     "title": "SpaceX and Tesla terminate merger talks after valuation clash",
-     "link": "https://www.cnbc.com/2026/12/07/spacex-and-tesla-terminate-merger-talks.html",
+     "title": "New York Times sues Musk's SpaceXSI for copyright infringement over AI training",
+     "link": "https://www.cnbc.com/2026/12/08/new-york-times-sues-spacexsi-for-copyright-infringement-over-ai-training.html",
      "outlet": "CNBC Top",
-     "date": "2026-12-07T21:44:32+00:00"
+     "date": "2026-12-08T20:50:50+00:00"
     },
     {
-     "title": "Tesla\u2019s stock slides as SpaceX merger talks are called off, but one analyst sees a \u2018silver lining\u2019",
-     "link": "https://www.marketwatch.com/story/teslas-stock-slides-as-spacex-merger-talks-are-called-off-f67d7d6a?mod=mw_rss_topstories",
-     "outlet": "MarketWatch",
-     "date": "2026-12-07T21:20:00+00:00"
+     "title": "The New York Times. . The Trump administration has secretly used more than $300 million in settlement payments from TikTok and other defendants in federal lawsuits to pay for the president\u2019s makeover of Washington.\n\nVice President JD Vance defended the Trump administration\u2019s use of the settlement money on construction projects. Our reporters explain how using the money this way fails to address harms to settlement victims and bypasses congressional oversight.\n\nVideo by Patricia Sulbar\u00e1n/The New York Times.",
+     "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPYjNBMmJydXVfNWhKOVBDY2EycXlUSWFiNDFDUnRQNTlwaXFtQ0lUeVV5T0twcF9FRGdRdWZ0NWMyUENyNTVSZkJxMU5KVnk5UmtabHVqTmdLV2F0d2NfOWdNaDhlaFBiMTFfUldFdmFvMm1ISVBWNk1ndlFjR29tdVA0VHZHbkZyRi1TdGFxd0VHOENqN2VUOGp6UlRrODBsYXdYUHFHdHpsbHB6RkpncHlBOTFfSzEyLVppVUIzMlBWWnpXbVprTExuR2FBMlM3eU9MYQ?oc=5",
+     "outlet": "Facebook",
+     "date": "2026-12-08T18:00:33+00:00"
     },
     {
-     "title": "Is Tesla stock still worth owning as SpaceX merger talks collapse?",
-     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNbjFYemJyejRsTjJsM3dreXFudkFHNXRtbnlsQllud3UxVTBFcTJISVdCbVB3VllvdHRxMndXQUNvUjJUQlUzNHhsM1p0b1ZTdkZoRjVqQmNYNkFBanJzVENNeGYzN0xiVTlIOXRHSEtmeUh0X1lhRzNEdnBsX0FTcE5ESlJwbDZkVm5GSHQwM2podlFacW53LVY0ZU9PLV9UZXM5VmwxeVdRTmF1OVRoZUVnQnJfcnBtVEV5dzJOdw?oc=5",
+     "title": "New York Times Lawsuit SpaceX Over Grok AI Copyright Use",
+     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE95dGdwa0ctYldUWTNlcVg5UEV1WHFQSzVxS2JYRFJudFZfYS1pS21rSUdLLVNGenM2SXZIcjhacGpONFNRZE1QMWpwZ2NNM3VBZjJuX01ubVpPQ0VhcWpyYWFURzR6NmtPNFkyUTJUY3hQYndFak1F?oc=5",
+     "outlet": "The Cryptonomist",
+     "date": "2026-12-08T15:38:16+00:00"
+    },
+    {
+     "title": "SpaceX Stock Price Jumps Nearly 2% Premarket Despite New York Times Lawsuit",
+     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNbEZ6Z3Y4X3pCVklibVhwVGd0dF9HVXI2bkxTNjBYd1VsODYyNEl4TVBoeDNVdWR2SURJNEkteVl1Y201UzU2TjZ2V09vRjY5eUduSm1XY3UzQWd2U2k5Sk9Pdm1lRDA4bzhrNjZMMDdJblJWYmhkTjlkTllzaWNIajhidWQzYVlubFg5UHB5UzhSVHdXQ1hFTDBVRUctelBhQzJ4Z1AxbVFsMGc0eEFpYkN30gG3AUFVX3lxTFB1bHF5WXdSV0U2eE1FaXA3MzZVR2hKUDZqRnNwTjZnZ3pJQ2dBUlJpUU9TaUhEYmpxRko2WEFTOEpFQmlUYW1LdDJEVjJ1a0NiMFB3b3NFWkUyWjVJM3VBNUFOT1RfT1RHYmxCeHFid3N4M2Uxbm9fSGotVFBwUWt6ZFhRYkI0MjNid1hqdDcxVk5BV3RuZnAza3dzeTRkNTRYWmNIdENfVC1fdlRRZlY1OG5MNjdIaw?oc=5",
+     "outlet": "The Coin Republic",
+     "date": "2026-12-08T15:15:18+00:00"
+    },
+    {
+     "title": "The Trump administration has secretly used more than $300 million in settlement payments from TikTok and other defendants in federal lawsuits to pay for the president\u2019s makeover of Washington. \n\nVice President JD Vance defended the Trump administration\u2019s use of the settlement money on beautification projects. But our reporter explains why that may be unconstitutional.\n\nVideo by Patricia Sulbar\u00e1n/The New York Times.",
+     "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNRVg1cXVwU2stNEp3V2RwanlkU3luVl9UV0lTUGp3U3pUZXU3VXlobWc4c1JQR3QyampqWV9Fdk4zVjAzLTBjZ2RDc0JIRVZyci0tN2JFck5rSmJwUzFENmN3NVZYUUVQd19hLWF3R1FBWkQ3TXBjWXdLOEpTaTFvODJsb2FsZ21zeWJ0MkFUN0g1M1FYSHhfS2tGbkI2TEx4OXh1akYzQlJjTVc2bGhQSm5TTTlaMEtUQkFJQlFjYjk0YS1QMVo2Rk1GbWlFakYzcWtz?oc=5",
+     "outlet": "Facebook",
+     "date": "2026-12-08T14:01:27+00:00"
+    },
+    {
+     "title": "Musk's SpaceXSI sued by NYT over alleged copyright misuse to train Grok",
+     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOMjZ6V3NVQm1adGVVQkZnREVnYm9SN0NCcW1kSlA0RzE4SEtvTnk1ZTlzZEs2djg0dzJKb3FoeDU3bVBMcVhEY1gxcmlPUUZpMTVwVFVqcEUxR3dpY2V0dUkzYnlKTUxvaXVKcG1yMlI0WWRQdDNzUl9XaWRfVjVrdkR1RlNJRlV4bGVXUmtmeTRnd1JRclRXTFJoYWt1S1k2TlVLeldwenZ1UE1FaC1mSjRVQ0tkS3dEd0JMeTBiMHlRZXl4OEZn?oc=5",
      "outlet": "TradingView",
-     "date": "2026-12-07T15:28:16+00:00"
+     "date": "2026-12-08T12:20:41+00:00"
     },
     {
-     "title": "Tesla stock crashes 12% as SpaceX merger talks collapse",
-     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxONmZhbzNYbXFlOS01SV8xNDZpRG9zXzBWMFF2V1lyc3hqTnRjb0VZNzZIbEcxcEpERWtYVmExcW5UeV94aEJXLTBGNGgwcVJpWmJtWWQ5UXdrVlktY2paSWd1dVhqNFVHaWxRSDg0a0FCd0FpM0l6NHhaUkdEMVFEWkNQTkhPWVV1Y0JkZEZyWXFBcnV4UndjVE1Yd3VIUQ?oc=5",
-     "outlet": "FXStreet",
-     "date": "2026-12-07T15:12:44+00:00"
+     "title": "New York Times sues SpaceX for billions over Grok copyright claims",
+     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQNFdtNVBoZWFWeC1LNl9LTzFqZ0dnYVpvZUh6YkoxT2FBd3FXT1dEMnRseDh5aTZLLUVFSG5HMWN3aXE0Yzh6eEp3dXY5V2dRVEVDOGNoWlduYnF0S0ZvTEdpXzFaVzJqaHlDeEMxZE8zOWFXV2lCQXFualdmdjJkTTlndFh0M05WZTB6Q2pNQmVZUXYwOFlKSWRMZVZmV2poQ0VN?oc=5",
+     "outlet": "Adgully",
+     "date": "2026-12-08T11:48:00+00:00"
     },
     {
-     "title": "Elon Musk's Tesla and SpaceX call off talks over mega-merger",
-     "link": "https://www.bbc.co.uk/news/articles/cmq5v9qpz638o?at_medium=RSS&at_campaign=rss",
-     "outlet": "BBC Business",
-     "date": "2026-12-07T14:50:45+00:00"
-    },
-    {
-     "title": "Tesla shares crash 12%, SpaceX drops 2.9% after merger deal falls through",
-     "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNZnFsRjhYVDhsSmcyeUhTcXpuZHMyRzFlYkxtRC1lV2RCV3M5VThnaVNlSzEtLXlJdEpLbm55eE5ESEw2QWFVcmllUDBjMzVjekNScVQwWUpzWldmeE43UDhWQUwxaUw1NkctZ0xJSmpLUkhuT3k1UGJfSE9uc0h2OXUwWjhLdG5IYmhOQVpiVWk3aFRZQ2lTbHE1Tlp0MlgzamZENDFOWGExRmZnV00wWWVWMkJZNVJzMUtzS1hJYUpTTUpwNFlGVEcyV21zM3ItNE9oenhjRks?oc=5",
-     "outlet": "Moneycontrol.com",
-     "date": "2026-12-07T14:47:54+00:00"
-    },
-    {
-     "title": "Tesla SpaceX merger \u2014 Talks Collapse Resulting in Over 9% Stock Drop",
-     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBzWmlxTXZzZ0JieFZFSjRkVklVU0hJSmVPTURBY2F5Q3JiUFhxdDR1NGpZLURUSzFDWnduUlRXTzFrSU03VUwzTU1PS3ZjcWMzdDZIUHlQcEFqN3FhblB0UHAweWF5cUdfTjlyeGJB?oc=5",
-     "outlet": "The Korea Daily",
-     "date": "2026-12-07T14:39:47+00:00"
-    },
-    {
-     "title": "Tesla (TSLA) stock crashes 10% as SpaceX merger talks collapse",
-     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQLVY1MFZCYWVkYkdvd2NIOWk1ZTdvR3hseEhzOU9xbHVHWUwwc1JJanBCY00ySXY4Q0ZWWmhzazJXNjQ3V1NEeEc3SW5TSF8zQXk1M0ZOeDM5U2gwS0tyUWdaSVhCcDFWRmF4RjFpbkV3Sl9VRDVyUDNFaXNTREk5NUxTN3gyOTA?oc=5",
-     "outlet": "Electrek",
-     "date": "2026-12-07T14:27:00+00:00"
-    }
-   ],
-   "angle": {
-    "n": 3,
-    "case_title": "Inside the $20B Tesla-SpaceX Deal Collapse",
-    "hook": "Elon Musk's massive mega-merger between Tesla and SpaceX just collapsed, wiping billions off Tesla stock.",
-    "why_viewers_care": "Everyday retail investors holding Tesla stock or index funds face sudden portfolio volatility from corporate strategy shifts.",
-    "format": "long 12-18 min",
-    "evergreen": false,
-    "verify": [
-     "Tesla's regulatory disclosures regarding SpaceX merger termination",
-     "Valuation figures cited during the SpaceX-Tesla negotiations",
-     "Tesla's precise stock price percentage drop after the deal collapsed"
-    ],
-    "risk": "Avoid speculative commentary on executive motives outside public filings."
-   }
-  },
-  {
-   "rank": 4,
-   "score": 37.4,
-   "type": "company_story",
-   "outlets": [
-    "BigGo Finance",
-    "Drapers",
-    "Investing.com",
-    "L\u2019Express Franchise",
-    "Reuters",
-    "SGB Media Online",
-    "Sports Business Journal",
-    "The Lufkin Daily News",
-    "finchannel"
-   ],
-   "trend": false,
-   "headlines": [
-    {
-     "title": "Authentic Brands eyes $25B-$30B valuation in IPO listing",
-     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNZThaMEV0TS0tUXByZzFwdHh5YnhpWFAtOUZMOENlN3VfeXZocE5BWWhLYWdxWlQ3QTk0U1R6b2hWS2ZDZHFxQV9fOVVPUW1EeHlxcGIwV0ZIb2FuRWhmU21jTWhSY0lhUVZEUWJKRXRKakY5MHJxU3ZxVHpzWWI2YjZXRGRaUDZkYUhhVVVIcm0yN1JxX2VYZVNMM2ZuLTdlRm82YjBGeUVqNjl2bmRyNTJlTQ?oc=5",
-     "outlet": "Sports Business Journal",
-     "date": "2026-12-07T19:28:42+00:00"
-    },
-    {
-     "title": "Beckham Partner Authentic Brands Group Revives New York IPO, Valuation Seen at Up to $30 Billion",
-     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4wdE5SNHh4b1Vra2JyemozY0NFWGphOFAtYmFDNXNLQUNleW9ycFBBa3AtSGZyYWlGalFWQWU1VDNVSXFaS2lsLUNKVjdYS0xmc3pyVUoza0U4bzJRbmRZT0RCd25Fa0pNRE4tcF9USnpCY0hkdHc?oc=5",
-     "outlet": "BigGo Finance",
-     "date": "2026-12-07T19:25:00+00:00"
-    },
-    {
-     "title": "Authentic Brands lines up banks for New York IPO, Sky News reports",
-     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOVUhfblpfZF8tSVVaYjBlNzgtNndKN3ctakNGRTJ6VkxmUGFHMW1XMGMzTDZ6TzRScFlNV2hsd1M5UXhzMVBjODg2Umc0NUN4U0RidUFONEI0WWZtMW0xNFlDTXJ4VnpKek0wVlBTMDl6dVg4RkFOV1RxV0NrejlhdWVqa2dPa2F5ZHo0WEJURmFfSktPTFNwNlFIci1lTTJNWDJ0V29uQVVFZTFTeE5VWTdXcWtXUlpq?oc=5",
-     "outlet": "Reuters",
-     "date": "2026-12-07T19:12:49+00:00"
-    },
-    {
-     "title": "Authentic Brands lines up banks for New York IPO, Sky News reports (Dec 6) By Reuters",
-     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPYWplV3VqX2c3cWZRNllhSUJIWF9BeE1YYmMwNW1hU3Zsbm85ZmZTU2VqdlcydXdmOUtiei1fcE43OUlld0tJdXpWNGZkWkk1TnBBU1dtcmU0aktsLXRMT2w2UlpLVzJzYmxhVko4dzY5UDBsM3dVYVVyY0phSG5CWUFxUktjZFNyUVVlRTZ5WXhFNUViRTFxVnhMUE8tR19KbXRmQWNtMC14RzNQdU9fZGFISTBfanMxbVE4MlVfUFNjM2xIdVhr?oc=5",
-     "outlet": "Investing.com",
-     "date": "2026-12-07T19:02:34+00:00"
-    },
-    {
-     "title": "Authentic Brands lines up banks for New York IPO, Sky News reports (Dec 6)",
-     "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQdERBWDRKQXEtSGV2S0RDRjFxcnFMS0ZpRVphWTRYazBqdXl1MjlHam1OXzMxRzZWN0RLcGNmQXJhSmRZRVN3Z3hjUUhYLUU2RU5ZemlFRDBsLTBMZWtJOFJRc2RGQlk4bTZsa1hSbXZ0X2hISEVVc3dnRG1iZ19KUC1tV19hNmN1RkdITDFoTWNzVWNURS13ang0RWItQU9oU3ktcHBoWVQ0UW5BMXpqM0o0cEZ1ekJibWpSc0M1eTRrMVBLckFQWWZrU1FuUndiMVhYVWlEZ2JMU2pLQi0yNmluNU9KQVN6RndIZjdtUnctWUd3UzJWcVE0OHBqSllP?oc=5",
-     "outlet": "The Lufkin Daily News",
-     "date": "2026-12-07T18:53:47+00:00"
-    },
-    {
-     "title": "Authentic Brands Group Eyes NYSE IPO at $25-30B Valuation",
-     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOQnJDSGMzbGd2d3g1aVpfN2lOamNmaGhUQlI1Q0syZjhNMXdzOFFTTncwOURvZDMtRjlfWjlxX0xoZ3h0ZDItNTF6V0dRQU5vMXpTdXBWb1loZnZId3h5OWNlanBiSmVUTVptMzdRVnhrazdqSjluNkdnUklpa2N0Wmcta2NPZw?oc=5",
-     "outlet": "L\u2019Express Franchise",
-     "date": "2026-12-07T14:54:23+00:00"
-    },
-    {
-     "title": "Authentic Brands Group in talks for New York IPO",
-     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNX2NxTUtJZEhValdHMV9xamtiYkxVeDMwT2JrQUMyNjdDRER3aVdXdzRzY1FXZUVaTF9KVUZvYTFrMXc3ckdlcFc2bnRzSXJEb1hFdGNaQndhNk82NXhvclpmNm9CM0JLbXRYYjc2UGxLeEcydkFzb3dGQ3ZTTnZjOVpnNkN6MWptdnBV?oc=5",
-     "outlet": "Drapers",
-     "date": "2026-12-07T12:34:46+00:00"
-    },
-    {
-     "title": "EXEC: Authentic Brands Group Reportedly Nears IPO Preparations, Eyes $30B Valuation",
-     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQM0MzbVVvYWhXRHhLT3JqQkN1V2ZIb1IxNzJFUzRkcG84RUlDRHdyc1JOMFJFcnZmRFJvdzViNk1OTmVUVVdkT0RLeHlyV0VPQloyd2xsOXpBdERFeDM0dElRYWZQQjg2ZGtDRmlMeVVfZW9wZEp3amt0MEtKTGhxQ3l0d1NrWjdFQjU0eFlQOTFCUDVhZjFUbnVLOVRpbnJNUjEyZmo0TDI5alhpOU9Z?oc=5",
-     "outlet": "SGB Media Online",
-     "date": "2026-12-07T12:11:55+00:00"
-    }
-   ],
-   "angle": {
-    "n": 4,
-    "case_title": "The $30 Billion Empire Buying Up Retail Brands",
-    "hook": "The secret brand powerhouse behind huge high-street stores is preparing a massive $30 billion Wall Street debut.",
-    "why_viewers_care": "Private equity consolidation dictates which household retail brands survive and how pricing changes for high-street shoppers.",
-    "format": "long 12-18 min",
-    "evergreen": true,
-    "verify": [
-     "Authentic Brands Group S-1 IPO filing status with the SEC",
-     "Targeted valuation range of $25 billion to $30 billion",
-     "Underwriting financial institutions reported by Sky News"
-    ],
-    "risk": ""
-   }
-  },
-  {
-   "rank": 5,
-   "score": 35.5,
-   "type": "scam",
-   "outlets": [
-    "24/7 Wall St.",
-    "AMAC \u2014 The Association of Mature American Citizens",
-    "Mike Bolhuis Specialised Security Services",
-    "TaiyangNews",
-    "Yahoo News Singapore"
-   ],
-   "trend": false,
-   "headlines": [
-    {
-     "title": "Social Security Faces 2032 Insolvency\u2014But It's No Ponzi Scheme",
-     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQWW9fSFVaY3hQS0N0bnRvN1NzTWdFa2dGMlpDdVUtc0VSa0JXcmxHUXBmcGpKSEwxVXJoOGItN0xRdW5fMmliMWdKbTlNM0hVVmxQcm1ieEJyT1hFdjl5NmtLdUJ5X1VTeXh0RlNBYmJVTlpDYkVUcWFCY3FDbEM2LUVwMnRfd0dXbl9ONkdIcF80d1ZHTkE?oc=5",
-     "outlet": "AMAC \u2014 The Association of Mature American Citizens",
-     "date": "2026-12-07T16:48:06+00:00"
-    },
-    {
-     "title": "PROJECT: PUBLIC WARNING - A & HIVE SUSPECTED PONZI SCHEME",
-     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQUjFjODNpUV9uOXlFMmJSd2hNUjljRjQwVXZfcXNwQ0lYOUtYMUx0MEc3MS1jNWdpRmN6N0FmNlJKaGp5LU9KMDJvRVR2dTNlV0w1VVJaS1dVWW5uYVJKRHF4ZnVkN1NRZi13eHpLRENxUTlNUS1JYzhrOW5DbFVaeTAzZGhuQ0VWeG5LdndaTFA?oc=5",
-     "outlet": "Mike Bolhuis Specialised Security Services",
-     "date": "2026-12-07T12:53:53+00:00"
-    },
-    {
-     "title": "OPES Solar Mobility Faces Insolvency; Enerside Enters Liquidation",
-     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOa09aLURnNGdZTi1CNUZ6TnNiNTRUc0JIcGdQUzRJZ1VVNnJvazc3dGE2NkNGSVoyVnV0bXVqWWVzVUswS2JvMjZGQnJ5TExwTmtPQ0V5dEZxYTNoOEVmbTFFa05DbEU3Q2szLUhnQTBOeHlVYmp5N0lsUjlmblJFUVMyX1A0YTR3ZUc0UE9CZUhhNDZDUmJ0UnpmenQ5Mjg?oc=5",
-     "outlet": "TaiyangNews",
-     "date": "2026-12-07T11:06:31+00:00"
-    },
-    {
-     "title": "He Lost $400,000 in the Ponzi Scheme That Burned an NFL Star. The Star Has a Contract to Fall Back On. He Has the Social Security He Claimed at 62, and Three Years Back at Work Will Shrink His \"Permanent\" 30% Cut to 13%",
-     "link": "https://news.google.com/rss/articles/CBMi9wJBVV95cUxNMWZQUDNLRzIyeWtLZEN5dGhzT0RVcUE5QVVaQmZJc3hNS25POVJHSFFjeWNqdktkdHNjWW9FbHJ0ZFB0V1FzQjAyTjQxc045Ynl5by03M1BiQ1lXeEdjMVJ5bHRXRkpOV3dqUlYyLWtkd0F0eF9lSFBNUm1OV3JrWFpmbjB6ZUs1OXBCUXNJM0JLakxYOFBGU3BvcDZjaE1tZXJVNXBBVUFaaEcyZURsZGpDTEVfdTBaYmxmdTRnS3VMY2c5WmtBNmhVV1huZGlXS0hpZk5icnhDdjdBMnA4eEk0TmR1OHFxamRoWnVrU1NzU3RvMHQ4TDVOSUxhcmdHR01WMVpMRC1mVXYzVk5tTGdETmo4enhyY0NQRmk4UFhzeENsRmFtbkphTjdiS0c0bVNMZlpUSDFoSV9wLWVpNG5fajg5cV9MN3llckd1bEpGWG5zekZNX2NBa1ZseFBGaFBYS1NuREpMdG1FNmQwQW9kNDVRZkk?oc=5",
-     "outlet": "24/7 Wall St.",
-     "date": "2026-12-07T10:02:00+00:00"
-    },
-    {
-     "title": "GOP Senator Faces Social Security Backlash After Doubling Down On \u2018Ponzi Scheme\u2019 Claim",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE02c1BkZHV3R001ejJ5bVlmWnJMOVhSUmpaNWZpTzBWWkdLbHk0d2FNV2tsMWRrd0hhZVB6U2kzejlKUkVHMDhIeVVIRkR5S0ktVE5xRGZUWnlvcFFEY0RMV1NhM3VySzZMd3poTEdVS0N0OXVZSjNaRnlSNkpMZjg?oc=5",
-     "outlet": "Yahoo News Singapore",
-     "date": "2026-12-06T04:25:00+00:00"
+     "title": "New York Times sues Elon Musk's company, seeks billions of dollars for using articles without permission",
+     "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQYUlVeS1LSHU5dko3Y3duN3FtUy1udXVwRjgxampqRnRqVzRyYXctN1JldXlpTGphdWl3VklCSG84QURQSUxMRjNTWlpFN3ZmNXhpdnI4a1UxM3RzT3ZTd2VtTzhDR3dvc0VxcURaNXEwajNWQk9KR2o1SWJlRkJFMXNpUFU3MHEzTnZnLXdVQ3hJSk9nQ1lFZVlsQ19wYnZZS1pYcHgxak1uc2IwWlVXVkFyN1NtcU9ucTlHejJBVjNwYUg3aHl1OF9Eb2hvNGNoZExyYnJjV0txMy13R0x5VXJ5a3hldw?oc=5",
+     "outlet": "Gazeta Express",
+     "date": "2026-12-08T10:04:00+00:00"
     }
    ],
    "angle": {
     "n": 5,
-    "case_title": "Is Social Security Actually a Ponzi Scheme?",
-    "hook": "Politicians are calling Social Security a Ponzi scheme, but what does the math actually say for future retirees?",
-    "why_viewers_care": "Working families reliant on state retirement safety nets face uncertainty over projected benefit cuts and funding shortfalls.",
-    "format": "both",
-    "evergreen": true,
+    "case_title": "The Billion-Dollar Lawsuit Threatening Elon's AI",
+    "hook": "The New York Times is suing Elon Musk for billions over how Grok trains on news.",
+    "why_viewers_care": "Massive copyright payouts could push the cost of everyday AI software and consumer subscriptions significantly higher.",
+    "format": "short",
+    "evergreen": false,
     "verify": [
-     "Social Security Administration Trust Fund insolvency timeline (2032)",
-     "GOP Senator's public statements regarding Social Security funding model",
-     "Court details of the $400,000 loss in the NFL star Ponzi scheme"
+     "Exact damages figure sought in The New York Times lawsuit",
+     "Specific allegations regarding Grok AI training data sources",
+     "Legal naming of SpaceXSI versus xAI in court filings"
     ],
-    "risk": "Maintain politically neutral tone; present verified accounting facts on safety net funding."
+    "risk": "Cover active litigation strictly as unproven allegations."
    }
   },
   {
    "rank": 6,
-   "score": 34.5,
-   "type": "family_money",
+   "score": 44.6,
+   "type": "markets",
    "outlets": [
-    "24/7 Wall St.",
-    "BigGo Finance",
-    "Samfiru Tumarkin LLP"
+    "Coinpaper",
+    "FF News",
+    "Kathleen Hays Presents: Central Bank Central",
+    "National Review",
+    "bloomingbit"
    ],
    "trend": false,
    "headlines": [
     {
-     "title": "A Drilling Company Will Pay Him $150,000 to Lease the Mineral Rights Under His Farm. Medicare Will Price His Premium on Every Dollar of It Two Years Later",
-     "link": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxNaUVxZ3Bja2xac2ZzcEFMbHZrXzExMU9xSlV4RDVtc0Nkb3podkpWTDJXSEd6SVdJY2VrZmxXSjhwbEI0eEQwRjV0RGZac2hHMFlCQVhQeE9xbmJqMmlib1J5R2ZpY0NxVzRXWHVUem50aTd4bWlZM0Q2WVJIUXV1MWVTb2VuRkFYemg3dzRBdDdvcU9oUmdZalA1QnZsRTRjVXcxb3FUalpNdi1UZWFYaVp6OURlTWtPNXN2Wm9UMXBWRXRZRzNEQVNudnNJY19CcWpCLURhUTlyWlQ3eE5Qb3haa0twZTNCVm5oWUNhN1h2UXRCZXZOY3p6dmVDRHVBRjFrYm9VQTluelY2WTBvLVgxNGtnX2xhRy1PMnlTYW5uRnl5WGhKQ2xn?oc=5",
-     "outlet": "24/7 Wall St.",
-     "date": "2026-12-07T22:33:00+00:00"
+     "title": "The Unpersuasive Arguments Against a Fed Rate Hike",
+     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPU2VYODAxUm81VEFIMnRmQ2JNam1uVTkwME9JV2Jqcm5fRTBWQmxISGowM01JRUNsT3BGMHdLTVJjUXNwT1AtbTdSb2M0MzlwTDZmMGw4eGZQZ3pfcnRWdEdjQjJJc1d1SGNaVHRuU3RlaTBwemdhdGNYT1hvNUR5d2xOd0RXbGtMbG9qN3lkblMxQQ?oc=5",
+     "outlet": "National Review",
+     "date": "2026-12-08T22:28:05+00:00"
     },
     {
-     "title": "They Convert $100,000 to a Roth at 67. The Move Erases Every Dollar of Their $12,000 Senior Deduction, the Tax Break Meant to Ease the Bite on Social Security",
-     "link": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxOOVV6ZVJ1QW0zN1U1T21zR1hucTFCdVViVzB6Sjc0SjRtNi1jTGtmSV9OVUdYcF9pRnJtTVpHRUI1S2FQZU52QVB2YzhLZWUwYXRHVWpTMkw0Vjk1QXVQRU9pNVFBbTN1Qk95VkdON1hTd0ViYld2azNkckU0NUJYLVFVTFFTMUhZRE5tY0dFeU5vZ2R4QjI4ZjJtNHk4NDgzRnI3MTNqS0I0YUVKYjhWR05LY0NGWjh6dXZibUw5TXVPa2VKZ2pYUHM1dmFaa2U4Wl8ySDhIWU9Dd0NRZ3ZjRWNIZG8yX0JVRFVmd2stNU9WUzl3Wk1GQ1F0NTE1am1mdkFoRV9VSGlmMFFZbUw2Z0o4N1NHMTVqTHdnU0RUcll1NmxESWZsOUlrMjkwWEVQYUZXbXEzMTB2N2xYVmVTTQ?oc=5",
-     "outlet": "24/7 Wall St.",
-     "date": "2026-12-07T21:57:00+00:00"
+     "title": "Gold Price Prediction: Could Another Fed Rate Hike Send Gold Below $3,600?",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPVDNRZEtPWGFKbGR3SFY4d3FaMkJNcmtJTGxTTzBfMm5VNWlIcjZWY21rb3d1SmVjQlRXZFUzYnlHWThhYWJ0cHJzRWV5aTRzdkEtMTRXMWJaVTItWG9EN0YxckQwdjhDV2F0UGtSYUR1OU5GYkEzNlVDQ01tZERHeDEyYl8yYTFCRDd4ejBZckhJay12MmM1ZVBfMFFweTZQ?oc=5",
+     "outlet": "Coinpaper",
+     "date": "2026-12-08T21:08:04+00:00"
     },
     {
-     "title": "Humber College Layoffs 2026: Severance Pay & Rights",
-     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPRTg3NXc4d1V6a1FsNk1GaU9KaDBsb2ZwSHVMU0c2cFRSX2JwblRac2Vkai10SlNQczhia1ViaFluaXRIVUoyWXBRTzNMYVFaT2Y5WHc4TzlfTzVuZzN0N2trbURZV2FwMTBjMlVHTUN4YkJqQ2hvZVJkUFBIMlNHWTR3?oc=5",
-     "outlet": "Samfiru Tumarkin LLP",
-     "date": "2026-12-07T16:54:44+00:00"
+     "title": "Lockhart: Fed Will Settle for 25bps Hike, \u201cCouple of Rate Hikes\u201d May Be Needed for 2027",
+     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9qU2c1VXdLSXc0NVp1S0ZvV3ZaX0g2QUlWR2lJY2w2SEtSTEg1a01waGpuelFmWlhhYmU0bTVFRUZKWGU4bmM3UDZkdXpfRmtQT3lkb09SeVd1b2h3elpGTFlyNGp6ZDFzbkc5R0cyemtrSTZ5VWdaTC1n?oc=5",
+     "outlet": "Kathleen Hays Presents: Central Bank Central",
+     "date": "2026-12-08T17:22:27+00:00"
     },
     {
-     "title": "The IRS Just Raised the 401(k) Limit to $25,500. A 61-Year-Old Can Now Put In $37,250, and if She Earned More Than $155,000 This Year Every Dollar of the Extra $11,750 Has to Go In as Roth",
-     "link": "https://news.google.com/rss/articles/CBMiywJBVV95cUxPNkJKSGpEaHM4N3RpNG1DQWJYQkNPa0dqWWMwa0pzSlI3SEtRb0tRRjRIRVJ0WE9xT2NwbjNEM2FhNkdzU0s3RGUtYnVvdzNFa3JfMkh6VnRac1FBNi1adFhZYl91QlNuTUZQeTRtM0RkRE9Hek1CajVFSWRRZlNkY1RQdnZnbmhpOWN5R21PMHJ3VEU1ek9JZmNCc25aa3NQaE04OFNyU1pEWmZiV3B5ODM2ZjRyV2V2Mm9rbTVIUzJoVUtZbGxhWW4ycl9DczJwbXQ0SDlBVDZKaVZqY2puU19FVlgzUjNrRjNYclluRnREM21iajhXck9pU2Y5NFp1RFJUcHJvWDNCUkZIcWQ4dEZlWEstVU9QRThINFVrQ0hidFA0LXVvUUgxOGdLWURsNWZZUUJVd0V3eS1UWjFxenFNeFFfeE4wbnVr?oc=5",
-     "outlet": "24/7 Wall St.",
-     "date": "2026-12-07T09:13:00+00:00"
+     "title": "Wall Street Sees December Fed Rate Hike, Split Between One or Two More Moves in 2027 Dot Plot",
+     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE14bFg2UFQzX2NyOW9zc3FvZTBJcHhFZUIzMHdGb2JHVGVjMmFiUG9hV0J0eUJmdlQxNEhUVktxeEFIM29MT0I5azdJWGVCdDJYbVVIdw?oc=5",
+     "outlet": "bloomingbit",
+     "date": "2026-12-08T16:35:49+00:00"
     },
     {
-     "title": "Two Years In, China EV Tariffs Show Their Limits: German Pushback and the Reality of Price Undertakings",
-     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBJd2s3bFgwcWp6NllsSWJSdGZKR0hoX2VqQVJEa2RFZW9nVURranJGalpGdzViX2o3ZHRadXNkSk1DbHNZZ2FRbk00QnZJMFQ0MC1DNXVQYTMzckstOEZHeWxfZzZzb0l0YzZxTFl1UFJ3WnpkQ1E?oc=5",
-     "outlet": "BigGo Finance",
-     "date": "2026-12-07T03:05:00+00:00"
+     "title": "US Credit Card Debt Surges by $9 Billion as Fed Rate Hike Looms",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxObTlnYXFGS2xjQ1I0eXl2Mm9CVlVkdEp4cTZRQVF0aEFDcTJCZWpYTGd2bzNMZDBQX0xhWXNUUUdKem5hQUlzc0Z5M3hXellyb1JwWmpXdW92ZkoyclNMdHh6dk1VM1FPUEpObTV3N1o5eDNBeHh2QnJsalJWaDdFcVh2eENLLUVZazFseDhRa21Bbl84eVJMUmxmcndCTWZDQzdvdHJacmEyLThKVlRnZkYxZw?oc=5",
+     "outlet": "FF News",
+     "date": "2026-12-07T22:09:43+00:00"
     }
    ],
    "angle": {
     "n": 6,
-    "case_title": "The Hidden Tax Traps Destroying Retirement Savings",
-    "hook": "A one-time income boost or Roth conversion could trigger hidden tax traps that wipe out your retirement benefits.",
-    "why_viewers_care": "Unintended income spikes can inadvertently strip seniors of deductions and trigger higher Medicare premium surcharges.",
-    "format": "both",
-    "evergreen": true,
+    "case_title": "Why Another Rate Hike Is Shaking Gold and Debt",
+    "hook": "As credit card debt spikes nine billion dollars, another rate hike could rattle gold prices.",
+    "why_viewers_care": "Rising interest rates directly raise household financing costs while impacting safe-haven assets used to protect savings.",
+    "format": "short",
+    "evergreen": false,
     "verify": [
-     "IRS 2026 401(k) contribution limit of $25,500 and SECURE 2.0 catch-up provisions",
-     "Medicare IRMAA two-year lookback tax rule mechanics",
-     "IRS rules governing senior tax deduction elimination on Roth conversions"
+     "Dennis Lockhart statement on 25 bps hike and 2027 rate hikes",
+     "Gold price prediction modeling drops below $3,600",
+     "US credit card debt quarterly increase of $9 billion"
     ],
-    "risk": "Must state clearly that video content is educational and not individual tax advice."
+    "risk": "Avoid commodity price forecasting or speculative trading guidance."
    }
   },
   {
    "rank": 7,
-   "score": 34.0,
-   "type": "scam",
+   "score": 37.6,
+   "type": "billionaire",
    "outlets": [
-    "Construction Review",
-    "Democracy Defenders Action",
-    "Rolling Stone",
-    "openclassactions.com"
+    "24/7 Wall St.",
+    "BadCredit.org",
+    "BigGo Finance",
+    "JournalArta",
+    "Nevada Business Magazine",
+    "The Motley Fool"
    ],
    "trend": false,
    "headlines": [
     {
-     "title": "35 Retired Federal Judges Urge Eleventh Circuit to Reject Trump Appeal, Uphold Sanctions in \u2018Collusive\u2019 $10 Billion Lawsuit and $1.776 Billion So-Called \u2018Settlement\u2019",
-     "link": "https://news.google.com/rss/articles/CBMirgJBVV95cUxQV3Bid2dDV1JOZ2VtZlE1UmhrVy1NUmhDODlDRFByTUFYeWd0TG5iUjk5NEJoVWRLUjctTFRhRUhqMWZWTFF3ZlZoQVU5M0NkYmFKVFRwQkdrNzFXVXhQNVowU3BzZlNCejVrZEVNcUl4VzBEemlrbVgzN1dzX0t6by1BRVdRRWIweV9DTWxtZWFWeU9yNldlS1FpUDRtTHpGRUFWa21rR20tVXpFSklKMHRQbWxZd3lTU1E0X1NFRUVlSEdvOGl4RUd6SFNqLUdLb0FLeVROWjdiWlU4NjRiLWR1ME5PVlM1RFJxcnhVN0hkclBUb283anItM1ZnSzAyTmJ0bGdaVzB5Y3VZV3R2VXE3OUhZQ01QNUY0Vnl3eEVSN1gtN1VuTFdseXBtdw?oc=5",
-     "outlet": "Democracy Defenders Action",
-     "date": "2026-12-07T19:15:11+00:00"
+     "title": "Retail Stock Rally Could End as Shoppers Pull Back on Credit Cards Heading Into the Holidays",
+     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPMjRsQ2JSRjJob3dIVWdaRjhNLVNwd3hILWRhVS1NZzd0VDlLMUZsczZKc20wTzQxdm5MUVRvSVFQZzZjLWZWRmhkVWdSc05wX09saVY2WHJKTHZZY3hoVGJYQi1od1NrUE84WHBXQVlEZHFJRi1lVEtpMlN2T1NLUFVsUmpJdUMyLTBpSGFNQjJPcjdDUUJobndZZlRFY2pLZmlDVjFyR2ZPdDJFcC02RmRKQTlxdjV3REhJanZpUmprSU5GRDlCM1lWTGdIZjZ3MWc?oc=5",
+     "outlet": "24/7 Wall St.",
+     "date": "2026-12-08T20:42:00+00:00"
     },
     {
-     "title": "$7.25 Billion Roundup Settlement Claims Are Now Open: How Filing Works and What Pays First",
-     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQTllROHBZM0E0ZHBFcHBqU3F4WWJReEdIMHB1cVV2UGRqMkNKeFZ6aFh6NlRYMThaaTdrTW5oV2VhbGVzY1lUYURqSEdmdHRKMkZYTlFpdXdxaVVtRnM4SFEtZ3BzbW9penRSaW1NUkN4RnNxdFNjNHpjZFliYlZ3aXlUclhQbEo1RUlRWUlIanZsSE5zbGpnM2c1UExYdWhQYUE?oc=5",
-     "outlet": "openclassactions.com",
-     "date": "2026-12-07T17:01:38+00:00"
+     "title": "Balance Transfer Cards for Bad Credit: 3 Options and Loan Alternatives (Dec. 2026)",
+     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE0tcVFBU09EVXVxXzNYdHhmUlhBekhpRmdCRW5ucDFFdWRIZGY2RWY5YnJob2RfYS1VbjE5Smk1ZEtsY1NDWTRTT29nOGw3MVBhMWNlUUZ3Ym9JU1FjWEZ2X1ZXSjZ0YkExTTYwTTZDMm12ZDNTQnlLLVdldw?oc=5",
+     "outlet": "BadCredit.org",
+     "date": "2026-12-08T15:28:38+00:00"
     },
     {
-     "title": "Trump Raids Children\u2019s Lawsuit Settlement to Pay for Triumphal Arch",
-     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPdDAzaUFJV3ktY1NfcVRjem1VclQ0bVFibm0tcldUV3R0bjFvY3owXzd6eU1WbXJJNG9oa2V3VThaTmV4c3NDdE54LXU4TnNwd0c2ZXJUY1ZDUktZSDRnVGZPVWlYOXZTN2V6ZC1MS281UDgzX1hROE5zNEpFSUNXWXNGSDFBVmVhRXQ0WWtGT0ROWVh2SG5VcmdLQTVoSkhlS2NXR3Y2NXE1YkdmaVJR?oc=5",
-     "outlet": "Rolling Stone",
-     "date": "2026-12-07T16:34:08+00:00"
+     "title": "Americans Put Groceries on Credit Cards as Debt Hits $19.1 Trillion",
+     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPdUVDNV9NdG5LT2VhUnQ1UHBJSDlIN201dUNDMTllTklfRDlFMDUxY2Ffd3ByRVR2LTVJaVpNb3ozSmpEbWlPRG5JeGo1ZUlfWk1rTU9fNEhMVXplN0tQUXRKdnlkZWYxZEdibkpGeG5NUGFsTVhzTGpsb2tMRlV3eHU0TFFld0Z0UFBGc3A5S00wZDlTdEstMnN2V294MUJ3emc?oc=5",
+     "outlet": "JournalArta",
+     "date": "2026-12-08T12:51:57+00:00"
     },
     {
-     "title": "Microsoft Faces Federal Class Action Lawsuit over $17.4 Billion Vineland Data Center Deal",
-     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNNUN2YURHbDMzRkZxejVrdzhBSmNsSWJkaHF4bXAta0NORHF0cEhoLTROejF1d01XSTZ1NmQ1dEstRlNKN0RldE9zUzhHenFCTjlrUUJ0UXJUYWpwUEhyMVF6RVlPeFpBa1hwQTZUVU5EOWUtQ2Y2Vnl4d1U4ZjkwUGdSRmZJdXR2ZFlWVEM3bVFmdkFQZXcyeTliSzFQWVpIQW5XWEo2RU5DVWZZakVNTm8xVmF0RE15SGw2dHA5RF95d3Iw?oc=5",
-     "outlet": "Construction Review",
-     "date": "2026-12-07T11:21:18+00:00"
+     "title": "Meta Stock Rally Lifts Zuckerberg Back to No. 4 on Billionaire Ranking, Wealth Up $7.5 Billion",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBEQTR1SjBkM0sxSXBYd010ZVdXZExCcE5OVzZ2bVpFREpXZGU4bjhOa1k5cmpkaG9PQ3dESlJxTDhnNXgxYkpVcW5aQnNSdF9mUnhjY3JyVXQwRWlIRGlRMWtaSjBSTmpCRVRWNjdRNDBfNzF4aEE?oc=5",
+     "outlet": "BigGo Finance",
+     "date": "2026-12-08T00:55:00+00:00"
+    },
+    {
+     "title": "LVR Report Shows Housing Market Cooling Off Heading Into Holidays",
+     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPMU9wQUItQm9hQ01FVVNXN1FDYWh3WHlhQjVGMVRiVUJ0d1IzczN2RVJ5WlB6N0pfQXBpemplT3cwcFh3R2hNejV1MmJJaW91aldKMlQxTElHZXZmb1dDYjM1NGx2YW5jcmJXamhwaXhoNC00VTBzVUI2QTk5eHJGeHh1dUU0dmFXTm9kVmJjTmV6OU9xUC1ZMVR2TzRVSDVWcE1F?oc=5",
+     "outlet": "Nevada Business Magazine",
+     "date": "2026-12-07T23:39:42+00:00"
+    },
+    {
+     "title": "Best Balance Transfer Cards This Week, Dec. 7, 2026: Don't Let Holiday Debt Win -- Take Back Control",
+     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNelN6VzJ0bDFLT1pCMkZNelJxMkNOWEp4SDBOb0hJR001dzIzUmdsLTlHT2dmRWtlQjBld1F2bG9nNi0tS043eU5nZURXMVZHSzZzS010MlAwYi1ndVo4NzVxTW1pY09XMUVJZzJzMXlIOUR2VTNSUy1fYWNxVFktQXZwNF9XVEJjU3VRWmhOMEJnTXRyS3lUYXpTYzViSUs3M0dQdg?oc=5",
+     "outlet": "The Motley Fool",
+     "date": "2026-12-07T10:32:21+00:00"
     }
    ],
    "angle": {
     "n": 7,
-    "case_title": "Where Is Billions in Settlement Money Really Going?",
-    "hook": "From giant class actions to political disputes, billions meant for victims and towns are getting caught in legal fights.",
-    "why_viewers_care": "Class action payouts determine whether affected consumers actually receive restitution when corporations cause harm.",
+    "case_title": "Groceries on Credit: Inside the $19 Trillion Debt Wave",
+    "hook": "Americans are charging everyday groceries to credit cards as total household debt reaches nineteen trillion dollars.",
+    "why_viewers_care": "Relying on high-interest credit cards for basic groceries creates compounding debt cycles that squeeze family budgets.",
     "format": "long 12-18 min",
     "evergreen": false,
     "verify": [
-     "Roundup $7.25 billion settlement claim submission framework",
-     "Eleventh Circuit court appeal details involving 35 retired federal judges",
-     "Federal class action filing details against Microsoft regarding the Vineland data center"
+     "Total US consumer debt reaching $19.1 trillion",
+     "Survey data detailing credit card usage specifically for groceries",
+     "Mark Zuckerberg wealth increase of $7.5 billion moving him to No. 4"
     ],
-    "risk": "Strict neutral coverage required when referencing active political figures and ongoing litigations."
+    "risk": "Treat consumer debt struggles sensitively without shaming affected households."
    }
   },
   {
    "rank": 8,
-   "score": 33.0,
-   "type": "company_story",
+   "score": 37.3,
+   "type": "family_money",
    "outlets": [
-    "Decrypt",
-    "Forbes Middle East",
+    "FF News",
+    "Law360",
+    "NerdWallet",
+    "Quantisnow",
+    "TaxGuru",
+    "The Motley Fool",
+    "Wide Open Country",
+    "Wisevoter"
+   ],
+   "trend": false,
+   "headlines": [
+    {
+     "title": "Synchrony to Acquire Wayfair's Credit Card Portfolio",
+     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNalBrR191UXY4Rnp3RVdKTHI1RmdZaVhFQnBkUXc0NV9Lc2dBZjBqUmt2QWh5YjJBZDRqdFdJa01fdFhMS0JBX25XNVZNbWg4c3ZwOWY5Y1JrSmJsR1ZLcTlaQW04ME1hcEs2UlY2NG1rOFpmQzVlN3lTZWthZnNERnJhdkxQRjZWalA4cGR4MGlWM2s?oc=5",
+     "outlet": "Wisevoter",
+     "date": "2026-12-08T20:48:00+00:00"
+    },
+    {
+     "title": "Megachurch Pastor Urges Congregants To Take On Credit Card Debt To Donate $20,000 Each",
+     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOTlFUbXVMQjZHNFgxbGRVU0dZU0FGNkx2MjlRS0lMVkFyc0psblJ3N1RJY0lxeF9Jem1NZW1vLWdwbUV5clZ5UTdsbkJRT1pvLW4yek5aRXZ1WFAzandRVzhTY3JJaTJDX0ctQU84cnBEdXVNb0lBMnlnSVEwc04tU2tzcjJLVkpPWEF1V19VTkJHMUZWcUlBczZxM2VYZm9xdDlfZGFOOVFjaG1YZUI1T3RHM0xtMFdU?oc=5",
+     "outlet": "Wide Open Country",
+     "date": "2026-12-08T20:16:18+00:00"
+    },
+    {
+     "title": "US Credit Card Debt Hits $1.38 Trillion as Q3 2026 Balances Rise by $9 Billion",
+     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQSWpuVlBiQ082SHRxMTgxZGV6VVNBX2wtTm1GSGxkODd0b2VaZXZGZXFEY0NDUHlwNGV6cEVIYm9Vd25lbW5tNlU5T2tqZnNHdXlCV0VUQ0ZLd3lJdVFzRWp4LTQtekQ1bFFEaThEU283dXdiVnU5NFRIcVA3UUsyYi1hY2gzckxjekt1bC1yZHlsZw?oc=5",
+     "outlet": "FF News",
+     "date": "2026-12-08T17:49:43+00:00"
+    },
+    {
+     "title": "Credit Card Bad Debts Allowable as Banking Business Deduction: ITAT Mumbai",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNNzg3RlMxYlp5Y2lSZmhvUnVQaUQ2MFRWdVdqTy1za0RJZ2xaSjV2bHdlRlZRdEtURGc4WWlWWjVhbXVoR3ROSEJyWUlYZ0E4Q3Z1bjgza2RDc2hfMjl3SzBoQjRub3VMcjdxSnhNWHVsb2VTZmN3cTlRYWZiZml4RjdNQ2dzbVhIYl9WLWwtUGxxVm02MFl6QVB4VXM1SHZFRFBMd0wyODU?oc=5",
+     "outlet": "TaxGuru",
+     "date": "2026-12-08T12:49:28+00:00"
+    },
+    {
+     "title": "8th Circ. Clears Santander In Credit Card Receivables Dispute",
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFByY1hKYXVXbWNOaktzcGs0aXNJQUF5TDk3dFJCbWVfNENVTUkwR01hcFJIU3dCcmRxcTEyRG9XQUpqZlR0dU92MUo2aVg5WnlNS2c0RXZn0gFWQVVfeXFMUHJjWEphdVdtY05qS3NwazRpc0lBQXlMOTd0UkJtZV80Q1VNSTBHTWFwUkhTd0JyZHFxMTJEb1dBSmpmVHR1T3YxSjZpWDlaeU1LZzRFdmc?oc=5",
+     "outlet": "Law360",
+     "date": "2026-12-08T00:39:00+00:00"
+    },
+    {
+     "title": "Standard Asset Provisions, Credit Card Bad Debts and ESOP Expenses Allowed: ITAT Mumbai",
+     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOdFNENlFlRFFIYXh0RTNhY1dMQmRPWnNjamZ6U1ptcFhvMnQyMUZ0OFdkX3hyaVRTelJiXy1DSkZDWmJHb1ZHZjNGNUhCMGdpV3dKa09FbXN3OVM1ZGR0al84cXlIeDNjbzVtM0U2SjFJLWZjdDZnNG5HRGlrNkx2QkoycVVuaHZPSjVJZHpXNWpRMXJ0VEdZdkZ5em55aF8tZUZ3Z3FKVkRTNXgzc2hpTkgtZy1STXM?oc=5",
+     "outlet": "TaxGuru",
+     "date": "2026-12-07T16:59:27+00:00"
+    },
+    {
+     "title": "Best Credit Card for People Paying Off Debt: December 2026",
+     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNM2ZITF9Gd2QwZTVwcXNfQ3huYWRRbjRpdl94bzkzd0RfRzNPNUxQdUNyeDdNbjA0TkxaRGxiX3dwMW0zSERoYWd5U3VGMGU3RUR2cUl4VDFUVDlub2lOUTNQNThtQ2ROclZqd2lBSk1DSXk1bExUN1hVVy1lRndMQjdoVlE5YjhONk9HSzNZR0xhenVLMTR5VF92clRtaGVjVElMdDJPbXVtbk0?oc=5",
+     "outlet": "The Motley Fool",
+     "date": "2026-12-07T12:03:17+00:00"
+    },
+    {
+     "title": "September UK Credit Card Data Will Ring Alarm Bells for Risk Teams Ahead of Festive Season",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPaVNqcHBlZTA5THNHeHB4M1kweEtHZ0VJcTc4M1l0cFhOSEZib0M4cXJPWVY2M3RROEJ6Mm1LZG9Fdlh2OHFicGM1Tl82a0NqNjZUNUlKQjJ5MmRwSmlQYTFMbEFNb3Z4aU1yQ195a1RYQUx2WWNCUWVXWUlfUWR2b09ETE8wUVQ1MzRRLVVmLW45M05sVEt4b1BYQ0wyOU0?oc=5",
+     "outlet": "Quantisnow",
+     "date": "2026-12-07T11:04:39+00:00"
+    }
+   ],
+   "angle": {
+    "n": 8,
+    "case_title": "The Megachurch Asking Flock to Take On $20,000 Debt",
+    "hook": "A megachurch pastor is telling churchgoers to swipe credit cards for a twenty-thousand-dollar donation.",
+    "why_viewers_care": "Taking on high-interest consumer debt for donations can push vulnerable families into insolvency.",
+    "format": "both",
+    "evergreen": false,
+    "verify": [
+     "Identity of the pastor and verbatim $20,000 donation request statement",
+     "8th Circuit ruling clearing Santander in credit card receivables dispute",
+     "ITAT Mumbai tax decision on credit card bad debt deductions"
+    ],
+    "risk": "Handle religious organization reporting carefully, sticking strictly to documented quotes and financial facts."
+   }
+  },
+  {
+   "rank": 9,
+   "score": 36.6,
+   "type": "scam",
+   "outlets": [
+    "Analytics Insight",
+    "Firstpost",
+    "Mashable India",
+    "News Mobile",
+    "Seoul Economic Daily",
+    "The Independent",
+    "The Pioneer",
+    "The Times of India",
+    "Vietnam.vn"
+   ],
+   "trend": false,
+   "headlines": [
+    {
+     "title": "Harry Potter publisher Bloomsbury gets $9.3 million from Anthropic in AI copyright settlement",
+     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNdEM3ODl0UGdNbzcyMnhYTU9KbE1mRW9ILW4zNXRSWWw0SkhfS0xDXzVWdVJiQVhrQkRnWDMzWFhRUUk4Z3NKX0Rpa2xvWkVyWU1vS2UyUE1jeXY4T2JKeDFEaHNTNUh2dWVFeHdySVZwRlgxZkdNZEtqYUYxdXg4aGRoSGhTemczRmtQZTNySTJySHRjX0hyYXNCOEthYTVUYUNUWnB1c2ozMXZsZjRWN3R0NXJIcDVxV1Q3b05RVdIBzAFBVV95cUxNVUtNY056SGJLcFhlOHlHVHFuQk1OUGZGTS1scmhSWFMtVUlBZk9vM3FWd3RuNFp0OXkzVTlyLXlZU2l4dERaUElld2o5Wmc0SHhaeEFyYVZHMFV0aFhRS2ppaUJVXzkyMzRjVmdHdnJJeTZ2UnBUZTZGVDgtc0NBYTZIN2dfNUxzWktOcWd1T3pOU1JPVm5fRE9vNjlJZGJUMEV0VnpnbzBaLUQzWEhQbXBXcjU2U0piaEJRSXRYUDBmRHVGU1VSX3FETVE?oc=5",
+     "outlet": "The Pioneer",
+     "date": "2026-12-08T15:34:03+00:00"
+    },
+    {
+     "title": "The publisher of the Harry Potter series receives over $9 million in compensation from Anthropic.",
+     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQdFFPbzJ0YWFEWkp2UXY4SHpkaHcwQzhtREN1V0psQ2NBTGlaYjZRa0FZb0xvajBLbVVDUHh2QTFhbWFuNW1HWjhZYjZkd2o1bDNobUhTZU1nT3I4R0FHb3ZPcHdqRFpzcUNWZWhDbGFoZEZvNTFnSTdqR0V6U2RQTjdiQmNzdkNpLWk0bXQzLUl3ajJPMGxUeXE4TmNXZkpxSVYwdmY3MGc1Zw?oc=5",
+     "outlet": "Vietnam.vn",
+     "date": "2026-12-08T13:04:53+00:00"
+    },
+    {
+     "title": "Months after a US court approved Anthropic\u2019s $1.5 billion settlement over pirated books, Harry Potter pub",
+     "link": "https://news.google.com/rss/articles/CBMi1wJBVV95cUxQY09zaFlXWnpjUmlVUVk3WUI3NUh5WjJKdVRDeV9FM1ZZVllEbGZyM21YYUVUMExWVlIzRjVHY2ZfYjBwWGxMcEl4Qm9OU0wwMFJqQjAzWlNyR2lDZWViM1JZMXgyMVZLZjFwdHd3SVFIR2dUMTIxd1VYckNlaTN4YXNrNEQ5RjdEU1VIR2NsQWIyYkIxRXVjRmJidWJvbjk0aklmLVZhSS1ReU83RHNhaDVvLUFnaExscWZXQU9NWEd4bC1yNk1UZVdCekp3SVVLbEh0aUtXNU5JaDB4c3RXMnVIVEFpMGFLWmtBbHluZ2s5cFdSTnJEQmR1VHZqMDdUaWFNVWN4Z3NGbWVHZjB1dkx2bnpyWllOblZDaDQ3NkFIQU5HZHNFU2FYZGlmTk5uVndzWEkwQjIzcGQ1Sm9sWXJvVnhiUV9YT1otVUdmVEV2Tzg3MWZj0gHcAkFVX3lxTFBOWHVkSHh4UzBvZUE0bDZNREhBVDA5aGtGQUtFV3BEQ0FIRi0yR1NrNHFqNDduMlprLWUxelJXZW9fU1NFOUcyZk5FR1pRMFUxOWl0TTI5LXMwV09WRHVsd3QxREppWHZ5SGZlTUdNbE1nOERYdlBNcFpiM3ZWQ1ZQN25wZmdfRlBSaV8yczFiaTFraHBWTXlHMmJzQ2N1bnhWQzlMX251YV9aVlNfQXNzVzQwa1FKd2djSlNuOW9xaGcwVXp2UkZlMkg2Mi00RWp5ZmlIUDhfTUhHbXRkNFZRZ1RJQjZZQ1ZrNTZGaGxUaXI0NzYwWmNEOTlHRmJXRlE5OVRCX2ZKZ1puc1VFQ0Vja1kxZkNtMnZPMzRSbWxCRWVReERJQUFhd1hER3hFWTd4VEd6eFhTTTVCZTRpVUowdHZNZG5xX3VQQlhrQTNEMlhtUWhlNjdfTzJnVw?oc=5",
+     "outlet": "The Times of India",
+     "date": "2026-12-08T12:31:00+00:00"
+    },
+    {
+     "title": "Harry Potter Publisher Bloomsbury Gets $1.5 Billion In Anthropic AI Settlement; Here\u2019s Why",
+     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPc3U2NkEtLVMxUGxFdVdVQU92TnRtal83SmotZEg0YXdUdDRyQklMUE5URFJyUElqVWhjOW9aMkJ6Qlh0bXNmUG52ak9BWEtoYk0wZXpGanlTY3VHdHFSMF9HMktmNzFUSjVVd3FLZnlaOVlQVmFVMnhxd2dvUjljZUZaTEtCRTAwT0lEUDBZSlN4VGsxYU5hWDBhY0VnSFdaQmlsckRTdUhURkhqMmZRYTNTNUc5bkFWZEU1X1hCcw?oc=5",
+     "outlet": "Mashable India",
+     "date": "2026-12-08T12:28:59+00:00"
+    },
+    {
+     "title": "Anthropic makes first payment in record \u00a31.1bn settlement with Harry Potter publisher Bloomsbury",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQaHRrQlE5TWR3NW5TVllIandScjhNNmNwdG5pMzJyWm53ZlZQNzdLRjhqSXNjNG9VTFFOcHphUEZUU2VPSGVEZ1M4NEpKUU5RUFBTYjB5SHdidlFsOVBnbUtBaHVET3hJelhuV0x2OXpGMTZlOEx4ZXIzbXJJb0V4YjBXa0ZVOXNVUFpMV2JOc0luNUNFY1dJclFHSkNxbjNh?oc=5",
+     "outlet": "The Independent",
+     "date": "2026-12-08T10:48:00+00:00"
+    },
+    {
+     "title": "Harry Potter publisher gets \u00a37.2m payout from Anthropic in copyright settlement",
+     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOaUZ2ZmFpZ21oTXpCMnYwdW5ULWpna0pyeEZKaFN4UWNlWGdqSXF1UUM4SlU1YzFzYTYyYkE4QWxzamo1ZF9pLXRfOXZabDc2MFEwdjVQZTNZZFRPRFNWNUhCWUZ0MEJQVm5pOU15VVkxaURaSzlMcG9GZllkLWdveVBCZU13alNEZUdjRnZ4cXItbUczU3AxVmRJNzRocU1tUVlfYw?oc=5",
+     "outlet": "The Independent",
+     "date": "2026-12-08T09:43:00+00:00"
+    },
+    {
+     "title": "The publisher of Harry Potter has received $9.3 million from AI company Anthropic as the first payment un",
+     "link": "https://news.google.com/rss/articles/CBMihgNBVV95cUxNTjlFUUJQU0d2SWZ0N2V0c1B6NmpMQ1JyU0VyNFA4OVhaM0tya2JkMVNVMWdtOVBMUWRrWXJFRzhGckpSRktjTXUtbURheDVBRjRWeFYxWFFKSnh3eTR1SzlTLTNjbzZwcVlrWS12U0VRaFVUQUNsdUN3MWtwYzVMM0RRZ1k5NGtRRVgxaWR1MnpBVlVlamFBMzRjTzBVZlNnX1o2QV90aFdyLTNLUThkQ3VvRkVuZnNVQ0U5LXFBZm1IeXZxUS13MDNzZ2RYcll0dFZ0QjRiM05OVS1rS1ZVaU9ha1NNbHR2SFVJRk9PTDh3NTdqckZ6V1pkVjdEdGxZYk5sMlZsOHpqNFlnWm9rV1hRUlp4ZHppaWQ3cGkydjVER09fNGkyWk9OTnM4QXBTMWVOSVBvTDFaN0I2VXVIX3hxTHNSMVdDMFVqVDQ5T1JtdkR4Rl9TbXVPQ01zVWIwZ1JrS24tSFBVVzlrazIteVpmNzYxdTBzUTNjV01BTHNYc2x0UXfSAYsDQVVfeXFMUERWZm1lMm02MDg1ZnU0eWN0ZnFqZ3NwYUlNRkhUcVRLYVVDM3h3VndrSXJKanUzeWtVQk9od1pWZWR5bzYtZXdrNzBKMkxjVUE3RzRKZ0xLenM1alU3WU0tUjRQbVF5RDVGSkdqZWV3Z29MRHNSSDJyQU9xS0s4WVVscnRmNG1lNzQ5S0FUNmtPZTJSLTlJNm5rclM4LUZySnNBOHlYS1lMVDAweUZPQWdORHlndTE0SkQxbW9BMkg0T1kxX2dlUG1mZzhUQlJWb2x6VmhCN0lPS1Z2UGx5bVNuN2ZoZmdSM2xtT1Q3NEUyejBtVnFVdDZyYUVIcVd4ZDRWcTdCNEdWY2d1Y0Z0eE5zVDFqOUxud2c1QlFGTXhqRnBfQ3VkcElablJuT1V0WmlzRm8yRlUzbk1MNjVrelM5bDhYZm1jQVlTMGtqX2hRc0IzX05EVThoWEV5R0dDWDJGTm41ZWhaanRPS0ZpLTFnb1c1MVNrS09IZEdtdzkwUWpRVU1nNjhEZnc?oc=5",
+     "outlet": "The Times of India",
+     "date": "2026-12-08T07:40:00+00:00"
+    },
+    {
+     "title": "Harry Potter Publisher Bloomsbury Receives \u00a37.2 Million From Anthropic",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQXzRTdXZKVE9PaldBVFIxTUVqcVBVRjA4NS1SWVFCeF9fV2hieWpSOHZUQjZwb05OWDJyZ1AzX082aEFqd2VGZFhaNW1VVWFXMkpXbmJmdTM0X2U5ZXdzM1I4TGpZckJkbmpJTUpzOEpYdTlSX1RJUlo3OE9weVJnSXdvR3dUN09Ca1JyeVRjc0NWd3Vzd29EWnN4SUFkMlNVQXpBRWF0Rjg?oc=5",
+     "outlet": "News Mobile",
+     "date": "2026-12-08T07:00:59+00:00"
+    }
+   ],
+   "angle": {
+    "n": 9,
+    "case_title": "Harry Potter's Publisher Just Forced an AI Payout",
+    "hook": "Anthropic just paid millions to Harry Potter's publisher over copyright, opening a massive legal precedent.",
+    "why_viewers_care": "Licensing deals between AI labs and publishers could alter the price and availability of generative AI tools for consumers.",
+    "format": "short",
+    "evergreen": false,
+    "verify": [
+     "Bloomsbury payment amount (\u00a37.2 million vs $9.3 million vs 25 billion won)",
+     "Overall settlement valuation (\u00a31.1 billion vs $1.5 billion)",
+     "Terms of the copyright dispute between Bloomsbury and Anthropic"
+    ],
+    "risk": "Reconcile conflicting currency figures explicitly through primary settlement filings."
+   }
+  },
+  {
+   "rank": 10,
+   "score": 34.3,
+   "type": "markets",
+   "outlets": [
+    "Anadolu Ajans\u0131",
+    "Bloomberg.com",
+    "Daily Bruin",
+    "MarketWatch",
+    "MercoPress",
+    "Quartz",
+    "The Hill",
+    "TipRanks",
+    "Yahoo Finance",
+    "\u5bcc\u9014\u725b\u725b"
+   ],
+   "trend": false,
+   "headlines": [
+    {
+     "title": "US stocks rebound ahead of Federal Reserve rate decision",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNTkp6YnMzMFZNS0ZPa1RhaUNwUXgyTHFHb1JRVVl0UVZtYkJGYTRLbVQ4SGRnTkJpUnZrZFc1di0yclhTcFRiZEZiU1JsT2JENFRtWnVwOEx4NU5CLVhGS2lSN1F0N25VRTc0YzlPT0FYbU9vNmRYTW01bDhLTmtLTzBnV1E3aHFXakUxbEtnLTNVd1B2cXFITEl3?oc=5",
+     "outlet": "Anadolu Ajans\u0131",
+     "date": "2026-12-08T22:17:24+00:00"
+    },
+    {
+     "title": "Investors are anxious ahead of the Federal Reserve\u2019s interest-rate decision. These charts show why.",
+     "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNdnpRMjdTT1hhQjEzekVxNDBNQ3lWaGZCNjdjTHZJcGM3dzdMakNuVHVEWVJZcEVjYkpWak10eTF4QkQ0NXdqbjNmUFNucjVMNHhmTUk2SW5yZVBacW5wbnN2U2RKYlNCa3p3VDR1cG9WUWRaOUdCRl9IMTZ5X3VacUVBWlpINGNMa2E3Y0ZBeEpscmNPSW1OZ3RzdUh6WFdDMXExVTlzOW00SGVqc2x3bW9GYV9pdHRlbVNzZlA3Q3lmRkk4TGVyT1o2cV9GMEJQMmtfUGln?oc=5",
+     "outlet": "MarketWatch",
+     "date": "2026-12-08T22:06:00+00:00"
+    },
+    {
+     "title": "Wall Street Looks for Direction on Interest Rates from U.S. Federal Reserve",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNaXBPVm5QMjkxcUZQQWo4Zlo4TjZTUU1TTjZFYjdXYmpNYlNBQVM4OEkzUTRqZm5RaG4xN1loUzdPUnlPRDMzSE12VEdoVjR3QmxIc2pwNDdpUndzVks1T0xoanA1MnZPQnp3M1E0R3QyMHZmWWdnZWRJNEJTODhOOTBDYzFTR1AxSXMzWTBYWTRnMXVfUlF5ZUZWSWVDQWlvLXZRWl8wcw?oc=5",
+     "outlet": "TipRanks",
+     "date": "2026-12-08T21:58:53+00:00"
+    },
+    {
+     "title": "Federal Reserve likely to raise rates to keep up inflation fight",
+     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5OVFp6SmdwQXlhSlMxZDZQZzZiVDJHZzluU0lSWDRBSUo2UUpIWFd5TjdxajEzSUJ4QWh1YTlJZXlZRkNXVlVLdkZXcktWSWd5akxGQUNmeHpHNFZkaXpyTWoycks2UGdad3JuSHZ6Q21xZUNWRjZ30gF8QVVfeXFMT2lHZzdfYjlaQ3NmNFV6dkJIbUJrcWZGN00wTm1BVGVxS2tGbkd3YUpNd0pxZVJKdkFfM0taNS1QQ1oxVzZPTkkyUG95bjIwTzI4NS1EQ1ZTSzZEdzMtaDVlQWl6cEtiNXJDM210LWVWamVGelNJOFRZcjdjUg?oc=5",
+     "outlet": "The Hill",
+     "date": "2026-12-08T18:19:00+00:00"
+    },
+    {
+     "title": "Gold Steadies as Focus Turns to Federal Reserve\u2019s Rate-Hike Path",
+     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPdjBpQWk2QUphMUdqWTRIQVNUSExIRXQ1VXJFSy1fMXRIeTZsODZDMjA2V001b1ctdzk2U3FWYXE4X3phV3pjcXoyTExHUjQ5SE1XWmFQWExRMXhJak5QWnpvOV9WYlR4UkF6bF9Tc253cjUzbXhXRlhFRE9weV9EOWZScDUxQ2JqRWdjRlJsdlpTWkxlU1BIUHdwMjhLYnFsM3VnSHVOOHptZ0JKZERyaGlvYXZPZw?oc=5",
+     "outlet": "Bloomberg.com",
+     "date": "2026-12-08T17:00:41+00:00"
+    },
+    {
+     "title": "Federal Reserve set to raise rates despite Trump's pressure for cuts",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOLWZKWE13aERlR001YlpHRXctZWlvZTJuVTczWndpUXpWRzg3VmcyQ3FOSURyaXVhMVl6UHhVOWttN25LSHFIa1RmekhWczZHbHJfWlNhUWh3UEN2UWtzZGUyTXhkZGhwUGQyY2t0SlBtbHY1WkxLQ3ZHRWZsbjFyZWY5Z3pIVXdLdGdFZUFRc201Zk02UXhJaGw4WGVxa1o4NzFqbjJvclk?oc=5",
+     "outlet": "MercoPress",
+     "date": "2026-12-08T16:35:00+00:00"
+    },
+    {
+     "title": "The Federal Reserve is expected to raise interest rates again this week, leading Wall Street to recall the sharp market decline of late 2018.",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPaUYzbXBURnN5TUFCRnZVZjlwYk4yQ0t2N1pXYVpsSVVpRHJpYmpTV1B3R0VLdXFIUzRyRkNWN1JMTWs2WTNxajhmTWhncGNSLW1KUk43YXVtQXl2ZEpvUC1fNzVHLWdkZzlSUTZvaG81VnREaGdrVkROQkdRU0E3bkVBbThHYl8waUxUWV9XdXR1MzBKSXRCb3FpMHpHOG5sR1drbzBLVQ?oc=5",
+     "outlet": "\u5bcc\u9014\u725b\u725b",
+     "date": "2026-12-08T13:40:47+00:00"
+    },
+    {
+     "title": "The Federal Reserve could be the stock market's next big problem",
+     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPRU1nUUVpV0FYa0ZSYVYtZWtzdmViR1RncjZGNERzbE9sYkhzVi10cnJmcGNiSFhBNVpIQlpleG5semhnc2pZV3I1SEtfbU9GbTE0TXVzVFZid25JVGN1M3RGLU91N3dWMVVXNTNWLXZOeEhUV3lTNHRXSmwzSTZjZi1VQ05LWEV5NHhJdnh4Q1owRkhFNDN2N0lDSGFNVTN4TGdqckp2a293NFQzZHFxbXlCRG5pOGRERDJ5Sg?oc=5",
+     "outlet": "Yahoo Finance",
+     "date": "2026-12-08T12:56:42+00:00"
+    }
+   ],
+   "angle": {
+    "n": 10,
+    "case_title": "Why the Fed Is Defying Pressure to Raise Rates Again",
+    "hook": "Despite intense political pressure, the Federal Reserve is preparing another rate hike to crush inflation.",
+    "why_viewers_care": "Persistent interest rate hikes mean mortgages, auto financing, and revolving credit stay expensive for longer.",
+    "format": "both",
+    "evergreen": false,
+    "verify": [
+     "Official Federal Reserve indicators showing worsening inflation",
+     "Trump statements regarding pressure on the Fed to enact cuts",
+     "UCLA Federal Reserve economics contest winning presentation details"
+    ],
+    "risk": "Ensure strict neutrality when discussing political disputes over central bank independence."
+   }
+  },
+  {
+   "rank": 11,
+   "score": 32.5,
+   "type": "billionaire",
+   "outlets": [
+    "Man of Many",
+    "Mustang News",
+    "National Taxpayers Union",
+    "News24",
     "WSJ",
     "Yahoo Finance"
    ],
    "trend": false,
    "headlines": [
     {
-     "title": "Musk Loses Nearly $20B As Tesla-SpaceX Merger Talks Crumble",
-     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPemdlN0VOX0lqY05CakhfczdBbmt3MFc3SXJxZUZUMnk4VFl5OEFFbnJfZkFWVVZTRUZWakpwRURab29vclJsc3hFY01abkZIdTMxTXNmRmNldDRObUFLUFpSeTRWRThNZW5PNVVtNUNwbXFOSkFTb2pKVmNRajdGandXRUg3dzVWdTBVeFlad3pYaEktbzh5M2JESjR4QWRTX0ZxX2M4X0I3ZS1pdzNOcE91d1l5N0w4SmZsa0tCaUZwQ25JV1FPVDVZUjE?oc=5",
-     "outlet": "Forbes Middle East",
-     "date": "2026-12-07T21:22:30+00:00"
+     "title": "Warren Buffett dies at 96, leaving legacy of giving",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5oY0ttMkljMGtSQlhETUh2djBabmk0TllMYy0yMEt5QzFwWm9UV1pOX1VSbXJfck40aGk2aFZGb2N1OEwzOUxVSDB5bS1UcktsS3BPcHpOUlVQWlE?oc=5",
+     "outlet": "Mustang News",
+     "date": "2026-12-08T22:18:29+00:00"
     },
     {
-     "title": "Stocks Decline, Tesla Shares Slide After SpaceX Merger Talks End",
-     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNmZpWjFUdmN1RWdVeHhkdFpJVFVhZVdUQVZIaXNPUjRDNEhkZGM1MUJuVWtqYnlrcHpndzNsbTROWGhxclpIblVPcGdNczNVNXRXOHZCRExoYnh5SHlHSGFNeG1USlA3aktxT0Zydzc2R1h5VlpOUlJQU1MyYzV0RzVINkRienVYLXM2b09WUEZzQXlPSzh2VzZFQ1h0dnByREZJVFY1Zktxdw?oc=5",
+     "title": "Warren Buffett, the \u2018Oracle of Omaha,\u2019 Dies at 96",
+     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPTEhkM1E1VFF6RFlWSEtxaFdhX0s2NHNodVF3MG4yM0hDWldPYVF4aVAtckR2MjNLcmw2Zm5jRm4teFpSbWlfZVF3ZHNaQ3o0UjAyYk9XamxiMGlhcGN6R1hQYVBVRjFaRV9CODktUG8yd2NZUEhBMVF1amxwNE9qNzBCbGhsZzIxSVphd2pkODhkZUgxNnNz?oc=5",
      "outlet": "WSJ",
-     "date": "2026-12-07T19:35:00+00:00"
+     "date": "2026-12-08T21:41:21+00:00"
     },
     {
-     "title": "Tesla Stock Crashes as SpaceX Merger Talks End\u2014What Happens to Their $1.4 Billion in Bitcoin?",
-     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNOFFVMHRsR3lzekFZRmMyQVJFUDdMeFY4N3BIdUtZZmJwNDU1ckpaNHdOeTRGTk1DYWhYU2VtMmI3UlV0MW5CMXNadm92alhnSHJOZjFsRTRVR1JUeXY2QURwbTlvUng2eXViSzBHX3NtdVBxZDdfdVZqRi0wODVhUUhuLTlpa3dORVNHaEJ5S19jajIy?oc=5",
-     "outlet": "Decrypt",
-     "date": "2026-12-07T18:16:03+00:00"
+     "title": "Warren Buffett\u2019s Advice for Living a Financially Savvy Life",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNVDlXQzNucDJKVE5RVGdndi1tUzlvLU9OU0plMGFoYkRzUlF1aEZJeTZ3V1VxWHkyUWp6UG1uaG1lMUFJaDN5NjFHcGVCb0RyTW03R1ZSblRNdjctQllMZ2tHUF9ta1JuYXl6V0ZDbk9VdmJzSFdzZ1ZkNkNocjJMVGVLQnhsdl9RNWlieGF2SzBaaEMxSWhxM3ZDNkxrdjBhUmdtbm9mN3U?oc=5",
+     "outlet": "WSJ",
+     "date": "2026-12-08T18:15:08+00:00"
     },
     {
-     "title": "Tesla Sinks 10% as SpaceX Merger Talks Collapse Over Valuation",
-     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNYmRsT2MzS2hDbjRMYUdqLXJRTG1sbDRvZDlvWjh4LW5DMDlJYmRoTjFOdnIxR3RxYVBLNWcxaUlaaDdYY1loQkMydVVUVlV6eUN1NTV0Qk1oMklHTmZVcmxweTh2Y1hMWHUyNGZnaWtVZ2stOXJVdVZtYkdGZXB2ZldfUWNrTzFHQlNmMVBKazMxRG90Sm9DUA?oc=5",
+     "title": "Warren Buffett\u2019s Giving Pledge Will Cost Nebraska County Nearly Double Its Annual Revenue",
+     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNcUU5VU5qdlJENllHcXdUVzhISHpRMlFhVDB5T2UzeUp3Zy0xU1RUTGpNd1drU3NZV2FYbWNNRmVraTkxeE9hNnJGc2xUczlJTHBRQ3pBeTF1dkpaemhXU2ljUE1xTVh3OGJTYW41aEpTS3N0MjlqOFB1aXhPQ3d3UVR6MFU1eXJPOHlHYXd1MWNNTk1DamhRRnBPLS16M2M0M0h1dElnNWZzbTYxQTJ5OXF0cDlua25HME5XTnVNdU1uNy15?oc=5",
+     "outlet": "National Taxpayers Union",
+     "date": "2026-12-08T16:41:16+00:00"
+    },
+    {
+     "title": "5 Timeless Classics From Warren Buffett to Remember if a Market Crash Is Coming in 2027",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOQ2dnSVdoSXZLT0pWdHhiWnRDWFBsdHg1OTJWdDFDNkhJT0YyWU16bHZ6ZVFzdnVQSHJfTVlsX0pPWTZpRHJRYTRIUWhQaVNJMVFnR0VidGhaOGNCMXdHRHZQbUgtVVY0TTBYQ19yRW5fYXZ4X2p3SmEyVjcxWmJHWXRwTk9YeThZdE5kbS1mcVF3ZUFmZXNhT0szbzNZMXdp?oc=5",
      "outlet": "Yahoo Finance",
-     "date": "2026-12-07T15:40:01+00:00"
+     "date": "2026-12-08T16:05:02+00:00"
+    },
+    {
+     "title": "The legacy left by Mr Nice Guy: Warren Buffett, the boy wonder bubblegum salesman who became a billionaire",
+     "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNNlc4RkNkaTRfNlRYVE43cElJY3h0VWV4YWlnT0JTOEl6QWFRbnViQ0xyaU01ak9ITG1hZ2l1M3ZCbTR3QmpadFFQNzBZLWo3eVRWLXVIZUs3cVdvRE5QMHh3YnhkM0pSWlZKVVlIbjc0T1hNUTVpeV9rdnZnbW9YWExlNVhkWlc1VXZiUVljaHZuaFdySXY3aU1tMmlLSXpWbXNCcnc1RU11dHdLNkc0TlI5WTRqQVR5bW9hclhZM05EUjhrSXFTSUlZMXg5bHpDb2NzTEFvb0c1ZVg1c3laXzExc3pZa1ZOVEtic1dSUnk0UDdtYXRrYUFB?oc=5",
+     "outlet": "News24",
+     "date": "2026-12-08T14:37:34+00:00"
+    },
+    {
+     "title": "Warren Buffett, the Billionaire Investor Known as the \u2018Oracle of Omaha\u2019, Dies at 96",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE14SS1OVWpxNWxNZ1owSUhrLXo3Y3JlMnk2M2RocnA2cWQ3NHRqby1qU2RmcERJY3F1QnVtVWZseEFHdUluTXJScW53RVFHbjNheENGb2lSWTUxbk1mQWhHSWppUWhuUk1J?oc=5",
+     "outlet": "Man of Many",
+     "date": "2026-12-08T13:12:10+00:00"
     }
    ],
    "angle": {
-    "n": 8,
-    "case_title": "Tesla Sinks 10%: What Happens to Its $1.4B Bitcoin?",
-    "hook": "After Tesla's SpaceX merger collapsed, Elon Musk lost $20 billion in hours, leaving Tesla's Bitcoin stash in focus.",
-    "why_viewers_care": "Corporate crypto treasury strategies can amplify stock volatility for everyday pension fund holders.",
-    "format": "short",
-    "evergreen": false,
+    "n": 11,
+    "case_title": "Warren Buffett Dies at 96: His Real Wealth Playbook",
+    "hook": "Warren Buffett has passed away at ninety-six, leaving behind the most studied money playbook in history.",
+    "why_viewers_care": "His core principles of patient compounding and low-cost index investing remain the foundational blueprint for household wealth.",
+    "format": "long 12-18 min",
+    "evergreen": true,
     "verify": [
-     "Tesla's balance sheet filings regarding its $1.4 billion Bitcoin holdings",
-     "Elon Musk net worth decline calculation following TSLA stock fall",
-     "TSLA stock price drop percentage following merger termination"
+     "Official confirmation of Warren Buffett's death at age 96",
+     "Details of Buffett's estate distribution and philanthropic pledges",
+     "Berkshire Hathaway succession execution plan"
     ],
-    "risk": ""
+    "risk": "Comply with sensitive-event policies; keep tone respectful and avoid sensationalism or tragedy exploitation."
    }
   },
   {
-   "rank": 9,
-   "score": 32.7,
-   "type": "company_story",
+   "rank": 12,
+   "score": 30.8,
+   "type": "family_money",
    "outlets": [
-    "BigGo Finance",
+    "24/7 Wall St.",
+    "Bloomberg.com",
     "Yahoo Finance"
    ],
    "trend": false,
    "headlines": [
     {
-     "title": "SmartNews Sets IPO Price at \u00a51,400, Valuing Japanese News App at \u00a543.4 Billion Ahead of Dec. 15 Growth Market Listing",
-     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBWRFhLRmFjdWJmNlRXdFF4emV2anNJdTVxTWk4MXdyWUZlQWo1VzZvQmdic3E1NGpDLUF5al9ZZG1QeFd3ODBYNmN5WFBhRXNkTmJNYS05Ui1HTGtndF92cmtTVzRVQm9VXzVDNjV3bmt3VjF0bVE?oc=5",
-     "outlet": "BigGo Finance",
-     "date": "2026-12-07T23:25:00+00:00"
-    },
-    {
-     "title": "SpaceX's 180-Day IPO Lockup Ends Dec. 8. Here's the Price at Which I Think the Stock Is a Buy.",
-     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPcm9tdWpZMjVYbW5CejFaRDV1c2wydWF6VHIwaVlFVEh6MEFWaURSTlNOTWg4c1NoMkc5Qi1hOUh3QzU0RjV5UXpoUk5fandFX2Q1bEMtNl9ZOWNOTWc2eU1nTTVCSzJ4YTlQSTlMbGtoRTlUeXdtMDJfdG0wMFROcGNmR2taY1V4OVpnT2NpQkpmcW9RWGc?oc=5",
+     "title": "He\u2019ll Claim Social Security at 62 With $2.4 Million Saved and Take the 30% Cut. The Math Will Back Him Up",
+     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOa3pBWXZfSF9uSHRMTVdqTnBqYVgzZ1NCbm50b1pfWWxKY29GVmJQanFCZ2NIQXd6WHRwZ1oyTTFScGtoSk85bkZrR0VhWkFpbGpxaFJVN2hsTmNmWklBMnp4MUkyNkZtSHM1ZkNad0NHUHhJVlFOMWVCbjl6WkVYYzFmUWtLTGNCMjZRbVhB?oc=5",
      "outlet": "Yahoo Finance",
-     "date": "2026-12-06T23:58:02+00:00"
-    }
-   ],
-   "angle": {
-    "n": 9,
-    "case_title": "SpaceX Lockup Ends: Will Insiders Sell Off?",
-    "hook": "As SpaceX's post-IPO lockup period ends, early investors can finally sell billions in shares.",
-    "why_viewers_care": "Insider lockup expirations often trigger share price movements that affect general stock market tech sectors.",
-    "format": "short",
-    "evergreen": false,
-    "verify": [
-     "SpaceX 180-day IPO lockup expiration date (Dec 8)",
-     "SmartNews IPO share price of \u00a51,400 and \u00a543.4B valuation",
-     "SmartNews growth market listing date of Dec 15"
-    ],
-    "risk": "Avoid giving buy/sell recommendations on equity shares."
-   }
-  },
-  {
-   "rank": 10,
-   "score": 32.3,
-   "type": "company_story",
-   "outlets": [
-    "LinkedIn",
-    "PhocusWire",
-    "Reuters",
-    "Skift",
-    "TradingView"
-   ],
-   "trend": false,
-   "headlines": [
-    {
-     "title": "OYO parent Prism launches $361M IPO in India",
-     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNcWRPbGlHWGJQX2pZQmluZ0lSVFZzdDgtQnE0TWdCdE93TElCcnZVYUdBeUpoSUZ5blM5OVNVbm9HWkNiV2tnYkxMdi0zZHFHeUhZdV83SnNadW03MHJramFTQUtUZXhRQ2hNRW5JRDZoaDRwc0FVZ1lZNnhhMmNhVWRaMGdnanM?oc=5",
-     "outlet": "PhocusWire",
-     "date": "2026-12-07T20:01:14+00:00"
+     "date": "2026-12-08T20:21:56+00:00"
     },
     {
-     "title": "Oyo Parent Prism Finally Launches Its IPO, Pitching Itself as a Global Platform",
-     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOalZ3VXgzeVk0Y3lPTlNyaG9EWFdWVnVESy1JZ0JIZy1Wb21RUnNwUVh6UzQwMGo3UUlrekFUczdDeWhiX2JXZnQ5ZnZtLV9ta1FKUnAwS2h6N1lLYTM1amM3alhPNUd2Q3JyUzFoNnJxMWpQMkRuSi1wNjZJbjlRZ25WdzBsUm9ndUM4TXo4WFFweUZfZWR3emVGa0dmY3Y4V1Z5ZWJBbGo2Sk11?oc=5",
-     "outlet": "Skift",
-     "date": "2026-12-07T16:21:14+00:00"
+     "title": "He's Offered $150,000 a Year to Wire Data Centers Eight Months After Claiming Social Security at 62. Repaying $16,800 Lets Him Erase the Claim and Wait for a Check 77% Bigger at 70",
+     "link": "https://news.google.com/rss/articles/CBMi3AJBVV95cUxONkNfQTc4T0RpOWs3cmlQLVdpemw0YUR1S3RfWE5Ba2h1SGdEbjhoMks2M0dVRGRLUVJkSUd0ZjJLMFI4b21EX2QzTjlKUWZFaDFsMkloeW1vV3hQbS15OFY4N0l2WFpvbzkteDVwNmpfUUhjU0lpV21zekxjeUJnSS1yanM5Mi1vMHc5YWxjNGkzb2JEQnc3d051c0tiYUJsVEgxVlN0UnhGYXU1eFZyN3dySFZpXzlSRjVpazgtUlZESXI4MHVaUGtMTlY5YmZzMkhsa1EtTUMwamdfczBZbXZSS21TY2JRUjFmcmVNMEZ4Vml2TXItd09HcnRyS3VuT0J5QWFoVFdGY1kwRU12eEtDRHpiblZ6cGpHaHFXQmpWbkpPeG5NTllOcEF4bkZ5cmhSNG9GYUFLaUxIdHNkclBCR0tKTW1La2JMcWhvSGlja1QtaWNVdUdtU1M?oc=5",
+     "outlet": "24/7 Wall St.",
+     "date": "2026-12-08T14:02:00+00:00"
     },
     {
-     "title": "MCTech3 | OYO IPO: Third time's the charm?; India begins post-quantum cryptography rollout; and more",
-     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPTHdBMmZXTWl3TUlkWjl4WWlDNGQ2dm5xcU9JUG5fMUExcXRBSWdEckpSRDZlQ1pid2t0M01YNWh3X2wzc09Yd2FtejFGMlFSbC1FWmRubzhVNnBsTlpiMjJ6Tk90d1VLUGlWVV94SFNNVlZVTXh2SGYwM05mWFBuRTBpYXhoR0l0NHNfRWpiYW9mV2p6MVAzYVl3?oc=5",
-     "outlet": "LinkedIn",
-     "date": "2026-12-07T15:31:57+00:00"
+     "title": "Leona Helmsley Left Her Dog $12 Million. A Judge Cut It to $2 Million. What Her Pet Trust Teaches Every Owner",
+     "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQdl84bFFhWjhCdHZlTFRXVVdoV0Rmd1hkZ1o0dmJHcHRZSnZuN2QtaGlTTHBMMk9pc0lDbXpTemhtYXNhY2cwaXZTeFJOYUtZeWF5UEpzREJ4RzFpMUNZd3R1WDBvOHIzdklnVklwUzNHc18tb1c0cjJWbk1jRUtvVUUzU2F4VmQxUUFPaVVWREozdC1zdUE1UFJraXNwX0xXSUI3LVpaeURmT2JsRVp6UHQ1YmtIX0ZJSUFvR0pDRC1xN2RXYVBLWWxGUGVxYTVQRTBjYVJsWHRqZUNDSmtOUWllcnVRSDRZWXJwMg?oc=5",
+     "outlet": "24/7 Wall St.",
+     "date": "2026-12-08T09:14:00+00:00"
     },
     {
-     "title": "Oyo Parent Prism Fixes IPO Band, Opens On 11 December",
-     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxORDhFMkpFQUtFUTNRRXJNSkMwcW9OSzVJT0FhZXdGOC1UcDFVSFh3eEcwWmY3MmkzVEhadXh6NF9jZnFxRGRvUW8wcEkyWEt2OE00SkZQaUI3MUNSZWZFd013VFBVRkFYMEFQbFlhQ29aZWVSekxCcnhmWWRJdG4zQzJ1NkJFVzVKN2Z4T29LblZOWXU2emVGdG1NeUhiT01JelBGQk9UR01FRmFXNWc?oc=5",
-     "outlet": "TradingView",
-     "date": "2026-12-07T10:07:53+00:00"
-    },
-    {
-     "title": "OYO Parent Prism Fixes IPO Price Band At Rs 12-13 Per Share, Targets Rs 3,350 Cr",
-     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNNDB0UnZ3LTNlUkNGaXQyd0RLLW5jeUwyQ0J3eUxoTWJvdEVkOHk0TGV0all5Wkk4cmIyUHZWUEdjWVBvX20xcUM0blItMHIxZFpoa2o4MlFVVkFMU3UwV1dDUW1Fek5FeWVRX2JaM0huaVE3QVNGTEMxaWNIMWxMZ29valZKWDladFJ5V0JNdGg0OG1DQlBqdU44NHBCSzJ0SHpGSnhuY1hZazNEbnhDM2NUVEgya0pkYTFfaFAtUzFXMVZQTTJsRHhIQmo1ejUweHc?oc=5",
-     "outlet": "TradingView",
-     "date": "2026-12-07T10:07:48+00:00"
-    },
-    {
-     "title": "Oyo parent PRISM seeks $2.5 billion valuation in India IPO",
-     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOLTM5Q0hLbWhOLTk2MXNtVld6QmRDeGF5ODRCWkxtVi12TEE0aXdMUGF4bFFOTGRNR0xUTEpzaHhpbHFJVzI5OTJNdEhuRmExdFo2bDdfRlJsYWtHbGItQktvcmR5eHFONE1xMUVlRExzRjJfRlI1TFVJZnFFZUpZRlBTaFlhajVNQlB2TnNLdGFLWDFiOWhnS2hGRkdob0Q0V2ZJUEVRRzJqMTJzc3VkUVNIdlpfQ3RRWHk5TUZUbDNpTnc?oc=5",
-     "outlet": "Reuters",
-     "date": "2026-12-07T03:10:37+00:00"
-    }
-   ],
-   "angle": {
-    "n": 10,
-    "case_title": "Budget Hotel Giant OYO Tries an IPO Again",
-    "hook": "After multiple delays, the budget hotel aggregator OYO is finally launching its $361 million public stock offering.",
-    "why_viewers_care": "International market listings reflect consumer travel spending strength and gig-economy business sustainability.",
-    "format": "short",
-    "evergreen": false,
-    "verify": [
-     "Prism (OYO parent) IPO price band of Rs 12-13 per share",
-     "Total capital target of Rs 3,350 crore ($361 million)",
-     "Official subscription opening date of December 11"
-    ],
-    "risk": ""
-   }
-  },
-  {
-   "rank": 11,
-   "score": 32.1,
-   "type": "family_money",
-   "outlets": [
-    "Benzinga",
-    "yespress.io"
-   ],
-   "trend": false,
-   "headlines": [
-    {
-     "title": "A Market Crash Before Retirement Could Cost You Your Job and Savings, Prudential Expert Warns",
-     "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOcHNuXzNVTi13V3RvM0szaUlpZVVmU184eDg1QXZCc3lXakZzaG5ReW1pUkFIRFB3Vkc0M2EzYUUtQkREd0FjbVhzY0xsZWJBY3RTTDAwb2w1ZFFEMEExTmFTT1FzVHZVMWlfWXJIa0tGU1VPZDhIakpHY3RLT2xaOFktRmJYR3JyR2ZFMzNiYVh0aTVSSEc1ZktDTkhFdHA3X1BOZWZ6NldVTWVfcG1adHhpcFM5MENCa1dTLWctZ1dGQ0N0TDVRcWhTMGdQNGN0WVNiWFBUR2V2d09TLUpPMFlkYTNFWHZXNklRVGJVM1N3QQ?oc=5",
-     "outlet": "Benzinga",
-     "date": "2026-12-07T20:30:06+00:00"
-    },
-    {
-     "title": "Chad Parks - Co-founder and Former CEO, Ubiquity Retirement + Savings",
-     "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9TQUlGWWpNcEVCVnF6RkhfRXN5T3BfQ0VncFo5NDZuWGhHUHJZc1dkMkxSMXhzYzFzMlBsTXU0bkRWQUtX?oc=5",
-     "outlet": "yespress.io",
-     "date": "2026-12-07T09:38:23+00:00"
-    }
-   ],
-   "angle": {
-    "n": 11,
-    "case_title": "The Sequence-of-Returns Risk Threatening Retirees",
-    "hook": "A market crash right before you retire can ruin a lifetime of savings due to one hidden financial trap.",
-    "why_viewers_care": "Timing market downturns poorly right near retirement age can permanently diminish standard of living for older workers.",
-    "format": "long 12-18 min",
-    "evergreen": true,
-    "verify": [
-     "Prudential expert warnings on sequence-of-returns risk",
-     "Impact of pre-retirement job losses on long-term compound savings",
-     "Ubiquity Retirement + Savings industry benchmarks on average nest eggs"
-    ],
-    "risk": "Ensure no specific asset allocation or personal investment advice is given."
-   }
-  },
-  {
-   "rank": 12,
-   "score": 30.3,
-   "type": "scam",
-   "outlets": [
-    "Forbes",
-    "The New York Times",
-    "TradingView",
-    "Wisevoter",
-    "news.sbs.co.kr",
-    "\ub9e4\uc77c\uacbd\uc81c"
-   ],
-   "trend": false,
-   "headlines": [
-    {
-     "title": "Trump Administration Used $300 Million TikTok Settlement to Fund D.C. Makeover",
-     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOLXBaX3ZzQmJWWmI2WGFELTB2T0FtcnprSkNZUVpSd0cydEg3NDZwREE0RGhPQ0dETk0zWUU0N05ucElXU0hJNno3Z3FqQ0ZScld0WWc2RDYzSDJRbmJQU2xkZ0hTMzBIX3VYSGhGTy14RWl4YUpwM2dyWnpXdWtFZ01pZ2taRnIzQU5mZkZVRkw?oc=5",
-     "outlet": "The New York Times",
-     "date": "2026-12-08T00:19:00+00:00"
-    },
-    {
-     "title": "Judge Grants Final Approval to $35 Million Epstein Estate Settlement",
-     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPMEpsU0h2YUdVczcxa1RNUXJrTm11cVFmWktOQmZIN01ZaUFlXzZiWnByaTFYUVFuX2xjY2RiZ09DRGhzN1ZlRHBPQlE2cEtwbUlyN0sxUE95QnBZMzE3TzNHR25JNzBoODVHeV9JNEN3TlJmeXpoaFRrUHg4Nk14U2RrT0gyalBrMl9uYzNMUHV3QmRQ?oc=5",
-     "outlet": "Wisevoter",
-     "date": "2026-12-07T20:14:00+00:00"
-    },
-    {
-     "title": "Trump Administration Redirects $300 Million TikTok Settlement To Fund D.C. Makeover",
-     "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNYTJYNUMyQm5GYmU4WVJJMWN6bWJ5VUhSZUl2ZnotNGthRzFvMGZ4V2lYQUZNLXZneUdGeFZ4bjJJcGs4LTd6aHd5NEwxUnFJWm1tWF8zRTNuVjBjQWxWWllXWGZfUEZpOVptbm81dGlyeDRqQ2Nfd2FCbDBNQThnX01nT2V5UFdhTFpiaGxvRDJwcmNTenNkcnZsVkFqTlFlZlJOeldLZk1BZG9ydEtSWElsZU1ydVJuLXZ4REMzUGhzcWZVMXl2SGJJblNsd0pUcmQ4R1lqUQ?oc=5",
-     "outlet": "Forbes",
-     "date": "2026-12-07T09:38:21+00:00"
-    },
-    {
-     "title": "TikTok\u2019s $300 Million Settlement Funds Trump\u2019s Washington Projects, Sparking U.S. Criticism",
-     "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE8zLWF4OVc3bG1rYWRqaE1Pa1ZXYS0xMlUzNkJNV1VFMExfS0NzbUJ6dVRrVTVZSVg2OEEwcUZzdllQbWdfVFhkdU80YmVobmM?oc=5",
-     "outlet": "\ub9e4\uc77c\uacbd\uc81c",
-     "date": "2026-12-07T06:52:26+00:00"
-    },
-    {
-     "title": "US Government Secretly Funneled $300 Million TikTok Settlement into Trump's Memorial Project, NYT Reports",
-     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBWTHNucHNrNGFQekZWcUE4dHBrY3d4UXhkek1ycGxEcmltSnpidS1QTUg1eG5VUGFCMmxaeGRrU3NEemhXOVI2YkZDa25xWm5lb1ZlVThHYWFzWWdnbDVfVm1XbVVGMDl0cGRNaE9n?oc=5",
-     "outlet": "news.sbs.co.kr",
-     "date": "2026-12-07T06:06:21+00:00"
-    },
-    {
-     "title": "TikTok's $300 Million Settlement Reportedly Directed to Trump's D.C. Projects, NYT Says",
-     "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPOTFiY3hQRGtjSkt6eG81dWhLNVJQajhlYzcxdDFYaDJwb0ZwMXlmVFFLcFdoRzhRdmQzaFoyT3NlaDAyMFk0VWgxVWpjY29qcjFQT01Hb0NMUFJDdXE3bzZtTlk3dDFNbjRuREdrcWJldGNSY21oYmVONW4yeDV5ME5NeXQ1YW9sSWpYbnN6RUxJYVVJcm5HdTJWU3VaVkJuNV9SQWl2cC11MzdmZjJVM2FsS0VpTm5idFpXa2ZCdnZhcVY4Y0FiQ1pteVNuNEk4ZXl1MlBDTlZrcDljWmdFcA?oc=5",
-     "outlet": "TradingView",
-     "date": "2026-12-07T05:57:00+00:00"
+     "title": "SmartNews IPO Raises $70 Million in Tokyo With 80% Valuation Cut",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxORUZEd1dmb3FONGFvSXllemxqTzh5ZFFYWUR1QTNCb2V6dWh6N0JwY09xd2RKOHpCanRWYkpsX2hqdlpocXNKZXdiUmxSRWtXSWpsS0dtU1FGTDdOZFFLclhwVTZyTnBqNHlJTzZ0Mmt6OHpzdFQ3dl9uWm5SZHlmNkNnR2d3aTNoeXVNZ25UUjktZzYzTkZ1NXVKcVREcUhzWW1yaVhtV2N2ZkdaMjdaUF9lTQ?oc=5",
+     "outlet": "Bloomberg.com",
+     "date": "2026-12-07T06:56:00+00:00"
     }
    ],
    "angle": {
     "n": 12,
-    "case_title": "Where Is TikTok's $300M Settlement Money Going?",
-    "hook": "Reports reveal a $300 million TikTok settlement is being redirected to fund civic makeover projects in Washington.",
-    "why_viewers_care": "How government enforcement penalties are spent impacts public fiscal transparency and civil accountability.",
-    "format": "both",
-    "evergreen": false,
+    "case_title": "The Hidden Social Security Reset Trick Explained",
+    "hook": "Repaying sixteen thousand dollars could legally boost your monthly Social Security check by seventy-seven percent.",
+    "why_viewers_care": "Knowing Social Security withdrawal and delay rules can legally add hundreds of dollars a month to a worker's retirement income.",
+    "format": "long 12-18 min",
+    "evergreen": true,
     "verify": [
-     "New York Times report details on the $300M TikTok settlement redirection",
-     "Final court order terms for the $35M Epstein estate settlement",
-     "Official government distribution plans for the TikTok settlement proceeds"
+     "Social Security Administration withdrawal of application rules within 12 months",
+     "Benefit increase calculation showing a 77% difference between age 62 and 70",
+     "Leona Helmsley trust court decision reducing dog bequest from $12M to $2M"
     ],
-    "risk": "Extremely high political and legal sensitivity; strictly report documented facts from court records and news reports."
+    "risk": "Provide clear educational analysis of statutory rules without providing individual financial advice."
    }
   }
  ]
