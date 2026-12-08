@@ -198,7 +198,7 @@ for x in (-1.3, 1.3): box(f"barrel{x}", (.5, .5, .65), (x * .55, .5, .42), WOODD
 MAN = empty("MAN", (0, -.3, .09), parent=PLAT)
 for sx in (-1, 1):
     box(f"leg{sx}", (.15, .17, .82), (sx * .1, 0, .5), COAT, .02, parent=MAN); box(f"boot{sx}", (.17, .3, .14), (sx * .1, -.04, .07), BOOT, .02, parent=MAN)
-    sph(f"sh{sx}", .12, (sx * .25, 0, 1.68), COAT, parent=MAN); cyl(f"armL{sx}", .05, .6, (sx * .31, 0, 1.36), COAT, parent=MAN) if sx < 0 else None
+    sph(f"sh{sx}", .1, (sx * .25, 0, 1.68), COAT, parent=MAN); cyl(f"armL{sx}", .05, .6, (sx * .31, 0, 1.36), COAT, parent=MAN) if sx < 0 else None
 cone("coat", .27, .19, 1.0, (0, 0, 1.28), COAT, MAN); box("tails", (.36, .1, .55), (0, .17, .72), COAT, .02, parent=MAN)
 box("vest", (.3, .05, .5), (0, -.17, 1.35), VEST, .01, parent=MAN); box("shirtv", (.1, .04, .28), (0, -.19, 1.52), SHIRT, .005, parent=MAN); box("cravat", (.1, .05, .07), (0, -.2, 1.68), BANR, .005, parent=MAN)
 cyl("neck", .06, .12, (0, 0, 1.78), SKIN, parent=MAN); sph("head", .125, (0, 0, 1.94), SKIN, parent=MAN); _bd = sph("beard", .1, (0, -.075, 1.83), COAT, parent=MAN); _bd.scale = (1.0, .7, .9)
@@ -207,7 +207,9 @@ for sx in (-1, 1):
 sph("nose", .028, (0, -.125, 1.93), SKIN, parent=MAN); box("mous", (.1, .03, .022), (0, -.12, 1.875), COAT, .004, parent=MAN)
 sph("handL", .06, (-.31, 0, 1.04), SKIN, parent=MAN)
 cyl("hat", .13, .34, (0, 0, 2.2), HATM, v=32, parent=MAN); cyl("hatband", .134, .05, (0, 0, 2.07), COAT, v=32, parent=MAN); cyl("brim", .21, .02, (0, 0, 2.04), HATM, v=32, parent=MAN)
-ARM = empty("arm", (.27, 0, 1.68), parent=MAN); cyl("armm", .05, .55, (0, 0, -.27), COAT, parent=ARM); sph("hand", .06, (0, 0, -.57), SKIN, parent=ARM)
+ARM = empty("arm", (.27, 0, 1.68), parent=MAN); cyl("armm", .062, .55, (0, 0, -.27), COAT, parent=ARM); sph("hand", .072, (0, 0, -.57), SKIN, parent=ARM)
+for i in range(8): box(f"bal{i}", (.04, .04, .82), (-1.4 + i * .4, 1.15, .52), WOODD, .005, parent=PLAT)
+for y in (-1.1, -.37, .37): box(f"balS{y}", (.04, .04, .82), (-1.45, y, .52), WOODD, .005, parent=PLAT); box(f"balT{y}", (.04, .04, .82), (1.45, y, .52), WOODD, .005, parent=PLAT)
 # platform extras: planks, iron brackets, crates
 for i in range(7): box(f"plank{i}", (3.0, .32, .02), (0, -1.0 + i * .33, .1), WOODD, 0, parent=PLAT)
 for x in (-1.45, 1.45):
