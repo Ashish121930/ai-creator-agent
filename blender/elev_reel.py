@@ -97,7 +97,7 @@ for s in (-1, 1):
     x = s * 2.2
     box(f"sgH{s}", (.36, .5, .55), (x, 0, -.25), YEL, .03, parent=CAR)
     w = box(f"wedge{s}", (.1, .22, .34), (x - s * .02, -.0, -.25), ORANGE, .01, parent=CAR); WEDGE.append(w)
-LEVP = empty("levpivot", (-1.6, -.25, -.05), parent=CAR); LEV = box("lever", (1.1, .08, .1), (-.45, 0, 0), DARK, .01, parent=LEVP)
+LEVP = empty("levpivot", (1.95, -.3, -.05), parent=CAR); LEV = box("lever", (1.0, .1, .12), (-.45, 0, 0), YEL, .01, parent=LEVP)
 box("linkrod", (3.6, .06, .06), (0, -.25, -.05), DARK, .005, parent=CAR)
 ROPES = []; ROPE_N = 6
 for i in range(ROPE_N): ROPES.append(cyl(f"rope{i}", .035, 1, (0, 0, 0), ROPE, v=10))
@@ -121,18 +121,18 @@ for g in range(6): cyl(f"groove{g}", .80, .05, (-.3 + g * .12, 0, 0), DARK, rot=
 for k2 in range(3): box(f"dspk{k2}", (.72, 1.5, .16), (0, 0, 0), RED, .01, rot=(math.radians(k2 * 60), 0, 0), parent=DS)
 # governor
 GOVB = empty("GOVBASE", (-1.95, -.6, TOP + .2))
-box("gstand", (.5, .8, 1.1), (0, 0, .55), YEL, .03, parent=GOVB)
+box("gstand", (.3, .4, .8), (.35, 0, .4), YEL, .03, parent=GOVB); cyl("gaxle", .06, .6, (.15, 0, 1.55), STEEL, rot=(0, math.radians(90), 0), parent=GOVB)
 GOV = empty("GOV", (0, 0, 1.55), parent=GOVB)
 cyl("gsheave", .62, .18, (0, 0, 0), STEEL, rot=(0, math.radians(90), 0), v=64, parent=GOV)
-cyl("gring", .78, .1, (-.05, 0, 0), DARK, rot=(0, math.radians(90), 0), v=64, parent=GOVB.children[0] if False else GOVB).location = (-.05, 0, 1.55)
+bpy.ops.mesh.primitive_torus_add(major_radius=.86, minor_radius=.045, location=(0, 0, 0), rotation=(0, math.radians(90), 0)); _r = bpy.context.object; _r.data.materials.append(IRON); _r.parent = GOVB; _r.location = (.25, 0, 1.55)
 GLIGHT = light('govKey', 'AREA', (-3.6, -3.4, TOP + 3.4), 900, (1, .86, .7), 1.6, rot=(math.radians(50), 0, math.radians(-45)))
 RATCH = []
 for i in range(16):
-    a = i / 16 * 2 * math.pi; t_ = box(f"tooth{i}", (.12, .1, .14), (-.05, math.cos(a) * .8, 1.55 + math.sin(a) * .8), DARK, .005, rot=(a, 0, 0), parent=GOVB); t_.data.materials[0] = IRON; RATCH.append(t_)
+    a = i / 16 * 2 * math.pi; t_ = box(f"tooth{i}", (.1, .1, .14), (.25, math.cos(a) * .8, 1.55 + math.sin(a) * .8), DARK, .005, rot=(a, 0, 0), parent=GOVB); t_.data.materials[0] = IRON; RATCH.append(t_)
 FLY = []
 for s in (1, -1):
-    pv = empty(f"flypiv{s}", (.1, 0, s * .22), parent=GOV)
-    arm = box(f"flyarm{s}", (.06, .06, .38), (0, 0, s * .16), STEEL, .005, parent=pv); wt = box(f"flywt{s}", (.12, .26, .16), (0, 0, s * .36), RED, .02, parent=pv)
+    pv = empty(f"flypiv{s}", (-.12, 0, s * .22), parent=GOV)
+    arm = box(f"flyarm{s}", (.06, .06, .38), (0, 0, s * .16), STEEL, .005, parent=pv); wt = box(f"flywt{s}", (.14, .3, .2), (0, 0, s * .36), RED, .02, parent=pv)
     FLY.append(pv)
 TENS = cyl("tension", .45, .1, (-1.95, -.6, .6), YEL, rot=(0, math.radians(90), 0))
 # ---- lights A ----
@@ -280,7 +280,7 @@ def camera(t, cz):
         u = ease(k(t, 14.35, 25.0)); g = Vector((GOVB.location.x, GOVB.location.y, GOVB.location.z + 1.55)); a = lerp(-1.25, -1.05, u); r = lerp(6.0, 3.6, u)
         put(Vector((g.x - math.cos(a) * r * .0 - abs(math.sin(a)) * r, g.y - abs(math.cos(a)) * r, g.z + lerp(1.6, .5, u))) + (shake(.05, 45) * math.exp(-(t - 24.1) * 4) if t >= 24.1 else Vector()), g, lerp(26, 34, u), 2.4)
     elif t < 31.6:   # WEDGES: tracking beside the car's safety gear, then settle
-        u = ease(k(t, 25.0, 31.6)); put(Vector((lerp(.6, 1.2, u), lerp(-4.6, -3.6, u), cz - lerp(1.9, 1.4, u))) + (shake(.035, 50) if 27.5 <= t < 30.8 else Vector()), Vector((lerp(.6, 1.7, u), 0, cz - .15)), lerp(20, 26, u), 3.2)
+        u = ease(k(t, 25.0, 31.6)); put(Vector((lerp(1.4, 1.9, u), lerp(-4.4, -3.4, u), cz - lerp(1.7, 1.2, u))) + (shake(.035, 50) if 27.5 <= t < 30.8 else Vector()), Vector((lerp(1.6, 2.1, u), 0, cz - .15)), lerp(22, 28, u), 3.2)
     elif t < 42.3:   # 1854: wide → push toward platform
         u = ease(k(t, 31.6, 42.3)); put(Vector((OX + lerp(-5.0, -1.6, u), lerp(-12, -6.2, u), lerp(5.0, 7.6, u))) + (shake(.04, 38) if 36.5 <= t < 37.1 else Vector()), Vector((OX, 0, lerp(8.0, 7.6, u))), lerp(24, 30, u), 6.5)
     else:   # OUTRO: full cutaway, car rides up safely
@@ -292,5 +292,5 @@ for f in range(FS, FE + 1):
     for l in (L_KEY, L_RIM, L_CAR, L_MR): l.hide_render = not inA
     for l in (L_B1, L_B2, L_B3): l.hide_render = inA
     L_CAR.location = (0, -9, cz + 6); L_CAR.rotation_euler = (math.radians(62), 0, 0)
-    L_UND.location = (1.2, -3.0, cz - 2.2); L_UND.hide_render = not (25 <= t < 31.6); GLIGHT.hide_render = not (14.35 <= t < 25.0)
+    L_UND.location = (2.2, -2.6, cz - 1.8); L_UND.data.energy = 1400; L_UND.hide_render = not (25 <= t < 31.6); GLIGHT.hide_render = not (14.35 <= t < 25.0)
     S.render.filepath = f"{OUT}/f_{f:04d}"; bpy.ops.render.render(write_still=True); print("rendered", f, flush=True)
