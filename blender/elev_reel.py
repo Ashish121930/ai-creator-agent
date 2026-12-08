@@ -9,6 +9,17 @@ SAMPLES = int(argv[3]) if len(argv) > 3 else 40
 FPS = 24
 bpy.ops.wm.read_factory_settings(use_empty=True)
 S = bpy.context.scene; S.render.engine = 'CYCLES'; S.cycles.device = 'CPU'; S.cycles.samples = SAMPLES
+import os
+if os.environ.get("BL_GPU"):   # GPU render (Kaggle): BL_GPU=1 blender -b -P elev_reel.py -- START END OUT SAMPLES
+    _cp = bpy.context.preferences.addons['cycles'].preferences; _typ = None
+    for _t in ('OPTIX', 'CUDA'):
+        try:
+            _cp.compute_device_type = _t; _cp.get_devices()
+            if any(d.type == _t for d in _cp.devices): _typ = _t; break
+        except Exception as e: print("gpu type fail", _t, e)
+    for d in _cp.devices: d.use = (d.type == _typ)
+    print("GPU:", _typ, [(d.name, d.use) for d in _cp.devices], flush=True)
+    if _typ: S.cycles.device = 'GPU'
 S.cycles.use_denoising = True; S.cycles.denoiser = 'OPENIMAGEDENOISE'; S.cycles.max_bounces = 5; S.cycles.glossy_bounces = 3; S.cycles.transparent_max_bounces = 4
 S.render.resolution_x, S.render.resolution_y = 1080, 1920; S.render.fps = FPS; S.render.image_settings.file_format = 'JPEG'; S.render.image_settings.quality = 93
 S.view_settings.view_transform = 'AgX'; S.view_settings.look = 'AgX - Punchy'; S.render.film_transparent = False
