@@ -52,11 +52,14 @@ for x in (-2.55, 2.55):
 # machine room at top: sheave + motor + governor
 top = H - .6
 box("beam", (6.0, 1.0, .5), (0, .6, top - 1.3), DARK)
-SHEAVE = cyl("sheave", .9, .5, (0, .6, top), STEEL, rot=(0, math.radians(90), 0))
-for k in range(8): sp = box(f"spoke{k}", (.06, 1.6, .12), (0, .6, top), RED, .01, rot=(math.radians(k * 22.5), 0, 0)); sp.parent = SHEAVE; sp.matrix_parent_inverse = SHEAVE.matrix_world.inverted()
+SP = bpy.data.objects.new("SP", None); bpy.context.collection.objects.link(SP); SP.location = (0, .6, top)
+SHEAVE = cyl("sheave", .9, .5, (0, 0, 0), STEEL, rot=(0, math.radians(90), 0)); SHEAVE.parent = SP
+rimx = cyl("sheaverim", .95, .1, (.2, 0, 0), RED, rot=(0, math.radians(90), 0)); rimx.parent = SP
+for k in range(4): sp = box(f"spoke{k}", (.6, 1.7, .14), (0, 0, 0), DARK, .01, rot=(math.radians(k * 45), 0, 0)); sp.parent = SP
 box("motor", (1.6, 1.3, 1.3), (1.7, .6, top), RED, .06); cyl("motorcap", .55, .2, (2.6, .6, top), DARK, rot=(0, math.radians(90), 0))
-GOV = cyl("governor", .45, .14, (-2.1, .9, top + .2), YEL, rot=(0, math.radians(90), 0))
-for k in range(6): sp = box(f"gsp{k}", (.05, .8, .06), (-2.1, .9, top + .2), DARK, 0, rot=(math.radians(k * 30), 0, 0)); sp.parent = GOV; sp.matrix_parent_inverse = GOV.matrix_world.inverted()
+GP = bpy.data.objects.new("GP", None); bpy.context.collection.objects.link(GP); GP.location = (-2.1, .9, top + .2)
+GOV = cyl("governor", .45, .14, (0, 0, 0), YEL, rot=(0, math.radians(90), 0)); GOV.parent = GP
+for k in range(3): sp = box(f"gsp{k}", (.2, .85, .08), (0, 0, 0), DARK, 0, rot=(math.radians(k * 60), 0, 0)); sp.parent = GP
 # ---------- car ----------
 CAR = bpy.data.objects.new("CAR", None); bpy.context.collection.objects.link(CAR)
 parts = [box("carL", (.08, 2.2, 2.6), (-1.1, 0, 1.3), STEEL, .01), box("carR", (.08, 2.2, 2.6), (1.1, 0, 1.3), STEEL, .01), box("carB", (2.28, .08, 2.6), (0, 1.1, 1.3), WOOD, .01),
@@ -78,9 +81,11 @@ area("key", (-6, -9, 20), (math.radians(70), 0, math.radians(-30)), 6, 9000, (1,
 area("rim", (6, 4, 26), (math.radians(-60), math.radians(30), 0), 4, 5000, (.55, .7, 1))
 area("fill", (0, -12, 6), (math.radians(90), 0, 0), 10, 1500, (.6, .7, .9))
 area("toplamp", (0, .6, H + 1.2), (0, 0, 0), 3, 2500, (1, .8, .55))
-w = bpy.data.worlds.new("w"); S.world = w; w.use_nodes = True; bg = w.node_tree.nodes["Background"]; bg.inputs[0].default_value = (.05, .07, .12, 1); bg.inputs[1].default_value = 1
+w = bpy.data.worlds.new("w"); S.world = w; w.use_nodes = True; nt = w.node_tree; bg = nt.nodes["Background"]; sk = nt.nodes.new("ShaderNodeTexSky"); sk.sky_type = "NISHITA"; sk.sun_elevation = math.radians(6); sk.sun_rotation = math.radians(200); sk.air_density = 1.4; sk.dust_density = 2.5
+nt.links.new(sk.outputs["Color"], bg.inputs["Color"]); bg.inputs[1].default_value = .35
+box("ground", (200, 200, .2), (0, 0, -.5), mat("gnd", (.22, .21, .2), 0, .8), 0)
 # ---------- camera ----------
-bpy.ops.object.camera_add(); CAM = bpy.context.object; S.camera = CAM; CAM.data.lens = 32; CAM.data.dof.use_dof = True; CAM.data.dof.aperture_fstop = 2.8
+bpy.ops.object.camera_add(); CAM = bpy.context.object; S.camera = CAM; CAM.data.lens = 35; CAM.data.dof.use_dof = True; CAM.data.dof.aperture_fstop = 2.8
 TGT = bpy.data.objects.new("tgt", None); bpy.context.collection.objects.link(TGT); tc = CAM.constraints.new('TRACK_TO'); tc.target = TGT; tc.track_axis = 'TRACK_NEGATIVE_Z'; tc.up_axis = 'UP_Y'; CAM.data.dof.focus_object = TGT
 def ease(x): return x * x * (3 - 2 * x)
 def lerp(a, b, u): return a + (b - a) * u
@@ -92,8 +97,8 @@ def setframe(f):
         x = -.24 + i * .16; z0 = cz + 3.3; c.location = (x, -.3 + .0, (z0 + st) / 2); c.scale = (1, 1, st - z0); c.rotation_euler = (0, 0, 0)
     for i, c in enumerate(CAB_W):
         x = -.24 + i * .16; z0 = CW.location.z + 3.05; c.location = (x, 1.45, (z0 + st) / 2); c.scale = (1, 1, max(.1, st - z0))
-    SHEAVE.rotation_euler = (math.radians(90) * 0 + (cz - 5.0) / .9, math.radians(90), 0); GOV.rotation_euler = ((cz - 5.0) / .45, math.radians(90), 0)
-    a = lerp(-.38, .3, u); r = lerp(21, 17, u)
-    CAM.location = (math.sin(a) * r, -math.cos(a) * r, lerp(5.0, 29.0, u)); tz = cz + 2.0 if u <= .55 else lerp(cz + 2.0, top - .3, ease((u - .55) / .45)); TGT.location = (0, .6, tz)
+    SP.rotation_euler = ((cz - 5.0) / .9, 0, 0); GP.rotation_euler = ((cz - 5.0) / .45, 0, 0)
+    a = lerp(-.42, .32, u); r = lerp(17, 14, u)
+    CAM.location = (math.sin(a) * r, -math.cos(a) * r, lerp(5.5, 30.0, u)); tz = cz + 2.0 if u <= .55 else lerp(cz + 2.0, top - .3, ease((u - .55) / .45)); TGT.location = (0, .6, tz)
 for f in range(FS, FE + 1):
     S.frame_set(f); setframe(f); S.render.filepath = f"{OUT}/f_{f:04d}"; bpy.ops.render.render(write_still=True); print("rendered", f, flush=True)
