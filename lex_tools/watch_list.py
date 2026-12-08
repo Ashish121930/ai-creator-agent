@@ -24,7 +24,7 @@ def main():
                                      c["snippet"].get("description", "")[:600], "", "| Date | Views | Length | Title |", "|---|---|---|---|"]
         pl = yt("playlistItems", part="contentDetails", playlistId=c["contentDetails"]["relatedPlaylists"]["uploads"], maxResults=50)
         vids = [x["contentDetails"]["videoId"] for x in pl.get("items", [])]
-        rows = [(it["snippet"]["publishedAt"][:10], int(it["statistics"].get("viewCount", 0) or 0), dur(it["contentDetails"]["duration"]), it["snippet"]["title"], it["id"])
+        rows = [(it["snippet"]["publishedAt"][:10], int(it["statistics"].get("viewCount", 0) or 0), dur(it["contentDetails"].get("duration", "PT0S")), it["snippet"]["title"], it["id"])
                 for it in yt("videos", part="snippet,statistics,contentDetails", id=",".join(vids)).get("items", [])]
         md += [f"| {d} | {v:,} | {l // 60}m{l % 60:02d} | {t} |" for d, v, l, t, _ in sorted(rows, reverse=True)]
         longs = [r for r in rows if r[2] > 120]
@@ -34,7 +34,7 @@ def main():
         md.append("")
     for i in range(0, len(ids), 50):
         for it in yt("videos", part="snippet,statistics,contentDetails", id=",".join(ids[i:i + 50])).get("items", []):
-            sn = it["snippet"]; d = dur(it["contentDetails"]["duration"]); v = int(it["statistics"].get("viewCount", 0) or 0)
+            sn = it["snippet"]; d = dur(it["contentDetails"].get("duration", "PT0S")); v = int(it["statistics"].get("viewCount", 0) or 0)
             end = "120s" if d > 120 else f"{max(d,5)}s"
             full = os.environ.get("FULL") == "1"
             part = {"file_data": {"file_uri": f"https://www.youtube.com/watch?v={it['id']}"}}
