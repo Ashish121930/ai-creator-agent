@@ -48,7 +48,7 @@ SIL = mat("sil", (.015, .012, .01), 0, .6); GASL = mat("gas", (1, .8, .5), 0, .5
 GHOST = mat("ghost", (.07, .075, .09), .3, .6); GRIME = mat("grime", (.10, .095, .09), 0, .95, noise=((1, 1, 1), 3, .4))
 PIPE = mat("pipe", (.5, .06, .04), .6, .35, noise=((1, 1, 1), 18, .6)); PIPEG = mat("pipeg", (.5, .52, .5), .8, .4, noise=((1, 1, 1), 22, .65))
 LEDG = mat("ledg", (.1, 1, .3), 0, .5, emit=(.1, 1, .3), es=9); LEDR = mat("ledr", (1, .1, .05), 0, .5, emit=(1, .1, .05), es=9)
-DUSTM = mat("dust", (1, .92, .8), 0, .5, emit=(1, .9, .7), es=3)
+DUSTM = mat("dust", (1, .92, .8), 0, .5, emit=(1, .9, .7), es=1.5)
 SKIN = mat("skin", (.55, .36, .26), 0, .6); COAT = mat("coat", (.03, .027, .025), 0, .75, noise=((1, 1, 1), 60, .5)); VEST = mat("vest", (.14, .08, .045), 0, .6)
 SHIRT = mat("shirt", (.78, .72, .6), 0, .7); BOOT = mat("boot", (.012, .012, .012), 0, .25); HATM = mat("hatm", (.015, .015, .015), 0, .2, clear=.8)
 BANR = mat("banr", (.5, .05, .04), 0, .8); BANC = mat("banc", (.7, .6, .42), 0, .8); BRASS = mat("brass", (.8, .55, .2), 1, .3)
@@ -174,7 +174,7 @@ L_CAR = light("carSpot", 'SPOT', (0, -9, 14), 6000, (1, .85, .65), .6, rot=(math
 L_MR = light("mrLamp", 'POINT', (-.5, -1.6, TOP + 4.2), 900, (1, .75, .45), .5)
 L_UND = light('under', 'AREA', (0, 0, 0), 700, (1, .85, .7), 1.5, rot=(math.radians(-60), 0, 0))
 L_WARN = light("warnL", 'POINT', (0, 0, 0), 0, (1, .08, .03), .3)
-L_WEDGE = light("wedgeL", 'POINT', (0, -3.5, 0), 800, (1, .8, .6), .6)
+L_WEDGE = light("wedgeL", 'POINT', (0, -3.5, 0), 300, (1, .8, .6), .6)
 L_SPK = light("sparkL", 'POINT', (0, 0, 0), 0, (1, .55, .15), .2)
 # sparks (reused everywhere)
 SPK = [sph(f"spk{i}", .025, (0, 0, -100), SPARK, seg=8) for i in range(46)]
@@ -193,7 +193,6 @@ box("topbeam", (4.2, .45, .45), (OX, 0, 12.2), WOOD, .03); cyl("pulleyB", .45, .
 PLAT = empty("PLAT", (OX, 0, 6.5))
 box("pdeck", (3.0, 2.4, .18), (0, 0, 0), WOOD, .02, parent=PLAT); box("prail", (3.0, .06, .06), (0, 1.15, .9), WOODD, .01, parent=PLAT)
 for x in (-1.45, 1.45): box(f"pr{x}", (.06, 2.4, .06), (x, 0, .9), WOODD, .01, parent=PLAT); box(f"pawl{x}", (.3, .2, .12), (x * 1.0, 0, .05), IRON, .01, parent=PLAT)
-box("spring", (2.6, .12, .08), (0, 0, .9), IRON, .01, parent=PLAT)
 for x in (-1.3, 1.3): box(f"barrel{x}", (.5, .5, .65), (x * .55, .5, .42), WOODD, .05, parent=PLAT)
 # Elisha Otis figure: frock coat, waistcoat, cravat, top hat, beard
 MAN = empty("MAN", (0, -.3, .09), parent=PLAT)
@@ -202,7 +201,10 @@ for sx in (-1, 1):
     sph(f"sh{sx}", .12, (sx * .25, 0, 1.68), COAT, parent=MAN); cyl(f"armL{sx}", .05, .6, (sx * .31, 0, 1.36), COAT, parent=MAN) if sx < 0 else None
 cone("coat", .27, .19, 1.0, (0, 0, 1.28), COAT, MAN); box("tails", (.36, .1, .55), (0, .17, .72), COAT, .02, parent=MAN)
 box("vest", (.3, .05, .5), (0, -.17, 1.35), VEST, .01, parent=MAN); box("shirtv", (.1, .04, .28), (0, -.19, 1.52), SHIRT, .005, parent=MAN); box("cravat", (.1, .05, .07), (0, -.2, 1.68), BANR, .005, parent=MAN)
-cyl("neck", .06, .12, (0, 0, 1.78), SKIN, parent=MAN); sph("head", .14, (0, 0, 1.93), SKIN, parent=MAN); _bd = sph("beard", .1, (0, -.07, 1.85), COAT, parent=MAN); _bd.scale = (1, .9, .9)
+cyl("neck", .06, .12, (0, 0, 1.78), SKIN, parent=MAN); sph("head", .125, (0, 0, 1.94), SKIN, parent=MAN); _bd = sph("beard", .1, (0, -.075, 1.83), COAT, parent=MAN); _bd.scale = (1.0, .7, .9)
+for sx in (-1, 1):
+    sph(f"eye{sx}", .017, (sx * .045, -.113, 1.97), BOOT, parent=MAN); box(f"brow{sx}", (.06, .02, .014), (sx * .045, -.115, 2.0), COAT, 0, parent=MAN); sph(f"ear{sx}", .03, (sx * .125, 0, 1.94), SKIN, parent=MAN)
+sph("nose", .028, (0, -.125, 1.93), SKIN, parent=MAN); box("mous", (.1, .03, .022), (0, -.12, 1.875), COAT, .004, parent=MAN)
 sph("handL", .06, (-.31, 0, 1.04), SKIN, parent=MAN)
 cyl("hat", .13, .34, (0, 0, 2.2), HATM, v=32, parent=MAN); cyl("hatband", .134, .05, (0, 0, 2.07), COAT, v=32, parent=MAN); cyl("brim", .21, .02, (0, 0, 2.04), HATM, v=32, parent=MAN)
 ARM = empty("arm", (.27, 0, 1.68), parent=MAN); cyl("armm", .05, .55, (0, 0, -.27), COAT, parent=ARM); sph("hand", .06, (0, 0, -.57), SKIN, parent=ARM)
@@ -211,7 +213,7 @@ for i in range(7): box(f"plank{i}", (3.0, .32, .02), (0, -1.0 + i * .33, .1), WO
 for x in (-1.45, 1.45):
     for y in (-1.1, 1.1): box(f"brk{x}{y}", (.18, .18, .26), (x, y, .05), IRON, .01, parent=PLAT)
 box("crate1", (.55, .55, .5), (.9, .5, .43), WOOD, .02, parent=PLAT); box("crate2", (.45, .45, .4), (1.05, .45, .88), WOOD, .02, parent=PLAT)
-ROPEB_U = cyl("ropeBu", .05, 1, (0, 0, 0), HEMP, v=10); ROPEB_L = cyl("ropeBl", .05, 1, (0, 0, 0), HEMP, v=10)
+ROPEB_U = cyl("ropeBu", .08, 1, (0, 0, 0), HEMP, v=12); ROPEB_L = cyl("ropeBl", .08, 1, (0, 0, 0), HEMP, v=12)
 for i, x in enumerate([-9, -6, -3.5, 3.6, 6.2, 8.8]):   # gas lamps + crowd silhouettes far back
     cyl(f"glp{i}", .06, 4, (OX + x, 5 + (i % 2), 2), IRON); sph(f"gl{i}", .25, (OX + x, 5 + (i % 2), 4.1), GASL)
 for i in range(14):
@@ -247,14 +249,14 @@ ROPE_X = [-.35 + i * .14 for i in range(ROPE_N)]
 BPH = 2.6   # break point height above the hitch (so the snap is visible in the hook shot)
 def sheave_point(i): return Vector((MACH.location.x - .3 + i * .12, MACH.location.y - .85, MACH.location.z))
 def slowmo(x): return .3 * x if x < .7 else .21 + (x - .7)
-def sparks(origin, t, t0, dur=1.0, spread=1.0, n=46):
+def sparks(origin, t, t0, dur=1.0, spread=1.0, n=46, sz=1.0):
     on = 0 <= t - t0 < dur
     for i, s in enumerate(SPK):
         if not on or i >= n: s.location = (0, 0, -100); continue
         vx, vy, vz, sp = SPK_V[i]; u = (t - t0) * sp * 2.2
         s.location = (origin[0] + vx * u * spread, origin[1] + vy * u * spread * .6, origin[2] + vz * u * spread * 1.4 - 4.5 * u * u)
-        sc = max(.05, 1 - (t - t0) / dur); s.scale = (sc, sc, sc)
-    L_SPK.data.energy = 600 * max(0, 1 - (t - t0) / dur) if on else 0
+        sc = max(.05, 1 - (t - t0) / dur); s.scale = (sc * sz, sc * sz, sc * sz)
+    L_SPK.data.energy = (600 if sz >= 1 else 120) * max(0, 1 - (t - t0) / dur) if on else 0
     if on: L_SPK.location = origin
 def state(t):
     # ---------- car motion ----------
@@ -327,7 +329,7 @@ def state(t):
     else:
         el = slowmo(t - 36.5); set_rope(ROPEB_U, (OX, 0, 9.0 + min(3.2, 10 * el * el + 3 * el)), (OX, 0, 12.4)); set_rope(ROPEB_L, (OX, 0, 6.6 + 1.1 - drop), (OX + .3 * math.sin(el * 7) * math.exp(-el), -.2, 9.0 - min(2.2, 8 * el * el)))
     # ---------- sparks ----------
-    if 2.9 <= t < 4.0: sparks(BP, t, 2.9, 1.0, .5, 30)
+    if 2.9 <= t < 4.0: sparks(BP, t, 2.9, 1.0, .5, 30, .3)
     elif 13.6 <= t < 14.6: sparks(Vector((0, 0, cz + 6.5)), t, 13.6, 1.0, 1.2)
     elif 24.1 <= t < 25.0: sparks(Vector((GOVB.location.x - .1, GOVB.location.y - .1, GOVB.location.z + 2.35)), t, 24.1, .9, .6)
     elif 27.5 <= t < 31.0: sparks(Vector((2.35, -.15, cz - .25)), t, 27.5 + ((t - 27.5) // .45) * .45, .45, .8)
@@ -346,7 +348,7 @@ def camera(t, cz):
     elif t < 6.1:   # reveal 1: crane up along the ropes
         u = ease(k(t, 3.6, 6.1)); put(P((lerp(4.2, 3.4, u), lerp(-9, -10.5, u), cz + lerp(1.0, 6.0, u))), P((0, 0, cz + lerp(3.5, 8.0, u))), 22, 8)
     elif t < 7.6:   # reveal 2: the sheave on top, ropes running over it
-        u = k(t, 6.1, 7.6); put(P((lerp(3.2, 2.4, u), -5.5, TOP - 1.0)), P((-.2, -.5, TOP + 1.1)), 30, 4)
+        u = k(t, 6.1, 7.6); put(P((lerp(-1.8, -1.3, u), -5.0, TOP + 1.0)), P((0, -.2, TOP + 1.2)), 32, 3.5)
     elif t < 9.6:   # reveal 3: rope bundle close, slow orbit (four to eight)
         u = k(t, 7.6, 9.6); put(P((lerp(1.6, 1.0, u), lerp(-3.4, -3.0, u), cz + 9.0)), P((0, 0, cz + 9.0)), 42, 3.2)
     elif t < 12.4:   # reveal 4: the one gold rope, then pull back wide
@@ -376,7 +378,7 @@ def camera(t, cz):
         if t < 33.2: u = k(t, 31.6, 33.2); put(P((OX + lerp(-5.5, -4.6, u), lerp(-13, -11.5, u), 4.2)), P((OX, 0, 7.5)), 24, 7)
         elif t < 35.7: u = k(t, 33.2, 35.7); put(P((OX + lerp(-2.8, -2.2, u), lerp(-6.2, -5.6, u), 7.2)), P((OX, 0, 7.4)), 32, 4.5)
         elif t < 37.2: u = k(t, 35.7, 37.2); put(P((OX + lerp(1.6, 1.2, u), lerp(-4.6, -4.2, u), lerp(9.9, 9.6, u))) + (shake(.04, 38) if 36.5 <= t < 37.1 else P()), P((OX, 0, 9.0)), 38, 3.0)
-        elif t < 38.6: u = k(t, 37.2, 38.6); put(P((OX + lerp(-1.9, -1.6, u), -2.4, 5.9)), P((OX - 1.55, 0, 6.5)), 45, 2.6)
+        elif t < 38.6: u = k(t, 37.2, 38.6); put(P((OX + lerp(-2.6, -2.2, u), lerp(-5.4, -5.0, u), 6.2)), P((OX - .3, 0, 7.4)), 30, 4.0)
         elif t < 39.9: u = k(t, 38.6, 39.9); put(P((OX + lerp(-1.4, -.8, u), -3.4, lerp(5.2, 5.5, u))), P((OX, 0, 8.2)), 30, 3.5)
         elif t < 41.5: u = k(t, 39.9, 41.5); put(P((OX + lerp(1.0, .6, u), -2.7, 8.3)), P((OX, -.3, 8.55)), 52, 2.4)
         else: u = k(t, 41.5, 42.3); put(P((OX + lerp(3.4, 4.6, u), lerp(-8, -9.5, u), 6.5)), P((OX, 0, 7.5)), 26, 6)
@@ -393,7 +395,7 @@ for f in range(FS, FE + 1):
     L_CAR.location = (0, -9, cz + 6); L_CAR.rotation_euler = (math.radians(62), 0, 0)
     L_UND.location = (2.2, -2.6, cz - 1.8); L_UND.data.energy = 1400; L_UND.hide_render = not (25 <= t < 31.6)
     GLIGHT.hide_render = not (14.35 <= t < 25.0 or 6.1 <= t < 7.6)
-    L_WEDGE.location = (0, -3.5, cz + .8); L_WEDGE.hide_render = not (25 <= t < 31.6)
+    L_WEDGE.location = (0, -3.5, cz + .8); L_WEDGE.hide_render = not (25 <= t < 30.7)
     for i, ds in enumerate(DST):   # drifting dust motes around the focus point (depth + life)
         ox, oy, oz = DUST_OFF[i]
         p = TGT.location + P((ox + math.sin(t * .35 + i) * .18, oy + math.cos(t * .27 + i * 1.7) * .18, ((oz + t * .10 * (1 + (i % 3) * .3) + 2.5) % 5.0) - 2.5))
