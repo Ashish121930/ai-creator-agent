@@ -1,28 +1,104 @@
 # 🔭 Trend Scout — Tue, Dec 08 2026
 
-_US audience · niches: markets, billionaires, personal_finance, economy · generated 00:34 UTC_
+_US audience · niches: markets, billionaires, personal_finance, economy · generated 22:27 UTC_
 
 ## Top picks
 
-1. 💳 **Major 401 provider faces multiday outage: How to protect your retirement savings from cyber threats** — 73/100
+1. 🤑 **Jeff Bezos** — 73/100
+2. 🤑 **Warren Buffett** — 62/100
+3. 🤑 **Jensen Huang** — 50/100
+4. 🤑 **Elon Musk** — 40/100
+5. 📈 **Google** — 29/100
 
 ---
 
-## 1. Major 401 provider faces multiday outage: How to protect your retirement savings from cyber threats
+## 1. Jeff Bezos
 
-💳 **Personal Finance** · **Score 73/100**
+🤑 **Billionaires** · **Score 73/100**
 
 - **Growth:** 🚀 Very high
 - **Competition:** Unknown (not checked)
 
-🎣 **Hook:** “Before you spend another dollar, look at this: Major 401 provider faces multiday outage: How to protect your retirement savings….”
+🎣 **Hook:** “Follow the money: Jeff Bezos.”
 
-🔁 **Alt hook:** “Everyone's talking about this — Major 401 provider faces multiday outage: How to protect your retirement savings…. Here's what nobody is explaining.”
+🔁 **Alt hook:** “Where does the money actually come from? Jeff Bezos.”
 
-🎬 **Angle:** The trap → the real cost in dollars → the fix the viewer can do today. Add 'not financial advice'.
+🎬 **Angle:** Follow the money: where the wealth really comes from, the number in context, the lesson for a normal person. No personal attacks.
 
 **Why it's trending:**
-- [Google Trends](https://www.cnbc.com/2026/12/07/principal-outage-401k-cybersecurity.html) — "principal outage" — 200+ US searches, trending for 1h
+- [Wikipedia most-viewed](https://en.wikipedia.org/wiki/Jeff_Bezos) — 78.7K Wikipedia views yesterday (#20)
+
+---
+
+## 2. Warren Buffett
+
+🤑 **Billionaires** · **Score 62/100**
+
+- **Growth:** 📈 High
+- **Competition:** Unknown (not checked)
+
+🎣 **Hook:** “Here's what the headlines leave out: Warren Buffett.”
+
+🔁 **Alt hook:** “The number sounds fake, but it's real: Warren Buffett.”
+
+🎬 **Angle:** Follow the money: where the wealth really comes from, the number in context, the lesson for a normal person. No personal attacks.
+
+**Why it's trending:**
+- [Wikipedia most-viewed](https://en.wikipedia.org/wiki/Warren_Buffett) — 71.4K Wikipedia views yesterday (#27)
+
+---
+
+## 3. Jensen Huang
+
+🤑 **Billionaires** · **Score 50/100**
+
+- **Growth:** 📈 High
+- **Competition:** Unknown (not checked)
+
+🎣 **Hook:** “Follow the money: Jensen Huang.”
+
+🔁 **Alt hook:** “Where does the money actually come from? Jensen Huang.”
+
+🎬 **Angle:** Follow the money: where the wealth really comes from, the number in context, the lesson for a normal person. No personal attacks.
+
+**Why it's trending:**
+- [Wikipedia most-viewed](https://en.wikipedia.org/wiki/Jensen_Huang) — 47.2K Wikipedia views yesterday (#45)
+
+---
+
+## 4. Elon Musk
+
+🤑 **Billionaires** · **Score 40/100**
+
+- **Growth:** ↗️ Moderate
+- **Competition:** Unknown (not checked)
+
+🎣 **Hook:** “Where does the money actually come from? Elon Musk.”
+
+🔁 **Alt hook:** “Here's what the headlines leave out: Elon Musk.”
+
+🎬 **Angle:** Follow the money: where the wealth really comes from, the number in context, the lesson for a normal person. No personal attacks.
+
+**Why it's trending:**
+- [Wikipedia most-viewed](https://en.wikipedia.org/wiki/Elon_Musk) — 19K Wikipedia views yesterday (#203)
+
+---
+
+## 5. Google
+
+📈 **Markets** · **Score 29/100**
+
+- **Growth:** ↗️ Moderate
+- **Competition:** Unknown (not checked)
+
+🎣 **Hook:** “Before you spend another dollar, look at this: Google.”
+
+🔁 **Alt hook:** “This affects your money this week: Google. Here's what it means in 30 seconds.”
+
+🎬 **Angle:** What happened (with the real number) → why it happened → who it affects → what a normal person can learn. Add 'not financial advice'.
+
+**Why it's trending:**
+- [Wikipedia most-viewed](https://en.wikipedia.org/wiki/Google) — 18.1K Wikipedia views yesterday (#220)
 
 ---
 
@@ -30,8 +106,8 @@ _US audience · niches: markets, billionaires, personal_finance, economy · gene
 
 - ❌ YouTube failed: YouTube search HTTP 429: Quota exceeded for quota metric 'Search Queries' and limit 'Search Queries per day' of service 'youtube.googleapis.com' for consumer 'project_number:552395516140'.
 - ⏭️ Reddit skipped (no REDDIT_CLIENT_ID / REDDIT_CLIENT_SECRET)
-- ❌ Wikipedia failed: 404 Client Error: Not Found for url: https://wikimedia.org/api/rest_v1/metrics/pageviews/top/en.wikipedia.org/all-access/2026/12/07
-- ✅ Google Trends: 1 niche matches
+- ✅ Wikipedia most-viewed: 5 money matches
+- ✅ Google Trends: 0 niche matches
 - ⚠️ Competition check stopped early: YouTube search HTTP 429: Quota exceeded for quota metric 'Search Queries' and limit 'Search Queries per day' of service 'youtube.googleapis.com' for consumer 'project_number:552395516140'.
 - YouTube quota used: ~204 / 10,000 units
 
@@ -46,21 +122,21 @@ _US audience · niches: markets, billionaires, personal_finance, economy · gene
 ## 🕵️ Competitor radar (last 30 days)
 _Videos that beat their own channel's typical views = topics the audience wants. Study the angle, don't copy._
 
-1. **I Bought A $12K Home Near Hiroshima, Japan** — CNBC Make It · 155.3× their median · 951,154 views (396,505/day) · [watch](https://www.youtube.com/watch?v=7jWv2pUEPwU)
-2. **I Make $323K/Year In DC – And Spend Less Than $20K/Year** — CNBC Make It · 77.6× their median · 475,116 views (38,578/day) · [watch](https://www.youtube.com/watch?v=z9Cd0WqlFwQ)
-3. **It's Not Just You: Why Everything You Buy Sucks Now** — CNBC Make It · 74.3× their median · 455,317 views (43,785/day) · [watch](https://www.youtube.com/watch?v=LIQXGtPzxBA)
-4. **Why Tech Workers Are Flocking To NYC** — CNBC Make It · 46.8× their median · 286,828 views (10,130/day) · [watch](https://www.youtube.com/watch?v=C89c0fsHYIQ)
-5. **The Crash Is The Plan** — Andrei Jikh · 43.6× their median · 1,765,345 views (245,497/day) · [watch](https://www.youtube.com/watch?v=zzKlEGCLXvc)
-6. **How People Are Bringing In Millions In California’s Gold Country** — CNBC Make It · 23.0× their median · 140,975 views (8,597/day) · [watch](https://www.youtube.com/watch?v=Ko-rV1vj-Tk)
-7. **Major Bank *JUST* Collapsed** — Meet Kevin · 5.6× their median · 478,483 views (48,997/day) · [watch](https://www.youtube.com/watch?v=suA21sZrItg)
-8. **ACCOUNTANT WARNS: Do This NOW Before the Nvidia Crash** — Nischa · 5.1× their median · 1,712,063 views (83,886/day) · [watch](https://www.youtube.com/watch?v=CYiyZqp0jPA)
-9. **She's Ready To Be Done** — The Ramsey Show · 4.7× their median · 230,404 views (18,645/day) · [watch](https://www.youtube.com/watch?v=_-7lA_sCyT4)
-10. **Trump’s 2027 Plan To Wipe Out The $40 Trillion Debt** — Minority Mindset · 4.3× their median · 945,097 views (40,211/day) · [watch](https://www.youtube.com/watch?v=eSkRta5aldE)
-11. **They’re About To Make A Lot Of Regular People Rich** — Minority Mindset · 3.5× their median · 757,466 views (100,953/day) · [watch](https://www.youtube.com/watch?v=YvGI2-QPDqc)
-12. **They’re About To Reset The Price Of Gold, Silver, And Bitcoin** — Minority Mindset · 3.3× their median · 721,930 views (49,778/day) · [watch](https://www.youtube.com/watch?v=ZFeXrGgUXx8)
-13. **AI Is Speedrunning India's Economic Demise** — Economics Explained · 3.0× their median · 2,275,456 views (183,003/day) · [watch](https://www.youtube.com/watch?v=4hPRHFTY08I)
-14. **Why China's AI Bubble Popped... And Ours Hasn't...** — How Money Works · 3.0× their median · 2,787,734 views (101,269/day) · [watch](https://www.youtube.com/watch?v=WXV9emaUeo0)
-15. **Why I Quit Dividend Investing** — Andrei Jikh · 2.8× their median · 112,711 views (10,034/day) · [watch](https://www.youtube.com/watch?v=qKsrGZ8hGiI)
+1. **I Bought A $12K Home Near Hiroshima, Japan** — CNBC Make It · 180.5× their median · 1,075,318 views (324,839/day) · [watch](https://www.youtube.com/watch?v=7jWv2pUEPwU)
+2. **I Make $323K/Year In DC – And Spend Less Than $20K/Year** — CNBC Make It · 80.7× their median · 481,081 views (36,370/day) · [watch](https://www.youtube.com/watch?v=z9Cd0WqlFwQ)
+3. **It's Not Just You: Why Everything You Buy Sucks Now** — CNBC Make It · 77.1× their median · 459,682 views (40,642/day) · [watch](https://www.youtube.com/watch?v=LIQXGtPzxBA)
+4. **Why Tech Workers Are Flocking To NYC** — CNBC Make It · 48.3× their median · 287,927 views (9,851/day) · [watch](https://www.youtube.com/watch?v=C89c0fsHYIQ)
+5. **The Crash Is The Plan** — Andrei Jikh · 40.2× their median · 1,845,208 views (227,737/day) · [watch](https://www.youtube.com/watch?v=zzKlEGCLXvc)
+6. **How People Are Bringing In Millions In California’s Gold Country** — CNBC Make It · 24.3× their median · 144,916 views (8,372/day) · [watch](https://www.youtube.com/watch?v=Ko-rV1vj-Tk)
+7. **The Bitcoin Singularity Is Here** — Andrei Jikh · 9.0× their median · 415,147 views (830,294/day) · [watch](https://www.youtube.com/watch?v=RJyjJRVJUlI)
+8. **Major Bank *JUST* Collapsed** — Meet Kevin · 5.7× their median · 478,573 views (44,823/day) · [watch](https://www.youtube.com/watch?v=suA21sZrItg)
+9. **ACCOUNTANT WARNS: Do This NOW Before the Nvidia Crash** — Nischa · 5.1× their median · 1,713,790 views (80,381/day) · [watch](https://www.youtube.com/watch?v=CYiyZqp0jPA)
+10. **She's Ready To Be Done** — The Ramsey Show · 4.6× their median · 234,263 views (17,655/day) · [watch](https://www.youtube.com/watch?v=_-7lA_sCyT4)
+11. **Trump’s 2027 Plan To Wipe Out The $40 Trillion Debt** — Minority Mindset · 4.1× their median · 949,286 views (38,882/day) · [watch](https://www.youtube.com/watch?v=eSkRta5aldE)
+12. **They’re About To Make A Lot Of Regular People Rich** — Minority Mindset · 3.4× their median · 784,737 views (93,259/day) · [watch](https://www.youtube.com/watch?v=YvGI2-QPDqc)
+13. **They’re About To Reset The Price Of Gold, Silver, And Bitcoin** — Minority Mindset · 3.1× their median · 726,218 views (47,113/day) · [watch](https://www.youtube.com/watch?v=ZFeXrGgUXx8)
+14. **AI Is Speedrunning India's Economic Demise** — Economics Explained · 3.1× their median · 2,311,463 views (173,202/day) · [watch](https://www.youtube.com/watch?v=4hPRHFTY08I)
+15. **Why China's AI Bubble Popped... And Ours Hasn't...** — How Money Works · 3.0× their median · 2,792,095 views (98,177/day) · [watch](https://www.youtube.com/watch?v=WXV9emaUeo0)
 
 <details><summary>Radar notes</summary>
 
