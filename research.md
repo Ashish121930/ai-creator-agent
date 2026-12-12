@@ -1,125 +1,130 @@
-# 🔎 YouTube Research — Fri, Dec 11 2026
-_English money videos from the last 48 hours · 255 videos analysed · ~881 quota units_
+# 🔎 YouTube Research — Sat, Dec 12 2026
+_English money videos from the last 48 hours · 268 videos analysed · ~885 quota units_
 
 ## What's winning right now
 
-*   **The "Secret Billionaire" Narrative:** There is a massive trend (e.g., *Golden River Drama*, *Abigail Studios*) using billionaire characters to explain wealth disparity or social lessons. Audiences are captivated by the "hidden" side of extreme wealth.
-*   **AI Infrastructure over AI Hype:** Instead of general AI talk, top-performing videos (Jeff Bezos, Elon Musk) are focusing on the **physical bottlenecks**—manufacturing, energy, and stocks that provide the "shovels" for the AI gold rush.
-*   **The "Why" Behind Closures:** Videos like "Why French restaurants are closing" and search terms like "Why is everything so expensive" show a high demand for investigative-style content that explains the friction in the modern economy.
-*   **Micro-Comparisons:** Taking a single amount ($10,000) and showing three different paths is outperforming general "how to invest" advice. It provides a clear, narrative-driven "case study" format.
+* **Macro Market Shockwaves & Jitters:** Selloff coverage tied to recent CPI releases and rate expectations is exploding (e.g., CNBC's CPI market reaction clocked an outlier score of 60.5x with 235K views; Bloomberg's selloff podcast scored a 101.4x outlier). Audiences are anxious and looking for explanations behind sudden red days.
+* **The AI Hardware Chess Match:** High curiosity around the physical constraints of tech hegemony. Bloomberg Originals’ investigation into China catching up on AI chips pulled a staggering 12,842 VPH, while data gaps show massive velocity around Nvidia chips propping up indices (11,977 VPH).
+* **Billionaire Wealth Architecture:** "Billionaire" remains the dominant keyword (35 videos, 3,546 avg VPH), paired with strong search volume for mechanics like *"how do billionaires avoid paying taxes"*. Viewers are fascinated by how the ultra-wealthy structure their assets to stay immune to market turbulence.
+* **Direct Explanatory Storytelling:** Top non-news performers bypass speculative clickbait to frame complex economic shifts as clear, narrative puzzles (e.g., Bloomberg’s supply-chain breakdowns and Guardian's billionaire profiles).
 
 ---
 
-## 5 Video Ideas for Detective Lex
+## 5 video ideas for Lex
 
-### 1. Case Title: How Billionaires Spend Money Without Using Cash
-*   **Why it will work:** Taps into the "Billionaire" hot topic (34 videos) and the high search demand for "How do billionaires avoid paying taxes."
-*   **The Detective Lex Angle:** Instead of a dry lecture, Lex investigates a "crime scene" where a billionaire buys a mansion but their bank account balance never drops. Lex explains "Buy, Borrow, Die"—using assets as collateral to get tax-free cash.
-*   **The Hook:** "A billionaire just bought a $50 million jet, but his taxable income is zero. I’m following the paper trail to see how the ultra-rich spend money they technically don't 'have'."
-*   **Thumbnail Text:** THE ZERO-TAX TRICK
+### 1. Where Do Banned AI Chips Disappear To?
+* **Case title:** Where Do Banned AI Chips Disappear To? *(39 chars)*
+* **Why it will work:** Capitalizes on the massive interest around chip bans and hardware dominance shown in the data gaps (*"How China Is Trying to Catch Up on AI Chips"* at 12,842 VPH and *"nvidia chips"* at 11,977 VPH).
+* **The angle competitors missed:** Mainstream news covers geopolitics and trade policy at a high level. Detective Lex takes a forensic "follow-the-silicon" approach, mapping the shell companies, third-party transshipment hubs, and shadow brokers that move GPUs across borders.
+* **Hook line:** "Three thousand restricted AI processors vanished from an official manifest in Singapore—only to light up a server farm three borders away."
+* **Thumbnail text:** THE CHIP TRAIL
 
-### 2. Case Title: The Secret Power Bill Behind Every AI Search
-*   **Why it will work:** Directly connects to the viral Elon Musk/Energy bottleneck data (Fair Value Calculator) and "AI Fears" (Bloomberg).
-*   **The Detective Lex Angle:** Lex follows the "energy trail." He investigates why AI isn't just code, but a massive physical drain on the power grid, explaining the business of data centers and energy stocks.
-*   **The Hook:** "Every time you ask an AI to write a poem, a power plant somewhere works overtime. I’m investigating the hidden bottleneck that could crash the AI revolution."
-*   **Thumbnail Text:** AI’S HIDDEN COST
+### 2. The Legal Loophole Behind Billionaire Loans
+* **Case title:** The Legal Loophole Behind Billionaire Loans *(44 chars)*
+* **Why it will work:** Connects the #1 hot keyword (*"billionaire"*, 35 videos) directly to top search demand query (*"how do billionaires avoid paying taxes"*).
+* **The angle competitors missed:** Avoids political rants and moralizing. Lex treats the "Buy, Borrow, Die" strategy as a technical mechanics case, diagramming how ultra-wealthy founders leverage illiquid equity to access cash without triggering capital gains taxes.
+* **Hook line:** "How does an executive buy a $50 million estate with zero taxable income? Simple: they didn’t spend wealth—they collateralized a phantom."
+* **Thumbnail text:** ZERO TAX TRICK
 
-### 3. Case Title: Why Your $20 Burger Is Actually a Mystery
-*   **Why it will work:** Hits the "Why are prices so high" search demand and the viral interest in restaurant closures (FRANCE 24).
-*   **The Detective Lex Angle:** Lex treats a standard restaurant receipt like a "clue." He breaks down the "Follow the Tomato" trail—tracing how fuel costs, labor shortages, and rent "stole" the profit from the local diner.
-*   **The Hook:** "Your favorite burger joint just raised prices for the third time this year. Is it corporate greed, or is there a leak in the global supply chain? Let’s look at the evidence."
-*   **Thumbnail Text:** WHO STOLE THE PROFIT?
+### 3. The Mystery Behind the 2026 Tech Selloff
+* **Case title:** The Mystery Behind the 2026 Tech Selloff *(41 chars)*
+* **Why it will work:** Leverages the dominant news driver of the week—the market plunge triggered by CPI prints and AI spending concerns (CNBC outlier 60.5x; ABC News *"AI funding risks"* at 105K views; search intent: *"is the stock market crashing"*).
+* **The angle competitors missed:** Cable news screams about daily ticker panic. Lex investigates the circular balance sheets between cloud giants and AI startups, showing the real mathematical bottleneck that spooked institutional investors.
+* **Hook line:** "Wall Street erased billions in twenty-four hours, blaming a single inflation report. But the ledger reveals a completely different crack in the foundation."
+* **Thumbnail text:** WHY TECH FELL
 
-### 4. Case Title: The Case of the $10,000 Identity Crisis
-*   **Why it will work:** Inspired by the high outlier performance of "Same $10,000, Three Different Lives."
-*   **The Detective Lex Angle:** Lex looks at three "suspects" who each received $10,000. One put it in a savings account, one in the S&P 500, and one in high-interest debt. Lex "fast-forwards" the case 10 years to show who the "victim" of inflation was.
-*   **The Hook:** "Three people, one check for ten thousand dollars. Ten years later, one is a success story and the other two are broke. I’m digging into their files to find the mistake."
-*   **Thumbnail Text:** $10,000 CASE FILE
+### 4. Why Prices Won’t Drop (Even When Costs Do)
+* **Case title:** Why Prices Won’t Drop (Even When Costs Do) *(43 chars)*
+* **Why it will work:** Taps directly into high evergreen search demand (*"why are prices so high"*, *"why is everything so expensive"*) ignited by fresh CPI headline anxiety.
+* **The angle competitors missed:** Financial networks debate macroeconomic theory (M2 money supply and Fed interest rates). Lex inspects grocery and consumer goods supply chains, investigating dynamic shelf pricing software and margin retention.
+* **Hook line:** "Wholesale shipping and raw ingredient costs plunged last quarter, but the supermarket tag never budged. Welcome to the mystery of price stickiness."
+* **Thumbnail text:** THE PRICE TRAP
 
-### 5. Case Title: Where Does the "Missing" Trade Money Go?
-*   **Why it will work:** Exploits the high-VPH gap "Why the US Trade Deficit is Exploding" (24,714 VPH).
-*   **The Detective Lex Angle:** Lex investigates the "Trade Deficit" not as a political talking point, but as a giant shipping container mystery. He tracks where the dollars go when they leave the US and how they eventually find their way back into US Treasuries.
-*   **The Hook:** "The US is 'losing' billions of dollars a month in trade. But money doesn't just vanish into thin air. I’m tracking the global loop to find where those dollars are hiding."
-*   **Thumbnail Text:** THE MISSING BILLIONS
+### 5. The Hidden Hardware Crisis Slowing Down AI
+* **Case title:** The Hidden Hardware Crisis Slowing Down AI *(44 chars)*
+* **Why it will work:** Directly answers emerging search and cluster trends for memory constraints (*"micron stock"*, *"anthropic memory"*, and *"memory stocks"* showing 3,430 VPH clusters).
+* **The angle competitors missed:** While competitors focus exclusively on Nvidia GPUs, Lex follows the unseen supply choke point: High-Bandwidth Memory (HBM) and the specialized fabrication plants that hold the key to next-gen model training.
+* **Hook line:** "Everyone is fighting over GPUs, but tech’s biggest players just ran into an invisible wall—a tiny memory component with a nine-month waiting list."
+* **Thumbnail text:** THE REAL BOTTLENECK
 
 ---
 
 ## Avoid
 
-*   **Fear-Baiting "Market Crash" Content:** While "Is the stock market crashing" is a search term, Lex is "brand-safe" and "no fear-bait." Avoid titles like "THE END IS HERE" or "TOTAL COLLAPSE," which are oversaturated and off-brand for a detective character.
-*   **Generic "How to Save Money" Tips:** The data shows "how to save money" is high demand, but the "viral" wins are narrative-driven. Avoid "10 Tips to Save at the Grocery Store"; instead, wrap those tips into a "Case of the Disappearing Paycheck" investigation.
-*   **Overly Complex Macro-Politics:** While "Iran unrest" is viral, it's high-risk for a finance-focused lynx detective. Stay focused on the *money* (oil prices, trade routes) rather than the political regime changes to remain brand-safe.
+* **AI-Generated Melodrama & Beggar-to-Billionaire Bait:** Clips like *“Picked Up a Beggar, Found a Billionaire”* may show high outlier scores, but they rely on synthetic soap-opera scripts that damage brand trust and alienate audiences seeking real financial sleuthing.
+* **Sensationalist War & Geopolitical Fearmongering:** Content capitalizing on military tensions and airstrike rumors (e.g., Fox News' *IRAN IN CRISIS*) is volatile, monetarily risky, and directly violates Lex’s brand-safe, non-fear-baiting guidelines.
+* **Intraday Market Scorecards:** Avoid day-trading recaps or panic-driven ticker updates (*"Stocks Tank!"*). Daily reactionary news ages poorly within 48 hours; Lex needs timeless, investigative evergreen angles.
 
 ## 🚀 Viral right now (views per hour)
-1. **‘ON THE BRINK’: Iran reportedly BRACING for anti-regime unrest** — Fox News · 1.2M views in 29h (42.8K/h) · 69.5× their usual · [watch](https://www.youtube.com/watch?v=tHVqeNcypEs)
-2. **Why the US Trade Deficit is Exploding** — TLDR News Global · 731.0K views in 30h (24.7K/h) · 1.3× their usual · [watch](https://www.youtube.com/watch?v=IKiKCSvWaEw)
-3. **RBI ka naya experiment money** — Aparnaa Singhh · 986.3K views in 47h (21.1K/h) · 38.2× their usual · [watch](https://www.youtube.com/watch?v=BKMbIVxa9-U)
-4. **A BILLIONAIRE Left His Only Daughter With His Siblings — What He Discovered SHOCKED Him!** — Abigail Studios · 673.2K views in 43h (15.7K/h) · 33.1× their usual · [watch](https://www.youtube.com/watch?v=SA8N6FiJWhA)
-5. **BREAKING: The Federal Reserve Just Broke The Stock Market** — Graham Stephan · 654.6K views in 43h (15.1K/h) · 16.0× their usual · [watch](https://www.youtube.com/watch?v=hMJfxEyXGuQ)
-6. **French restaurants: Why are they closing? • FRANCE 24 English** — FRANCE 24 English · 318.5K views in 27h (11.9K/h) · 826.1× their usual · [watch](https://www.youtube.com/watch?v=WOGJAqmV5js)
-7. **Stocks sharply lower following CPI report: The Investment Committee's market strategy** — CNBC Television · 222.2K views in 19h (11.6K/h) · 98.6× their usual · [watch](https://www.youtube.com/watch?v=B-hbfSVgmOU)
-8. **Housing market hits worst month since 2010 as Fed votes unanimously to raise interest rates** — NBC News · 464.0K views in 42h (11.0K/h) · 71.2× their usual · [watch](https://www.youtube.com/watch?v=X7IMhgF0xXs)
-9. **His Own Family  Rejected Him, Unaware a Secret Billionaire Would Fall in Love With Him // FULL MOVIE** — Midnight tales · 179.0K views in 18h (9.9K/h) · 3.4× their usual · [watch](https://www.youtube.com/watch?v=Goy6QG0j4Rg)
-10. **The Billionaire son** — Exclusive Tales · 361.6K views in 43h (8.3K/h) · 218.9× their usual · [watch](https://www.youtube.com/watch?v=YZsD12i2SV4)
-11. **Trump’s billionaire donors just TURNED on him!** — Farron Balanced · 215.0K views in 26h (8.2K/h) · 1.9× their usual · [watch](https://www.youtube.com/watch?v=gpABagDYYCg)
-12. **'I regret nothing,' says man who slapped French billionaire Vincent Bolloré** — Guardian News · 183.9K views in 26h (7.2K/h) · 13.5× their usual · [watch](https://www.youtube.com/watch?v=UQeH2tab_tw)
+1. **Russian Bond Yields Surge: So What?** — TLDR News EU · 124.4K views in 5h (23.2K/h) · 0.3× their usual · [watch](https://www.youtube.com/watch?v=y--q76LNzk0)
+2. **How China Is Trying to Catch Up on AI Chips** — Bloomberg Originals · 390.0K views in 30h (12.8K/h) · 24.7× their usual · [watch](https://www.youtube.com/watch?v=rXipBpQDQBM)
+3. **Nvidia’s chips are propping up the stock market, so of course Trump is propping up Jensen Huang** — The Daily Show · 531.0K views in 44h (12.0K/h) · 1.5× their usual · [watch](https://www.youtube.com/watch?v=xsg55fLIM_U)
+4. **IRAN IN CRISIS: Regime bracing for UNREST as Trump hints at strikes** — Fox News · 391.5K views in 43h (9.0K/h) · 22.2× their usual · [watch](https://www.youtube.com/watch?v=e57ms-m0dtQ)
+5. **Her Billionaire Husband Expected Her to Beg. She Signed the Divorce Papers Instead** — Legend Hope · 227.2K views in 25h (9.0K/h) · 1.0× their usual · [watch](https://www.youtube.com/watch?v=n35eCNqbJJU)
+6. **4 Billionaire Brothers Checked the School Cameras—Froze When They Saw Their Sister Being Humiliated!** — LifeFrame Stories · 394.9K views in 46h (8.5K/h) · 39.5× their usual · [watch](https://www.youtube.com/watch?v=EsHKy2K3OR8)
+7. **New BILLIONAIRE GIRL Episode Incoming ‼️** — Alan's Universe · 213.6K views in 25h (8.4K/h) · 0.5× their usual · [watch](https://www.youtube.com/watch?v=9M_TUsv9IT4)
+8. **BILLIONAIRE PAYS FOR A BOYFRIEND..** — Foltyn Reacts · 214.8K views in 28h (7.7K/h) · 0.5× their usual · [watch](https://www.youtube.com/watch?v=V0PnL0U-o4I)
+9. **Jesus Christ, They're Trying To Do 2008 Again** — Vaush · 145.2K views in 19h (7.5K/h) · 0.9× their usual · [watch](https://www.youtube.com/watch?v=poM2Lf8k0SY)
+10. **Billionaire lifestyle 💸🖤** — LUXEVYRN · 186.8K views in 25h (7.5K/h) · 30.3× their usual · [watch](https://www.youtube.com/watch?v=33F9mRypWdM)
+11. **Who is Vincent Bolloré, the billionaire who got slapped? | Explainer** — Guardian News · 338.0K views in 48h (7.1K/h) · 16.2× their usual · [watch](https://www.youtube.com/watch?v=S-SmuuqAsNk)
+12. **BILLIONAIRE CEO'S WORST NIGHTMARE UNFOLDS BEFORE CONGRESS** — Jesse Dollemore · 118.2K views in 17h (6.8K/h) · 3.3× their usual · [watch](https://www.youtube.com/watch?v=NopwfuRlnZ8)
 
 ## 🎯 Breakout videos (beat their own channel's normal)
-1. **Jeff Bezos: AI will transform manufacturing. 3 stocks in that space** — Fair Value Calculator (2.2K subs) · **33410.3×** · 233.9K views · [watch](https://www.youtube.com/watch?v=iQP25-b96ck)
-2. **Same $10,000, Three Different Lives: What Made the Difference?** — Sonju Sir (419 subs) · **1286.0×** · 125.4K views · [watch](https://www.youtube.com/watch?v=IPwN1ZCEvD4)
-3. **A Little Girl, a Secret Billionaire, and a Promise Made 20 Years Ago | A Heartwarming Love Story** — Golden River Drama (2.9K subs) · **848.3×** · 140.8K views · [watch](https://www.youtube.com/watch?v=OzFN1HW4YfU)
-4. **French restaurants: Why are they closing? • FRANCE 24 English** — FRANCE 24 English (3.7M subs) · **826.1×** · 318.5K views · [watch](https://www.youtube.com/watch?v=WOGJAqmV5js)
-5. **Elon Thinks Energy Is AI’s Biggest Bottleneck ⚡️** — Fair Value Calculator (2.2K subs) · **808.1×** · 5.7K views · [watch](https://www.youtube.com/watch?v=uhHJB3NmVQk)
-6. **The Billionaire son** — Exclusive Tales (4.8K subs) · **218.9×** · 361.6K views · [watch](https://www.youtube.com/watch?v=YZsD12i2SV4)
-7. **Stocks sharply lower following CPI report: The Investment Committee's market strategy** — CNBC Television (3.4M subs) · **98.6×** · 222.2K views · [watch](https://www.youtube.com/watch?v=B-hbfSVgmOU)
-8. **FULL| She Had a One-Night Stand With a Billionaire CEO, Never Expecting to Become His Secret Wife!** — ReelDrama Max (19.1K subs) · **88.6×** · 165.5K views · [watch](https://www.youtube.com/watch?v=5cJGUda_azY)
-9. **Housing market hits worst month since 2010 as Fed votes unanimously to raise interest rates** — NBC News (12.2M subs) · **71.2×** · 464.0K views · [watch](https://www.youtube.com/watch?v=X7IMhgF0xXs)
-10. **‘ON THE BRINK’: Iran reportedly BRACING for anti-regime unrest** — Fox News (15.6M subs) · **69.5×** · 1.2M views · [watch](https://www.youtube.com/watch?v=tHVqeNcypEs)
+1. **[New Drama] Picked Up a Beggar, Found a Billionaire #FlickReels#AI #BillionaireReveal** — Vivid Drama (19.6K subs) · **110.5×** · 128.6K views · [watch](https://www.youtube.com/watch?v=lhG45eKrF3c)
+2. **Bloomberg News Now: Global Market Selloff** — Bloomberg Podcasts (639.0K subs) · **101.4×** · 65.7K views · [watch](https://www.youtube.com/watch?v=c_mb4AtO1yU)
+3. **"Give Me 1 Minute" Black Homeless Man Tells Billionaire — He Laughed… Stunned When Engine Roared** — TALEVIX STORY  (3.4K subs) · **85.3×** · 156.8K views · [watch](https://www.youtube.com/watch?v=1PXQTjlu0M8)
+4. **Stocks sharply lower following CPI report: The Investment Committee's market strategy** — CNBC Television (3.4M subs) · **60.5×** · 235.0K views · [watch](https://www.youtube.com/watch?v=B-hbfSVgmOU)
+5. **Stocks Tank as AI Jitters, Fed Bets Rattle Trading** — Bloomberg Podcasts (639.0K subs) · **45.3×** · 29.3K views · [watch](https://www.youtube.com/watch?v=DA9x5GZTLB0)
+6. **better than $100B? nahh 🥶 #tjr #success #mindset #motivation #millionaire** — Vexora Pod (1.2K subs) · **40.3×** · 68.7K views · [watch](https://www.youtube.com/watch?v=cUIrHpwHyJ0)
+7. **4 Billionaire Brothers Checked the School Cameras—Froze When They Saw Their Sister Being Humiliated!** — LifeFrame Stories (4.0K subs) · **39.5×** · 394.9K views · [watch](https://www.youtube.com/watch?v=EsHKy2K3OR8)
+8. **The mindset of a billionaire. 🧠** — Nigel Green (220.0K subs) · **33.4×** · 72.4K views · [watch](https://www.youtube.com/watch?v=FPsWwcjwRV4)
+9. **Billionaire lifestyle 💸🖤** — LUXEVYRN (569 subs) · **30.3×** · 186.8K views · [watch](https://www.youtube.com/watch?v=33F9mRypWdM)
+10. **Fundstrat's Tom Lee on the market correction and bullish outlook for tech** — CNBC Television (3.4M subs) · **27.4×** · 106.4K views · [watch](https://www.youtube.com/watch?v=M7oeVyurXOc)
 
 ## 🔥 Hot topics (many creators + big views)
-- **iran** — 4 videos, avg 12.8K views/h · e.g. _‘ON THE BRINK’: Iran reportedly BRACING for anti-regime unrest_
-- **billionaire** — 34 videos, avg 3.9K views/h · e.g. _A BILLIONAIRE Left His Only Daughter With His Siblings — What He Discovered SHOCKED Him!_
-- **stock market** — 7 videos, avg 4.2K views/h · e.g. _Stock Market: The Last Catalyst_
-- **secret** — 6 videos, avg 4.2K views/h · e.g. _The Secret of Money Explained 💰 | How Money Really WorksAlternative_
-- **breaking** — 5 videos, avg 4.5K views/h · e.g. _BREAKING: The Federal Reserve Just Broke The Stock Market_
-- **interest rates** — 4 videos, avg 3.7K views/h · e.g. _The Fed Just Raised Interest Rates To 4.00% - 4.25%_
-- **love** — 5 videos, avg 4.2K views/h · e.g. _His Own Family  Rejected Him, Unaware a Secret Billionaire Would Fall in Love With Him // FULL MOVIE_
-- **trump** — 7 videos, avg 3.5K views/h · e.g. _Trump claims ‘there is no inflation’; Fed disagrees, raises rates_
-- **fed** — 14 videos, avg 2.4K views/h · e.g. _The Fed Just Raised Interest Rates To 4.00% - 4.25%_
-- **left** — 4 videos, avg 4.0K views/h · e.g. _A Quiet Librarian Left His University a Fortune. Then They Did THIS._
-- **movie** — 5 videos, avg 3.1K views/h · e.g. _His Own Family  Rejected Him, Unaware a Secret Billionaire Would Fall in Love With Him // FULL MOVIE_
-- **stocks** — 22 videos, avg 1.7K views/h · e.g. _Stocks sharply lower following CPI report: The Investment Committee's market strategy_
+- **billionaire** — 35 videos, avg 3.5K views/h · e.g. _Kevin O'Leary's 90-Day Test Shocked a Billionaire_
+- **trump** — 5 videos, avg 5.1K views/h · e.g. _Nvidia’s chips are propping up the stock market, so of course Trump is propping up Jensen Huang_
+- **girl** — 4 videos, avg 4.6K views/h · e.g. _The Billionaire Sat In The Back Pew Every Sunday—Until The Choir Girl Finally Asked Why Full Movie_
+- **nvidia** — 8 videos, avg 3.4K views/h · e.g. _Nvidia’s chips are propping up the stock market, so of course Trump is propping up Jensen Huang_
+- **anthropic memory** — 4 videos, avg 3.4K views/h · e.g. _CNBC Today On NVIDIA Stock, Micron Stock, Anthropic, Memory Stocks - NVDA Update_
+- **memory stocks** — 4 videos, avg 3.4K views/h · e.g. _CNBC Today On NVIDIA Stock, Micron Stock, Anthropic, Memory Stocks - NVDA Update_
+- **nvda update** — 4 videos, avg 3.4K views/h · e.g. _CNBC Today On NVIDIA Stock, Micron Stock, Anthropic, Memory Stocks - NVDA Update_
+- **cnbc today** — 4 videos, avg 3.4K views/h · e.g. _CNBC Today On NVIDIA Stock, Micron Stock, Anthropic, Memory Stocks - NVDA Update_
+- **stock anthropic** — 4 videos, avg 3.4K views/h · e.g. _CNBC Today On NVIDIA Stock, Micron Stock, Anthropic, Memory Stocks - NVDA Update_
+- **stock micron** — 4 videos, avg 3.4K views/h · e.g. _CNBC Today On NVIDIA Stock, Micron Stock, Anthropic, Memory Stocks - NVDA Update_
+- **stocks nvda** — 4 videos, avg 3.4K views/h · e.g. _CNBC Today On NVIDIA Stock, Micron Stock, Anthropic, Memory Stocks - NVDA Update_
+- **micron stock** — 4 videos, avg 3.4K views/h · e.g. _CNBC Today On NVIDIA Stock, Micron Stock, Anthropic, Memory Stocks - NVDA Update_
 
 ## 💎 Gaps (big views, few videos → best openings)
-- **regime unrest** — 1 video(s), avg 42.8K views/h · _‘ON THE BRINK’: Iran reportedly BRACING for anti-regime unrest_
-- **brink iran** — 1 video(s), avg 42.8K views/h · _‘ON THE BRINK’: Iran reportedly BRACING for anti-regime unrest_
-- **anti regime** — 1 video(s), avg 42.8K views/h · _‘ON THE BRINK’: Iran reportedly BRACING for anti-regime unrest_
-- **iran reportedly** — 1 video(s), avg 42.8K views/h · _‘ON THE BRINK’: Iran reportedly BRACING for anti-regime unrest_
-- **reportedly bracing** — 1 video(s), avg 42.8K views/h · _‘ON THE BRINK’: Iran reportedly BRACING for anti-regime unrest_
-- **bracing anti** — 1 video(s), avg 42.8K views/h · _‘ON THE BRINK’: Iran reportedly BRACING for anti-regime unrest_
-- **deficit exploding** — 1 video(s), avg 24.7K views/h · _Why the US Trade Deficit is Exploding_
-- **trade deficit** — 1 video(s), avg 24.7K views/h · _Why the US Trade Deficit is Exploding_
-- **rbi naya** — 1 video(s), avg 21.1K views/h · _RBI ka naya experiment money_
-- **experiment money** — 1 video(s), avg 21.1K views/h · _RBI ka naya experiment money_
+- **russian bond** — 1 video(s), avg 23.2K views/h · _Russian Bond Yields Surge: So What?_
+- **yields surge** — 1 video(s), avg 23.2K views/h · _Russian Bond Yields Surge: So What?_
+- **bond yields** — 1 video(s), avg 23.2K views/h · _Russian Bond Yields Surge: So What?_
+- **trying catch** — 1 video(s), avg 12.8K views/h · _How China Is Trying to Catch Up on AI Chips_
+- **catch chips** — 1 video(s), avg 12.8K views/h · _How China Is Trying to Catch Up on AI Chips_
+- **china trying** — 1 video(s), avg 12.8K views/h · _How China Is Trying to Catch Up on AI Chips_
+- **trump propping** — 1 video(s), avg 12.0K views/h · _Nvidia’s chips are propping up the stock market, so of course Trump is propping up Jensen Huang_
+- **propping stock** — 1 video(s), avg 12.0K views/h · _Nvidia’s chips are propping up the stock market, so of course Trump is propping up Jensen Huang_
+- **propping jensen** — 1 video(s), avg 12.0K views/h · _Nvidia’s chips are propping up the stock market, so of course Trump is propping up Jensen Huang_
+- **nvidia chips** — 1 video(s), avg 12.0K views/h · _Nvidia’s chips are propping up the stock market, so of course Trump is propping up Jensen Huang_
 
 ## 🌱 Small channels punching above their weight (study the format)
-- **Billionaire lifestyle 💸🖤** — LUXEVYRN (239 subs) · 107.3K views · [watch](https://www.youtube.com/watch?v=pI3yayM1_Z0)
-- **Same $10,000, Three Different Lives: What Made the Difference?** — Sonju Sir (419 subs) · 125.4K views · [watch](https://www.youtube.com/watch?v=IPwN1ZCEvD4)
-- **Jeff Bezos: AI will transform manufacturing. 3 stocks in that space** — Fair Value Calculator (2.2K subs) · 233.9K views · [watch](https://www.youtube.com/watch?v=iQP25-b96ck)
-- **RBI ka naya experiment money** — Aparnaa Singhh (9.8K subs) · 986.3K views · [watch](https://www.youtube.com/watch?v=BKMbIVxa9-U)
-- **The Billionaire son** — Exclusive Tales (4.8K subs) · 361.6K views · [watch](https://www.youtube.com/watch?v=YZsD12i2SV4)
-- **A Little Girl, a Secret Billionaire, and a Promise Made 20 Years Ago | A Heartwarming Love Story** — Golden River Drama (2.9K subs) · 140.8K views · [watch](https://www.youtube.com/watch?v=OzFN1HW4YfU)
-- **Billionaire Thinks Lobster Is Too Good For Her Nanny | HasanAbi Direct #hasanabireacts #hasanabi** — HasanAbi Direct (3.0K subs) · 122.3K views · [watch](https://www.youtube.com/watch?v=dwLfBnDFcTs)
-- **Rejected by Her Fiancé, Chosen by the Billionaire | THE WEIGHT OF LOVE** — P.A Studios  (4.5K subs) · 170.7K views · [watch](https://www.youtube.com/watch?v=H3HkLWeAynA)
+- **Billionaire lifestyle 💸🖤** — LUXEVYRN (569 subs) · 186.8K views · [watch](https://www.youtube.com/watch?v=33F9mRypWdM)
+- **The Billionaire Sat In The Back Pew Every Sunday—Until The Choir Girl Finally Asked Why Full Movie** — The Quiet Verdict (732 subs) · 177.3K views · [watch](https://www.youtube.com/watch?v=Ty7Fbqm8HD4)
+- **4 Billionaire Brothers Checked the School Cameras—Froze When They Saw Their Sister Being Humiliated!** — LifeFrame Stories (4.0K subs) · 394.9K views · [watch](https://www.youtube.com/watch?v=EsHKy2K3OR8)
+- **Her Billionaire Husband Expected Her to Beg. She Signed the Divorce Papers Instead** — Legend Hope (3.5K subs) · 227.2K views · [watch](https://www.youtube.com/watch?v=n35eCNqbJJU)
+- **better than $100B? nahh 🥶 #tjr #success #mindset #motivation #millionaire** — Vexora Pod (1.2K subs) · 68.7K views · [watch](https://www.youtube.com/watch?v=cUIrHpwHyJ0)
+- **"Give Me 1 Minute" Black Homeless Man Tells Billionaire — He Laughed… Stunned When Engine Roared** — TALEVIX STORY  (3.4K subs) · 156.8K views · [watch](https://www.youtube.com/watch?v=1PXQTjlu0M8)
+- **Billionaire s Mother PRETENDS To Sleep In His Fiancée s Car To Hear Her Plans Full Movie** — The Kept Promise (1.4K subs) · 61.2K views · [watch](https://www.youtube.com/watch?v=PUkmN9XPSmw)
+- **A Lonely Billionaire Was Sick of $185 Fine Dining…Until a Waiter's $5 Homemade Soup Made Her Cry!** — Last Winner (5.4K subs) · 110.9K views · [watch](https://www.youtube.com/watch?v=3ww51rrgtlc)
 
 ## 🔍 What people type into YouTube search
-- _why is money…_ → why is money so important · why is money important · why is money so hard to get · why is money worthless · why is moneyball so good · why is money valuable
-- _why are prices…_ → why are prices so high · why are prices going up · why are priced 99 · why are prices going up bbc · why are prices rising · why prices are like 999
+- _why is money…_ → why is money so important · why is money important · why is money so hard to get · why is money worthless · why is money dirty · why is moneyball so good
+- _why are prices…_ → why are prices so high · why are prices going up · why are priced 99 · why are prices rising · why are prices going up bbc · why prices are like 999
 - _how do billionaires…_ → how do billionaires avoid paying taxes · how do billionaires live · how do billionaires think · how do billionaires become billionaires · how do billionaires spend their money · how do billionaires use astrology
-- _is the stock market…_ → is the stock market crashing · is the stock market overvalued · is the stock market going to crash · is the stock market a scam · is the stock market in a bubble · is the stock market open today
+- _is the stock market…_ → is the stock market crashing · is the stock market going to crash soon · is the stock market overvalued · is the stock market going to crash · is the stock market a scam · is the stock market open today
 - _should i pay off…_ → should i pay off my mortgage early · should i pay off my car loan early · should i pay off my mortgage or invest · should i pay off my house · should i pay off my student loans early · should i pay off debt or invest
-- _how to save money…_ → how to save money · how to save money as a teenager · how to save money fast · how to save money on groceries · how to save money as a kid · how to save money with low income
-- _why is everything…_ → why is everything chrome · why is everything phonk · why is everything so heavy · why is everything so expensive · why is everything in america orange · why is everything made in china
-- _what happens if…_ → what happens if you delete the app store · what happens if you abuse a robot · what happens if · what happens if you drink too much water · what happens if you don't sleep · what happens if you don't brush your teeth
+- _how to save money…_ → how to save money · how to save money as a teenager · how to save money fast · how to save money on groceries · how to save money as a kid · how to save money on gta 6
+- _why is everything…_ → why is everything phonk · why is everything chrome · why is everything so heavy · why is everything so expensive · why is everything in america orange · why is everything made in china
+- _what happens if…_ → what happens if you delete the app store · what happens if you abuse a robot · what happens if you participate in safe word gta 6 · what happens if you drink too much water · what happens if you don't sleep · what happens if
 
 _Use this to pick the topic; then make it better: real sources, a sharper angle, Lex's case format. Never copy titles or scripts._
