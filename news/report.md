@@ -1,147 +1,141 @@
-# 🕵️ News Hunter — 2026-12-12 04:31 UTC
+# 🕵️ News Hunter — 2026-12-13 03:18 UTC
 
-1103 headlines from 579 outlets, grouped into 828 stories. Score = how many outlets carry it + freshness + fit for a Lex case. **Check every fact in the original source before scripting.**
+1050 headlines from 485 outlets, grouped into 838 stories. Score = how many outlets carry it + freshness + fit for a Lex case. **Check every fact in the original source before scripting.**
 
-## 1. Why Separate Accounts Left This Couple $216,000 in Debt
-**Score 53.3** · type: family_money · 11 outlets · newest 7.1h ago
-- **Hook:** They worked 72 hours a week, kept separate accounts, and secretly sank into 216,000 dollars of debt.
-- **Why viewers care:** Dividing household bills without tracking joint balances can quietly trap middle-class families under compound credit card interest.
-- **Format:** both · evergreen: True
-- **Verify first:** Exact terms and interest rates on the nurse's 25 credit cards; Total combined household income of the 52-year-old nurse and spouse; October consumer credit revolving debt percentage drop reported by the Federal Reserve
-- ⚠️ **Care:** Avoid giving debt-consolidation or formal financial advice; do not shame the individuals.
-  - [Credit Card Balances Reached $1.285 Trillion in the Third Quarter, Up $52 Billion in a Year, While Total Household Debt Hit $19.105 Trillion, the New York Fed Says](https://news.google.com/rss/articles/CBMixgJBVV95cUxQMFFoSTMxVmlhVEQ4NHo4UGZtMm03bUN2TWJxUTFHNVBoLXhBb052M0tWRkRPTXFleGp6d0loVXU3VmpTRmdZcjVobGh3Rm56a0VodDBQVmNIb1RMaE5DWW5kU3ozOFJkalJyVkFxX2FJb3p0Mkg0akE1eDBsZTRoT3RyaHBQRnJrVkhoSXdacmNEaTduM3BtUTBkV0hEY0IyQXNlVGM2WWd0dmwxYXJORnJiSklpeHVfajU0ZEs2Uk0zY1JyX1NBaU9lTnJnRW5WUGhLYnRFUGFKdU5PTFVKeDk2X21SWWlLNUJPV0ZtNHQzakFkcGZEWkpwaFJJcUJuV0RsbGZaOEtva0ZUWjQ0NXM0eTdSVXRISnh0WUF6RWZDNHY5cDFTSUpSbl9FLVRXUU5ZeDQ0dnVYb29EbGRIOHo5Y3JaZw?oc=5) — NewsBreak: Local News & Alerts
-  - [JetBlue Faces Bankruptcy Fears as $8 Billion Debt Threatens Recovery Plan](https://news.google.com/rss/articles/CBMiugFBVV95cUxOajlJdlpEOEo3bmFKQUdic2NpclY2WElhcWc5di1WLW9SSE1zbTJOaEtaUXo3aFFlSTZQeVB1WlY3dTUzclN4ZFdZN1RpTllEVWZNNGxqNG5TZ1hDMmgzWk9mRDlYNTd2YmpVR3ltWno0cTJ1MkZpRFFhUVhsYjlrZ3lNMDlOcUdFcDd1TjBITXg2ZEtEbUtfRk1OeGl3UXFEeEtaQks1QlBteW5UZmplaVdwTjRUeW43dXc?oc=5) — Aviation A2Z
-  - [Billionaire Mario Gabelli's GAMCO Reported a $10.2 Billion 13F Portfolio, Down 8.6% From the Prior Quarter](https://news.google.com/rss/articles/CBMi3wFBVV95cUxNeURPRmd6eUJDTHI1WnNHcnYyMHM5WEd5emk4SURoT3QxZWY3aTBWNDQ5R0RLS01iWmEwaU9iNjJ5WWFNd09UVEtfZmFuNG5EQmRoel9ycHI4WGpMeEIxTU9YbjY3dC11Z1BaeFBGWUExMVY1MUp2QVNRUWkzN1JyUFlBZnFKMW5jcC1lQWE4dzBMeFc3TWE3V0hXeHIwRDFHRWxuODlabTRuTEU5RU9fazBWblRoOElBM3dwOU5rSzI0TDFPVC1WSzNaRnA0SzU3bTRYc2k4VGdEbGd1Ymd3?oc=5) — 24/7 Wall St.
-  - [Carrying a Credit Card Balance? Humphrey Yang Says the Fed's Rate Hike Could Hit You Within Weeks](https://news.google.com/rss/articles/CBMi9gFBVV95cUxOcW1Na2NvY0NUSUhsN0hMbVRrYnJLRjJ6NU5GQzgybV9zQ29fdWZwdl92VmlfaWRJa3ZkOXp6a1Z6X014aWc5UmFhdXk4QnJuV3gwT2FZLUF2UHJuMnZlYzB1V29KZ0JIMnFVaTVjSkZJeE5oVGRkQTg2TDhUZDVCd0kwNTd3VVhrQW1RQ240SG9mMlI2VUVvS1lpRTFNUzN0MGdSanZkeWJYWF96MVFCRUhaYk5rRDRWdDhoajNUT0VCOGQxbmxWYjRlYWFpdWxTalZlX0c0WGd6TkNRRkI4NWlYM1Z1eElnMnRJSW9xT0RJZ1ZGNmc?oc=5) — Benzinga
-
-## 2. Did Nvidia's Jensen Huang Really Step Down as CEO?
-**Score 44.7** · type: company_story · 8 outlets · newest 5.7h ago
-- **Hook:** Shocking reports claim Jensen Huang stepped down, sending Nvidia shares tumbling toward fresh lows.
-- **Why viewers care:** Nvidia anchors millions of everyday 401(k) portfolios, meaning sudden executive shifts directly hit retirement balances.
-- **Format:** skip · evergreen: False
-- **Verify first:** Official SEC Form 8-K filings from Nvidia regarding executive departures; Nvidia investor relations statement on Jensen Huang's status; Authenticity of reported resignation news across major wires
-- ⚠️ **Care:** High risk of spreading false or unverified market-moving corporate rumors.
-  - [How do billionaires avoid paying taxes? Jensen Huang’s fortune offers a look](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPcGF0dERZRTJfUGlCbkJfVzdaakU2YzF6ZUl1VWRkY1RZSnE4VDhWZ0Jtb2E5cmwwM3htY3BtMmZ2dmJtYVpiZ1dHMmVTSEFjb3RyazJqeEc4ejUzZFBUaXB3MFJHTWpDOUYteVBuMGdQaGRsbUtNbGpia0JndERhSDdJRmxQY0gw0gGOAUFVX3lxTFB2ZlR3YXBSWkxyRU5RN0hTMzdPcTI3dkJIUnJMdUgzZEp2VlpJa1lKTXRibHFMWmhjeC1JZ1VocFdERGo0Rnd1SU9IM09lTjhqeEEwdVUzcjlIaTkyUHhsLUlJU014TkZYZ3NnSUpDOWxLOU9BNFV3OGpRYWg0YXRianNWbW10d1htdDZ6RUE?oc=5) — NewsNation
-  - [Jensen Huang was unsure if he had security clearance. How is that possible?](https://www.bbc.co.uk/news/articles/c3qj51gwwv2eo?at_medium=RSS&at_campaign=rss) — BBC Business
-  - [Nvidia Without Jensen Huang? 'A Disaster,' Says Analyst](https://news.google.com/rss/articles/CBMihwFBVV95cUxQWHE1ekFlYWdtTC05U3JEeDlQWmFnUmhsZmZQMDhpTDdrMkhFTjdmOEQ3WThCQmtCRU5JZnVCSFhEWFg1LXFZVU5OQkd2UmNha1VQLVVZVzdGTXd4ZW9VRUkxNTM1UUFjUEpfa1dQQk1fNlN0OVIzX2tXVjhnTGdtbWd4YmFzNVU?oc=5) — Investor's Business Daily
-  - [What is Jensen Huang’s net worth after Nvidia cut his salary to $1?](https://news.google.com/rss/articles/CBMifkFVX3lxTE1BaWZHeE5pVVoxVk5UMnE3UExoNU5RX09Hbi16NWx6WWhGQnRYWnVuSXlWLW8wM3JrMkVUOVZFSS1RMDFqU1FMYjAyNlpWMjZBVmVQdlpVdnRGeTFoRHpWQzdwamJ1T2ZlT3dvdnJSY3lMUzZhLTdUaE1kRnpOUQ?oc=5) — AOL.com
-
-## 3. The Fed's Latest Rate Hike: Why Farm Debt Is Spiking
-**Score 43.1** · type: markets · 11 outlets · newest 5.4h ago
-- **Hook:** The Federal Reserve just hiked rates again, and the pressure on everyday borrowing costs is escalating fast.
-- **Why viewers care:** Higher benchmark rates immediately raise borrowing costs on car loans, mortgages, and agricultural supply chains that feed families.
-- **Format:** both · evergreen: False
-- **Verify first:** Exact basis point increase enacted by the Federal Reserve; Current total agricultural debt figure in the United States; Fed dot plot projections specifying 2027 rate hike expectations
-- ⚠️ **Care:** Do not present macroeconomic forecasts as guaranteed investment advice.
-  - [Federal Reserve lifts key interest rate, signals more hikes to come, despite Trump’s pressure](https://news.google.com/rss/articles/CBMi2wFBVV95cUxOTW9ucHRLZTNHZWRxZkRvYjdyRjJmZkRDYWZrcGJlWVNIenYyckZyRFY5T0hzTEdWaGM1M1NTTUduWXpFZktKQnFxeEJaUWc0OXB1dmh6R2M3dGZNdzBRUHViTFVObXM1d3F2d3FmRGh4UjlUSUo2ZXZmMXN3amI0UG5hcVRoVjg1MnBhcGlYcWJfUmEtY1hPb1RZMXExeW1CNzIyVXEwRUlfeDVfc0kzMHJYanZyU2c4cWFRMHI5ZzYzbTl5WnRENTN3ZDcwNzF0OVlTcWZHQlRWNTQ?oc=5) — MyStateline
-  - [‘That impacts our consumers’: What the Federal Reserve interest rate hike means for your wallet](https://news.google.com/rss/articles/CBMiyAFBVV95cUxOLWFWTTBHUUNQb091dURHMVRBTW0zTTd1cEltSHRRX1V6LThBMklCWXFuY25HMWlfLUxVYTk4anduWlhUa0huSkNtWnZHYjlhMGgtS1BqMWJQVTBRR3BycEs5blhSX21MZThnTm9xWV9LQ0hXSHN4Wkh1ZllMNEtxVXRoSTJZNjlWZ1FvYWdYQ2NrdS1rV2hlU0VSV29yd0VaNW94ZnRFSDFBSW13Zmd2SlAzX1pWc1VmTVdCZ2taTHJIQVVJUl94S9IBzgFBVV95cUxPUmF1LUZVaW41al9vNlhTR2JPa0RfRmF6WkxjUmtDSGYzbWhBUU1HZHRXZDhsSkxsQ3I3ejJBUkRuOXg0UE5Cd3YxTTJfU0ZtMGp0Smx3QjBKUndZYVViRE9WekNIYUZEZXNsQXRWNmFmblIwRGI4SXFPam90NVJ5bzdyeGxIVnROU0ZndUJIaGhXWDhwZEQ2MnFOQTdSMUZSSERvcXFST1Q5VEdsS084OGprT3I0Z0M2V0lTY1R4alZPMV9UVUUwWlpHZHhHdw?oc=5) — RochesterFirst
-  - [Trump blames the Federal Reserve for stocks slumping. Is he right?](https://news.google.com/rss/articles/CBMihAFBVV95cUxOd3hYcFR3M0xlWlJSS2lsNVZIbGt0NnhWaGdxajhOQzRkaHpkZlRXX0NTcTdzQ3pOVHBPTXNSYmtkTWFJS1hlSk5xTnZOUTNjOHN6Wkcyb0RPX2UzS21NVWJRaDhhRGFJZ0dXSndrZEdhanRyWlpQakV0R1FNVlBLNXlpZXI?oc=5) — CBS News
-  - [MetLife's Drew Matus weighs in on rate hiking cycle, Federal Reserve](https://news.google.com/rss/articles/CBMirgFBVV95cUxNTmk0NlR5QTJ0Z0U5ZHY1RzJ0NUlDcFRtVTM3MEhyNjlJejZTV0hfM2R6WkZDZUNqTFFQcDJxWTRDbUl1dFkzbWdpZUtSeUJqUzZNLU1ZYlh6SlBmc2dCS21yQi1md0JMT29uRFJfZ2hCRlRkVHB3aG5ZOXNxazNvVVM5OFhubjdkUmpwWEtFb2lSV2lfNzhSRHZwcmpqekRjUUszNm5zMlZtVDRTMkE?oc=5) — CNBC
-
-## 4. Locked Out: Cyber Incident Freezes Thousands of 401(k)s
-**Score 38.5** · type: markets · 6 outlets · newest 2.0h ago
-- **Hook:** A sudden cyber incident at Principal Financial just locked thousands of workers out of their 401(k) accounts.
-- **Why viewers care:** When retirement custodians suffer system outages, ordinary workers lose the ability to manage or rebalance their life savings.
-- **Format:** both · evergreen: False
-- **Verify first:** Number of retirement plans and employees affected by the Principal cyber event; Principal Financial 8-K disclosure detailing the duration and scope of the breach; Anthropic IPO status and registration filing details
-- ⚠️ **Care:** Avoid attributing cyber incidents to specific threat actors without confirmed law enforcement or SEC statements.
-  - [Fed hikes rates again as Wall Street reacts to a rough week](https://news.google.com/rss/articles/CBMiW0FVX3lxTFBFYVF1VXNELVAzdDU3N29KZVBYeHJ5Zk5uTk1zOXVvUDQ1MVM2QmJrLVlJRHg3Z1A3NWZ3MVR2UVNWMzdsYm10MFVscmNTZHFyLTk1R1dpNThVR0k?oc=5) — Fox Business
-  - [Principal Financial’s stock tumbles as Wall Street wakes up to cyber incident locking thousands of employees from their 401(k) plans](https://news.google.com/rss/articles/CBMijAJBVV95cUxQbVh3dUlDRW1GalB6MTFsaDFqVUVUdE5vV2ttVjFjOWpiLUVuOGs1dFdOQXhWbTFMUlRuVWFpQVhBSWhDN2JsRWJRNmlUTHdMQnBfbDE5Y1RmbDJVN21ya2J1RFNsQTQwdm9ZUXFkdTUzTi1lbEtGZGo0LTRPems0Qk4yX3k5ckhZTm9LR1dxa3VPeW9MbjZXeVgwX25POGhCTkY0dGR4YUhMM2xUcWhDNG5TcEo5eW9EM0YxeGFUR0lBQkltN1YySHp6RGszYl9ZeWUtOXdGZkkzMVpSRnM5Y0VTemtIdEJqcFZxYlZFUWc1WkZGUE9UemJFZmdCVWxLYU5LdWZ1allGOGZ5?oc=5) — MarketWatch
-  - [Wall Street’s Great Money Machine Cracks as Fed Turns the Screws](https://news.google.com/rss/articles/CBMitgFBVV95cUxOT1FOTmlYSE4xbU9KLTg1dkFUS2pqak9qRU04dTM1cmFfODAyc0xwWW4tVFlBQllzVU9nYzFHVzY5aXM3bmozSWlGWkdoT0ZHd2J1NTltQURiajVQQ1prZDU2ZGlqMTJfblh6Rmk5MmtwLV9ZeG9zSlk3QlFIUDllX0sxcHdBVEVlQ1Z6Z1FMeE1EUHFSYUpCcV96UFRDZS12ckNNLWo2WHRsMUVzNUlrRmdsbHlCQQ?oc=5) — Bloomberg
-  - [Fed Raises Interest Rates As Inflation Persists - Wall Street Tumbles And The U.S. Dollar Strengthens](https://news.google.com/rss/articles/CBMiygFBVV95cUxPVlhfb1NGOUc0eXdFY0xxVXpQbmV6TTYwMDZFX2JjUmZGQXlyWjRwYU5ZRk1JdzduNThnLThSYWRPQ2ZXZU1TYnZvS2pvdzhaWlNvN3otd1BVNXY2a3FYTDdEQTVZUkFjT3lGa2ZtQmhXTG56U21DVDBZZWZYaW55ZG1zUkRGTksxRHp3X2JEa1BRQURBN2JwUU9fQWg0U1d4bFBFUElxZVI1YV9seC15NVBKUUtiZ3ZuYmdOWHhLQmpwcTRubndXNlF3?oc=5) — Seeking Alpha
-
-## 5. Why the Labor Department Is Investigating Kroger
-**Score 34.7** · type: family_money · 7 outlets · newest 6.5h ago
-- **Hook:** While cutting 3,000 jobs, grocery giant Kroger was hit with a federal wage and foreign worker investigation.
-- **Why viewers care:** Federal probes into supermarket labor practices highlight job security and wage pressures affecting retail workers nationwide.
+## 1. The No-Bailout Bill for Big Tech AI
+**Score 41.3** · type: billionaire · 7 outlets · newest 3.8h ago
+- **Hook:** Lawmakers want to ensure taxpayers won't foot the bill if the AI boom collapses.
+- **Why viewers care:** If massive AI investments fail, new legislation aims to prevent government bailouts using public taxpayer dollars.
 - **Format:** long 12-18 min · evergreen: False
-- **Verify first:** Official Labor Department docket or press release on Kroger foreign worker applications; Kroger's announced timeline and locations for the 3,000 planned job cuts; Details of the finalized Department of Labor rule regarding Bitcoin in 401(k)s
-- ⚠️ **Care:** Ensure clear separation between active government allegations and proven legal violations.
-  - [Labor Department finalizes 401(k) rule that could open retirement savings to Bitcoin](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNcDA1czY3T21zdEZ1RnVldUg3Zy16aDI2b0xYTFhMblR6M1dfNXhVYUtyaHUzZjd1ZWIzRUZaS21mZlJmWWt5Ul9MaXN3WE0xV3Y3aS1nUmlsZ3hTeFYzb2w5MXhlLXI4REJROGpaUXlISUJQZl9VQnVNRjlZSFgxb1RvV250emJUNlRZTFJPYVBvYm5wWC1rWXFzWjlwMXdGMGNjMmMyRWl5Tlk?oc=5) — PrimeXBT
-  - [Labor Department Opens Investigation into Kroger's Foreign Hiring Practices](https://news.google.com/rss/articles/CBMioAFBVV95cUxOYXU1YmlTd1lYNDVtY2JHZ01rMDFJOFplU0tfZ1FCUmctZjdzaEwzZjE5TEdnWHpSNmJ0SjQ1RFU5SXdpSG1FQURrQkJKRG9tZWZyc2FLcU9qU0lCckNoX3MzY0g5TUZ0VEs0b0JWLVRET0Jvd0Y1d1FYODhrXzBGSjh1R2Z1RUdhSjh3cGgwd3lCOEJLN0Z4ZkJDZ3hpb3Ex?oc=5) — Progressive Grocer
-  - [Labor Department suspends Kroger's foreign worker applications amid investigation in layoffs](https://news.google.com/rss/articles/CBMitwFBVV95cUxNWDh6TEE3eFkzYXBuVzdQOGlxUFQ3N2FuYVF1SjhPQ1hrR3N0bm1TVnl4Q3BJeXJXMlg2RWhuQVl3ckRrZEUwQmNlSXFUeEh0LTNuRzNlVnAwdkhTTzVmR2xUNUtDc0FLaHAxWWVLZVhBbUgyWmZMRUZEZFBPTGkzVkJoNmJnRGVoSmR6YjR3UjJOd3BLcTNyOWxHLU4xMXhWQ3ZBeXJ2UGxHbDhjemc2T25YU3pickE?oc=5) — Florida’s Voice
-  - [Trump Labor Department Rule Change Endangers Retirement Accounts, Critics Say](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQOWZDa1NSQm9jRGx6WDdZOGFxQ3ZOYnFRVER0dkVvamozamRIU0RPaXZUTUc3VjZacE5XRjhRbFZmdUwzWE9odnJ2SmFzT1JibUNDVDhBekdES2VYWkw1S00zakFXYmhtYmJnLWIzWlRyblU5YUk2ekZaQVpkTUtmZjdEdnZLMTlDSzlLOUNtdmtqdGlLX21GR0JJdEI2MFZzUUlPVVlyTm9Kanc?oc=5) — Truthout
+- **Verify first:** Text of Ocasio-Cortez and Schiff proposed AI bailout bill; U.S. researcher findings on passport data exposure in border security flaws; Bill Gates public statements on AI cybersecurity risks
+- ⚠️ **Care:** Contains high-profile political names and mentions of Epstein scandal in headlines; keep strict focus on the legislative finance aspect.
+  - [American billionaire Bill Gates says Warren Buffett stopped talking to him over Epstein](https://news.google.com/rss/articles/CBMiywFBVV95cUxNMGpza2pZMUJXTTNiOWFHNWhJbzBRaGt2b1FLTy1DVHotSzVuUFQzeHhUWUtNUnl0R3B2OTlCT1lqNmZhcy00OTdjU2lpajl1Z01XTlZtWWtmX3Vvbl9td3EwRzJBSmxpUGg4VDh4d3VvN3k0NVo3N2xnelltUFcxS2ltR0cydXk3Wjl6Zy1kY2FOdmJUajZJR19BUjFFeXpleW81N3VDN3gxekV2Z3ByckxyT2Nqd0NJTXlfck8wcDFCZDU3QmQ0UUxGVQ?oc=5) — Billionaires.Africa
+  - [Warren Buffett’s Rule for How Much to Leave Your Kids – Should Retirees Follow It?](https://news.google.com/rss/articles/CBMiU0FVX3lxTE84U19tQngtR2xLZ01jbGtNYVRBWDNFUG13UE5rX3BiMzFhWGpHZHNmS280bHUwR19sOV9MNVlTUFdHUHBQWElOWjJ4cGM1RUpSUERV?oc=5) — شبكة تواصل الإخبارية
+  - [Worried About a Stock Market Crash in 2027? Here’s the One Thing Warren Buffett Wants Investors to Remember.](https://news.google.com/rss/articles/CBMitwFBVV95cUxOci1rQUpKT1VlR1N5VTFhaHFvNl9wTVdpS1dwa0NyODhFMGFDdDBaMDlLRmIzYzRSZndiSTF4dm95YkJtWVZHclMxTTNBSWNueFZIVFh5YjFzSzh1VnFJUTM4MlFtNzkzRGx3anVKakR1UGxubUh2Zk9rQTR2OGE3bnVXVDZVZGRVWERXM1drUmJuT1RLRHJpaHVRVy11WXBlejF3S3FiOEFDa05QdlV4X1NBa0tCaGs?oc=5) — Nasdaq
+  - [Border cybersecurity flaws exposed passport data of Sam Altman, Bill Gates and British royals, U.S. researcher finds](https://www.cnbc.com/2026/12/11/passport-data-cyber-hack-altman-gates-royals.html) — CNBC Top
 
-## 6. Inside DeepSeek's Race for a $250 Billion Shanghai IPO
-**Score 34.3** · type: company_story · 6 outlets · newest 9.4h ago
-- **Hook:** AI startup DeepSeek is reportedly targeting a 250 billion dollar IPO, nearly tripling its valuation in months.
-- **Why viewers care:** Massive speculative AI valuations can inflate global tech indexes that underpin ordinary retirement funds.
-- **Format:** both · evergreen: False
-- **Verify first:** DeepSeek's actual revenue and profit metrics prior to filing; Official Shanghai Stock Exchange pre-listing disclosure or confirmation; DeepSeek's October valuation benchmark and source document
-- ⚠️ **Care:** Disclose that unconfirmed pre-IPO valuations are speculative and not formal investment guidance.
-  - [DeepSeek Weighs $250 Billion IPO Valuation: Reuters](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOVEF2aVNjQ3NDa0hTdTFUOURhVnAzd18zYlBtUE5jUTNYTnRZcTVueEE2T3pQbXNZUUV2bEFYZXNSUGxvTnBGcDFPNXpnbldsOWg0ZE9CVTlPZEtkaHRCU25mVWRpSDdGdzVNaWpHMHFMa29FTzRFOUFpRUVBVVBqTXpldFJEcnE5cFhj?oc=5) — The Defiant
-  - [DeepSeek Plans a $250 Billion Shanghai IPO. It’s No Reason for Anthropic Stock Investors to Panic.](https://news.google.com/rss/articles/CBMi1AFBVV95cUxNbVlfWmQwM1gzaDl2NlhaRExQNlN4bFV3R256c2dzVVROMmhyc2tzVUlZbENrV29Tdnk5UUpSQ0dwM01XUmtUcVFmcUFyRXlJMGFjNGtFWVR6WWxDZXVROXpUc1VrcWpJOEhvNjRvdnZEUS1jV0c0VFIyMWszM0VSelRCZnp5cVJseF9hQmd5T3FmUXk2RC0xNl9VYkFmMXdTN0VleUNnUHdtdGRWMGh1ZDBBN0lfRFJMdVo5SGVhOW5xQ250WWpOeXktX2JJYWFjSWtncg?oc=5) — Barchart.com
-  - [DeepSeek Targets USD250 Billion Valuation in Shanghai IPO, Report Says](https://news.google.com/rss/articles/CBMingFBVV95cUxPdzl2enhKMEZzWHBLX21GNUZzWk9sWk41V1RoYWE3TmFoXzh4bTNTaEF5eTlrdkpsal96aHNEQlZEdjRKajVvSEdWZGRpUW1pZHRTTUZmdEdGUlpySElLQnJieWhEWmt4aldJT0FROUF5YjEzN0RYOGNvWWs0MUJaMDBUVDVjU01saHBheEdzZ0Q3d1RfWEp4SlFzb29Tdw?oc=5) — Yicai Global
-  - [DeepSeek Eyes $250B IPO Valuation, Feb. 6 Filing Target](https://news.google.com/rss/articles/CBMipAFBVV95cUxQaFgyVVJDVDR0aVlaZUdxM3E5S0VCWmJuVWlFbTZ2QUVhODBaYkd3TEtpNkN3WkhyYk9LRXNfaDFJcGg3MW96UWJJRTZNNU5CbkF0Mmhpd1dnMVhpaEZYb2lpRXg2eFcwSTh5WG50M2lRVGNreGJBSkx6MU1YZFNEWXZHMkV4ZlQ4SmV3Tm8zMmxmbVpRallHV01mVVZBTUZGeGVTcA?oc=5) — shattered.io
-
-## 7. He Owns $3M in Rentals—Why Is His Social Security $1,384?
-**Score 32.4** · type: family_money · 4 outlets · newest 5.0h ago
-- **Hook:** A landlord owns three million dollars in rental homes, but his Social Security check will be just 1,384 dollars.
-- **Why viewers care:** Social Security calculates benefits on earned wages rather than rental yields, surprising many real estate investors at retirement.
-- **Format:** both · evergreen: True
-- **Verify first:** Social Security Administration rules on passive rental income versus covered earnings; Medicare Part B IRMAA brackets and monthly surcharges for 2027; Official SSA formula used to determine average monthly benefits in 2027
-- ⚠️ **Care:** Ensure audience understands this explains tax code rules rather than providing individual tax or retirement advice.
-  - [The Average Social Security Check Will Be $2,170 a Month in 2027. Here’s How Much It Takes in PFFD’s Preferred Stocks to Match It](https://news.google.com/rss/articles/CBMingFBVV95cUxQMmZDekVaUGNTS2FpbldqWWZkTVlXb0h6N2kwblVBdTNDZ3ktd2I0R3hJa0tRQmt6YVg1ejlwbVJac1hJaFpMX3Q1dXE5UGZsU3dlNlZrLVBqOURfTXVhWFJ6YTNhYWs5Rkl4MjNQM1hzRFFxNmo1MzhHVTFUNmVEM2laNUh3My1oM0pzWG0xUVBqMHotdzhVNE9BNWQ4QQ?oc=5) — Yahoo Finance
-  - [A 62-Year-Old Tulsa Landlord Owns 10 Rental Houses Worth $3 Million. Social Security Counts None of the Rent, and His Check at 67 Will Be $1,384 a Month](https://news.google.com/rss/articles/CBMimwJBVV95cUxOdlUwR1JZcjVuX3V6WDdLZlkyRGxlWmhfZFpSS1BVTTBzaEpzTE1zUl9Ha2N6MlJFNkNKUnZSMFYwU3B1V1lVZzE1UjVwMFVwREJIMENFbTRvc1dOZ0N4MHJTYnZGbFF3ZUJsaHRCN1RKVHZvWlM3STdFbU9Kc0NyN0dIRlMyUlJzWEdsS0FUdlVzdWY0S3ZNS2tyODUyckdmU2locEp5cW4zaWZjZU9MMGpMZkFHeUtOZEdEMUZMSVJ0c0MzOUtJQk8xXzgyLW9XdDFoSG5RU05qRVFaRThJRFJKanE3UC1DYjZrOVo2VXdLbVFrQUE2bzBzdFo3bnZFOWtwN2pHZG9tNXNRdV85NVZxVHpIdmktTXJV?oc=5) — 24/7 Wall St.
-  - [Sigourney Weaver’s Social Security Check vs. the Average American’s](https://news.google.com/rss/articles/CBMiigFBVV95cUxNaGVPUVJRMy1kRi1rTnR2bWR4R2UyTFhNMUFCSjFGOTlmTHlEbi1wTkhYMWdTUzBEaVFSTkcxN1JCQXRBZlZFMDlPRWg1aklYaGdlclItZkhuTkVQLUZpeVZIdTBIc09fU3BscklFNmw4LXBYSVZyUHFJRnNSRHdZMnpJREZFVk56QWc?oc=5) — AOL.com
-  - [Here’s What the Average Social Security Benefit Will Be in 2027 - and Why It Matters](https://news.google.com/rss/articles/CBMihwFBVV95cUxNcFd4cUozZUE1WHk5SEhKZkE0SmkzU1RsaUoxN1daVnZFUTVIdGM4ZkJCendqZDdiQmZJclFySy1mQzVjdmphUG9ISG13ZDlRajZVQVRJMzBPRkcwSVhjdU5famNDMWtkMTBFeFhsQ0YxUGF3ZWdIY1RGRXV0Y3VNYUlDOURxTk0?oc=5) — AOL.com
-
-## 8. TransIndia Real Estate CEO Steps Down Ahead of 2027
-**Score 32.4** · type: billionaire · 4 outlets · newest 6.7h ago
-- **Hook:** A real estate CEO abruptly steps down, but does this corporate shuffle affect everyday property markets?
-- **Why viewers care:** Corporate shifts in overseas niche real estate holdings have virtually no impact on a regular family's finances.
-- **Format:** skip · evergreen: False
-- **Verify first:** TransIndia Real Estate regulatory filing confirming Ram Walase's resignation; Effective date and transition plan for TransIndia's new leadership; Scope and market capitalization of TransIndia Real Estate
-  - [7 Best Real Estate Website Builders for 2026](https://news.google.com/rss/articles/CBMie0FVX3lxTE5kN3ZGQUZnN2FjQ3BDRnhHWW9HU2VlcHRSQzJyenU1SGFySFRUZ0FEeGpJd1docmJPVzZieFdGSllIMjRuZk1CSDdWLTFrRVRDbHBkVmxnUTJORnRNbms5OXoyZUw4M1NoX191UUY0MjhiaVpFeTQ5TFhQVQ?oc=5) — HousingWire
-  - [Homebuilder Stocks To Watch And Housing Market & Real Estate News](https://news.google.com/rss/articles/CBMimwFBVV95cUxOdEF2eFJQdC1NYjRHYllFWnNPSXczQ3hxSnRZTWU5em1iT2pJNC1hVFIxQklJRlN6Z3NJdzZZOTZCcF9ybHJRTkxIc244MGc0aTlaQXU1NWF2ZnlfQ3l6SVFfX1pSUFFna1dkRHFGQVNjaFAwSGhaczJZbjZFRmFadENGMTVZcGE3WW95djRGdUdJbmR0SWZ0dHBNbw?oc=5) — Investor's Business Daily
+## 2. Follow the Money: Billionaire Real Estate Deals
+**Score 39.3** · type: billionaire · 7 outlets · newest 5.3h ago
+- **Hook:** A Greek billionaire just dropped $86 million on prime American real estate.
+- **Why viewers care:** Capital allocation by overseas billionaires highlights how foreign wealth flows into high-end real estate markets.
+- **Format:** short · evergreen: False
+- **Verify first:** Property records for the $86 million Georgetown real estate deal; Federal Reserve data on labor share during rate hike cycles; Details of Paris Jackson legal filings
+  - [U.S. Housing Market Hits 13-Year Low: What it Means for Cubans Eyeing Florida Real Estate](https://news.google.com/rss/articles/CBMiWEFVX3lxTE9mX0xOZ1ZxZ0N4RXZib0dzOWFsOHBXejNZdVN4MlJvV2JrYkVXYjdPQ2JGRXpjc2hualBuVkFBVmdxRmdvc3g1OVpHcHhSRldHVHFNSVlmWE0?oc=5) — CubaHeadlines
+  - [India’s Real Estate Market In 2027: Five Trends Homebuyers Should Watch](https://news.google.com/rss/articles/CBMiU0FVX3lxTE05SnZpdFJDRlNKZjZDdW1lQ1BEVUZhSkhHQWZjdXl5NzdFWmQwa3ZhM3Rrb3c4ZXVpTGFiR1ZTTzFCYXJSZUFKMU42eFQ1dVFFb2dB?oc=5) — شبكة تواصل الإخبارية
+  - [Greek Billionaire Telis Mistakidis Linked to $86 Million Georgetown Real Estate Deal](https://news.google.com/rss/articles/CBMiugFBVV95cUxOZ1NLaHdJbGVqZDZacEQ3UUtsbkVON2w0ZUppWjJCa1ZVNWt6OTRVZkQ3bk9lSGpTSXdEX1RlVGE1Q1hmTFJuNkprbGlSLW5ZY3NCYV9VNDg2QnFWc2lYNmcwVmVTTm9tWEFNZTExVTZnTWlITC1hLWxFbkdvTVgyalRPZk9vWGE3b3E1OGtZNWNLeDdXeEdrVmx2ek8tYXJSbEZNMzR0SzlMTzJDbl93MkcybDJSQWxxckE?oc=5) — The National Herald
   - [Transindia Real Estate CEO Ram Walase resigns effective Feb 2027](https://news.google.com/rss/articles/CBMivgFBVV95cUxQN1o3a05QaHhaQXdxdTh5X0lqNUUtQUdhLTUycXAtZlVhSVRBNlJjSERjQ1ItU1hNSkhkOWt2Rk9EOFBQSG1jNHlVQUNjYXpxeENCZ191ZVdDM0haR1NvVS1kdjAwOE8tc2Jja0wyVEFzOHpPLTFTSm1yd3hpV1FYQ2ZsLXpDbHc4YmI3NC1YTjVEa1VBbmE5RFVkRnN6Q005TGpydldERUxiajNXb0RsZ1M2QnhXVU8zeXc3QTFn?oc=5) — scanx.trade
-  - [TransIndia Real Estate CEO Ram Walase Resigns Effective February 2027](https://news.google.com/rss/articles/CBMiswFBVV95cUxPV2JPZGJ1LUZLZTc5Rno1QThqX3VXTDM1akwtR2ZCTHJVVHVvRnNtdFVZT2FoUklZSF9ZQ1RFbWFGMUdHMk9oalNlMVJPdmpMR1JrejYzX0h0UkJxY0ZwMkVvU0RVMmZ1QUdwckFRWENySGRmbEtEWEM0QXFKLVRoeEpZVEU3VUl5SjA1clY1UEdfblh4TG5PcWtuNUxNbDNxVWVyMEstVU9IVXdldUk1UXR5Yw?oc=5) — Multibagg AI
 
-## 9. The $25,000 Tax Trap Draining Retiree Social Security
-**Score 31.9** · type: family_money · 3 outlets · newest 1.1h ago
-- **Hook:** A single 1984 tax law quietly pulls thousands of retirees into taxation every year without changing a dime.
-- **Why viewers care:** Because the provisional income threshold is not tied to inflation, modest retirement earnings trigger surprise federal taxes.
+## 3. Mortgage Rates at 7%: Buyers Lose $42,000
+**Score 39.0** · type: markets · 7 outlets · newest 3.3h ago
+- **Hook:** Seven percent mortgage rates mean homebuyers can borrow $42,000 less for the same monthly check.
+- **Why viewers care:** Persistently high mortgage rates shrink purchasing power, making homeownership significantly more expensive for families.
+- **Format:** both · evergreen: False
+- **Verify first:** Freddie Mac data on average 30-year fixed mortgage rates; Housing market calculations on purchasing power loss per 1% rate change; Analyst 2027 mortgage rate forecast revisions
+  - [Mortgage Rates Expected to Stay Above 7% Through 2027](https://news.google.com/rss/articles/CBMiO0FVX3lxTFB5Qll3Sm1wLUYxRzk1RVJPcEFRYjRYQWVuUFJIdzI1UkZqNmJtRkdNbl9fWW9Wa1hXRjFj?oc=5) — Howl.Link
+  - [Home Sales Tumble as Mortgage Rates Top 7%. Buyers Can Now Borrow $42K Less for the Same Payment](https://news.google.com/rss/articles/CBMimgFBVV95cUxPUmdPNVNjaFlFcExzdnktdWdiT0xNNlNUNGxYblR6bFQ4WnFUZ0NIWjBzcWh3RDAtYkZ4bmozR3Nhc2EwQ1FQcFF6RXlBRkd2N0xtVC0tX2hUMjN2RVJaNXdEcHZWYXZkWU5wSGsxQmNpOVNTZ0M1YjhIZUtqcjlEeUkweS1TV0pESF9CZE90WXE3dTN6eDdmTC1R?oc=5) — Yahoo Finance
+  - [Mortgage Rates Forecast: Analysts Make Biggest 2027 Upward Revision in 3 Years](https://news.google.com/rss/articles/CBMiogFBVV95cUxPVndxWVNVdmx1UldyRk80SkxSdkRESEo3Y2FLN3NFZktBVzRhdy1oaWZWSnBEMXZGeGVJZWNuMTlWeEppZ3ZJbDFCMGpmdjZCRHhwb2NoVnVOSjhiVmg3blFrTEt4Um9mR0x3UGl2Tzl0TTVqcHVMX0xzQ3JhNUREeUtFcFhuWFZ0c2hUUDFLUnpZMkRGSGJZSnlPU01XMEZuR3c?oc=5) — Norada Real Estate Investments
+  - [Zillow Warns Mortgage Rates Will Stay Above 7% Until Fall 2027 After Fed Hike](https://news.google.com/rss/articles/CBMimwFBVV95cUxQQm9wS3ZmX3FSV3N3RkZWRDdzRHFrZWQzWUotTC04c0hRbnJyUURHVjVoQm9nazFfQ2FJT2cyUTVySGZXUlRyeEZXNmtxaW1iVkFZbmZxRXNCZ1BVcG5XcjhTUFJOdXpNVm1FUDRVZ0RLUC00YU1vUEZBVUZZMkQ0RGRTY3NlVHplZnFSNnlGY0tseEFJYnNrM3lzSQ?oc=5) — Norada Real Estate Investments
+
+## 4. Record $1.28 Trillion Credit Card Debt Crisis
+**Score 37.5** · type: family_money · 6 outlets · newest 10.9h ago
+- **Hook:** Americans are carrying $1.28 trillion in credit card debt as interest rate caps spark debate.
+- **Why viewers care:** Higher Fed interest rates directly increase monthly finance charges for families carrying credit card balances.
+- **Format:** both · evergreen: True
+- **Verify first:** New York Fed Q3 report on total credit card balances; Proposals and group statements regarding the 10% credit card rate cap; Average US credit card APR statistics following recent Fed rate changes
+- ⚠️ **Care:** Do not give personal advice on managing debt.
+  - [Free Market Groups Urge Congress to Reject Credit Card Interest Rate Cap](https://news.google.com/rss/articles/CBMikgFBVV95cUxNMHliWGdvdktXZGljWkI5amNFenY2d1Nib3BZNzM2eDFnQmNXaTVabHVFeDUwOWtHdkI5Z05oR084WVNmUDRlam1yS1FvTUxCdGhSVTg5dWFZeThqdW0yREVCY2haN1hVQnI3SF9CWG5VZ1ZUWmxpb3c0MjhoRmdnejZSUmRJT294NzFQUnpaVU5YQQ?oc=5) — Wisevoter
+  - [‘I Have A Police Case’ – M’sians Share 9 Creative Ways To Avoid Credit Card Salespeople At Malls | WeirdKaya](https://news.google.com/rss/articles/CBMitwFBVV95cUxQaGd3RkEyV09DWGxKWDVjcGQwczBpbnZLakFrc0FKREpzOWNYbWJmY0Z3dnF4TGhoS09Gc0p1QWxQTDBfNkM3WmlRSEh3RkpmU29OT2lBc202MnVRWGFSeEpoSlF3ai1WRmZLY0JBSlRhckE5OXFDcWp3bmh5cUZOcG96WlZUbkVuZ2ZTcnRYZUwwbnBnNFpRRG5hdm1oc1NGdUVtdjlFZUlVTnlhcDFSZmM4QWZtOTg?oc=5) — Newswav
+  - [A 10% Credit Card Rate Cap Would Hurt the People It’s Meant To Help](https://news.google.com/rss/articles/CBMiugFBVV95cUxOczhfRW82MXV0UjZjWkZIQzFZMVROTmJ1VEQxT1h5RklOV25NVFQxclFmSzdQZHQ1WUllajhfVjcxY29QUk5kajZYTncta1owYVdleHB5VFRBQVhRYXdhSzVSb0YybEE4NmtuUTJuczZBTDloMnU2cnZjQ3VlZmhyd2tHX1dRSGxNMGVYNjd2X3hQbWpHOEFEUnFxLVZQX1pmUEhtMWcyQVc0TU4tdVpBWHZMNGt3OV92bmc?oc=5) — The Heritage Foundation
+  - [Credit Card Balances Reached $1.285 Trillion in the Third Quarter, Up $52 Billion in a Year, While Total Household Debt Hit $19.105 Trillion, the New York Fed Says](https://news.google.com/rss/articles/CBMixgJBVV95cUxQMFFoSTMxVmlhVEQ4NHo4UGZtMm03bUN2TWJxUTFHNVBoLXhBb052M0tWRkRPTXFleGp6d0loVXU3VmpTRmdZcjVobGh3Rm56a0VodDBQVmNIb1RMaE5DWW5kU3ozOFJkalJyVkFxX2FJb3p0Mkg0akE1eDBsZTRoT3RyaHBQRnJrVkhoSXdacmNEaTduM3BtUTBkV0hEY0IyQXNlVGM2WWd0dmwxYXJORnJiSklpeHVfajU0ZEs2Uk0zY1JyX1NBaU9lTnJnRW5WUGhLYnRFUGFKdU5PTFVKeDk2X21SWWlLNUJPV0ZtNHQzakFkcGZEWkpwaFJJcUJuV0RsbGZaOEtva0ZUWjQ0NXM0eTdSVXRISnh0WUF6RWZDNHY5cDFTSUpSbl9FLVRXUU5ZeDQ0dnVYb29EbGRIOHo5Y3JaZw?oc=5) — NewsBreak: Local News & Alerts
+
+## 5. Inside Nvidia: Billionaires, Chips, and Taxes
+**Score 36.1** · type: billionaire · 5 outlets · newest 5.8h ago
+- **Hook:** How the battle for AI chips involves billions in capital and elite tax strategies.
+- **Why viewers care:** Tax strategies used by tech executives demonstrate how mega-billionaires legally structure their wealth.
+- **Format:** long 12-18 min · evergreen: False
+- **Verify first:** Financial terms of Anthropic's investment deals; Public records and SEC filings related to Jensen Huang's stock transfers; Official company statements regarding Nvidia leadership
+- ⚠️ **Care:** Unverified rumors regarding CEO resignation or spy controversies must be checked against SEC filings before reporting.
+  - [How do billionaires avoid paying taxes? Jensen Huang’s fortune offers a look](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPcGF0dERZRTJfUGlCbkJfVzdaakU2YzF6ZUl1VWRkY1RZSnE4VDhWZ0Jtb2E5cmwwM3htY3BtMmZ2dmJtYVpiZ1dHMmVTSEFjb3RyazJqeEc4ejUzZFBUaXB3MFJHTWpDOUYteVBuMGdQaGRsbUtNbGpia0JndERhSDdJRmxQY0gw0gGOAUFVX3lxTFB2ZlR3YXBSWkxyRU5RN0hTMzdPcTI3dkJIUnJMdUgzZEp2VlpJa1lKTXRibHFMWmhjeC1JZ1VocFdERGo0Rnd1SU9IM09lTjhqeEEwdVUzcjlIaTkyUHhsLUlJU014TkZYZ3NnSUpDOWxLOU9BNFV3OGpRYWg0YXRianNWbW10d1htdDZ6RUE?oc=5) — NewsNation
+  - [Anthropic's Daniela Amodei took Nvidia's $10 billion—and is still fighting Jensen Huang over chips for China](https://news.google.com/rss/articles/CBMikAFBVV95cUxPX2xDQ1p2X0NkVTlkQjFtYU5NRFBRMmE4NEdOM1VqbHA0WWpxVTlBQ2lNMmZOSjJ0MDBvLW1nVW1kVzNobmVxUUc4cDVReHZHTXVzUkU4U0h0MFNVYlVUOHpkRVhwQ0l6M19vU1JpUWdXTkVyZ3pmWUhJN216MVhFTVJRbXFIRExFbjdRWlJDNEY?oc=5) — Fortune
+  - [Following scandal: Nvidia CEO Jensen Huang resigns](https://news.google.com/rss/articles/CBMihwFBVV95cUxQMWtJYzhEUjFpSDlWZEstQ1AtMHhFMUdYZEhIUUdGSXhLQ3h3cnA3ZWlTMVZ5MXF4TXlkS1ZmempmQnp2R0lFUUIwSXNNeEcwOXZGTEMxdy1zV2JiMEMwbXpDQmNkSkRwWG15U2Utd0EzYVc4RTZUVHY3ZHB6SVdVTTBYUzczX2s?oc=5) — RTL Today
+  - [Nvidia CEO Jensen Huang makes shock decision amid Chinese spy controversy](https://news.google.com/rss/articles/CBMivwFBVV95cUxQQ3liNWdzZkZpMW95QlllYUIxQkU4djh1YnpTREdEYjFLWXpFa0h6SzBac1pOVFdrNHdsZVlRdmI2UDJDTmxNak5NYVctOFFfUG1NNFJhVUdVbDNRX0tNRk5BZVdwRHgtYzd3X0RYQnBVZWFaTzhieVNjZTRuVjV3Yklya2NXUFlVQ0ZTZE5OOEdJSE9kQUt2NmtrUVJ6cUc1RGl3aW5QZkJXZUhRdkRpUzQtLUpQbmxTR3VtM0RQVQ?oc=5) — TAG24.COM
+
+## 6. Fed Data: How 7% Built $1 Million Retirements
+**Score 35.1** · type: family_money · 7 outlets · newest 4.4h ago
+- **Hook:** Federal Reserve data shows seven percent of American families hit a million dollars in retirement savings.
+- **Why viewers care:** Understanding national retirement benchmark numbers shows families where they stand relative to long-term wealth targets.
+- **Format:** both · evergreen: True
+- **Verify first:** Federal Reserve Survey of Consumer Finances retirement savings dataset; Average vs. median retirement savings breakdown across US households; Federal Reserve interest rate policy decision transcripts
+  - [US Federal Reserve raises interest rates by 0.25 percentage points](https://news.google.com/rss/articles/CBMilwFBVV95cUxQWWpncFBQcTB2WEdyWV9VMmNvWl9VYXU1TGRvR192c0YxTXdwSHlaWTduZ2JlSmwyVDZReVc4N1IwM0lUejRwcmhoRjdPQUpGd3J6NEhZTDExS2Itdk1pc3QxRC1OTmMxMkRpREZEY0ZkM1Q2OUVCRS1iY3RSR2plUEpXV0x2Qk9JM2NIRkRFNEpOT0MyLW5J?oc=5) — News On AIR
+  - [Federal Reserve looks to raise interest rates](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOaHdoRnd4T0llVkJaSzZwUkRvWndkamFDQU1kWVNtdlZ6d2Uzai1nQ3ItTFR3ZGhzaHk3ampMOFVHSzlQUG1BUkJFbTlTbWxOUElsS1VQVFJ0WWdwSkVGcEJjT08tLThHNm9fZ1ZIRmhyTUw1VE5td1ZMMGZnNmR2VllUMEVlQmVnN2FR?oc=5) — Yahoo
+  - [Federal Reserve raises interest rates, ratcheting up inflation fight](https://news.google.com/rss/articles/CBMikwFBVV95cUxPMFB2Zlk2aWNLM0NleUNleC10T1VWQjhoOEs5SFctUXhoNGpQOVpZb3ZBLWNRU2dpR2l6ZVNZMUlqVVlDaHJhbW5ROVJ2dkpiRW9HVFBBdWVxbm90bFltWFVYV2M3dTdDUlNlV1dCTmpXWkRxVWRQVHhvVkJnc3B3UHBsajR6ZFQ4S2JxX2hmb1lISlk?oc=5) — KVNU News Talk
+  - [Federal Reserve retirement savings data shows 7% of U.S. families have $1 million or more: How they did it](https://news.google.com/rss/articles/CBMi5AFBVV95cUxPUDFBWF8xeEkxZmtaNThrY2t0cWxBb2tTUHdNNmlWdUJMQnQwOVJlZjdnNDdQTnpNMElHZFpLR1h1VEpSZVJwQjRSbjZGRFhrbk50SU5NQ2JpaVRGNUhId3ZOcjhQMHFGVWowR1YyX0ZFbHhOdlA3c0lFQ1ZRbTR6TU00ZW50cWpza2UtZUpEQkZ5OGUzeldoM1REejFmQTRtMTNyWWg3SW5jczNRUUQtbnBLd29OVW1jSXBSaW40RDdFTkp1RjRueE5TeEtYa1A0dnl1NEN6ZXA5Y2hwSWp2TGw4SmbSAeoBQVVfeXFMTy00X2pCVUlSZk9PMlY0RExZUllrUTVyenhySnY1TjcwSFFsR3d4d244b21nQkY5UkF4WURLcEx1SVN1RVNRS0NkWWVXNlk1bzdYTkFCbGE3ckZyNlRTNHBoY191WWZKS2FPVWVHdzF1a2ZobUVaeGVSdVozVDZPWTZtOFNCcVpoQkwwVnFIZHJvZnkzM2ZyWUo4ZUlxaURBc0ZDMnZlb2cya0FQMGZrVmlxSDNHbXVob0k0VF9aX0JLSk5VeGI3VTVOSUFUcTlHT29XdXcwSUpQYlJSYjFUVGRnUXdLUzJWcTZn?oc=5) — Clarin.com
+
+## 7. The AI Bubble Warning: Dot-Com Lessons
+**Score 30.7** · type: company_story · 2 outlets · newest 2.0h ago
+- **Hook:** A veteran CEO who lived through the dot-com crash warns most AI companies will fail.
+- **Why viewers care:** A major tech sector correction can impact ordinary investors holding index funds standard in retirement portfolios.
 - **Format:** long 12-18 min · evergreen: True
-- **Verify first:** Original 1983/1984 Social Security Amendment language establishing the $25,000 threshold; Percentage of current Social Security beneficiaries subject to provisional income taxation; Congressional Budget Office or IRS data on annual tax revenue generated by unindexed thresholds
-- ⚠️ **Care:** Avoid partisan political framing regarding congressional inaction; stick to objective statutory facts.
-  - [Cross $25,000 of Provisional Income as a Single Filer and Your Social Security Starts Becoming Taxable. The Line Hasn't Moved Since 1984](https://news.google.com/rss/articles/CBMikAJBVV95cUxNYlE5bG9VcDhteURJZEswZThGY2lVTU1paGNGZzBJenEya2o2UzczRm0yQzk5Zm5zNG9UdjN0cTA3VlhHeVdLS01NTWFsY2I2MU5oR1ZSaHBFYlFXU2h2TU81dktPSk45b2YwREgxUERXZlNwZFdLRF8yclpLaV9menRKaTdBYlZ3TTBCS0NlQjVQc3dhbk01Q242VDhJNmJKS2pRSFdtazJZX0hYdm5RcUhIRUxPcU85amxNZFpwVURtWXI1SEhnUG5WSzltM3ZFRDBsYzFRQmdMSWhuRFBDMXJRV2NtWll2XzZzTHZ4QWJJZVZUNjZVbV9pc3BDb014UnVTNjB0dzM5dndGQ1A0Zg?oc=5) — 24/7 Wall St.
-  - [Fed Starts Reserve Management Buying for First Time Since August](https://news.google.com/rss/articles/CBMitgFBVV95cUxOX2xQbnFUdS0tUHRtM0ZKTU1jOEdjV0cwTy1lV0xqQ0I1U0xVa3pqSXR0MEZhUXpGUXVDNkYzaVcwNE5ZNEs1Q1FMMEIxRWM4M182a0ZUa1dybmJzSS1zODg2V21ZNGZYb1o2U3pTS0c0eGh0Q3VFTnRLbWo5azZUMnRaQndYUDlCWlJpR201U2t2Q0hnc2NaVjdsLUZ5ZHVrVjAtUjJ0R0dSUUlaU0dHYkZXNWtmUQ?oc=5) — Bloomberg
-  - [Did Trump Cross a Line? Democrats Probe His US$300 Million TikTok Settlement Plan](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOOVdfYkY0Z2IxT3Nack0zSTNfUzNjLVh3ekVFbFBJa08zTEpDOG02T1pTNy1SSEdZNjNTbTdfYmJsSlB5TVNCdG5TdUYxSkRpeXdFVXJoTVdTYnF3X2x5dm1SQy1jNEZldHVuVzBoTlo0WC1oNVB5UjVFNS1vQVdDYm1FTi0xTlhHOEFyX05oanZqYXVpeENvdWJrNHVwV2tTQnM5U1RsenowUlpPR0tpbk9HcUJ6TUQ40gHGAUFVX3lxTE50c2xFdEMxX1BlaW10TkZad25wQTdtdGpYTkFZdzRFSXhldU5XUWwxSHlMMjdnMU5vcnRnalowcktsT0VPRWhoN3k0OTVxbkJsc1A5YUNTNkJiaUxUZUlwTkZ4TEYxUndYZ2FRQVZnY3cxM1RkaEZmQzZRdmc0ckpWRDZOYkRYN2U5ZE9Nc0c1bmJJd24wNTNlbmQ0cXBGMlhDUVM3aHNkX3YySHNQU1pCVFV4MXdZeTBNRE5lTXMwOXVvd055dw?oc=5) — Analytics Insight
-  - [Social Security's $25,000 Provisional Income Threshold Hasn't Budged Since 1984. Congress Never Indexed It to Inflation, and More Retirees Cross It Every Year](https://news.google.com/rss/articles/CBMiqwJBVV95cUxOcF90eDQ2al9LMko4dGdCNDk4X011UWkxQTZpU0J0cEJPSGNCcHgzNGdMTnRKQklaVjVTYVZKZ3VnS1ctV29Id09KdkczVWEtb2Q1Uk0wT25lNmpFa2NvWk5TT0JXWk9ITzFsUVhtQnlFNFFUZjRCZ3lfazNMbDNaa1BLRkpzSWRqVWFwMmNFWkVYeTY0Q0pydnBoX21xM1hQSjJFZjBDcHFFa3lHWXBfdk1jMzF5bnVfek5TdzRvZDZacGFFdkFibklPZUtTeVdaNUpNOTM4MDItZWlWeHVMLVFJZlNvaEJlcDA5dXBPQnYxYWtTTlB0eGtqdW01Y2d4MUR0dmw1MU5FT05INmMxMWVuc1ZsQ2tqc2J5Z3ZjYWxKcERhSW81RUYwRQ?oc=5) — 24/7 Wall St.
+- **Verify first:** John Chambers quotes and interview context on AI company failure rates; Exxon and Chevron single-day stock price drop percentages; Historical dot-com peak valuations compared to current AI market caps
+  - ['The Majority of AI Companies Will Fail,' Former Cisco CEO John Chambers Just Said. He Ran It Through the Dot-Com Crash. Here's What the Wilder Market He Expects Means for a 65-Year-Old With $1 Million](https://news.google.com/rss/articles/CBMi1AJBVV95cUxOWXl4RDB5Y0ExT29INl9lUmJvLWxjSHMzWXZ1YnRsUzBJR0RSem5NdWd6c3FWSVZWVy1TdFRaaHZOdmdSSkhPMWJ1VEd6YXNnd1hyX3FfTHg2RENzRjRPSnlGcV9CUU9JTmVjbEJqX2MxV01ELVVwZXA4U1NNU19KT2lWVlh2TTl6VjVld0VQblZzVG9Kekg5ZUNYaGl6UWNKc3RSZE9OVjRhZzdFbUhUazA5NUJYQmcyZHl4UHB3d1hKU0R0MFhzcDdDY1RYeUQ2YnlIQWJKRmlRUzFHZ1phTUd4bnBNX3FGTlNsY0FfMTdkNlRJRlA5WHM2aU9XdG9IanFPXzB5Wm9RNEg4SWJsWHdnOFp5bWpWcFRtWWdRZlE2aEtVNi10OUVOWnhYNWZmSHphUTRkN1Nwd3N4ZWt3UVk1TjFXLTdWc3c0MDlCbldpUGoy?oc=5) — 24/7 Wall St.
+  - [Exxon and Chevron Stock Just Had Their Worst Day Since the Tariff Crash](https://news.google.com/rss/articles/CBMitgFBVV95cUxOeFF5Q0hUeFRNcXRvaFdHbjRGTXZrSHN2aW9ZbjJ4eVJOakpOVy0yNjh3Q0pwOWd6ckxWV1l1VkUwZ1lXYUpvWE0zUlhPdHdWX3Y5cmxjeWxodnkyWmpCWkdCT0VwNmwtN3NhVFpIMy0zYTVMMVYteGZfaEFLb3ZDT1ltSk1sbVBSamdNeVBWZlU4bExQSEY2UTBjekNfYmdDZEk2T2JmYkE4bnUwRFdYSl9ZaG51dw?oc=5) — 24/7 Wall St.
+  - [Former WiseTech CEO breaks silence on business and romance ‘mistakes’](https://news.google.com/rss/articles/CBMilAJBVV95cUxPWTF0cVVmWWtmVWhTQm5zMXJOYlEzdVN3bTVLOFF3cnc1T3hOaHhzaUhLZHJXdElsdXpmTDh0UVBUbzBUZEJucVpLUDZlS1pwRHdNNXlXUV9PekF1SDFUelFSSHplLURZYkd4cjVsWE5peWI4TlItLUZkWWpLT2twQ0JuajlUU1NWZXd2OEVNUFR6SzFST0psb25fdjhWUzV1cTMyd1B5R2dPRWFCbVZocmxWT19hclhqUGJUVllXQjlkaUdaR3lma2hWSHhOLUxodmJpVHZSMml6dHp6dG0wYzNwY2JLNzBvbzItRzRXdjh6dElVbXRwZ0REY3dBUVg5YWlhWE9uSEFST0dzd0xNcFdxMmk?oc=5) — The Weekly Times
 
-## 10. Inside the $4 Million Charleston Estate Settlement
-**Score 31.6** · type: billionaire · 6 outlets · newest 8.3h ago
-- **Hook:** A bitter Charleston inheritance brawl over a grandmother's will just reached a tentative multi-million dollar truce.
-- **Why viewers care:** Inheritance disputes demonstrate how ambiguous estate planning can tear families apart and drain wealth in legal battles.
-- **Format:** short · evergreen: True
-- **Verify first:** Charleston County probate court settlement filing terms; Original value of the estate assets contested between the grandson and heirs; Details of the disputed $6 million will claim
-- ⚠️ **Care:** Respect privacy and avoid sensationalizing personal family bereavement or legal conflict.
-  - [Grandson Reaches Settlement in $4M Charleston Estate Dispute](https://news.google.com/rss/articles/CBMickFVX3lxTFBlR0J4NXMtX1gybkUxR0ptaEVqcnk5NTNMVVdvWmwtTzZzd1NNd3lNZV9rTWFkN1MxVnJNVXUweHFsT1pQR2lFeW1yUG5JWDlNM3RuTkZJZmV6bnZfeXZmSWFGLUUzWXZkbC1nMDlyMU1hZw?oc=5) — Demokratis.co.id
-  - [Charleston Estate Dispute Reaches Tentative 4 Million Dollar Settlement](https://news.google.com/rss/articles/CBMicEFVX3lxTE9WeDZYbDlCLTM2YlVZVjBLQ3puWGlkVTlvZFFVdXJvYld3S2o3aEdVVm5hRTFCbmU5cVhMbWl6OXdmc3AxTTg2Ml82SHdBVGdDcDlVZ0laQkZMQ3VVRG4yVnNxTi0wRDhLdFNjZ2FfQnE?oc=5) — Limapagi
-  - [Charleston Inheritance Dispute Reaches Tentative Settlement](https://news.google.com/rss/articles/CBMifkFVX3lxTE9DN3p2d3ZfVzVObmRncmxWV3daTjZ3bGliMm9qMGRpRFVtN0pEN0JFWjJ5d1JKUlJnTGlDZHpUMC1xWHhNOFhtZC01TWlTZW0wVjV5RVJ3dkpTR3ZsanJIbkNqUWt4VlFrUWVQMFoxUzl4R1dlV1oyRXZiOHpxUQ?oc=5) — BeritaJejaring.co.id
-  - [Grandson Reaches Tentative Settlement in Contest of Grandmother's Will Over $6 Million Claim](https://news.google.com/rss/articles/CBMinwFBVV95cUxNX3d5dFo1UTZWdkN5dXpMNkhoZ2dBNFpYSDNaV190bmpMUU9uWUJXWE5Mc3FaNFVnTGNBY09LWXFaVEY1dTYxRGxzQ3dqVldSWVUyZVA0Z3hpdDF2N0tnQUx5ZU90ZmdBczA4MXFJNndsTW5TOWVyeUZSV3Y4eTV5MVg3dFJsalotQUhHc2FzUExrb0h3T0lGbkNDX0gwcTQ?oc=5) — Wisevoter
+## 8. The Mega-IPO Wave: SpaceX, OpenAI, and Anthropic
+**Score 30.5** · type: company_story · 4 outlets · newest 3.1h ago
+- **Hook:** Wall Street is preparing for massive IPOs from SpaceX, Anthropic, and OpenAI.
+- **Why viewers care:** Public listings by dominant tech startups determine when everyday investors can buy into private market valuations.
+- **Format:** long 12-18 min · evergreen: False
+- **Verify first:** SEC S-1 or confidential filing status for listed companies; Valuation estimates for SpaceX, OpenAI, and Anthropic ahead of prospective listings; Historical IPO performance trends for tech mega-caps
+  - [How Will the Top 5 IPO Stocks to Watch in 2026 Perform, Led by SpaceX and Anthropic?](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPRmJzYmNjeURBVGJwUWw3WDNDWmFzZHBLZVc4UmMwZW9CWkNZY0JpeEZNb3lZTnhBWU9CVFZ0QWpkUmtqT2xHNEpMTDhaRjYtTG10alRuaGZuajctT0dUVFdINi1fSU5YVXhEZjB6OG83aGtIa0haekUteUpjN1hjeUk5QURrTnlidVYxbE96Ml9YU2JmZTZYLU5LQVl0Qzh1bDVLZmhieFhJYXRrejhZbUFjb3pMRzhLcml4aGJKdkFFbG40MEI4MQ?oc=5) — TradingKey
+  - [OpenAI Could Be the Biggest IPO of 2027. Here's What the Anthropic and SpaceX IPOs Taught Me.](https://news.google.com/rss/articles/CBMisAFBVV95cUxOSGtlZ3Qxa3pLcnNoYjZCVWs2UEo2VzFTdFMzVU9KQXg3LW9UNURIeEIyVWdaZUwwWDkxUEtxQ3B2TjI0VU9FOUV5ZldmYVhweVlYTnlGeDRXWThBTXBXelRqempNWEdoUWhjTGc0SERqRHBvS2tuUzZYWkNtWmtiV2VodTZGUEhWT3NKb1M4RjdZTU9rc1BnZlVwczJpZzhiX0tPZWFpSXBQckZlc2x3Ng?oc=5) — Nasdaq
+  - [Momentive Technologies confidentially files for IPO — a path taken by SpaceX, Anthropic and OpenAI](https://news.google.com/rss/articles/CBMipwFBVV95cUxNanJrcXJ0a1N1OWt0Mk5nM2JaQXJ5RVVNazZCaVBZdGlja1p0d3NuOXlDZUI3Z0FIZmt1aXA0a3E3SEpYOGE3ZGJ4Vm5EN2J3T01iMmVYT1ptZWNyWXQwYmpWbTFtd3prV1lQOVN6NGZUbm9BRHh6Nm9UYkZHdDRSQmVaVzJfaDA2bHE1ejF2eC00cVo3V01YeDRaNFlCX0M3SkhXcVpvOA?oc=5) — The Business Journals
+  - [2026’s biggest IPOs: SpaceX, Anthropic and a year of mega-listings (ANT:NASDAQ)](https://news.google.com/rss/articles/CBMiowFBVV95cUxONEdJMFA2blFnbGhsbnZSOWpKSVpNbzlYTVBxNVNyYzVLLVZjUjJoVlJCaDVqVGtJTGs0enZvUFI2Y29aUDlDS1FwWWphVTRFcTJEdXlpLThtVmJPUTFSZHprbXlwVUR0TEJUSXcxS2JZckRlWm4xTnZqZTJCWno4TzNkT1N6Rm9DWHlzQ1BtbDNmSTlmTEMyTzF5b1ZoWm5wcE1B?oc=5) — Seeking Alpha
 
-## 11. How This Couple Gets $60,000 in Benefits Tax-Free
-**Score 31.0** · type: billionaire · 2 outlets · newest 2.6h ago
-- **Hook:** By draining their traditional IRAs before age seventy, this couple plans to collect sixty thousand dollars completely tax-free.
-- **Why viewers care:** Strategic timing of retirement account withdrawals can legally minimize provisional income and protect Social Security from taxes.
-- **Format:** long 12-18 min · evergreen: True
-- **Verify first:** IRS standard deduction thresholds for filers over age 65; IRS provisional income calculation formula when only Social Security benefits are received; South Korea individual retirement pension (IRP) annual deduction limits and tax rates
-- ⚠️ **Care:** Include standard educational disclaimer that withdrawal strategies depend on individual tax situations.
-  - [Filling South Korea's IRP to the 9 Million Won Cap May Cut Your Tax by Only 500,000 Won: How to Calculate Your Year-End Settlement Limit](https://news.google.com/rss/articles/CBMidkFVX3lxTE92Qnhaajh6WmFhMVBfS3otTVRzYkxIQnF3MDUyN0VnUno0QVdSOVpleFVOdGRNUVd0azlZZTNwMUhNbW1kODRxNy15VDB3MXI5cFplUllVR3RXN0U2dzlMYnhLSGhHLXRkMnkyN1J6X0NjcXBBNnc?oc=5) — BigGo Finance
-  - [They Will Convert the Last Dollar of Their IRAs at 69 and Claim Social Security at 70. Their $60,000 of Benefits Will Be the Only Income on the Return, and the IRS Will Tax None of It](https://news.google.com/rss/articles/CBMizwJBVV95cUxNdHhhOEFJYjM4cXFSVDMwMlNUcFBlNk5tVGhrZ2xlekQ1Z3F5WUk0aUtHY3liWVpMOWNGVWc1eVZuS182aXlyYmo1SThWQ0NWQV85c20tb3kyVU04VmNIZW40MG01UFA3cnlGSXgxUzI5UndtYU5KSmQ1aDlyZmVQQzJrQUNYUXBqRS0xYy0tS0tTQmRvSnk0WXJBSHhPSWpGXzRwa2dYQ2Q5b1hYMXlRY2drRFBHUHF2ek9LMkhkU2Q2bW5ya3REVXJpRXRQYXg1aVRncDloUFI0c0pPSS1OUEt6ck1Md0RFSE9oVnp5VTBmeHRFWVpwSjIwYUhIUUtlS0l5UGZWMmNMNEV5Z0NQREMzWG1yOTAxRGZSb2ZwdDVzU0I3dXg0c2c0aDZXS1ZKeUJEZnkzX2lHRThzcXduMzlmVFBneFFyNlI2RUR2OA?oc=5) — 24/7 Wall St.
+## 9. Bitcoin’s Latest Crash: Is the Cycle Broken?
+**Score 29.7** · type: markets · 6 outlets · newest 7.3h ago
+- **Hook:** Analysts warn Bitcoin's latest crash might not follow historical post-halving cycles.
+- **Why viewers care:** Volatile cryptocurrency drawdowns can spill over into broader consumer sentiment and retail portfolio values.
+- **Format:** short · evergreen: False
+- **Verify first:** Citi investment research report on Bitcoin bear market cycles; Bitcoin peak-to-trough price decline metrics; Anthropic post-IPO performance data
+- ⚠️ **Care:** Avoid speculative financial advice or predicting specific future asset prices.
+  - [Is Wall Street Losing Confidence in Bitcoin After the Latest Crash?](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPTzZCbVNHZjhtZjJscnVha0dtMVNZV2JiX0RLSU9Mc0F2Nkg4Sm5zOGQtazM2czI3YjFCaE1xaXdWeXVsUHJrbWNjTVloNlZBZ093M0VNckFTbDZNdTAtb0x2cENYbTFBcWR6VHJBSW5wVlFIZWJsVFpzQlZZbjJrSVJ5XzloZnNzTHgtLVVncEtqVXBUY29rb2tmR0FYcXMzYWJZMDdHNUNjTVdxcWVoMFVURUZaLUhPa3o2Z0pLaDdDOVk?oc=5) — 24/7 Wall St.
+  - [Wall Street Review: Rate Fears and AI-Financing Worries Drive Weekly Selloff in Stocks](https://news.google.com/rss/articles/CBMiugFBVV95cUxQaTVwdHlaQlFMM29tQVlWWGdmZGJ2Z1dMWkY1WTF0V0ctTzFhck5oNEpLcDhTU1VGR2pCWnU3ekpDdGdTTnBtR1lYOEZpWUh0YU0tQTBZSXl2MGxVSFJEN2hkMlp4RTdqdHJJdGlFVUZRZDFnQjlOZEpCMVNzQndBT3hDSHJvTzFNcmlEQnNPeHNfY2FsOERMLWFqeGltUlhlbVJHMTU1aXN2Ni1nNHAxcjF1VE51a29qRVE?oc=5) — NTD News
+  - [Citi Says Bitcoin’s Latest Crash Mirrors Past Bear Markets, But Warns Against Relying On The Four-Year Cycle](https://news.google.com/rss/articles/CBMimwFBVV95cUxQZExiV2pXY0NSVEs0Sjl4dEV1VXQ1MVZwSXR3Y3h6QmdaelpDb0JsdDV0TVdfSUdIZzBmdGxmRFZoNUpyNURueGFQTXhobTBVcHNUUmdlczlwUUhoQ3RmYTE1ZjV6dzhCZ2tlMUhaN2lvVUk1ODZmbHFQdGJJZklJUE5qbDR4ZE1WbkxKeEp6M1VCTzJoZmFpendPOA?oc=5) — Yahoo Finance
+  - [Gold Survey Shows Wall Street Split After Fed Rate Hike](https://news.google.com/rss/articles/CBMiZkFVX3lxTE5ISm9XYlRiZ09nUThJX2w3TjJhak5wLTlLR3BGVGJiV3N3MzlZbFhFQUp5TmxuTWhQNkc1cl9adDRCejAyekVpU19NcG81aHlraXdrcVdiTzEzbE1HMkE2SG5NNllYZw?oc=5) — Demokratis.co.id
 
-## 12. The Bizarre Habits of AI's Newest Billionaires
-**Score 30.5** · type: billionaire · 5 outlets · newest 7.1h ago
-- **Hook:** From consulting horse facial expressions to sharing apartments, AI's wealthiest executives are defying traditional billionaire behavior.
-- **Why viewers care:** While eccentric founder lifestyles dominate headlines, they offer little practical substance for household financial decision-making.
-- **Format:** skip · evergreen: False
-- **Verify first:** Source of Dario Amodei's comments regarding horse facial expressions; Time magazine Person of the Year official announcement details; Current equity valuation and funding rounds for Winston Weinberg and Gabe Pereyra's startup
-- ⚠️ **Care:** Avoid mockingly misrepresenting mental health or personal eccentricities.
-  - [Anthropic CEO Dario Amodei Criticizes ‘SNL’ Impression, but Understands Tech Billionaires Are ‘Fair Game’](https://news.google.com/rss/articles/CBMihAFBVV95cUxQRERTdENYMS0wdDZpRmNhXzBZVXEweW5lX2poa19Tb2YyTGJ0Ty1OemFBSHktNVkyeVk5bnYydjVidkRydEdMZC1tLWozNVhOa2YtS19ULVRRWTJ1SDdoUkJVQzdMMWUyWFVaRTJhUVRKdnNWTEV0dWdFNEpGcVZRcERqQ0o?oc=5) — Yahoo News Singapore
-  - [Tech Billionaire Slams ‘SNL’ Star’s Spot-On Impression of Him](https://news.google.com/rss/articles/CBMihwFBVV95cUxNdEJQOVFpY0FvNG1WLVJ5LXBTdFVqRGpKMWNYMnlOVGxXNDN4NEdFcjR2Z2FoODh3bUcwUmR5enBzQTlSdkkyRjNGQTMtaXBHX2lWYUwzbGVfZHBSRXJWUDBUQ1JpV0NHQnJESnN2RS03cC1jVjZFNlZTaFlwNFA5MWpsUzluU1E?oc=5) — Yahoo
-  - [Tech Billionaires Winston Weinberg and Gabe Pereyra Still Live Together Despite Their Company’s Success](https://news.google.com/rss/articles/CBMivAFBVV95cUxPSHYyLXFXNWtEYWJTOHh6a09GdUhoRXVTUnUzU2UwYUJIcG1KV0trRmZsREhEUnJlYzRKSU1MTXF3RlkzTnZLLTh6UV92U2tfaEl2WUJjbThDelBGOTZpVTZJcjRxWnE1eHQxUS1xeXZEeVhNRnpTN3VxS0Njc2tkQWctZ0NGVjdOT2Zud2VSVW9VVEZEcFNmWTAxNGtQb0wzTGVTcU9mRnA4djcwcXJ2VTZNdUhRNzIzZ0k2Zg?oc=5) — People.com
-  - [AI Billionaire Dario Amodei Consults & Reads His Horse’s Facial Expressions to Make Major Decisions](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNRTFDb0pSNWtVMUV0V1pxaXU4eEpwSjdjZ29LaWdOOEJMSkRHcUx2WUp1RHFmVXJ3WWdQdlJ2QzBTNDV4ZEhsY0JucThOLXhiYzJ3cFF6R3VKV3VDX0gtelhsTDFDWmRyZ18xMnhZNXZ4LW9NUzRScWVKU3VUVEtCSFd3Q0p3MzRfdXpPQTNQVXFlVHREdlRrX01aNlg5cUxzMnRoamdWVG8?oc=5) — Yahoo
+## 10. Walmart Sued for $2.9 Billion Tariff Refund
+**Score 29.3** · type: billionaire · 3 outlets · newest 11.6h ago
+- **Hook:** Walmart faces a lawsuit alleging it kept $2.9 billion in tariff refunds meant for shoppers.
+- **Why viewers care:** Retailers holding onto tariff refunds rather than passing savings back impacts consumers' daily shopping costs.
+- **Format:** long 12-18 min · evergreen: False
+- **Verify first:** Court filing details for the $2.9 billion Walmart class-action or consumer lawsuit; Costco public statement on member policy regarding tariff refunds; U.S. Customs guidelines on commercial import tariff refunds
+  - [Customers Allege Walmart Kept $2.9 Billion in Trump Tariff Refunds](https://news.google.com/rss/articles/CBMixwFBVV95cUxPQjhiN1YwN01JQ0lWODBmNTlEMnhsV1hzSnkxaGY0TkFQNkh2OEtWM2F4TEVCeld2aHpCdlg0WnRFZUptamdOXzBISDJYRUgtTUtZSzNoNkF5TG1nRVdheHk1M0ViUjZIVVU3amJxVnlxX3FPakhuVVlkMVREZGpOS2VPcUxsUUZuaGh3NHFpcEh5RHIyVFIySjJTUzlvVUZuZXp5cWd0bWpIVHpQcXA2NWpDMHlmS2o4eENfSGZlSHBRUFhqYmNF?oc=5) — NewsBreak: Local News & Alerts
+  - [Walmart Faces Fresh Lawsuit Over $2.9 Billion in Trump Tariff Refunds](https://news.google.com/rss/articles/CBMipAFBVV95cUxORmxSclk2YVNndklZemNjWEdYazJtbHBpOXpoektzR3hoUG9lY2ZjWm1ZTnh3Mkhmc1lmZ2dGVDd6M0hIN2RqSF81OWRVUDZRdndGOTFrQ2s0TlItcDUtSVo0ekxxWDBYVmtjYWt4WmFpamxycDRXWGxrbXBKalMwRGtkOXVXcVJTRURUOFcyd1dNcW0yZHJabW5oZUswZGo0STM4Wg?oc=5) — Newsweek
+  - [Costco Will Give “the Majority of Tariff Refunds Back to Members.” Don’t Count on a Profit Windfall](https://news.google.com/rss/articles/CBMiogFBVV95cUxPNnpqSnFMWW4yZVlIY3YxWE02Tngtczk1Qm5ZRlpIQzFkOFUyd21MdTdMaTZBMGpnVVh0VjJ4cFVZTkdGTGtkdnNvdVhya0U2NGhoWW8zMnhtejlDWUZfODFaQVpmdDNGRU1mQ0dWdkJiVTJ0RHpNWFp3bXozV1hHazV6ZDduamdEWXpKSGdSZUFwVUlIUDhHc0tpUm1wNG9XRWc?oc=5) — Yahoo Finance
+
+## 11. Housing Warning: Could Home Prices Drop 30%?
+**Score 28.5** · type: markets · 3 outlets · newest 12.7h ago
+- **Hook:** An analyst warns local housing markets could drop up to 50 percent, hitting home improvement retail.
+- **Why viewers care:** Regional home price declines reduce household net worth and affect spending on home maintenance and upgrades.
+- **Format:** both · evergreen: False
+- **Verify first:** Housing analyst report details predicting 30-50% regional price drops; Jim Cramer's stock sale disclosures regarding Home Depot; Regulatory filings for Meituan founder's sale of Li Auto shares
+- ⚠️ **Care:** Do not frame worst-case analyst predictions as guaranteed outcomes.
+  - [Jim Cramer Just Sold Home Depot Stock at a 12% Loss](https://news.google.com/rss/articles/CBMimgFBVV95cUxONjJabmgtNW93SVlWUDJVN2s5NGNNRl9ZSnVtTzZVcTM5UEV6Q0VFZzZXelhUam5KcDEwMnA0QmQ1ampjU0hnZFA0MkxlVnc0aGg4MHNueTVKS2ZpU1ZyM1hYdHRKYS1GWjhtdnFPNDJXSGhYcHdra01FcUo1OXVZWFVIVGVCeHhpTEh5VTJMWWVFQ05oeS1TbUhR?oc=5) — 24/7 Wall St.
+  - [Meituan’s Billionaire Founder Just Sold $20 Million of Li Auto Stock](https://news.google.com/rss/articles/CBMipAFBVV95cUxNRXRfMXFZcm1IZlVkUV9jYlU0b2txUElwMFZFY2t2MXV3aUVGcVZHYmxVeVNpRmVreU5FX2FUS0VOWEE2bU9BY1BnOU5sem9pTGFidHV2UGMzcVR0QWUtUDlYZk1YUXphRnF3TnU4d3NJbFhMVUJnS0N4Q0tkQ1Uydk82M3d5VExnMEREczBILXMwMkh2N3Yya0pmYzJ6ZjJpcmZGOQ?oc=5) — Yahoo Finance
+  - [Opinion: Home Prices Could Fall “30 to 50%” in Places, per a Housing Analyst. Bad News for Home Depot](https://news.google.com/rss/articles/CBMizwFBVV95cUxPSjV0SlZhN3NRSzYxUkZxN2E5NUVIZHJPdjE2ckZXLUpDazBNUHVqWG91OTlvX1VYM2hvTFl6bzBmQjNCaU1tcFVrQlJpQTM4SjU5M1lhckZjLVdzZlBHNDBKQjJYZEtCajNsWWlXM2I4a2xQeEtVY3A3LVVGWGh0M2EyS0hSSWt3ZDk3c3lGZ0FLbEdxZTJzUkQ5X2pkckQybHZSVnlVNkdkTDUyVnlJMVI2VjhyY2FmM1haV0I5UG83VkJGZ2Zub18yUDhDRVE?oc=5) — TIKR.com
+
+## 12. Holiday Debt Warning: Americans Near $1.4 Trillion
+**Score 27.7** · type: family_money · 6 outlets · newest 15.3h ago
+- **Hook:** Nearly half of holiday shoppers are turning to credit cards or emergency savings for gifts.
+- **Why viewers care:** Funding holiday purchases through high-interest debt compounds household financial strain into the new year.
+- **Format:** both · evergreen: True
+- **Verify first:** Total U.S. consumer credit card debt data points; ConsumerAffairs holiday debt risk ranking by state; Fed rate hike impact metrics on short-term consumer credit borrowing rates
+- ⚠️ **Care:** Avoid giving personal budgeting or financial advice.
+  - [Holiday Debt Crisis? Nearly Half Are Borrowing Or Using Emergency Savings For Gifts](https://news.google.com/rss/articles/CBMivAFBVV95cUxNejhRam40bmxaaEhRWlFyUVNhb081WERDTmxMTFRDU1hZb1NJTGJTdmNheWNSMjBCZExYd2QzSFg3b2drc1pSSnRLT3dYbFFhX21ReklKd1dVSlhqM0tRemJBei1Sa19saXAtNU5HT01JNnl3OUdUeEw0dHRKVnZHWEJnb2JHbHFWVld6a1VHVUdDclhYQVdtcm1EX1JyMkRGOVR4NVlRMkRmMFNNbXZPU0ltYU5iOGxpVzNvSQ?oc=5) — Forbes
+  - [They Said It Was 89 Million Won, but the Debt Was 700 Million... Kim Seon-geun Overcame a Divorce Crisis and Knocked on KBS's Door](https://news.google.com/rss/articles/CBMiVEFVX3lxTFBDUGU4Z0luLTZwdGVFM1pJWk1hbHF1VXlVUUdBdVhydG5DUTVPdlhuczdfTjRNdTlhdFM3alo1OW1vUFBSRjk5NmtGUkR1XzdTMkc1Zw?oc=5) — 매일경제
+  - [Avoiding Debt this Holiday Season - WHIZ - Fox 5 / Marquee Broadcasting](https://news.google.com/rss/articles/CBMia0FVX3lxTE1zTGRLNDF4cDRFTnNCYWxmV2pmcTlSdGNKWWdPNlpQakhwMTJKMURoTmdVR2Vvekl2eWdoUmg4TlVzRXVGd0pNYlpScXloYndyOTJMd2FsVVQ5VXotOENGRXlmMldodG4xOTdn?oc=5) — WHIZ
+  - [South Carolina Ranks Second on Holiday Debt Risk Behind Nevada, Consumer Affairs Says](https://news.google.com/rss/articles/CBMijgFBVV95cUxQeUpoQU9KSDVmMHppR3lHN2J0VFJSQTM3ZENlYklxTS0wUVdHTXlBUVkxTWg3dk5vaUZMc25kNjh5Rk5zaWNfLXZ1RDVMOHVlQnpkdFdKWjd1Mkp5N1NOaVhhc1dsbGFNT0FyMGR6dVZyT0NlSWxuQzZFQWRQcGh0NjBsNWpRS2IwdWI1ajVn?oc=5) — Wisevoter
 
 ## Google Trends US right now
-dafne keen (200+), hud mixed status rule blocked (200+), los angeles kings (200+), boston blue (500+), jaylen brown (500+), sharks nhl (200+), carlin tunnel fire (500+), adam silver (20000+), free steam games (500+), rj mitte (500+)
+76ers (10000+), john malkovich (500+), gonzaga vs creighton (500+), warriors schedule (500+), vgk (200+), heath ledger (500+), appletv (500+), blueface (2000+), detroit red wings (1000+), carlos prates (500+)
