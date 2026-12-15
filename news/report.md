@@ -1,142 +1,145 @@
-# 🕵️ News Hunter — 2026-12-14 02:40 UTC
+# 🕵️ News Hunter — 2026-12-15 08:57 UTC
 
-867 headlines from 439 outlets, grouped into 690 stories. Score = how many outlets carry it + freshness + fit for a Lex case. **Check every fact in the original source before scripting.**
+1153 headlines from 619 outlets, grouped into 891 stories. Score = how many outlets carry it + freshness + fit for a Lex case. **Check every fact in the original source before scripting.**
 
-## 1. Social Security Traps That Cost Retirees Thousands
-**Score 42.9** · type: family_money · 7 outlets · newest 0.6h ago
-- **Hook:** A single mistaken signature at 62 can quietly wipe out eight years of your retirement growth.
-- **Why viewers care:** Simple filing errors and timing mistakes can permanently reduce a family's guaranteed monthly retirement income.
-- **Format:** long 12-18 min · evergreen: True
-- **Verify first:** Social Security Administration rules on survivor benefit claiming order versus personal retirement benefits; Earnings test exemptions for side business income like livestock or seasonal work; Current annuity payout quotes for age 60 immediate versus age 70 deferred structures
-- ⚠️ **Care:** Ensure breakdowns are educational and clearly disclaim that this is not individual financial advice.
-  - [He Retires at 63 to Play Mall Santa and Beats Cancer Before Christmas. His $100,000 Year Should Cost Him Every Social Security Check. One Little-Known Rule Says Otherwise](https://news.google.com/rss/articles/CBMi0wJBVV95cUxNWGR1RXgzX3FaSWI3cmxyV21rMTVfS2N4LWFWcmlMMHRrcElyRzQ0MUtBUm5JSmxzTXljTjB3RGRqVXNGbWpsYktBeUJnVGxOV25ZTmhHYWg4MUJsYzR1c094eFEwTWduTEZWZHJOVTI0MmtFekNzaUVQRkpiYUl6QnZPM1FLMVg0STRlczh6UzVUQ0NYbWgxYUpuaF9SeW1kZkdaakFnc0ZPUUV5a1gySWtoVGFJVkM1U3RpNGlIS0k5MG9WSFFwVjlTc0xGWEpWRXJiY1FNQm5semM2TWdqUl83dC01U0otQnppYkNfZFlMSS1jQ25EbDVPUzRtV2hxWkRJbDIyakh6ZEFadU1ucC01Vm9lcnpVZFFHQlRzSnVzRnh5eElhVWVOOVhOaFdmQ1IwRGJSSGlmbVhCRXM0NFYyc1daUm5sajVTSkFrWktsOGs?oc=5) — 24/7 Wall St.
-  - [For a 60-Year-Old Man, a $100,000 Annuity Buys About $7,724 a Year for Life Starting Now. Tell the Insurer to Hold the First Check Until 70 and the Same $100,000 Buys $17,133 a Year](https://news.google.com/rss/articles/CBMixAJBVV95cUxQVlZmRHBubjhkUG1VbHMzMWxoQzEyVUd1Ulhvc29yOEdQVk11Sk9sUUQ0cENfa2pmZG5fOUNKV21BOWo0b3RXN19WRS1hOTBodGZTVTQ0ZHgzRll6cmRhdVhHeWtralUxdTJzOTlsNzItY3ZGVDhwV2xzOWlwZXI4QXRuQXhKbGo5YVZ6NUdGTzBET2NsS3VHVkFTaDFjcWdlcXQ4eHU5c2lXWUthOHdHMHpXQ1VtYWxvZ3RoMnNrODJFRWZSSEVKZ3RZdk80NHczWDA4N2hHcjVQLXpoNEtxTngtOHNibTM2d2ZtQWVfdXFadlltSjN5VUJLZmV3Szl3V1RaZW50RGJWa2lBNnB2dTNLNlBGVWxzd2I5YnBfQ3FVY0JuTU9iNG1DaGp2SjVSUy1HN0tqbTZ6ZWs0azNnczJiZzM?oc=5) — 24/7 Wall St.
-  - [Her Husband Dies Suddenly at 59. She Claims His Survivor Social Security and Her Own on the Same Day at 62. That One Signature Locks Out Eight Years of Growth on Her Larger Check](https://news.google.com/rss/articles/CBMijwFBVV95cUxNM1V1YjFyaF90WEloNUhQTlpzMGRpM0lrdF9oeU1Vb2pnc2xySW1KcENseWp6VHkwSm9jSEpDUVJPNWpNbFpFWGF1US1tdkI4OVRRNERNYnljbjBCSXlRQlJxckd4Q0pCZVdvbVh1MUh6b1FWSzhUbWZqMUdtbGtlR1Zpbl9CQVh3YlR6YzBEYw?oc=5) — Yahoo Finance
-  - [3 Things Every Retiree Should Do Before Social Security's 2027 COLA Kicks In](https://news.google.com/rss/articles/CBMingFBVV95cUxNN2F3cGR0aHQweWZJXzJNcGZMUzc1bS1maHBteXRXZWV6YlJCMVpMd3JXdmdFNGtsTWVVV1huaG0tOTd3RzhxdE05ZkZJMDZzb1djR3RqUktDRWNaRndrR1BhajdpWUNmVDRVa3E0bVdCaVJkM3hWNGRUT1ByNXZ2ZXJfMjI4bDZiN0JoTzVQQzV5WW01SnIzd1M1bkVlZw?oc=5) — Nasdaq
-
-## 2. Paper Billionaires: When Stock Slumps Wipe Out Fortunes
-**Score 36.0** · type: markets · 3 outlets · newest 9.2h ago
-- **Hook:** Billions vanished in days as refinery shares and crypto holdings collapsed toward their initial issue prices.
-- **Why viewers care:** It illustrates how volatile public listings and speculative assets can wipe out massive paper wealth overnight.
-- **Format:** short · evergreen: False
-- **Verify first:** Dangote Refinery stock price and Aliko Dangote net worth decline; Eric Trump financial disclosures and American Bitcoin equity price history; SPCX share price trajectory relative to its original IPO price
-- ⚠️ **Care:** Political figures mentioned; must strictly report verified market losses without political commentary.
-  - [Billionaire Businessman Aliko Dangote Loses $5.4bn As Refinery Shares Near IPO Price](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOeXc3U0wteFp2bTRjejVkY09aeThQRkpRS1BXaEl4dk5adGg5bVk1YlVHLUpGS1IyMUtMR21QYjUyRGlMUmR2VlBMSGtvU2V3QVBvN3NlMjY1VmlJUDl1V3JrcVNZZ09rRXp5VmxhNTNrbUNFZUxOS2hKZ2EzSHc0enR5bkFrc05Xa3VDX2E1M1hwb1lNWl9vRUo4MmVselh3U19BVWhaZmlqY3g2cHBTRmpkb2dIZWhkYVZMRktGNUQ?oc=5) — The Boss Newspaper
-  - [Eric Trump Loses $1 Billion as American Bitcoin Shares Collapse](https://news.google.com/rss/articles/CBMicEFVX3lxTE50bjRDN1JJVTNLWlBSQmRjanVEMllPa3hYSlBpekhsc2d4c0NaeFllaTJlTEJQOHdhWGtCSXdqWUZTcC15NF9wYkNYVjducHJVX2Y1R0l5WGdSNldmZUpBQ3Rxc3V6UVpkdFZRVlhiZWc?oc=5) — Demokratis.co.id
-  - [SPCX Stock Price Struggle Near IPO Price Despite Strong Earnings](https://news.google.com/rss/articles/CBMipwFBVV95cUxPaEZFa0hveVpmNW5pTUtXczZYd0V4dTdHM3Y5V0hjczdPQllUMHQzMHdjb1pvVldFOUs1cEt6QV91VGdrZHh4a0JGaFBqcWtIV2ZEdWVlcjNFUXR3cmM5alRmYjFjNmI1YmpZSGVDX1JKWF9tbF9vMWtVX29nNDRrWkZyTDY4ZUZKc0VYZjRRbTJwaHBwUmhNbm1Cd2YxdjkzamV2VkJLRdIB4wFBVV95cUxOQlY3T194c3BPU1NhVHo4TFBmYVdEY0U3cUhrZWpqdlktRUt5OWdmQ3hUeGs2UG9KQmhoTnZycF9pUWI0b1pleEZOMmI0WmpWSzJsd1RNVWFCbnJPMHpjU1RMb1Myd1RFMXVnLUtqRG91NFZIMV9CdlN0THBodUNjOVM2bTVLLXFyOTJwSlV5RTQ1b1NJUzdlMk03TmQ1STAyTUlzTjF1MDg4VUFIRWprOVdDdHZDcDNReU9CVWcyRkY2QmdWRVhZUVlTRThabEFGWVFoYzJwZWIzVzBZLUg1WGoxdw?oc=5) — Coinpedia
-
-## 3. Retailers Got Billions in Tariff Refunds: Who Keeps It?
-**Score 33.8** · type: prices · 5 outlets · newest 6.2h ago
-- **Hook:** Retail giants received billions in tariff refunds, but customers are taking them to court over the cash.
-- **Why viewers care:** Families paid higher store prices due to tariffs, and these cases decide whether shoppers get refunds or price cuts.
-- **Format:** both · evergreen: False
-- **Verify first:** Walmart Texas class-action filing details and stated $3 billion refund figure; Costco Q2 earnings statements regarding the $489 million tariff refund allocation; Legal basis under US customs law for corporate tariff refunds
-- ⚠️ **Care:** Active litigation; strictly attribute claims to court filings and corporate earnings statements.
-  - [Best Buy, TJX, Walmart Tariff Refunds: Where the Money Went](https://news.google.com/rss/articles/CBMilwFBVV95cUxOZFFwczV6cnVfZEwwakQ3X2o1b05oUzFzZHJVd0NkSnR5Q3hBaTRENFBObFhUWU01MmhvUzVuMnp4NmV5Uk9CQWQ4YkFpRlZqRWd2ZDhnLTNweWVxdF8welpfOGNQSTFPeThYZU9oYmt0SVZaMUItQmtiVUlBbDg3bDRzSkY4MU50Z2NmLXNIeVpGQlNnUjRV?oc=5) — Uprise RI
-  - [Walmart Faces a Refiled Class Action in Texas Asking That Customers Be Repaid for Tariff Costs After the Retailer Received About $3 Billion in Refunds](https://news.google.com/rss/articles/CBMiugJBVV95cUxObi0wMUpWVFBvWUZsLUtpNU9SUmc0Nzd1b1BqQmx0bkh4NnlrdkVjYjBMUTJLbFc3TmF0TU1FeWhqXzhGRDhFTThtX29PSkN3cnJGRUF5dmFBWXBncDZhM0tJNk9pZUotREdQWG1mTndwcUJSYi1vYnd1bzRFSDdQYkxVcGJUTko0WngtZFZDZ3daSVBvU3NCQUk3X3J4Ym85NVRmcWpjdHVLa25rMDAtN01hRk5penFZazc4ZDZGQmFGN24yZFV3TnFjN09sLTdObHlLWTBjZ3RNNkc4WnFia1cxSEMyNXFFV2tGakFaaTdESU9kWXlLYm5QelVqNEJVN0tGX0NxXzlnYlNtUkFzZmhnVWZzZ000SVhEUDBna2lXQ2hDN3ItR2xELXNfT3JnVnZWdjFtMi1VUQ?oc=5) — NewsBreak: Local News & Alerts
-  - [Costco Has Received $489 Million in Tariff Refunds and Plans to Use Most of Them to Cut Prices on Ground Beef, Toilet Paper and Coffee, With No Refund Checks for Members](https://news.google.com/rss/articles/CBMi0AJBVV95cUxPUk5Pa1ZHOWFCNHVHcnpleU5jZ3J3alhFSjgwR0xpdmNEdWRxbVN4UWloZHNqd043TGlkRGd2ZjNiYTQzLTNDZGYwXzZ4ZFJhTUt1TnpEWEo2aVVBR1RqNXNoVjlBaWJHNHNlV0M3ZllBTGVPRGpoczh5MDE3Wkotb0lmU0JQRUV6TlNKMlZYS2N0Z3ZJaUIzSi0yd3dwN29wNkoyd0N0NS1RbFp5ZXJGTjhHRXNzUE5XZUp6TkZNQkVBVVZJOGZ3ZnRGTkR3Uy02M2NEY0ZjU3BadG8tMHdxRWpHTkxnekNOajhHakJHWnhuNU5FX1VwZ01KSFBPN1lmMGthZExtMHQxYWZmcm4wYU1hbXY2ZmdFLVBlMWlxVVkwSnBWSDhpdWxrY3JXZGZLR21pY3RxSTdsZG1peHNrM0VtbFZkdmlLc1J5M293akY?oc=5) — NewsBreak: Local News & Alerts
-  - [Walmart Tariff Refunds Lawsuit: Supreme Court IEEPA Ruling, Rollbacks and Shopper Claims Explained](https://news.google.com/rss/articles/CBMijwFBVV95cUxOQjNXUHAzY3hNVWhWQ2lCRjNDdmFHQ0F2NWE3LWw5S2tiNUgwa0dIX09NV0FycHVEdk1RLW4zd1dySWRfNEpnQ2JENFJwekhQTl9NVkd4Wms2MWR0YVZfVU1lTmtISlAyekZ2VW5oZjc0WllvZ2xXNDV0WXMtbmpKR0NkNFZZZjRlUmtjY1NUNA?oc=5) — International Business Times UK
-
-## 4. Why Mortgage Rates Dropped Even After a Fed Rate Hike
-**Score 33.4** · type: markets · 3 outlets · newest 0.6h ago
-- **Hook:** The Federal Reserve raised rates, yet home mortgage costs just slipped to their lowest point since November.
-- **Why viewers care:** Mortgage rates drive monthly home payments, and understanding bond yields explains when borrowing actually gets cheaper.
-- **Format:** short · evergreen: False
-- **Verify first:** Freddie Mac or primary mortgage survey data showing the recent rate decline; Recent Federal Reserve interest rate decision dates and baseline adjustments; Travelstack IPO pricing and Bell Financial Group profit reporting
-  - [Bell Financial Group Shares Fall 9.3% After 18% Profit Drop in 11 Months to November](https://news.google.com/rss/articles/CBMijwFBVV95cUxNMC1mT053R2Vnb0NWYS1WYkhhZ3VYS3h6UVlESThDQW1BN0JwdVk5U1pMOUR2S0s5UExrSUFTRG95VFRaY3JmRFhHUjR2UjBxeGViNGk2MXZNLWp5aXlsN3VPcjUxUlR4YUdsUWRYcjhPUi1WcXV5Y3l6TWQyVHZJRGZTV190UmlKYlp2VExoaw?oc=5) — Wisevoter
-  - [Mortgage Rates Drop to Lowest Since November, Even After the Fed Rate Hike](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPRkQ3UC1Eb3RRcy1qRTJ6UjNpWE0tenlOX1JzWWRqbTJYdDFSNm52UGFjVm9iOGRwSENSUHJCZ1EwZzFTSXdlbmgzUE5tbjRPRS02ck03NWJ3aXNkT1pUaW1RREJOb0NZemN3R3poME9DTlMxcHBZRzFCRVZwc29ENjdXVHVIR1YxVk5NZERJbVE5VnBkdnhNUFdCbG40MzZfZHprcy1DWUw?oc=5) — Norada Real Estate Investments
-  - [Travelstack Shares Fall 16% Below IPO Price, Market Cap Stands At Rs 2,306 Cr](https://news.google.com/rss/articles/CBMitwFBVV95cUxOXzgxazhvSF9sVkpkaElsRjhvYjM1SmFVYllxY0gxRnUtaHBRcERFaFVPYkdJR2Z5OVQzU2xpVWYxNy1mTTBXQUFlamJJZXFOaGZCdU1KTVBiYjl5OGhiTG1qQnR5S3k3TnRjVWU5ZmxQeUttNU9OMWJ4OU1wZGhmaUF0R0V6MzlZWnRlOW41Z3E1MnRWT19fMktOeWlpQmFXU2pRMEFSM0RYRGMwTWd5M0RIWnBNSXc?oc=5) — BWDisrupt
-
-## 5. Market Crash History: What Actually Happens to Dividends
-**Score 31.9** · type: markets · 5 outlets · newest 1.0h ago
-- **Hook:** If the stock market plunges, history reveals a very different story about what happens to dividend checks.
-- **Why viewers care:** Knowing how index fund dividends perform during downturns prevents families from panic-selling their nest eggs.
-- **Format:** long 12-18 min · evergreen: True
-- **Verify first:** S&P 500 dividend payout track record during major historical market crashes; Warren Buffett portfolio moves and public guidance during market downturns; SEC 13F filings confirming Peter Thiel's fund purchases in AI index funds
-- ⚠️ **Care:** Do not present historical market patterns as guaranteed future returns or specific trading advice.
-  - [If Another Stock Market Crash Comes, History Says What Happens to Index Fund Dividends](https://news.google.com/rss/articles/CBMitAFBVV95cUxORVpQcFRid1Zkbmt1V1Q1OTM5ZjlZUG15TVo0ckx1ekFxRWlrUWlSaks2MGhza1NEdHUzdDVTSks2ZlA4aHJBQUdqMzNkNG9NMXJYUjFsWXR3a0RKNl9FQzg2M05PbmJ0T0xXMGpWN0Q5TXUxZDFBd045ZE84Y01mX0ZkV1JuX2dHSTJyZHhIdzRxVmpBVlByc2V0cGNJS1FaSmZoMGQ2OExjUDRXVlJWSl9lV3U?oc=5) — Nasdaq
-  - [Samsung Stock After Kospi's Black Friday Crash: Record Profits Collide With AI Fears In Tough Investor Call](https://news.google.com/rss/articles/CBMikwFBVV95cUxQS1R2aDlrU0lZUjlaUlVCYUVSQUF2ejQzQnRHR2lBVEJNUHc5Tkx2cjlBb2pMbmNaSkxNLVVTdDVaQkxJN0QzZUhaTHBFMHpUMmplVEtjeTktRmxseE1iV1hEYmdwbGhIQjIwVlF6SGlrWTgxVjRySWFMRmtyd3hYcWZiVFV4MG9vWHhmT3pOa1Y5MkE?oc=5) — International Business Times Australia
-  - [The Fed Raised Rates in December. History Says This Is What the Stock Market Does Next.](https://news.google.com/rss/articles/CBMinwFBVV95cUxPZzQyT1htOGJNZjlyZkFIcF9ueVFBWmUtZUZaeWhvYmdjWlRVN1lpeW5aV3VZaGE1WlFqZ0NOTGxvZXVNNWMyVF9TTXBlSHJzLTd4OFdhRUJ2WkJCVmFXbE4ycmNyYjMzTTZfYVBMWVFhQUtmRmtDaUZfNEZfWFJURWQtUnBKbHk0bWF4QmJtcE4wVTFZbFNfSm03Q1hCM2M?oc=5) — Yahoo Finance
-  - [Palantir Billionaire Peter Thiel Buys an AI Index Fund That Can Crush the S&P 500 in 2027 (and Beyond)](https://news.google.com/rss/articles/CBMimwFBVV95cUxNcnAyd1pMVkVHeHZPeV9JWFBPLW54M3J6aUw4WTZzOW9nUnUyZW1pbTNMajdLZHJwYlJoVm5kd2o5anFqM0ozNVB4LU5wUFJTS0dvV3h1dS1weThtSi0xMHlyM0NQY1VCdVdGQkZzNjBHalBFU2VPUVRla0N0Z1dSVE1UeTFrcVZ6SVFEQ19EYmRPLXNIV0gwdFZ4UQ?oc=5) — The Motley Fool
-
-## 6. Retirement on Under $500K: The Tax-Free Social Security Plan
-**Score 31.0** · type: family_money · 8 outlets · newest 1.1h ago
-- **Hook:** You can withdraw tens of thousands in retirement savings each year without triggering tax on Social Security.
-- **Why viewers care:** Strategic withdrawal orders keep moderate retirement pots intact longer and minimize unnecessary income taxes.
-- **Format:** both · evergreen: True
-- **Verify first:** IRS provisional income formula thresholds for taxation of Social Security benefits; State tax rules on dividend income and retirement plans; Primary context and jurisdiction for the JD200 savings threshold headline
-- ⚠️ **Care:** Tax rules vary significantly by filing status and jurisdiction; include clear educational disclaimers.
-  - [How Dividend Income Lowers the Retirement Savings Couples Need, State by State](https://news.google.com/rss/articles/CBMitgFBVV95cUxOZkZLbzliTnZPZ1ZQbEhUV2lmenJlZGJKLWNqeXRLa3loeFNxNFktclVTTG5wUWg4M2k2a1NWcXVOQlpSWFZsV2ZFdDJzazdpQWtfbmF0UnJrTU43YWk0eDh0VEsxZEFpczZldDBYMUVwSVh1MnBYQ3daenRsYVg4cVYzUmFtT1NxSWFOYnZsMkM4TVJ5ZTlPWEZpa1F4VFFSUVFidmNVSTYwV2I5cnY3MFgxcUlWZw?oc=5) — Investopedia
-  - [Social Security Lowers Minimum Savings Withdrawal Threshold to JD200](https://news.google.com/rss/articles/CBMingFBVV95cUxPTEFGb1BQOGpKWlYzZFFKWDZWSF9iTlJtajhNT1BOWnpXZkFpeVBEZEJ1OG1aRmQ4QzFFT2pVeTdCTXV6YWY3YkhhMExybXd6XzNVcVd0bjRvbjQ1ZF9Cbm53R2w5dXQ2NkZtcDVyTW9oNTdiWG1rV1o4NmJZdkw5ampFdjNSLUFpRV9MRy1pdWxWNHZhYnNFTlU1bzVYQQ?oc=5) — وكالة الانباء الاردنية
-  - [Canadian Retirement Savings: Why Understanding Your Workplace Plan Could Make a Financial Difference](https://news.google.com/rss/articles/CBMilwFBVV95cUxNYkZIUVZwQnYwbGpEekRISTZJcGN4ZGxqTWxsOC1CeXdQQ2d6STE5cjJZQkZ2R1FON01VNFhLYTJvQkxyV081VTBvc1ZXeXlHY0JxdWpWUE15M2RLZW9pSzgyUTRBd2NiYU1nbWwwV0J3Sl9wNGdUUnlRT284M3pLYWVLQzB0SHliWFdmTmlEUVBXYVpsZE13?oc=5) — International Business Times UK
-  - [Why You Need an Emergency Fund (Even With a Retirement Plan)](https://news.google.com/rss/articles/CBMimwFBVV95cUxQam9zZUlUOTJzVEZScm1iekZwNXJPZHR4cktZTGVQal9Rb2JXQ3JZWHFjcDZ3UmpYU2VwU0FMUVYzLUpiN1ZRaUg5cktBZ3ctZVcxN2NpYmZBVjM5T1ZuU2JrUVRySG4yTXh5VDZURDBjckF0bWVuWDFtazlLVlJoUFJSVERCTmFyZ213dGUwX2NnaTJXZHpFOEE0QQ?oc=5) — TheStreet
-
-## 7. The War Over a 10% Credit Card Interest Cap
-**Score 29.0** · type: family_money · 6 outlets · newest 7.5h ago
-- **Hook:** Banks are fighting Washington to stop a strict ten percent cap on credit card interest rates.
-- **Why viewers care:** A legal rate cap could dramatically slash interest charges for indebted households, but might reduce card availability.
-- **Format:** both · evergreen: False
-- **Verify first:** Specific bill text and sponsors for proposed credit card interest rate caps; Federal Reserve data on the current spread between Fed funds and card APRs; Lobbying filings and statements from the American Bankers Association
-- ⚠️ **Care:** Political sensitivity around bipartisan proposals; present arguments from both consumer advocates and lenders objectively.
-  - [Banks Lobby Against Credit Card Rate Cap Backed by Trump and Democrats](https://news.google.com/rss/articles/CBMiigFBVV95cUxPV2FrTEU0MlEzVzA3U21qSl9wWnVxMEoyNGNDVlNhQlBkM1lwaGxWVTFnb3JlV0dNZUhzdU1yZUlybHZtUGthS29LS0VfQVY1YzJOVXUydnhnQW9VcTJoRkdIS212dkxROFJKMmZNdDhuZE9IV1hEdlRhaU9IaWhIRW1ZY0xqRVdJTWc?oc=5) — Wisevoter
-  - [Credit Card Rate Cap: Banks Mobilize as Congress Weighs a 10% Limit](https://news.google.com/rss/articles/CBMiogFBVV95cUxOX2l5eHoxQkpEZU5OX1pfTW1vMjAzUzNTR1FOZHRRX0NuQTRUcE9QTmI4Yk93YTcxLUxyTzRlcmI1SFhiSG5HSUF0WmUzUHZjSm5SaEFaWklaa3ZaQkNWT0FmQWVRR2d2ejZGdWFtTE84dTEwZ29yRkozMUVlTHJaa0Fqamh4MEFHdnZ2QXNsVU9NR0Y4QmlMUEhoSHl6amZrd3c?oc=5) — Around Prague
-  - [Banks Mobilize Against Proposed Credit Card Interest Rate Cap in Washington](https://news.google.com/rss/articles/CBMijwFBVV95cUxOWkNsczR4UDhjaXhsUEpuYUNURVRXTE1WaHhKMXhleldrMW9fSENxazJYZzNvXzNYcXBJMGNxUWpFRDFabVJvWjJucng5a182bFlrMTh1Q0Jtc2VsbWdEVnFsT1R0c3JfY2dhaE5DbU1pNjJVd0V5cHJzbVNwVHVHbzk3ZnJ6TXBuSXdUSGJ5RQ?oc=5) — gadget.qoo10.co.id
-  - [US Credit Card Interest Rates Raise Alarm as Spread Over Fed Funds Rate Reaches 18.5 Points](https://news.google.com/rss/articles/CBMihAFBVV95cUxPd2QyWXBkYkJsNXFlNGVBdFNYeDU2MG8yWENpb0QtM0dXMWxBZE94T0lsZkxqYjNrVE9PUm1PYl9qYkstcC1HNjZzREpsN2s1NUd5T2hPT2x6eVRmZzlNMzZYSm5NbXZuOGlHMHlBUnMzWUZYRzFuRHpvYURNeEZOLXI2c1k?oc=5) — Kriptofoni
-
-## 8. High Inflation Forces Fed Hikes: Why Bitcoin Rebounded
-**Score 27.9** · type: markets · 6 outlets · newest 0.7h ago
-- **Hook:** Even after another rate hike and sticky inflation warnings, crypto managed an unexpected weekly gain.
-- **Why viewers care:** Ongoing rate hikes increase borrowing costs for household loans while keeping crypto and equity markets volatile.
-- **Format:** short · evergreen: False
-- **Verify first:** Neel Kashkari recent speech transcripts on inflation and interest rate policy; Federal Reserve FOMC rate decisions and forward projections for rates; Bitcoin and Zcash spot price changes across the specified weekly timeframe
-- ⚠️ **Care:** Avoid speculative crypto price predictions; focus strictly on macro data and monetary policy.
-  - [Fed Voter Kashkari Sounds Hawkish Note: Inflation Still Too High After Six Years of Gains, AI Is Not a Pure Bubble](https://news.google.com/rss/articles/CBMidkFVX3lxTE1nZHp5ajFsR3hObFBzQXF6SzVhNTF6eFhqXzJpSnVNTks0b2JuMnRBR2drSmdWVmh0alBUWUQ5UEQzbHNkbVdYSE96WTBrX1MzbXk3dDlVVlllRUg3MVZ2M1ExODR5V2luOVU4cDBiYkZoemMxQ3c?oc=5) — BigGo Finance
-  - [Fed Could Pause Or Even Cut Rates In 2027, Says Gary Black As Neel Kashkari Warns Inflation Is ‘Way Too High’](https://news.google.com/rss/articles/CBMi-wFBVV95cUxPaGl3NXc2eUdBMFE4STdmSXRRd3VCam81WS0xMTJRZ3ZkUDVLNzZCWUwwRV9RRGtYallVWEZMUHVOMXo5eFFGOVZQZVF1UmwzZ1FWbkhuREc4Ums3b0kzaVBldE5lSFVTZWp5RzE0OW9ENk5fWTEtRWJxMVJ3Z3FMaXV4WExCNGZPX3NQbjkxZjBkTDFRWl9MVDhJZmFCVFh2MHVTSlZ3NVBja3F4aWN1ZkxsRTZpaXB4elBBVHAwNTlnZF8zVkJwMDFXYzZsZEMwaHRFWEZYMmxEQWlmUEV4bGRKZl91bWgyVjUzVFhpOVFXN29IVFkyZ0JvTQ?oc=5) — TradingView
-  - [Fed Raises Rates High US Inflation Worries Markets](https://news.google.com/rss/articles/CBMiugFBVV95cUxOZ2h2eDZ4aTVlUERXT3c2b3FBM1llZHJaQU5TOWhQTG5OZUh5UkxDUDRtQm96dnQ3SDIySkpyOTEzdk5aekx2MTVqX3dKS2ZEMk1NQmEyU0NKZmRhSUdTeEJ0TzJNMXZYbWlCWHAzM1l2MmVDTW1NR0R3aWhFbkhXZU5KdW5ZYW13RWJ6RnZCMXZXaVNpaGtZTEJwTGEwUE1YT29oMUhLSGlLcWxralEtaDdrTFVnanFHdWc?oc=5) — ActionForex
-  - [Bitcoin Gains 2.6% in Week as Fed Hike and Hot Inflation Cap Rally; Zcash Reverses](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNa0RMSXUtbm9GdFZuZzZ3aXJkeXJlb0dhRWIxV0RxRG0teXE3aDFvWENNeHlXVmJvYVNyRkR0N0hOc0I5eDdtbDRRdmpDQ3ZROGJXN2NWVFRyQXZuZHJHZHkyWUIxcEpTSVU2ajhyMEthUW9Wem1mV2dlbVM2Y0RuWGFtRDRFcUNRWEIxNlExYzRob1FsaWE0RWltcFVEZi01b3lYQlNoVW85TVE?oc=5) — PrimeXBT
-
-## 9. Could Mortgage Rates Reach 9%? Inside the Numbers
-**Score 27.3** · type: markets · 2 outlets · newest 4.6h ago
-- **Hook:** A prominent venture capitalist warns mortgage rates could hit nine percent, but today's rates tell another story.
-- **Why viewers care:** Spiking mortgage rates drastically increase the cost of buying a home or refinancing an existing mortgage.
-- **Format:** short · evergreen: False
-- **Verify first:** Chamath Palihapitiya public statements regarding 9% mortgage rate scenarios; Freddie Mac or Bankrate 30-year fixed and 5-year ARM rates for mid-December; 10-year US Treasury yield correlation with current retail mortgage spreads
-- ⚠️ **Care:** Do not amplify sensational rate predictions without comparing them directly to actual market rate data.
-  - [Chamath Palihapitiya Warns Mortgage Rates Could Hit 9% if the Fed Keeps Raising Rates](https://news.google.com/rss/articles/CBMixwFBVV95cUxNdUE4S3NWX3hrd3RuMXducmEweTYwTXFTTVFJZGVTcUdMREpLRmh3SS1BeVYtejV3bFJCMTBkVVk0Nzl1NWlrRWdiNy15UVlTZHItT0g3ZXRncDdkV1VLenhJRFNUdG52OUpzZDdVQ29Ubnh6clc5cmVNMTdkOE92Mm5SbFRxQ25halJQT19scWZSM21UeUxpYUJ3STF6MEZ1d3YwZTF3WS1WbDQzcnZrdFRjYk56dlBSZVVqZTctWldOd0pfTFlr?oc=5) — 24/7 Wall St.
-  - [Today’s Mortgage Rates, December 13: 30-Year Fixed Rate Down 27 Basis Points](https://news.google.com/rss/articles/CBMijAFBVV95cUxNQTcycXJkanBIbmVfSXFjMTJHMENqOHFvaGJOc1JqbEpwTEkxYVdVbm9BTjIxd0hBSE9VeUxzamZzVWFqd2E3WUNWelNjck9PdXhKSGp1UVd1dGR6YXVLZzdJekpJdlJuamFuVndpRUZpMlJDTXpUc19meDhoSTVMZU1qVXFLNWFZazcycA?oc=5) — Norada Real Estate Investments
-  - [Mortgage Rates Today, December 13, 2026: 5-Year ARM Refinance Rate Drops 25 Basis Points](https://news.google.com/rss/articles/CBMijwFBVV95cUxON0VxRzdyYl81UnZ4a3V6eXNQWVF4Q2JXWExUdkZlNUd2djlra2dGM0ZmMWp6NTB5U0xsXzRORjAxeEcycms0aU41N1RvV2l2SlZTR3JOdmFBVUVEUzV6bC1XeHNrYnpWZ3pXQ3piLWF6eDc4UTNLMVJBU1NpM1duSHVCZXc4ckV4SEo1NDgxSQ?oc=5) — Norada Real Estate Investments
-
-## 10. The Holiday Debt Trap: Emergency Savings Spent on Gifts
-**Score 27.3** · type: family_money · 3 outlets · newest 9.2h ago
-- **Hook:** Nearly half of holiday shoppers are tapping emergency savings or credit cards to fund holiday gifts.
-- **Why viewers care:** Using high-interest credit lines or emergency funds for holiday retail spending creates severe post-holiday financial strain.
-- **Format:** both · evergreen: True
-- **Verify first:** Consumer survey data showing percentages borrowing or using emergency savings for gifts; Data source on Hispanic credit card debt statistics; Average credit card APR increases following recent Fed rate decisions
-- ⚠️ **Care:** Handle demographic debt statistics respectfully without broad generalizations; cite source survey methodology.
-  - [58% of Hispanic Credit Cardholders Carry Debt as Holiday Spending Breaks Records](https://news.google.com/rss/articles/CBMic0FVX3lxTE5WZ3ZnWGNzWjRHdFpaME95LTZKSms1dllKZjlkRHhMUkJraE1zNDZNQXMxelAwRF9WUXNfRVVoU0J5dVhreGFvSFlCdUdCTU5QV1BjaHVta2d2VERqVzlCWHZKRDRrOGFpMXpWdDN0V2pxTk0?oc=5) — Parriva
-  - [Fed Rate Hike Raises Holiday Shopping Costs for Credit Card Borrowers](https://news.google.com/rss/articles/CBMikgFBVV95cUxOZzVmeUFnRk03Z2g0b3BUZElJQV9GQU1JYkFmaWg1c3J5d1dvVThvM0JMTVJ2dGxzLXdEQjJYLUhFc0YxNjllYV9KUXVnU21obnY4TGlNbzZhcmtNLTFqdFlSTmhTalF0U2R2T0JmSTZwSkdNUXJReXFka3RXbUszR0hzdTNOZTVqdmQ2QWRweU9kZw?oc=5) — gadget.qoo10.co.id
-  - [Holiday Debt Crisis? Nearly Half Are Borrowing Or Using Emergency Savings For Gifts](https://news.google.com/rss/articles/CBMivAFBVV95cUxNejhRam40bmxaaEhRWlFyUVNhb081WERDTmxMTFRDU1hZb1NJTGJTdmNheWNSMjBCZExYd2QzSFg3b2drc1pSSnRLT3dYbFFhX21ReklKd1dVSlhqM0tRemJBei1Sa19saXAtNU5HT01JNnl3OUdUeEw0dHRKVnZHWEJnb2JHbHFWVld6a1VHVUdDclhYQVdtcm1EX1JyMkRGOVR4NVlRMkRmMFNNbXZPU0ltYU5iOGxpVzNvSQ?oc=5) — Forbes
-
-## 11. Tech Selloffs and Debt Warnings: What Hit Growth Stocks
-**Score 26.5** · type: markets · 2 outlets · newest 7.4h ago
-- **Hook:** From Nasdaq sell-offs to massive IPO valuation cuts, growth stocks are facing a major reality check.
-- **Why viewers care:** Sharp drops in growth tech companies affect standard 401(k) retirement accounts and stock index funds.
-- **Format:** skip · evergreen: False
-- **Verify first:** OYO updated draft red herring prospectus or valuation reports; Nasdaq weekly loss percentages following the recent Fed policy move; Corporate debt yields and default warning reports across tech startups
-- ⚠️ **Care:** Too fragmented across unrelated international topics; lacks a tight narrative for Lex viewers.
-  - [OYO IPO Valuation Falls 75% as Profit and Debt Risks Remain](https://news.google.com/rss/articles/CBMigAFBVV95cUxObVNHa25XTEk1NkRKeDhKOW5SZFVVdlpUVXk3UUxOd1JUdlR0dWYyWWVSZVladUFPUnNSSmVNdjdkVUg1aFRWbUFub181eWtKMmtKMzMwNVc4NWd2Nnc3SGFFeDI1cmkyQWkwQkdsNENsMWdVUV8tQldWZHk3eW90WA?oc=5) — Multibagg AI
-  - [Market Weekend Recap: Fed Rate Hike, Nasdaq Selloff, AI Risks And Debt Warnings](https://news.google.com/rss/articles/CBMiygFBVV95cUxQamJJRlQ3d3VmZUd3eXctcC1MUnk3OFVyTzFkNnkzWFZNTjFKWnZ2R0RZUC1VcDNKODB2WVhBN0lka2VIVWdtT3Y1b0YyaHdMVXFGZm5EQkdlb0xNVEVtamJINDB3ajB0U1J3dzMxQ01ZTlM3bFRoYm0ydGJtQklTbjlzclJseFV6RHBjOVAyaEZZWHYwSUdSY1J6TnRMYzZzZ1czN0d1REFSMElHUWVDT19senA0OWJmZW5NNWxIWndNcnVPaFRSbkhB?oc=5) — Benzinga
-
-## 12. Why the Fed Refuses to Back Down on Rate Hikes
-**Score 26.3** · type: markets · 3 outlets · newest 8.9h ago
-- **Hook:** Despite market selloffs and intense political pressure, central bankers insist higher rates are here to stay.
-- **Why viewers care:** Prolonged higher interest rates keep car loans, credit cards, and business credit expensive for everyday families.
+## 1. Why the Fed's Next Rate Hikes Could Crush Your Credit
+**Score 39.8** · type: markets · 9 outlets · newest 2.3h ago
+- **Hook:** The Federal Reserve isn't done raising rates, and rural borrowers are already feeling the painful squeeze.
+- **Why viewers care:** Higher central bank interest rates mean borrowing money for mortgages, cars, and credit cards becomes significantly more expensive for families.
 - **Format:** long 12-18 min · evergreen: False
-- **Verify first:** Official statements and speeches by Neel Kashkari and fellow Fed governors; Public statements or letters from political figures attempting to pressure Fed policy; Recent Consumer Price Index (CPI) and Personal Consumption Expenditures (PCE) inflation readings
-- ⚠️ **Care:** Central bank independence is politically charged; keep commentary strictly anchored in official transcripts and economic data.
-  - [Fed Officials Signal More Rate Hikes as Inflation Persists](https://news.google.com/rss/articles/CBMib0FVX3lxTE95aTlQSm1fSFpOZE5YeDVzbzU2ZVpXZlRHWk52SzZIUEpOdTI5T21TRzhlMVEzWFZkQTk3elJQRmhKcERuaFdwa1dmaS1mYTZ5dGZ5TGtENF9pclRIMWVNWEw3NHZxWVFKSzNBUlBPZw?oc=5) — Demokratis.co.id
-  - [Fed’s Kashkari Says Officials Will Work to Bring Down Inflation](https://news.google.com/rss/articles/CBMitAFBVV95cUxNVjBLaFcyZ1FFeEVrY3dTTDY1cVJXWjBLdkNpVnJld0huOThUcHZBQWhLMFFxQjlBM1VhZjNIWm1SbTdDVUtKVE0xRjZHYUJ0YXhrT1VTZ055d2oxcVliN3VtS0J1MVduM1g2TkdtV1VKWThFNjFUM296SGE3a3JhNDUxT3lsczJUcTFEWVp3dVJRbW53THRSS2hIczNlRDBoeXpQREV2dF9OYmx4RlJTdEY4SVY?oc=5) — Bloomberg.com
-  - [Undeterred by Market Sell-Offs and Trump’s Pressure? Multiple Fed Officials Strike Hawkish Tone: Inflation Risks Persist!](https://news.google.com/rss/articles/CBMipgFBVV95cUxPaTczQ1hCZXVfcE92WkFpN0JqZlNPZGZla3AxdUt5Uy1mX2dCLThVX3dnX2VjOG04OXZ2UGpvaGFmSUNZdTJWZ1d2clBvYndiRG1KMWg0SGFZNXVHM2JjLVdDMnJsS0hOeXZ0blFJeWs1M3dzY25WN1BfZnVwamRCdU40MUVYSGRMc01sQzNKTHFaYzc1Vm5yams2ZW82NDRiOE02Tnpn?oc=5) — 富途牛牛
+- **Verify first:** Federal Reserve official interest rate target ranges; Deutsche Bank interest rate projection report details; Bank of East Asia 12-month target report for Hang Seng Index
+- ⚠️ **Care:** Must include financial advice disclaimer.
+  - [Bank of East Asia: 12-month target for the Hang Seng Index set at 25,800 points; Federal Reserve to raise interest rates to 4.5% in the first quarter.](https://news.google.com/rss/articles/CBMilAFBVV95cUxNcGlWOEdtaGZJd3ZrenVTNldUbUtkZ25Cc1R0d3V2YnNpZ216ZnVlM1NRX3pBblA0WC16eF9NTkk3a2ZoME4xOEZvVTVidEF5SEctU2F3ZTRtTEhGaTRSNGJSVUtBWXhRU2hNWVBjMmdoSDh5RGpKakNHZndRaHFIbERkV2FhSzM1TF9nZlpOOWd6Z0xR?oc=5) — Moomoo
+  - [In Depth: Federal Reserve signals more rate hikes as inflation remains a concern](https://news.google.com/rss/articles/CBMisAFBVV95cUxONjZNSVVSTW9mNlRkdEgtSFRyMGF5N2Q0c194OHAwdlhCZ2ZicHBpcWlsdUlZc1JwekVHVmVyTzdITmtZakVvUFoyd3ZhTHAydjNraFpYMWZMb0NaRTlDX1NNOHJvbTBUQWEyZnVSSklINnZGbEkteWRoYTlMc2VYMHRQRDB5cXJHdHgyM2VTZ3BGaXZZdTlGcGFiVUNhM2E0TG5xYWtrTlNaVHdDdndPdg?oc=5) — KOKI FOX 23
+  - [The Federal Reserve Tightens. The World Lends Anyway](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPZm1qWHZuLUFxMDNocjhseE5VcFZadHZERGZNOWVpZVVJWVMzNk9LUUxuNUlDbWlkemJKNDM5VXI2em5UVUlvOC11MkltX3lhZ3U3R2t3TVBsNHg2eFh0OVZlQkRUYUZnSUZ6Y1VaRGdaQ215Wm5rb0NWbS1BUXZER3ZHQ3FjOVhzU0drdkRQZW5xVkZ2a0dnWlZxcmlGY1RrQllYUndKa1NNOXEwTDA4ck1OcmZvV3Q0?oc=5) — RealClearMarkets
+  - [Tracker: The Federal Reserve’s Balance Sheet Assets](https://news.google.com/rss/articles/CBMikAFBVV95cUxNR2NrRDdoQ1MwS0paZFliV01BelV0MS1tQkNMSEdJYmYweWctanpzZU5hMllmVUtjQWR2cXBPSVhFeFluSFlMbi1ZVTg1ZS1TYzRMam81MFlRbWxockRRN2RpeEk2OGhpYWVXUVpsX3lvcUx4QUFERERGQVdkeVRndHJNeExJTU9DLS1GRW9GTW0?oc=5) — The American Action Forum
+
+## 2. Inside Wall Street's Trillion-Dollar AI IPO Hype Machine
+**Score 36.6** · type: markets · 8 outlets · newest 6.8h ago
+- **Hook:** Billionaire investors are dumping big tech stocks to chase AI IPOs claiming absurd multi-hundred-percent returns.
+- **Why viewers care:** Retail investors often lose money buying into hyped tech IPOs right after early insiders dump their shares.
+- **Format:** both · evergreen: False
+- **Verify first:** Philippe Laffont SEC 13F filing details; Anthropic valuation and quiet period expiry documents; Wall Street analyst target price reports for Anthropic
+- ⚠️ **Care:** Do not give specific stock trading recommendations.
+  - [Wall Street bullish on Anthropic as analysts initiate coverage after IPO](https://news.google.com/rss/articles/CBMizAFBVV95cUxPNktUTmRjN0FqNUt6NlJBcWExLTI2R29NaG5RVER3UGprZEVuNU10bXFvUlpPcE1BWGNuYV9qaGJKcHY2cGtydEJvQzJFYTl6eDlfczdVVkF5Q2JOSVd4aEcyQnVrNk44Y25pUXdaV195eXBaZDBDNUdIaEdnZzFyd3BlRHdydTRtN2xRakRpbEJSQ1lpbXhEY2xaMV9XQUNCV1gwcEFpM1NwWFRmTm9xVnBxdnBLcmZGcU12eWw3THNTZlVYR3pQVkFEN3nSAcwBQVVfeXFMTzZLVE5kYzdBajVLejZSQXFhMS0yNkdvTWhuUVREd1Bqa2RFbjVNdG1xb1JaT3BNQVhjbmFfamhiSnB2NnBrcnRCb0MyRWE5eng5X3M3VVZBeUNiTklXeGhHMkJ1azZOOGNuaVF3WldfeXlwWmQwQzVHSGhHZ2cxcndwZUR3cnU0bTdsUWpEaWxCUkNZaW14RGNsWjFfV0FDQldYMHBBaTNTcFhUZk5vcVZwcXZwS3JmRnFNdnlsN0xzU2ZVWEd6UFZBRDd5?oc=5) — ETCFO.com
+  - [U.S. Stock market down: S&P 500, Dow Jones, Nasdaq crash driven by a few Wall Street stocks. Details here](https://news.google.com/rss/articles/CBMi_AFBVV95cUxNRnJybHlVY3R4M2sxeEpCZTlWNy1zaHFPUGRBeDJndHNpRk82QmVoS3NXaXpRRlNnNkpUZEZQRmdINkdwVEI5UXlzdVBtVkR0cVI1NGNqRlJWS3VwSE0xOGhFME9fTjBhZVh1YjJvcHBtakdIem9BZi00ZmMyQjFPUWtwMkRyOEJ2RVFwMUF3U0RvejJXNXJhaERydW5iWGJPMzZlOTlQdF8xeHpFVTVyMnlSX0R2N3BTTktsLVpDSlpxSkpLZm9fTmpDUWh3TGx3R0FoelJoNWlCcU84Um5QU1M2OGthLU1mSllZWW5TdVhENnNCQzgwZVdzWjfSAYICQVVfeXFMUHJNSkhLV0E1M1AzYXZ4WXhmS0xSY0dSRGxieDBrc0J1UFBMUlBhS0dGczExalBENVVvcmNGZFRvN0NOTEJIUHFyaFpmM0lsU2R4YTk0RXk3NkJuTEZoU0dwODNXaEMzdVhMbmFDX0JkejBxSUtjMUFJR2xPX0NKdmo0clBJN2FubFV5TW5rTzlWZnBaQmdXc2lmME1fR25kLWdvLWxQQWVNeE9rQ18zTDJQRlRkZ3dGMjVxcmNwV3lXNUNEXzZCR0lZNDY2TzlSeGZ3TkFYM2VDVi1JRHhOZDFwX1BZYUZVb3V3YlpsVWlHM1RjUVFxdkZsWGRDSXFtRjdB?oc=5) — The Economic Times
+  - [Buy Anthropic Near $121 (With a $95 Dip-Buy Zone): A 3-Year Plan for Wall Street’s Biggest IPO](https://news.google.com/rss/articles/CBMizAFBVV95cUxNWVhtRjNkcVo3UGUwS1hwaVhVVHZCSmRKNVVUbUFnRE9CRlg1SzIyWXFBSjNCejdpc05pUm5DTXBnenE5MDVJTlh0UW5OY0gwcmpwZlA2cU1EMU9ES3ZlWDh2QWNYbEdVcVhqV1BmY3RfTGNoQnJ1ME1lSTZzSVdULVZzRkVqZWJXRU10bzZGOE9uUVBRVk10NDYzMmllVV9oVzhGckxvY2JqaDJjR0NHVEFhZEEyZnFqY0JWZGFva1lqVGsxMGJzWVpWaWg?oc=5) — 24/7 Wall St.
+  - [Wall Street Regulator Warns Broker-Dealers of Microcap IPOs](https://news.google.com/rss/articles/CBMirgFBVV95cUxQeUh5Q2dYUXVSajVuQ1Jkclk3TzRJNk5RTHpCSHhKQlZubHhNd0tGRmZTTTZ1bEYyQmFJNy1sZFFOY2w2YXBLZVFHajl2aUJib0FUYlBSdF9CSWxOdTNaU1FseTlyR1RsS3dEUDd0d2c5MmplTUkzeVdUYnZLYkxPMGJIUWs1N2JXSUxuelVaZUhlSWplYTluMzk5bGtYN0tidXJjZlZLQjQ4LXFpLWc?oc=5) — Bloomberg
+
+## 3. Warren Buffett's $3M Will Gift and the 15% Tax Catch
+**Score 33.8** · type: billionaire · 5 outlets · newest 3.7h ago
+- **Hook:** Warren Buffett left his long-time assistant three million dollars, but state tax laws are taking a huge cut.
+- **Why viewers care:** It shows how inheritance tax rules apply unevenly to non-relatives, impacting regular family estate planning.
+- **Format:** both · evergreen: True
+- **Verify first:** Nebraska inheritance tax rate for non-relatives; Terms of Warren Buffett's published will disclosures; Walmart's regulatory filings regarding India penalty claims and US lawsuits
+  - [From Warren Buffett's Office To A $3 Million Inheritance: Who Is Debbie Bosanek, His Assistant For 30 Years?](https://news.google.com/rss/articles/CBMi3wFBVV95cUxOejNhR1lRSXJlZDZtalpfZDdmMjJ4aVJVeXlwVFJ2LUdSMGZ5TjZXa2ctZ1RWYlotTWlNQWhNckVjbmozdW05cTEzLVFaSHVCOE85UlM1MlIxQ2lhTFprREhxSzAxbkotN2VLS09jVEdfR3ZEOVRmM05VdnJYVmtwc1VRSEp6SkJNNy1mVU1qQ1lOdFdWNEtqeVl0ZnFrTFUycGVCcUFSM0hpMGhnNWFEcVhvc3k4SnNaY2RHMEtmMXVSYUl2bUhjbHpReWtsODJ6X2thWmI3ZXFGdXFzbTRr?oc=5) — NDTV Profit
+  - [Inside Warren Buffett's Will: The Billionaire Left Money to His Family, His Assistant and Even Headquarters Staff](https://news.google.com/rss/articles/CBMi0gFBVV95cUxNekN5d2t5WnAzZVctaFphMWZlNTl5UVRQU0Y0T1FLVjY0Y21tZmJZaXFfeE9BUWsxYzR5V1JQU1VmVWFXdVVmZ2p1dElVRkRTZjMwbXZjMG5pbVFuTmhrWGVVU0hoUjdNR0dmQ3VXeXZQWXFYUXBjdkIycUhxLURVVnFRaEU5VWhsbUNEZzA2VndMeXltVmxRMW9wQUpmbDFYcUhjMHBaUWthSnlKLS13akZwNncxVC1kTzE0bXZVTmxQV2VvUTQwOTNPNHpfcEZEbWc?oc=5) — www.mcgoo.com.au
+  - [Walmart (WMT) Faces $535 Million India Penalty Claim And $3 Billion US Lawsuit](https://news.google.com/rss/articles/CBMi0AFBVV95cUxObVVvQXN0amxpMkNjcGJaTWJ4Vi1rLXFQNTRhWTRWenI2aW4wRlJ5QUQ0UDhTN2ljOElZN0ZEOW16bGgwTXM2Y05QS3MzY1Vjb1VKTlJyVFd4Y0FSbkNaTE1qc2ltOEVBbDNFcS03RUhQZEcwTVhQRFhmYzNqN3N4WENTdGZ2a0htN1FQek5peTFHWXl6WVhlcFpCOEVYSWlZVWlyQTlkMUxza1BrTTZ0WS1fZ0YwT0RrMFp2ZUZHckFoNHhqblVVb2FCM1k1Vl9I0gHWAUFVX3lxTE93djhxbnNtSzdXWW14Y1pSOE5xaTY1ZDE4My16NlZpeFBVZ1lkWGtzaEpoNGt2YVFmal9IZm0taGItd25OZmNzWTdtSUJtSFlHWEVvOU56czRBRjA1SWRoenNlQWxuTkYxbWE4dTkwbjMyRUVWMk84eG5zM1J4bDJSTWJndlA1cFRjd3VnTDY4RDAxcGl6aFhSOVVHMFJYUWZjem54QXhqUFlYVUpXV3habGpoYzZtbzNkZVFMNF9CUVVqR09nN0J2NHlMeDJQT04ta0ZJZWc?oc=5) — Simply Wall St
+  - [Who Is Debbie Bosanek? Warren Buffett’s Assistant Inherits $3 Million](https://news.google.com/rss/articles/CBMilwFBVV95cUxOcmYyX215RFBzY2ZFdXROVkx6S2dYTUJFT1hDM3lxMXRuOG41ZThNWnpCVnpzTGhnekJBdVVvY1BpZXR1Q1kxRDJKa2FZazdyMEJoLVZjU21XRWFGbHFpMm5sN0M4UzVoQldDaTlpSFpYYXBadXR1dGpUOGZQSjBPdktnck4yN3RGbFptM05oenRCSGhmUVRJ?oc=5) — PopTV Culture
+
+## 4. Luxury Home Price Cuts Signal a Shifting Housing Market
+**Score 33.4** · type: markets · 5 outlets · newest 3.6h ago
+- **Hook:** From Boston price cuts to falling gold, higher interest rates are changing property and asset values.
+- **Why viewers care:** Homebuyers and owners could see home price adjustments and changing equity levels in their local housing markets.
+- **Format:** short · evergreen: False
+- **Verify first:** Boston housing market price reduction data; Gold price (XAU) spot figures relative to Fed policy; Oceanside real estate median home price sales reports
+  - [China Real Estate Market Faces Further Home Price Falls](https://news.google.com/rss/articles/CBMiekFVX3lxTE1lLXpGOFhtTjd2WGZzTmpzMFQ5QUJReXg0T2N3MlZUT2owQms5OVV3LXhjTjZndkZCVU5BWkV4bEJzdUVWY2ZDVzNac2thUHp1MXNXNGtOeFF5U2VZM1JUS1NkTHcxelZ4djhHZmVwQ00xbnhzRklHQ1JR?oc=5) — Urban Acres
+  - [Boston Builder Cuts Luxury Home Price by 70000 Dollars](https://news.google.com/rss/articles/CBMickFVX3lxTE9wQ21fU3FOVFRSNmx3N19uMy1PTHdMT0xCYWpkQkhoVTgxeDh4MFZkUEtqTnVGanltNU93dUREV01yeE5pNHVNeTlsUFlvTUhjWHB5X0ZtTFR0WUttcVVrUlJHRzhoX3poVkJVX0JyaEJCdw?oc=5) — Demokratis.co.id
+  - [Gold Price Today: XAU Falls Toward $3,700 as Fed Rate Hike Pressures Precious Metals](https://news.google.com/rss/articles/CBMirwFBVV95cUxPeldTZFd6b2VySUJ1V21HX0c5Y0xTRjgxaWhZaHcwMEk3WFp4dHR1VjdMZVFjWnlWY2xMT0hoMXlZcklaVkRvTUR2MGR2TlFTc2c0cEgzZWc4MWNZaG5XWWdjQW0tbk9ic0JhMnJYalAtOGtMYm1La2hMMFRjd2FYclh4TEs3TDN0WDRBckF4NWJsWVRpWVp0SHhQVkpiRXZVdjlNSWJVdXI3SDdlc0JZ?oc=5) — Coinpaper
+  - [Oceanside Median Home Price Rises 3% to $874,000, Outpacing California Market](https://news.google.com/rss/articles/CBMisgFBVV95cUxQMjhRaG9sOEJQRWw1Qi1aeWpraEQ3Zy1vNlhQRC1nVUpPUlhBVnh5NWF4RVZkNUN6Y19kMWRjVmlMcnNwTnNmMEplLTRFX19Qck1oVkVOeEJXUzFMclhqRTlldWY1di0za1AtY2NEOE13VHk4TENwelhsNWtyR0NKVWEwMnVWY0tXWllXNjJ2WXpBdEF6dmxNQjBTdUtlT1NzUTltNUx0MUJPN3NUYkYzNVln?oc=5) — citybiz
+
+## 5. How an 80% Valuation Wipeout Crushed SmartNews's IPO
+**Score 31.7** · type: company_story · 3 outlets · newest 8.0h ago
+- **Hook:** SmartNews finally went public in Tokyo, but its valuation collapsed 80% from its peak private fundraising high.
+- **Why viewers care:** Private tech valuations are crashing back to reality, impacting retail market sentiment and startup employee stock options.
+- **Format:** long 12-18 min · evergreen: True
+- **Verify first:** SmartNews Tokyo Stock Exchange debut opening price and valuation; SmartNews peak private valuation history; SmartNews current market capitalization figures
+  - [SmartNews Shares Open at ¥1,295 in Tokyo Debut, 7.5% Below IPO Price; Market Cap Shrinks to ¥40.1 Billion](https://news.google.com/rss/articles/CBMidkFVX3lxTE1udlBnS2VlTnYwOG5kNlFDaFNDeS10T05rckhyQU5GQTZkVk0yVlB5bUpfSWVReFk2eEo4S1ltXzBHX1hkX2s2a0R2cnhsZk5DTGQ3clR4UDdFcHgwd3JDMklrVXE0YXhHcFRmZ3l5Q1o5XzQ1MVE?oc=5) — BigGo Finance
+  - [SmartNews Shares Fall in Tokyo Debut After IPO Values Company 80% Below Peak](https://news.google.com/rss/articles/CBMi1AFBVV95cUxQUmJXS1haaFhQSXFkTnRoVGw3U0J1RVE2YU5TZ3d4ZHJYYm02enB0LVBONW1MaVZ6YzRpNUJ2SG9pcGV6N3ljRWR6Zi1MUnQ5d1VlZ1lBN3V1SGZFZmhXdGZEcjBudVEzYno5NGt5MU1zb1RuUUtYTjI4d29BNG1ucjUtSU1jLU0yc0lFT2hnUE1RMmxfQ1ZvY1hIX3p2MkhScTllRXg5RzZCTnlqa0V5NGthakpkckRLN2N1UzVxa1BINWl4WWd2VW1tVWdaUlVPNzd3UQ?oc=5) — TradingView
+  - [SmartNews Drops on Tokyo Debut After Its IPO Cuts 80% Valuation](https://news.google.com/rss/articles/CBMiswFBVV95cUxORS1IWU03T1VGd2xCNHlUTGR6S0d5aXlCX25kUjlLS2VnZl9yekJ1SzMxUkNLa1I1c2JaaTFCaTFTRGtwcl9lUU1QYUVWOXlRN0VRYWhnSjd3U2tJTmVjTW1SdkRCWE5GY0tfTlRPRmpGOEppOUdHV19FdGhVTTZFMlhGNGZMTjQxN2t4TzVTT1BVSHY5Y2FEYjlfS0w4SGszT1FkMmJrNnhzVmZ3UWZGdkJNcw?oc=5) — Bloomberg
+
+## 6. The Wall Street Lawsuits Targeting Retail Investor Losses
+**Score 31.4** · type: markets · 4 outlets · newest 2.8h ago
+- **Hook:** Law firms are filing massive securities fraud class actions against major companies after sudden stock price drops.
+- **Why viewers care:** Stock drops from legal actions can wipe out savings in everyday retirement and brokerage accounts.
+- **Format:** skip · evergreen: False
+- **Verify first:** Court class action filings for Fervo Energy; Nvidia stock drop securities fraud legal notices; eBay EIS watch shipment litigation court documents
+- ⚠️ **Care:** Legal allegations require strict factual attribution and neutral framing.
+  - [Kaplan Fox Class Action Reminder: Medline Inc. (NASDAQ: MDLN) Lead Plaintiff Deadline is January 25, 2027](https://news.google.com/rss/articles/CBMisAFBVV95cUxPNVlzOG5ueVdKUDFKMm84QUVFalpMUEx4UzY4RjdtT0tZcmlZaVNDWFU0VkpZUEFjaFZTc3U5ZHBoYy1KNFl3amc4TjV6bjQ2enMtWGx3VnRzZC1qMnU5cFNfWHBEbGVqZ3FlTUhVSGFCTWNCQW1obDJkMnVnMVFueElrcDFMdnVFeDJRNUhWQ01zSnlzSVYyMzJ3ZGptMGVIZnF3V1JSaWE5dy1ZanEzMg?oc=5) — The National Law Review
+  - [2026-12-14 | Fervo Energy (FRVO) IPO Investors: Kahn Swick & Foti Alerts Shareholders to Class Action - Lead Plaintiff Deadline January 19, 2027 | NDAQ:FRVO | Press Release](https://news.google.com/rss/articles/CBMiygFBVV95cUxQcTN5UGpPaXZWV1UtV09rTm9zUXQteGxFOXdfZFZ0WVBVY19oYWh6dTJIcVdweUFGaVlvWEN6YzBORVJ2UTFUVXJVd0tIUEJUZndlWjhQNnJMam5Zck9XN2dWZG81dDdxS3pWMEFTUWlPX3NNSjNhazd6NHBKWGlzbEhwNElNdmtWTFJmREJQbHRRbkN4M2JKQTU2UnF1TzRvZ3ZzaEJVNEZsdWlGRHRxYzlEOXlvOFpRY1VROWJEOTJrWUo1TmJYRlRn?oc=5) — Stockhouse
+  - [What Should NVIDIA Corporation Investors Know After 4.34% Stock Drop? The Law Offices of Frank R. Cruz Outlines Securities Fraud Class Action Lead Plaintiff Deadline](https://news.google.com/rss/articles/CBMivwJBVV95cUxPVnJoRDM0M2FKVkRENmVESHhzS1g1bDhJQjg2WG9jNEoxMzNLbWFIUmIzbnBmSHR3b3BWcjZfYUxGUXNTNUVYREhaMUVHanc5WUdqNHNQbVU2X2ltbWp0X2lqTmczUE90Y2ZNRkJ3LWNVWnZsTnR6a0xCUTNYVnBOWUVzUU9LUnBKc3hraUVFZllIbXdualpzZThDVmNhUjQ1ODJhc2kwckJKY1NfZVo4MDk2NVRkNmgteUxfbG1tUjhFODZOc2pEOHVEcWo2NFpSR3RYYkJrcTM2blhEYlptLS1NSGxLMTY4MGtIVm9yVGJoWVNXSW0tRnF1YW5MeXdVbXVGYjdrY0d6OW1uRlh4UFlKRDBvMThzbEgtbHBNQUpjWEdkNjZmbkVjdFFsb05scC1nSW5NTk9PejRWQnRj?oc=5) — PR Newswire
+  - [eBay Tariff Refund Class Action May Turn On Whether Plaintiff’s Watch Shipped Through EIS](https://news.google.com/rss/articles/CBMie0FVX3lxTFBVdWptS1JaWHJDengzaWVqWXhHbEhuQUVmR2hFQjhhSGxUQ01UVlBQYU1KWW92ZGZjU1U4elZ5RlFsNkNlOHEtUXpZY3ZrRlBOVzBfTHB3dXVXRWVuV2FtdVlKRHNkcmp0bXpUWTZnNk5DY2VXbzVZWTdrTQ?oc=5) — Value Added Resource
+
+## 7. How the US-India Trade Deal Will Change Goods Prices
+**Score 30.9** · type: prices · 4 outlets · newest 0.8h ago
+- **Hook:** A major new US-India trade deal is reshaping garment tariffs and changing what everyday products cost.
+- **Why viewers care:** Changes in international trade tariffs directly affect clothing store price tags and everyday household expenses.
+- **Format:** long 12-18 min · evergreen: True
+- **Verify first:** Official US-India trade agreement tariff schedule changes; Garment trade export data between India, Bangladesh, and the US; US Trade Representative statements on market access
+  - [Explained: How India-US Trade Deal Will Change Tariffs And Market Access](https://news.google.com/rss/articles/CBMiU0FVX3lxTE9WUjIxX193TzRFTVlaYXlVMFctZnZNNks2LUpucDM3MEZVSWI0TGtTSEpyM3RSVGZVQ3Yzcl9EdDNBNF9qQ0txUE1OR053MnRqdEZj?oc=5) — شبكة تواصل الإخبارية
+  - [Will America’s Tariffs Tilt the Trade Balance?](https://news.google.com/rss/articles/CBMikAFBVV95cUxPZGw4aDFoeWNvY2tqZmU1N3hKRUM1Q1hwRFFxNUt5RnhsbEZpVHpWTU50Tm5adzRYOHpCLWk0QUVCVzZ6eFhmSGo5bGFVTTJ3R2lKdkstcVZ6Uk5TNmtJaThia0RvSmx6WEU2ZDN0NzF0NTZBclRtS2JQMDkzY0kwbVhjVUNOeWtZUmhwUGlQUXE?oc=5) — INSEAD Knowledge
+  - [India Beats Bangladesh On US Tariffs: How Trade Deal Boosts Indian Garments And Tests Dhaka’s Cost Edge](https://news.google.com/rss/articles/CBMi4wFBVV95cUxPTU9OUWZDZkpxYjRLY3ZhNXNkeERvLWx3b052QWJDb0xFd3pkUzRBYkZyd0xlY3U4aVVqR1hqVUxpNnpaQTJ2ZUJ5QWV5SHhEaUlEb2l6R25pcXNEN0JjM09oS2NNOVRWdUpRQ1ZoTHZHdk55ZnRmRlh1VkxOMjVMb0U4N21Md3NtTVdSTW1lWnp3bFRkWnk1ak8zQTlPVDZINnR2UzR3cWlXY21iZ1ZCcm5BbGlJNjNMQXNxbTdoUjlWbG5ReHFhR2prV3BUYkhETC0yZ3VkLUVqZnFzaDI3T2hzZ9IB6gFBVV95cUxNcGM5TmVXUGsyY213ZkNRNkVRVjVobW42RzFPVzZ5N0FFY0M0dG0wSnV5dUh6RUgxSUUxTEo1Ul9EN0gwQU9SNGRrX0loYnpXSTJXMWhiOENoanhZajdLVEZtOEhGcl9GUTk4QWxnbWRwVDlhdHVIb0lLMGxnbTFtcEdjX2E3SDRyMDlFOE5CT3pfQ3RWZ0FROEw2eWJuTzJ5c24ybGF2dTFsbVVhSDhLUnZDYTc0aUs1a1c2Um1nUmxDTEM0bU8xU0ZqTlVyRmpfZXBseG0weVB0Wk5kQ0xCOVduTVZSYVNINFE?oc=5) — The Daily Jagran
+  - [India-US Trade Deal: What Gets Cheaper, What Stays Protected And What Could Cost More](https://news.google.com/rss/articles/CBMixgFBVV95cUxPZXp4WHNYbHpIWGdXX3NlWmc2dDZGXzR5WFBRa0JRMktOQ0hEWVBIUHlUNDVxSGp5NU5oZ2JNUndYaklIVUk5Q3JiUUlxSTR3QmlxT0s5c0pDNGdtN1ZvZENRVHdocGVyTW01Qy1Nd1hQX3NoQlJscUV0bU1xdFhzc3VBTGVTbjBGLTJzOTg5UWZQeDdzQldQVER0SG5Fb19ncllsVXNtSVhNb000bGdrcFVXeWctUFJYUEFPSUhONzk0T2EtSGfSAc4BQVVfeXFMUFlscVE4Vzd2MF9CMExSNmxGWmlncm9ySUR5ZEJfS0RRa1BLc1J3YTJSNTdxeVdYYndGc2RxMzhsalotdS1OUGZUXzBZMkxSVUpzV0VqSGZjcDdtZXdPZnBJVzV4ZC1QRHFRbkcwVHVpaHhMNHR6MUZQUUdHck04Y0Z4bHMwbWhCdXVBbi10Sy1VT1FlYUVSbzd0d1JpRVR5OWMyWW5jV1FTYkZrQjZxUEhzMWxSWTlyM2hhMTVvZVkzSlBRWm5INUlKQTJHZFE?oc=5) — NDTV Profit
+
+## 8. Anthropic vs SpaceX: The $250 Billion Mega-IPO Boom
+**Score 30.5** · type: markets · 3 outlets · newest 7.0h ago
+- **Hook:** SpaceX and Anthropic smashed IPO records, raising billions while political tensions mount over Federal Reserve policy.
+- **Why viewers care:** Massive market capital flows into two mega-companies centralize public market growth into elite private-backed giants.
+- **Format:** both · evergreen: False
+- **Verify first:** US IPO proceeds total dollar figures; Combined valuation figures for SpaceX and Anthropic IPOs; Federal Reserve interest rate hike market valuation impact reports
+- ⚠️ **Care:** Maintain strict political neutrality regarding claims about Fed policy.
+  - [U.S. IPO Proceeds Hit Record ₩342.9 Trillion (approximately $258 Billion), With Anthropic, SpaceX and SK Hynix Taking 80%](https://news.google.com/rss/articles/CBMidkFVX3lxTE9nX0Y1VVpmWXNjZXJZUmNrSUM3ZzRZejMtNFdqX3JmQTIwdy02WVdsLTdxWm1XRVdlWWtJZ01kbUowX1FxN1lvaVQtRUhVb1hnSXdUbmFVdzdmTE5GRUV3cXJEeG9uTGcxZ2V3dnlac0F0Ung5Rnc?oc=5) — BigGo Finance
+  - [Anthropic and SpaceX Shatter IPO Records With $179.5 Billion Haul — Which AI Giant Wins 2027?](https://news.google.com/rss/articles/CBMidkFVX3lxTE9yRDAta2tiZktDenRXVmdYcFZJUVFoa0UtelJSVGJiYXlvbDFOcnA1ZFNRVW5mUFF3ekh5c294aVV4bDFUTHU5Tzhhallid01iMlBzRi1xbHRaeG1UVnd0bEhINGxmenVqU0o2SW1sU25nMXBad1E?oc=5) — BigGo Finance
+  - [Anthropic vs SpaceX: Which IPO Is the One to Own in 2027 and Beyond](https://news.google.com/rss/articles/CBMijgFBVV95cUxPYmxWWHZQRVRHZE5vaVBFNDBmZWpRU2JEMGQ1bEFJWHJrN2dpXzZfd294bEQ1ZDlXWGFQeDlFZzY2QjdqZEFGNGJLMlRaRGQzQllVdk9UdGFNVjNvNXNKaUlhUjVpMzNrYnQ2dDFRbS1NUW45aHR1M09fM2FMTkxqNG9mT2dDWnZVUnJJRDBn?oc=5) — Nasdaq
+  - [Donald Trump Blames the Fed for a $2.3 Trillion Stock Market Hit After Its Latest Hike](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9SRmlBQ09hNm1XT2JIM1JOTzlUcVBvWm9QazYyOFdZYnM3b3JuaERzUUxBV1AyZDMtMEF4LV83STJ0eFB5bUVzNUNteTR0TFZUTWlJam5XYTJHOWdmY0NHUmUwWnNnS0xr?oc=5) — BeInCrypto
+
+## 9. The US Dollar Spikes as Social Security Goes Digital
+**Score 29.0** · type: prices · 4 outlets · newest 5.4h ago
+- **Hook:** The US dollar hits a 21-month high as central bank policy pushes rate expectations even higher.
+- **Why viewers care:** A stronger dollar changes foreign purchasing power and import costs for American households.
+- **Format:** short · evergreen: False
+- **Verify first:** Social Security Administration online card replacement policy press release; US Dollar Index 21-month high market data; Federal Reserve January rate hike market probability metrics
+- ⚠️ **Care:** Maintain strict non-partisan reporting on political statements.
+  - [United States Dollar Index hits 21-month highs amid hawkish Fed policy](https://news.google.com/rss/articles/CBMiswFBVV95cUxQZjlidDBWZDFrZ3RsMDJQVjNyRHMtMXNjOEJWUkZZQVlOTEk3ak1HNXRaQUhZSTZwWGtNT0RBZkpIX2MyUXJlLWkySE45WEMwRDhTaUs4RlZJamRxaWk0TDdVT1FfQ3hkT2VmckJ4LTd0aDdKMWwtRFg5SWdZcHh3N1NRaU5KWjFpUng3SEhzNzNYaHBOb19vZGdfUmtTVFhkcGFEZjNBdV80bU5sY2pudDl2NA?oc=5) — FXStreet
+  - [NBC 6. . Trump credits tariffs and tax cuts for historic U.S. economic boom
+
+President Donald Trump says his administration's tariffs, tax cuts and deregulation policies have fueled what he calls a historic economic boom. Trump claimed his administration has eliminated 129 old regulations for every new one and emphasized that companies manufacturing products in the United States avoid tariffs on those goods.
+
+#USA #Tariffs #economy #G20 #Trump](https://news.google.com/rss/articles/CBMi4AFBVV95cUxPTWdpODVOTHlRVlVVejd1SDJ0MG4yRzdWLW8tV25GZGFHbjJYUlRNOWlWOTd2bzVjY2dkNVdHM1JHWEE0MzRMLWktb0lwOHRzNHR0ZW1xMGFuNHhrN05LNy0xUU51MGVMb0RSR21YVjlRdHB4QVdWSnJ0V0JQYzRJSmNDZ3VsX0dycnB4NEpoSW9OYXhYdnRKOEV6SDRUWVpiby1MZVRQVjJ5UkM1OTk2NEd2eTdRUjBVdDF0SmRMaXhnaHd6WFJ4WlNrbVFFU3JwZVlLMFQtWVlhVEtFUV9lWQ?oc=5) — Facebook
+  - [US Dollar Index Hits 21-Month High as January Fed Rate Hike Odds Surge Above 80%](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOWVdiWDBnSEkxVXQyS2xnOHdXeXBTeUdxLXJGN2ZZakhPWEphOEdvYVpfR3JMVDgzdnJFY1hDUXlLVDBYMjVMRHRUODdFa3MyOXpIODFVeC12UkoxWUhORTgxdmM3TWxXdGhjRERsOVJiMU5TMVh1ZUN5TWZ5YTZ2RjVaTllIOW9FQTUwR3NtcTdoR3g3SnFPZXRyendOR0hwT2lod1NYdVlLODg?oc=5) — Coinpaper
+  - [It’s now national: SSA confirms all of the United States can now request a replacement Social Security card from home](https://news.google.com/rss/articles/CBMi5wFBVV95cUxPUjJMLUZMWHBTOFVMQ3Q2X3JHV1hpYmRUWU9NdzRadFc1REg3SmdtUXA3VUR5YWxMNmZyYUFaT1RaX2dTQXV2OElUUVFfQTVZcTlxMTR5ZUMxSU42UWgxbTUzazRmOHFTUVJvQ3hLNFRBT3dRQ1BBWGVJckRnNkp4OUV5eS0yeUFpczd1ckFYeklkd1dwdzZPM1FKV0NHSGI3ck5MZDhOMzFvZ2dheXJtZlVvemVnTHNDYnEzdlpjYnUxeXJsTkV4SHVnaFVaNmlyMlRyLVR1QUU0OWxiZDItWHNaaGpmOE0?oc=5) — El Cronista
+
+## 10. Why Ferrari's CEO Just Took Direct Control of F1
+**Score 28.9** · type: company_story · 8 outlets · newest 1.1h ago
+- **Hook:** Ferrari's F1 team boss abruptly resigned, forcing the company CEO to personally step in and take command.
+- **Why viewers care:** Leadership chaos at iconic public luxury brands can disrupt company operational stability and stock performance.
+- **Format:** short · evergreen: True
+- **Verify first:** Ferrari official press release on Fred Vasseur's resignation; Benedetto Vigna's appointment statement as interim F1 team principal; Ferrari stock market reaction following the executive exit
+  - [Ferrari team principal Fred Vasseur resigns after four years, CEO Benedetto Vigna takes interim charge](https://news.google.com/rss/articles/CBMiigJBVV95cUxNYm0xbV9DREpCOGJiYW84UjdCREVmd0ZOWUhxRHZuakFDLXExdUtqX1dRQ0xFdC1JQ1JsaXhCSjJCZVZscVZyeF9aTmNFbVAydTFqOVFnWDIzZEtmTVBqaTVFTy0xa3B4T1JXdHBpeVNaV2VrSmV5YzNyMVFUa21BQ05HRmFtNjQ1M0YxS05xSFlteWg5Rnhta3IyVXRIanZiQ0FwRm5RWHoxOURCWUJKV0dQbmZmbG9RLUxpMlR5NnlaVm8zWEY2TW5WRHo0VVg0Yy1uSjBwS3VuQllYV3JST04xU29jeGlRQk15NllDcVVzNngzRWxYd0Y2Qm5tNzQwVzM5NDB3clc3d9IB9gFBVV95cUxNVmxiT1lpajA5eG9mZU1Ibzc2WmdybXRyLUFPY0d0Y2xzeGJpZUxSMWhGN2hULURfNm9YM0tyT0FWY0ZON0JSSlFyM3l6SGQyRFhfSWpRLUY0UkhGNHN6aVpnazdZam52TWJKR2poZlp6NzlrMkN5ajVnekFvdW13RkNxLWxBVFZ5MVFhNGEtTldFNkc5MlNFQ09xN1IzOVNrclNoTHZ2MTJLaDJuMkh5VXhELXdkV05SdTdjMTU0bzF5Z3J0bldKS2Y2aEEzZHZ2V0NQOUhpcVJtOHIyM3RiTzhBLXNBSmpUMWlvdHMtQ0lZY1lIY3c?oc=5) — Business Today
+  - [Ferrari F1 boss Fred Vasseur resigns; CEO Vigna takes temporary charge](https://news.google.com/rss/articles/CBMilAFBVV95cUxPaDdieFh0SVV1eUVyV3h1Vi1HOVduNUZNNlFGTVd3RDFxNk1keW5BN0NGTXNvWFZ2VE5FLUhiS0FyQUFxXzY2bDJDZGRBc25DN0VpbkFxT3lFazNxUEZOeGZZeTdkNmw4UDFhbHNQY05DSG1DSzhiRnZMb2V4LUJuWkhudG5VUWY0VzlhLWlvbTljWkZl?oc=5) — MLQ.ai
+  - [Fred Vasseur resigns as Ferrari team principal; Benedetto Vigna takes interim charge](https://news.google.com/rss/articles/CBMiT0FVX3lxTE8xdG9pb1VGRXo5VUtOWVVSMDFGU3I2MFlva1lUNjR2bzZuQWMyNkVJWmZMWDA1aXhKTkVncFB2WmkxY01FclBNNFhUbk5NZHM?oc=5) — 懂球帝
+  - [Who is Benedetto Vigna? Ferrari’s new interim team boss as Vasseur resigns](https://news.google.com/rss/articles/CBMickFVX3lxTE5zS19DbG5KTWNmNHd5WFN3amU4Um1kOHM1VFgtc1Z6VG1IYjNjS1ZvX3BzVEtreWVmN1lBZWhDbGwzelo3RHNlVEdQNS1yTy10a05GNGFWOXBsaFNhVm1OZlRIN1ZNelh4VHZhUW94TmlvZw?oc=5) — PlanetF1
+
+## 11. How Rate Hikes Are Rewriting Your Retirement Strategy
+**Score 28.5** · type: family_money · 3 outlets · newest 9.0h ago
+- **Hook:** With central banks raising rates again, guaranteed annuities and estate plans are getting a major overhaul.
+- **Why viewers care:** Understanding how higher rates change annuities and tax-free accounts can preserve thousands in family retirement savings.
+- **Format:** long 12-18 min · evergreen: True
+- **Verify first:** Canadian TFSA contribution and rules updates; Annuity yield calculation formulas under current interest rates; Estate tax exemption thresholds and interest rate sensitivity rules
+- ⚠️ **Care:** Must clarify content is for educational purposes and not financial advice.
+  - [Starting 2027 With $30,000 in a TFSA? Here’s My Retirement Income Plan](https://news.google.com/rss/articles/CBMif0FVX3lxTE40QTJXT3F3QnJOaVVjWWVDZTRYeE5HUUdNWHpCZmYzT0h2Y1h0NExLR29tekU2Z1VHdTBPbWRrYjNWMEtEcmNxaXRLOG9JeW9zNjJ1ZTBudC1hU0gyRUpKZ3NnX2dIQlJ5TlUyaGprejhmcHFCVmhOcGgwdEpBZnM?oc=5) — Yahoo! Finance Canada
+  - [The Fed Is Raising Rates Again. Here’s What That Means for Your Estate Plan](https://news.google.com/rss/articles/CBMiyAFBVV95cUxOcVFsNDhuOVNwQkZralVEaG5FY09ST2tsRFFfYzg4d194RkRyeXplTDhCbnZrSjB3TmgtbmZVZVJVWVVzNm9LdXhqeU1ndGIySzBJLU04ampveXNEUEZaN09aWWpCZ2JTcnFldTVrSC1YTFg4SzlKT1BYb2hMM0tldTZiVGFzTldKTVNicWtzYUQ3bkxCZzd0RV9lOWdRcjhFbkZ1bTdkSXoxSFZ4STlFSGdxbEFJRDAtc2ZJMXVfTDdyRW5LX3BzWA?oc=5) — Forbes
+  - [Annuities in Canada: When Guaranteed Retirement Income May Fit a Household Plan](https://news.google.com/rss/articles/CBMixgFBVV95cUxQSFNQY2NMUjdNQ3FUZ1pyX1pBQkV5ODNTdng5azRFbC1IbEM0RHR4aG92Q3BBWVdPMjhqOFpYNTNsT0l0NDF0S3dCMkxhRGVaeDVmUERnMGVEQnZ5ZG1aMDBZM0oyYjZnYUVCVTc4M1ppZU9UbVVyenhSc0dYWDdPXzdXTVBPelY3TEphQXQ4VXp0dkU0UG9XWWdLbXFDTnh0cTlPTXpoV2c4U2llNDZhLWktRXl6OVpfRDdtNVFOdDRBQnNkdnc?oc=5) — kalkine.ca
+
+## 12. Inside SpaceX's Secret $44 Billion AI Chip Deal
+**Score 28.4** · type: company_story · 1 outlets · newest 22.0h ago
+- **Hook:** SpaceX canceled merger talks with Tesla to close a massive forty-four billion dollar processor deal with Nvidia.
+- **Why viewers care:** Unprecedented corporate spending on AI hardware shapes where big tech capital and jobs move next.
+- **Format:** long 12-18 min · evergreen: False
+- **Verify first:** Accenture press release regarding Americas CEO exit; SEC filing concerning Freedom Holding lawsuit; SpaceX and Nvidia processor deal reporting documents
+  - [Weekly Recap: Freedom Holding faces SEC lawsuit and S&P cuts outlook to negative](https://news.google.com/rss/articles/CBMi2AFBVV95cUxPaHNlRjJVM0czQ2t2eTNvTzdkSmFCaUhVaFJvVG56akxzX0pKcWlKSVQzN0lxWDBEellZZ1ROVm1lRklXeXhWQXIySDZ0Z0k2MnVVZ19mOVpHMWRzRjhCZ2tybkNRMnRka1JibHNoUXdFT21TT3BFRjNvVkR4eUhZNHBWdnhpUDhSRHNZakMzMU5Kbk85S2RxbDdIdDBKdjBnTldDR0JhNVRPcllUV1ZiRVdIOW54NXNXSm95RDJuWWZqTFJIdVNZTjhXSzVNY2NwMW12WURzMW0?oc=5) — TradingView
+  - [Weekly Recap: SpaceX ends Tesla merger talks and closes $44 billion Nvidia processor deal](https://news.google.com/rss/articles/CBMi4wFBVV95cUxPZWF6TFZIUmh5aEJkSlI5NE8xeGpWeFpOX0E3NDZ6XzFZREVqb3lvZFhZUnU4XzBIbFBra3dkcTczUnI0dkc2YjVsRW9HbkhXYWpYTFV0dTVXTkFCR1hGX3dVZXc3bFlHaEM2WGRzOW5UUml2a2FjNFB5MU9oaExvU3RKVmJ4b1dMdEdseFlpSHBGcWpTenc5RU1RVDBhc0V0d3RVUzFuMkJ5Um0yTkhPSlZ1NE16NUcwUmhoeTV3SWM0WVlNOXh4blVTT2NtSnBfU1V3cDljblU1dmlYYk85czRnRQ?oc=5) — TradingView
+  - [Weekly Recap: Accenture fires Americas CEO and analysts raise price targets](https://news.google.com/rss/articles/CBMi0gFBVV95cUxQMkFYU1ljcXZVU3ZzMmVBX1BHT05rT2YzRC10Z0FsMDZ6Q0NqWXVKNlQtekhSRTlGRWZ6bjNkMFotNXNxbUdhb2NxWFVBWlZJcWg0SlRtTTN4Snp4QWNNWE5LZHZGS2xNanVSMG52eTZvRENyYk1TR29xeWNUdk9xMFRmLXJ4eXE3cnpHbElHTldHdkU1VXlXS0ZwZjFxZWV2QXpxS1QxZG9ZS0xGSlNKSUVRUU02amlzYjRyY0MweHRVV2xyMEJsZzRDaEpPYkp2bHc?oc=5) — TradingView
 
 ## Google Trends US right now
-avery johnson (500+), andrés gudiño (200+), chivas game (5000+), spacex launch (500+), joel huiqui (200+), matt lafleur (500+), what happened to jonbenet ramsey (1000+), deportivo toluca fútbol club (200+), houston rockets vs chicago bulls (2000+), martha stewart (2000+)
+mar a lago (5000+), nicola coughlan (100+), azure (100+), ps5 pro (200+), iman vellani (200+), spectrum outage (500+), chicago weather snowfall (1000+), what is the mystery virus going around (500+), xqc (100+), fitness (2000+)
