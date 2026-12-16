@@ -1,0 +1,39 @@
+name: Cooker Fix Frames
+on:
+  push:
+    branches: [cooker-reel]
+    paths: ["reel_cooker/FIX"]
+permissions: { contents: write, actions: read }
+env: { BL: "https://download.blender.org/release/Blender4.2/blender-4.2.3-linux-x64.tar.xz" }
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    strategy: { fail-fast: false, matrix: { part: [0,1,2,3,4,5,6] } }
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          curl -sSL --retry 5 --retry-delay 5 -o b.tar.xz $BL && tar -xf b.tar.xz && mv blender-4.2.3-linux-x64 bl
+          sudo apt-get -qq update && sudo apt-get -qq install -y libxi6 libxxf86vm1 libxfixes3 libxrender1 libgl1 libxkbcommon0 libsm6 >/dev/null
+          s=$(( 1085 + ${{ matrix.part }} * 2 )); e=$(( s + 1 )); mkdir -p out
+          ./bl/blender -b -P blender/cooker_reel.py -- $s $e $PWD/out 32 reel_cooker/timeline.json 100 2>&1 | grep -vE "^Fra:|Sample|Scene|Updating|Loading|Synchroniz|Copying|Building" | tail -25
+          ls out
+      - uses: actions/upload-artifact@v4
+        with: { name: "fix-${{ matrix.part }}", path: out/, retention-days: 2 }
+  assemble:
+    needs: render
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with: { path: frames, pattern: "part-*", merge-multiple: true, run-id: 49730005584, github-token: "${{ secrets.GITHUB_TOKEN }}", repository: Ashish121930/ai-creator-agent }
+      - uses: actions/download-artifact@v4
+        with: { path: frames, pattern: "fix-*", merge-multiple: true }
+      - run: |
+          mkdir -p cooker_out; exec > cooker_out/log.txt 2>&1; set +e; set -x
+          sudo apt-get -qq update; sudo apt-get -qq install -y ffmpeg; pip install -q pillow numpy
+          python reel_cooker/music_cooker.py; for i in $(seq 1 1455); do [ -f frames/f_$(printf %04d $i).jpg ] || echo MISSINGFRAME $i; done
+          python reel_cooker/overlay_cooker.py en frames cooker_out/Pressure_Cooker_EN.mp4 &
+          python reel_cooker/overlay_cooker.py hi frames cooker_out/Pressure_Cooker_HI.mp4 &
+          wait; python reel_cooker/overlay_cooker.py en frames cooker_out "1085,1090,1098,1200,1300"
+          ls -la cooker_out; rm -f video_*.mp4
+          git config user.name bot; git config user.email bot@x; git checkout -B cooker-out; git add -f cooker_out; git commit -qm "final reels mp4 v2"; git push -f origin cooker-out
