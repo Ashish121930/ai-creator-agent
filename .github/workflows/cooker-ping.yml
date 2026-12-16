@@ -1,0 +1,15 @@
+name: cooker ping
+on:
+  push:
+    branches: [cooker-reel]
+    paths: ['.github/workflows/cooker-ping.yml']
+permissions: { contents: write }
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          mkdir -p cooker_out && echo "pong $(date -u)" > cooker_out/ping.txt && nproc >> cooker_out/ping.txt
+          git config user.name bot && git config user.email bot@x
+          git checkout -B cooker-out && git add cooker_out && git commit -qm ping && git push -f origin cooker-out
