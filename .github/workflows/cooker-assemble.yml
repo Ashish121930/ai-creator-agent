@@ -1,0 +1,20 @@
+name: Cooker Assemble Only
+on:
+  push:
+    branches: [cooker-reel]
+    paths: ["reel_cooker/ASSEMBLE"]
+permissions: { contents: write, actions: read }
+jobs:
+  assemble:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with: { path: frames, pattern: "part-*", merge-multiple: true, run-id: 49730005584, github-token: "${{ secrets.GITHUB_TOKEN }}", repository: Ashish121930/ai-creator-agent }
+      - run: |
+          sudo apt-get -qq update && sudo apt-get -qq install -y ffmpeg >/dev/null; pip install -q pillow numpy
+          python reel_cooker/music_cooker.py; ls frames | wc -l; mkdir -p cooker_out
+          python reel_cooker/overlay_cooker.py en frames cooker_out/Pressure_Cooker_EN.mp4 &
+          python reel_cooker/overlay_cooker.py hi frames cooker_out/Pressure_Cooker_HI.mp4 &
+          wait; ls -la cooker_out
+          git config user.name bot; git config user.email bot@x; git checkout -B cooker-out; git add -f cooker_out; git commit -qm "final reels mp4"; git push -f origin cooker-out
