@@ -1,0 +1,4770 @@
++ sudo apt-get -qq update
++ sudo apt-get -qq install -y ffmpeg
+Selecting previously unselected package libva2:amd64.
+(Reading database ... (Reading database ... 5%(Reading database ... 10%(Reading database ... 15%(Reading database ... 20%(Reading database ... 25%(Reading database ... 30%(Reading database ... 35%(Reading database ... 40%(Reading database ... 45%(Reading database ... 50%(Reading database ... 55%(Reading database ... 60%(Reading database ... 65%(Reading database ... 70%(Reading database ... 75%(Reading database ... 80%(Reading database ... 85%(Reading database ... 90%(Reading database ... 95%(Reading database ... 100%(Reading database ... 214387 files and directories currently installed.)
+Preparing to unpack .../00-libva2_2.23.0-1ubuntu1.1_amd64v3.deb ...
+Unpacking libva2:amd64 (2.23.0-1ubuntu1.1) ...
+Selecting previously unselected package libva-drm2:amd64.
+Preparing to unpack .../01-libva-drm2_2.23.0-1ubuntu1.1_amd64v3.deb ...
+Unpacking libva-drm2:amd64 (2.23.0-1ubuntu1.1) ...
+Selecting previously unselected package libva-x11-2:amd64.
+Preparing to unpack .../02-libva-x11-2_2.23.0-1ubuntu1.1_amd64v3.deb ...
+Unpacking libva-x11-2:amd64 (2.23.0-1ubuntu1.1) ...
+Selecting previously unselected package libvdpau1:amd64.
+Preparing to unpack .../03-libvdpau1_1.5-4_amd64v3.deb ...
+Unpacking libvdpau1:amd64 (1.5-4) ...
+Selecting previously unselected package libvpl2.
+Preparing to unpack .../04-libvpl2_1%3a2.16.0-1_amd64v3.deb ...
+Unpacking libvpl2 (1:2.16.0-1) ...
+Selecting previously unselected package ocl-icd-libopencl1:amd64.
+Preparing to unpack .../05-ocl-icd-libopencl1_2.3.4-1_amd64v3.deb ...
+Unpacking ocl-icd-libopencl1:amd64 (2.3.4-1) ...
+Selecting previously unselected package libavutil60:amd64.
+Preparing to unpack .../06-libavutil60_7%3a8.0.1-3ubuntu2_amd64v3.deb ...
+Unpacking libavutil60:amd64 (7:8.0.1-3ubuntu2) ...
+Selecting previously unselected package libcodec2-1.2:amd64.
+Preparing to unpack .../07-libcodec2-1.2_1.2.0-4_amd64v3.deb ...
+Unpacking libcodec2-1.2:amd64 (1.2.0-4) ...
+Selecting previously unselected package libdav1d7:amd64.
+Preparing to unpack .../08-libdav1d7_1.5.3-1_amd64v3.deb ...
+Unpacking libdav1d7:amd64 (1.5.3-1) ...
+Selecting previously unselected package libgsm1:amd64.
+Preparing to unpack .../09-libgsm1_1.0.23-2_amd64v3.deb ...
+Unpacking libgsm1:amd64 (1.0.23-2) ...
+Selecting previously unselected package libmpg123-0t64:amd64.
+Preparing to unpack .../10-libmpg123-0t64_1.33.3-2_amd64v3.deb ...
+Unpacking libmpg123-0t64:amd64 (1.33.3-2) ...
+Selecting previously unselected package libmp3lame0:amd64.
+Preparing to unpack .../11-libmp3lame0_3.101~svn6525+dfsg-2ubuntu0.1_amd64v3.deb ...
+Unpacking libmp3lame0:amd64 (3.101~svn6525+dfsg-2ubuntu0.1) ...
+Selecting previously unselected package libopus0:amd64.
+Preparing to unpack .../12-libopus0_1.6.1-1_amd64v3.deb ...
+Unpacking libopus0:amd64 (1.6.1-1) ...
+Selecting previously unselected package librav1e0.8:amd64.
+Preparing to unpack .../13-librav1e0.8_0.8.1-7_amd64v3.deb ...
+Unpacking librav1e0.8:amd64 (0.8.1-7) ...
+Selecting previously unselected package libshine3:amd64.
+Preparing to unpack .../14-libshine3_3.1.1-3build1_amd64v3.deb ...
+Unpacking libshine3:amd64 (3.1.1-3build1) ...
+Selecting previously unselected package libspeex1:amd64.
+Preparing to unpack .../15-libspeex1_1.2.1-3ubuntu0.26.04.1_amd64v3.deb ...
+Unpacking libspeex1:amd64 (1.2.1-3ubuntu0.26.04.1) ...
+Selecting previously unselected package libsvtav1enc2:amd64.
+Preparing to unpack .../16-libsvtav1enc2_2.3.0+dfsg-1build1_amd64v3.deb ...
+Unpacking libsvtav1enc2:amd64 (2.3.0+dfsg-1build1) ...
+Selecting previously unselected package libsoxr0:amd64.
+Preparing to unpack .../17-libsoxr0_0.1.3-4.1_amd64v3.deb ...
+Unpacking libsoxr0:amd64 (0.1.3-4.1) ...
+Selecting previously unselected package libswresample6:amd64.
+Preparing to unpack .../18-libswresample6_7%3a8.0.1-3ubuntu2_amd64v3.deb ...
+Unpacking libswresample6:amd64 (7:8.0.1-3ubuntu2) ...
+Selecting previously unselected package libtheoradec2:amd64.
+Preparing to unpack .../19-libtheoradec2_1.2.0+dfsg-6_amd64v3.deb ...
+Unpacking libtheoradec2:amd64 (1.2.0+dfsg-6) ...
+Selecting previously unselected package libtheoraenc2:amd64.
+Preparing to unpack .../20-libtheoraenc2_1.2.0+dfsg-6_amd64v3.deb ...
+Unpacking libtheoraenc2:amd64 (1.2.0+dfsg-6) ...
+Selecting previously unselected package libtwolame0:amd64.
+Preparing to unpack .../21-libtwolame0_0.4.0-2build4_amd64v3.deb ...
+Unpacking libtwolame0:amd64 (0.4.0-2build4) ...
+Selecting previously unselected package libvorbisenc2:amd64.
+Preparing to unpack .../22-libvorbisenc2_1.3.7-3build2_amd64v3.deb ...
+Unpacking libvorbisenc2:amd64 (1.3.7-3build2) ...
+Selecting previously unselected package libvpx12:amd64.
+Preparing to unpack .../23-libvpx12_1.16.0-3_amd64v3.deb ...
+Unpacking libvpx12:amd64 (1.16.0-3) ...
+Selecting previously unselected package libx264-165:amd64.
+Preparing to unpack .../24-libx264-165_2%3a0.165.3222+gitb35605ac-3build1_amd64v3.deb ...
+Unpacking libx264-165:amd64 (2:0.165.3222+gitb35605ac-3build1) ...
+Selecting previously unselected package libx265-215:amd64.
+Preparing to unpack .../25-libx265-215_4.1-4_amd64v3.deb ...
+Unpacking libx265-215:amd64 (4.1-4) ...
+Selecting previously unselected package libxvidcore4:amd64.
+Preparing to unpack .../26-libxvidcore4_2%3a1.3.7-3_amd64v3.deb ...
+Unpacking libxvidcore4:amd64 (2:1.3.7-3) ...
+Selecting previously unselected package libzvbi-common.
+Preparing to unpack .../27-libzvbi-common_0.2.44-1ubuntu2_all.deb ...
+Unpacking libzvbi-common (0.2.44-1ubuntu2) ...
+Selecting previously unselected package libzvbi0t64:amd64.
+Preparing to unpack .../28-libzvbi0t64_0.2.44-1ubuntu2_amd64v3.deb ...
+Unpacking libzvbi0t64:amd64 (0.2.44-1ubuntu2) ...
+Selecting previously unselected package libavcodec62:amd64.
+Preparing to unpack .../29-libavcodec62_7%3a8.0.1-3ubuntu2_amd64v3.deb ...
+Unpacking libavcodec62:amd64 (7:8.0.1-3ubuntu2) ...
+Selecting previously unselected package libraw1394-11:amd64.
+Preparing to unpack .../30-libraw1394-11_2.1.2-2build4_amd64v3.deb ...
+Unpacking libraw1394-11:amd64 (2.1.2-2build4) ...
+Selecting previously unselected package libavc1394-0:amd64.
+Preparing to unpack .../31-libavc1394-0_0.5.4-5build4_amd64v3.deb ...
+Unpacking libavc1394-0:amd64 (0.5.4-5build4) ...
+Selecting previously unselected package libunibreak6:amd64.
+Preparing to unpack .../32-libunibreak6_6.1-3build1_amd64v3.deb ...
+Unpacking libunibreak6:amd64 (6.1-3build1) ...
+Selecting previously unselected package libass9:amd64.
+Preparing to unpack .../33-libass9_1%3a0.17.4-2_amd64v3.deb ...
+Unpacking libass9:amd64 (1:0.17.4-2) ...
+Selecting previously unselected package libudfread3:amd64.
+Preparing to unpack .../34-libudfread3_1.2.0-2_amd64v3.deb ...
+Unpacking libudfread3:amd64 (1.2.0-2) ...
+Selecting previously unselected package libbluray3:amd64.
+Preparing to unpack .../35-libbluray3_1%3a1.4.1-1_amd64v3.deb ...
+Unpacking libbluray3:amd64 (1:1.4.1-1) ...
+Selecting previously unselected package libchromaprint1:amd64.
+Preparing to unpack .../36-libchromaprint1_1.6.0-2build1_amd64v3.deb ...
+Unpacking libchromaprint1:amd64 (1.6.0-2build1) ...
+Selecting previously unselected package libdvdread8t64:amd64.
+Preparing to unpack .../37-libdvdread8t64_7.0.1-1_amd64v3.deb ...
+Unpacking libdvdread8t64:amd64 (7.0.1-1) ...
+Selecting previously unselected package libdvdnav4:amd64.
+Preparing to unpack .../38-libdvdnav4_7.0.0-2_amd64v3.deb ...
+Unpacking libdvdnav4:amd64 (7.0.0-2) ...
+Selecting previously unselected package libgme0:amd64.
+Preparing to unpack .../39-libgme0_0.6.4-1_amd64v3.deb ...
+Unpacking libgme0:amd64 (0.6.4-1) ...
+Selecting previously unselected package libopenmpt0t64:amd64.
+Preparing to unpack .../40-libopenmpt0t64_0.8.4-1_amd64v3.deb ...
+Unpacking libopenmpt0t64:amd64 (0.8.4-1) ...
+Selecting previously unselected package libcjson1:amd64.
+Preparing to unpack .../41-libcjson1_1.7.19-2_amd64v3.deb ...
+Unpacking libcjson1:amd64 (1.7.19-2) ...
+Selecting previously unselected package libmbedcrypto16:amd64.
+Preparing to unpack .../42-libmbedcrypto16_3.6.5-0.1ubuntu2_amd64v3.deb ...
+Unpacking libmbedcrypto16:amd64 (3.6.5-0.1ubuntu2) ...
+Selecting previously unselected package librist4:amd64.
+Preparing to unpack .../43-librist4_0.2.11+dfsg-1build1_amd64v3.deb ...
+Unpacking librist4:amd64 (0.2.11+dfsg-1build1) ...
+Selecting previously unselected package libsrt1.5-gnutls:amd64.
+Preparing to unpack .../44-libsrt1.5-gnutls_1.5.4-3_amd64v3.deb ...
+Unpacking libsrt1.5-gnutls:amd64 (1.5.4-3) ...
+Selecting previously unselected package libssh-4:amd64.
+Preparing to unpack .../45-libssh-4_0.11.3-1ubuntu2.1_amd64v3.deb ...
+Unpacking libssh-4:amd64 (0.11.3-1ubuntu2.1) ...
+Selecting previously unselected package libavformat62:amd64.
+Preparing to unpack .../46-libavformat62_7%3a8.0.1-3ubuntu2_amd64v3.deb ...
+Unpacking libavformat62:amd64 (7:8.0.1-3ubuntu2) ...
+Selecting previously unselected package libbs2b0:amd64.
+Preparing to unpack .../47-libbs2b0_3.1.0+dfsg-8build1_amd64v3.deb ...
+Unpacking libbs2b0:amd64 (3.1.0+dfsg-8build1) ...
+Selecting previously unselected package libflite1:amd64.
+Preparing to unpack .../48-libflite1_2.2-7build1_amd64v3.deb ...
+Unpacking libflite1:amd64 (2.2-7build1) ...
+Selecting previously unselected package libserd-0-0:amd64.
+Preparing to unpack .../49-libserd-0-0_0.32.6-1_amd64v3.deb ...
+Unpacking libserd-0-0:amd64 (0.32.6-1) ...
+Selecting previously unselected package libzix-0-0:amd64.
+Preparing to unpack .../50-libzix-0-0_0.8.0-1_amd64v3.deb ...
+Unpacking libzix-0-0:amd64 (0.8.0-1) ...
+Selecting previously unselected package libsord-0-0:amd64.
+Preparing to unpack .../51-libsord-0-0_0.16.20-1_amd64v3.deb ...
+Unpacking libsord-0-0:amd64 (0.16.20-1) ...
+Selecting previously unselected package libsratom-0-0:amd64.
+Preparing to unpack .../52-libsratom-0-0_0.6.20-1_amd64v3.deb ...
+Unpacking libsratom-0-0:amd64 (0.6.20-1) ...
+Selecting previously unselected package liblilv-0-0:amd64.
+Preparing to unpack .../53-liblilv-0-0_0.26.2-1_amd64v3.deb ...
+Unpacking liblilv-0-0:amd64 (0.26.2-1) ...
+Selecting previously unselected package libmysofa1:amd64.
+Preparing to unpack .../54-libmysofa1_1.3.3+dfsg-1ubuntu2_amd64v3.deb ...
+Unpacking libmysofa1:amd64 (1.3.3+dfsg-1ubuntu2) ...
+Selecting previously unselected package libplacebo360:amd64.
+Preparing to unpack .../55-libplacebo360_7.360.0-3_amd64v3.deb ...
+Unpacking libplacebo360:amd64 (7.360.0-3) ...
+Selecting previously unselected package libsamplerate0:amd64.
+Preparing to unpack .../56-libsamplerate0_0.2.2-4build2_amd64v3.deb ...
+Unpacking libsamplerate0:amd64 (0.2.2-4build2) ...
+Selecting previously unselected package librubberband3:amd64.
+Preparing to unpack .../57-librubberband3_4.0.0+dfsg-2ubuntu1_amd64v3.deb ...
+Unpacking librubberband3:amd64 (4.0.0+dfsg-2ubuntu1) ...
+Selecting previously unselected package libswscale9:amd64.
+Preparing to unpack .../58-libswscale9_7%3a8.0.1-3ubuntu2_amd64v3.deb ...
+Unpacking libswscale9:amd64 (7:8.0.1-3ubuntu2) ...
+Selecting previously unselected package libvidstab1.1:amd64.
+Preparing to unpack .../59-libvidstab1.1_1.1.0-2.1_amd64v3.deb ...
+Unpacking libvidstab1.1:amd64 (1.1.0-2.1) ...
+Selecting previously unselected package libzimg2:amd64.
+Preparing to unpack .../60-libzimg2_3.0.6+ds1-1_amd64v3.deb ...
+Unpacking libzimg2:amd64 (3.0.6+ds1-1) ...
+Selecting previously unselected package libavfilter11:amd64.
+Preparing to unpack .../61-libavfilter11_7%3a8.0.1-3ubuntu2_amd64v3.deb ...
+Unpacking libavfilter11:amd64 (7:8.0.1-3ubuntu2) ...
+Selecting previously unselected package libcdio19t64:amd64.
+Preparing to unpack .../62-libcdio19t64_2.2.0-4build1_amd64v3.deb ...
+Unpacking libcdio19t64:amd64 (2.2.0-4build1) ...
+Selecting previously unselected package libcdio-cdda2t64:amd64.
+Preparing to unpack .../63-libcdio-cdda2t64_10.2+2.0.2-2_amd64v3.deb ...
+Unpacking libcdio-cdda2t64:amd64 (10.2+2.0.2-2) ...
+Selecting previously unselected package libcdio-paranoia2t64:amd64.
+Preparing to unpack .../64-libcdio-paranoia2t64_10.2+2.0.2-2_amd64v3.deb ...
+Unpacking libcdio-paranoia2t64:amd64 (10.2+2.0.2-2) ...
+Selecting previously unselected package libdc1394-25:amd64.
+Preparing to unpack .../65-libdc1394-25_2.2.6-6_amd64v3.deb ...
+Unpacking libdc1394-25:amd64 (2.2.6-6) ...
+Selecting previously unselected package libiec61883-0:amd64.
+Preparing to unpack .../66-libiec61883-0_1.2.0-8_amd64v3.deb ...
+Unpacking libiec61883-0:amd64 (1.2.0-8) ...
+Selecting previously unselected package libjack-jackd2-0:amd64.
+Preparing to unpack .../67-libjack-jackd2-0_1.9.22~dfsg-5build1_amd64v3.deb ...
+Unpacking libjack-jackd2-0:amd64 (1.9.22~dfsg-5build1) ...
+Selecting previously unselected package libopenal-data.
+Preparing to unpack .../68-libopenal-data_1%3a1.25.1-2_all.deb ...
+Unpacking libopenal-data (1:1.25.1-2) ...
+Selecting previously unselected package libopenal1:amd64.
+Preparing to unpack .../69-libopenal1_1%3a1.25.1-2_amd64v3.deb ...
+Unpacking libopenal1:amd64 (1:1.25.1-2) ...
+Selecting previously unselected package libasyncns0:amd64.
+Preparing to unpack .../70-libasyncns0_0.8-7_amd64v3.deb ...
+Unpacking libasyncns0:amd64 (0.8-7) ...
+Selecting previously unselected package libflac14:amd64.
+Preparing to unpack .../71-libflac14_1.5.0+ds-5_amd64v3.deb ...
+Unpacking libflac14:amd64 (1.5.0+ds-5) ...
+Selecting previously unselected package libsndfile1:amd64.
+Preparing to unpack .../72-libsndfile1_1.2.2-4ubuntu0.26.04.2_amd64v3.deb ...
+Unpacking libsndfile1:amd64 (1.2.2-4ubuntu0.26.04.2) ...
+Selecting previously unselected package libpulse0:amd64.
+Preparing to unpack .../73-libpulse0_1%3a17.0+dfsg1-2ubuntu4_amd64v3.deb ...
+Unpacking libpulse0:amd64 (1:17.0+dfsg1-2ubuntu4) ...
+Selecting previously unselected package libxcb-shape0:amd64.
+Preparing to unpack .../74-libxcb-shape0_1.17.0-2ubuntu1_amd64v3.deb ...
+Unpacking libxcb-shape0:amd64 (1.17.0-2ubuntu1) ...
+Selecting previously unselected package libxv1:amd64.
+Preparing to unpack .../75-libxv1_2%3a1.0.13-1_amd64v3.deb ...
+Unpacking libxv1:amd64 (2:1.0.13-1) ...
+Selecting previously unselected package libavdevice62:amd64.
+Preparing to unpack .../76-libavdevice62_7%3a8.0.1-3ubuntu2_amd64v3.deb ...
+Unpacking libavdevice62:amd64 (7:8.0.1-3ubuntu2) ...
+Selecting previously unselected package libdecor-0-0:amd64.
+Preparing to unpack .../77-libdecor-0-0_0.2.5-1_amd64v3.deb ...
+Unpacking libdecor-0-0:amd64 (0.2.5-1) ...
+Selecting previously unselected package libsdl2-classic:amd64.
+Preparing to unpack .../78-libsdl2-classic_2.32.10+dfsg-6_amd64v3.deb ...
+Unpacking libsdl2-classic:amd64 (2.32.10+dfsg-6) ...
+Selecting previously unselected package libsdl2-2.0-0:amd64.
+Preparing to unpack .../79-libsdl2-2.0-0_2.32.10+dfsg-6_amd64v3.deb ...
+Unpacking libsdl2-2.0-0:amd64 (2.32.10+dfsg-6) ...
+Selecting previously unselected package ffmpeg.
+Preparing to unpack .../80-ffmpeg_7%3a8.0.1-3ubuntu2_amd64v3.deb ...
+Unpacking ffmpeg (7:8.0.1-3ubuntu2) ...
+Selecting previously unselected package libaacs0:amd64.
+Preparing to unpack .../81-libaacs0_0.11.1-4build1_amd64v3.deb ...
+Unpacking libaacs0:amd64 (0.11.1-4build1) ...
+Selecting previously unselected package libbdplus0:amd64.
+Preparing to unpack .../82-libbdplus0_0.2.0-4build1_amd64v3.deb ...
+Unpacking libbdplus0:amd64 (0.2.0-4build1) ...
+Selecting previously unselected package libdecor-0-plugin-1-gtk:amd64.
+Preparing to unpack .../83-libdecor-0-plugin-1-gtk_0.2.5-1_amd64v3.deb ...
+Unpacking libdecor-0-plugin-1-gtk:amd64 (0.2.5-1) ...
+Selecting previously unselected package libfftw3-single3:amd64.
+Preparing to unpack .../84-libfftw3-single3_3.3.10-2fakesync1build3_amd64v3.deb ...
+Unpacking libfftw3-single3:amd64 (3.3.10-2fakesync1build3) ...
+Selecting previously unselected package libwebrtc-audio-processing-1-3:amd64.
+Preparing to unpack .../85-libwebrtc-audio-processing-1-3_1.3-3build2_amd64v3.deb ...
+Unpacking libwebrtc-audio-processing-1-3:amd64 (1.3-3build2) ...
+Selecting previously unselected package libspa-0.2-modules:amd64.
+Preparing to unpack .../86-libspa-0.2-modules_1.6.2-1ubuntu1.3_amd64v3.deb ...
+Unpacking libspa-0.2-modules:amd64 (1.6.2-1ubuntu1.3) ...
+Selecting previously unselected package libpipewire-0.3-0t64:amd64.
+Preparing to unpack .../87-libpipewire-0.3-0t64_1.6.2-1ubuntu1.3_amd64v3.deb ...
+Unpacking libpipewire-0.3-0t64:amd64 (1.6.2-1ubuntu1.3) ...
+Selecting previously unselected package libpipewire-0.3-common.
+Preparing to unpack .../88-libpipewire-0.3-common_1.6.2-1ubuntu1.3_all.deb ...
+Unpacking libpipewire-0.3-common (1.6.2-1ubuntu1.3) ...
+Setting up libgme0:amd64 (0.6.4-1) ...
+Setting up libchromaprint1:amd64 (1.6.0-2build1) ...
+Setting up libpipewire-0.3-common (1.6.2-1ubuntu1.3) ...
+Setting up libdvdread8t64:amd64 (7.0.1-1) ...
+Setting up libraw1394-11:amd64 (2.1.2-2build4) ...
+Setting up libfftw3-single3:amd64 (3.3.10-2fakesync1build3) ...
+Setting up libudfread3:amd64 (1.2.0-2) ...
+Setting up libspeex1:amd64 (1.2.1-3ubuntu0.26.04.1) ...
+Setting up libshine3:amd64 (3.1.1-3build1) ...
+Setting up libvpl2 (1:2.16.0-1) ...
+Setting up libtwolame0:amd64 (0.4.0-2build4) ...
+Setting up libgsm1:amd64 (1.0.23-2) ...
+Setting up libsoxr0:amd64 (0.1.3-4.1) ...
+Setting up libzix-0-0:amd64 (0.8.0-1) ...
+Setting up libx264-165:amd64 (2:0.165.3222+gitb35605ac-3build1) ...
+Setting up libcodec2-1.2:amd64 (1.2.0-4) ...
+Setting up libmysofa1:amd64 (1.3.3+dfsg-1ubuntu2) ...
+Setting up libxcb-shape0:amd64 (1.17.0-2ubuntu1) ...
+Setting up libcdio19t64:amd64 (2.2.0-4build1) ...
+Setting up libmpg123-0t64:amd64 (1.33.3-2) ...
+Setting up libcjson1:amd64 (1.7.19-2) ...
+Setting up libxvidcore4:amd64 (2:1.3.7-3) ...
+Setting up libwebrtc-audio-processing-1-3:amd64 (1.3-3build2) ...
+Setting up libtheoraenc2:amd64 (1.2.0+dfsg-6) ...
+Setting up libcdio-cdda2t64:amd64 (10.2+2.0.2-2) ...
+Setting up librav1e0.8:amd64 (0.8.1-7) ...
+Setting up libtheoradec2:amd64 (1.2.0+dfsg-6) ...
+Setting up libvpx12:amd64 (1.16.0-3) ...
+Setting up libva2:amd64 (2.23.0-1ubuntu1.1) ...
+Setting up libsvtav1enc2:amd64 (2.3.0+dfsg-1build1) ...
+Setting up libopus0:amd64 (1.6.1-1) ...
+Setting up libcdio-paranoia2t64:amd64 (10.2+2.0.2-2) ...
+Setting up libdc1394-25:amd64 (2.2.6-6) ...
+Setting up libxv1:amd64 (2:1.0.13-1) ...
+Setting up libflac14:amd64 (1.5.0+ds-5) ...
+Setting up libaacs0:amd64 (0.11.1-4build1) ...
+Setting up libssh-4:amd64 (0.11.3-1ubuntu2.1) ...
+Setting up libplacebo360:amd64 (7.360.0-3) ...
+Setting up libbdplus0:amd64 (0.2.0-4build1) ...
+Setting up libvidstab1.1:amd64 (1.1.0-2.1) ...
+Setting up libsrt1.5-gnutls:amd64 (1.5.4-3) ...
+Setting up libflite1:amd64 (2.2-7build1) ...
+Setting up libdav1d7:amd64 (1.5.3-1) ...
+Setting up libva-drm2:amd64 (2.23.0-1ubuntu1.1) ...
+Setting up ocl-icd-libopencl1:amd64 (2.3.4-1) ...
+Setting up libasyncns0:amd64 (0.8-7) ...
+Setting up libvdpau1:amd64 (1.5-4) ...
+Setting up libbs2b0:amd64 (3.1.0+dfsg-8build1) ...
+Setting up libdecor-0-0:amd64 (0.2.5-1) ...
+Setting up libzimg2:amd64 (3.0.6+ds1-1) ...
+Setting up libopenal-data (1:1.25.1-2) ...
+Setting up libbluray3:amd64 (1:1.4.1-1) ...
+Setting up libunibreak6:amd64 (6.1-3build1) ...
+Setting up libmbedcrypto16:amd64 (3.6.5-0.1ubuntu2) ...
+Setting up libx265-215:amd64 (4.1-4) ...
+Setting up libsamplerate0:amd64 (0.2.2-4build2) ...
+Setting up libva-x11-2:amd64 (2.23.0-1ubuntu1.1) ...
+Setting up libdecor-0-plugin-1-gtk:amd64 (0.2.5-1) ...
+Setting up libopenmpt0t64:amd64 (0.8.4-1) ...
+Setting up libzvbi-common (0.2.44-1ubuntu2) ...
+Setting up libmp3lame0:amd64 (3.101~svn6525+dfsg-2ubuntu0.1) ...
+Setting up libvorbisenc2:amd64 (1.3.7-3build2) ...
+Setting up libdvdnav4:amd64 (7.0.0-2) ...
+Setting up libiec61883-0:amd64 (1.2.0-8) ...
+Setting up libserd-0-0:amd64 (0.32.6-1) ...
+Setting up libavc1394-0:amd64 (0.5.4-5build4) ...
+Setting up libzvbi0t64:amd64 (0.2.44-1ubuntu2) ...
+Setting up libavutil60:amd64 (7:8.0.1-3ubuntu2) ...
+Setting up libopenal1:amd64 (1:1.25.1-2) ...
+Setting up librist4:amd64 (0.2.11+dfsg-1build1) ...
+Setting up libass9:amd64 (1:0.17.4-2) ...
+Setting up libswscale9:amd64 (7:8.0.1-3ubuntu2) ...
+Setting up librubberband3:amd64 (4.0.0+dfsg-2ubuntu1) ...
+Setting up libswresample6:amd64 (7:8.0.1-3ubuntu2) ...
+Setting up libjack-jackd2-0:amd64 (1.9.22~dfsg-5build1) ...
+Setting up libsord-0-0:amd64 (0.16.20-1) ...
+Setting up libsratom-0-0:amd64 (0.6.20-1) ...
+Setting up libsndfile1:amd64 (1.2.2-4ubuntu0.26.04.2) ...
+Setting up liblilv-0-0:amd64 (0.26.2-1) ...
+Setting up libpulse0:amd64 (1:17.0+dfsg1-2ubuntu4) ...
+Setting up libspa-0.2-modules:amd64 (1.6.2-1ubuntu1.3) ...
+Setting up libavcodec62:amd64 (7:8.0.1-3ubuntu2) ...
+Setting up libpipewire-0.3-0t64:amd64 (1.6.2-1ubuntu1.3) ...
+Setting up libsdl2-classic:amd64 (2.32.10+dfsg-6) ...
+Setting up libavformat62:amd64 (7:8.0.1-3ubuntu2) ...
+Setting up libavfilter11:amd64 (7:8.0.1-3ubuntu2) ...
+Setting up libsdl2-2.0-0:amd64 (2.32.10+dfsg-6) ...
+Setting up libavdevice62:amd64 (7:8.0.1-3ubuntu2) ...
+Setting up ffmpeg (7:8.0.1-3ubuntu2) ...
+Processing triggers for man-db (2.13.1-1build1) ...
+Not building database; man-db/auto-update is not 'true'.
+Processing triggers for libc-bin (2.43-2ubuntu2.7) ...
+
+Running kernel seems to be up-to-date.
+
+Restarting services...
+
+Service restarts being deferred:
+ systemctl restart hosted-compute-agent.service
+
+No containers need to be restarted.
+
+No user sessions are running outdated binaries.
+
+No VM guests are running outdated hypervisor (qemu) binaries on this host.
++ pip install -q pillow numpy
++ python reel_cooker/music_cooker.py
+ok
+++ seq 1 1455
++ for i in $(seq 1 1455)
+++ printf %04d 1
++ '[' -f frames/f_0001.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 2
++ '[' -f frames/f_0002.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 3
++ '[' -f frames/f_0003.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 4
++ '[' -f frames/f_0004.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 5
++ '[' -f frames/f_0005.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 6
++ '[' -f frames/f_0006.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 7
++ '[' -f frames/f_0007.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 8
++ '[' -f frames/f_0008.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 9
++ '[' -f frames/f_0009.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 10
++ '[' -f frames/f_0010.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 11
++ '[' -f frames/f_0011.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 12
++ '[' -f frames/f_0012.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 13
++ '[' -f frames/f_0013.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 14
++ '[' -f frames/f_0014.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 15
++ '[' -f frames/f_0015.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 16
++ '[' -f frames/f_0016.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 17
++ '[' -f frames/f_0017.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 18
++ '[' -f frames/f_0018.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 19
++ '[' -f frames/f_0019.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 20
++ '[' -f frames/f_0020.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 21
++ '[' -f frames/f_0021.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 22
++ '[' -f frames/f_0022.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 23
++ '[' -f frames/f_0023.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 24
++ '[' -f frames/f_0024.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 25
++ '[' -f frames/f_0025.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 26
++ '[' -f frames/f_0026.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 27
++ '[' -f frames/f_0027.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 28
++ '[' -f frames/f_0028.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 29
++ '[' -f frames/f_0029.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 30
++ '[' -f frames/f_0030.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 31
++ '[' -f frames/f_0031.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 32
++ '[' -f frames/f_0032.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 33
++ '[' -f frames/f_0033.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 34
++ '[' -f frames/f_0034.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 35
++ '[' -f frames/f_0035.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 36
++ '[' -f frames/f_0036.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 37
++ '[' -f frames/f_0037.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 38
++ '[' -f frames/f_0038.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 39
++ '[' -f frames/f_0039.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 40
++ '[' -f frames/f_0040.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 41
++ '[' -f frames/f_0041.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 42
++ '[' -f frames/f_0042.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 43
++ '[' -f frames/f_0043.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 44
++ '[' -f frames/f_0044.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 45
++ '[' -f frames/f_0045.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 46
++ '[' -f frames/f_0046.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 47
++ '[' -f frames/f_0047.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 48
++ '[' -f frames/f_0048.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 49
++ '[' -f frames/f_0049.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 50
++ '[' -f frames/f_0050.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 51
++ '[' -f frames/f_0051.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 52
++ '[' -f frames/f_0052.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 53
++ '[' -f frames/f_0053.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 54
++ '[' -f frames/f_0054.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 55
++ '[' -f frames/f_0055.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 56
++ '[' -f frames/f_0056.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 57
++ '[' -f frames/f_0057.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 58
++ '[' -f frames/f_0058.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 59
++ '[' -f frames/f_0059.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 60
++ '[' -f frames/f_0060.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 61
++ '[' -f frames/f_0061.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 62
++ '[' -f frames/f_0062.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 63
++ '[' -f frames/f_0063.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 64
++ '[' -f frames/f_0064.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 65
++ '[' -f frames/f_0065.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 66
++ '[' -f frames/f_0066.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 67
++ '[' -f frames/f_0067.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 68
++ '[' -f frames/f_0068.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 69
++ '[' -f frames/f_0069.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 70
++ '[' -f frames/f_0070.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 71
++ '[' -f frames/f_0071.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 72
++ '[' -f frames/f_0072.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 73
++ '[' -f frames/f_0073.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 74
++ '[' -f frames/f_0074.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 75
++ '[' -f frames/f_0075.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 76
++ '[' -f frames/f_0076.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 77
++ '[' -f frames/f_0077.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 78
++ '[' -f frames/f_0078.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 79
++ '[' -f frames/f_0079.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 80
++ '[' -f frames/f_0080.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 81
++ '[' -f frames/f_0081.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 82
++ '[' -f frames/f_0082.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 83
++ '[' -f frames/f_0083.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 84
++ '[' -f frames/f_0084.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 85
++ '[' -f frames/f_0085.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 86
++ '[' -f frames/f_0086.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 87
++ '[' -f frames/f_0087.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 88
++ '[' -f frames/f_0088.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 89
++ '[' -f frames/f_0089.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 90
++ '[' -f frames/f_0090.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 91
++ '[' -f frames/f_0091.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 92
++ '[' -f frames/f_0092.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 93
++ '[' -f frames/f_0093.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 94
++ '[' -f frames/f_0094.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 95
++ '[' -f frames/f_0095.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 96
++ '[' -f frames/f_0096.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 97
++ '[' -f frames/f_0097.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 98
++ '[' -f frames/f_0098.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 99
++ '[' -f frames/f_0099.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 100
++ '[' -f frames/f_0100.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 101
++ '[' -f frames/f_0101.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 102
++ '[' -f frames/f_0102.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 103
++ '[' -f frames/f_0103.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 104
++ '[' -f frames/f_0104.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 105
++ '[' -f frames/f_0105.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 106
++ '[' -f frames/f_0106.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 107
++ '[' -f frames/f_0107.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 108
++ '[' -f frames/f_0108.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 109
++ '[' -f frames/f_0109.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 110
++ '[' -f frames/f_0110.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 111
++ '[' -f frames/f_0111.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 112
++ '[' -f frames/f_0112.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 113
++ '[' -f frames/f_0113.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 114
++ '[' -f frames/f_0114.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 115
++ '[' -f frames/f_0115.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 116
++ '[' -f frames/f_0116.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 117
++ '[' -f frames/f_0117.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 118
++ '[' -f frames/f_0118.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 119
++ '[' -f frames/f_0119.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 120
++ '[' -f frames/f_0120.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 121
++ '[' -f frames/f_0121.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 122
++ '[' -f frames/f_0122.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 123
++ '[' -f frames/f_0123.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 124
++ '[' -f frames/f_0124.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 125
++ '[' -f frames/f_0125.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 126
++ '[' -f frames/f_0126.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 127
++ '[' -f frames/f_0127.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 128
++ '[' -f frames/f_0128.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 129
++ '[' -f frames/f_0129.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 130
++ '[' -f frames/f_0130.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 131
++ '[' -f frames/f_0131.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 132
++ '[' -f frames/f_0132.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 133
++ '[' -f frames/f_0133.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 134
++ '[' -f frames/f_0134.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 135
++ '[' -f frames/f_0135.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 136
++ '[' -f frames/f_0136.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 137
++ '[' -f frames/f_0137.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 138
++ '[' -f frames/f_0138.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 139
++ '[' -f frames/f_0139.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 140
++ '[' -f frames/f_0140.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 141
++ '[' -f frames/f_0141.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 142
++ '[' -f frames/f_0142.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 143
++ '[' -f frames/f_0143.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 144
++ '[' -f frames/f_0144.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 145
++ '[' -f frames/f_0145.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 146
++ '[' -f frames/f_0146.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 147
++ '[' -f frames/f_0147.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 148
++ '[' -f frames/f_0148.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 149
++ '[' -f frames/f_0149.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 150
++ '[' -f frames/f_0150.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 151
++ '[' -f frames/f_0151.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 152
++ '[' -f frames/f_0152.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 153
++ '[' -f frames/f_0153.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 154
++ '[' -f frames/f_0154.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 155
++ '[' -f frames/f_0155.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 156
++ '[' -f frames/f_0156.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 157
++ '[' -f frames/f_0157.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 158
++ '[' -f frames/f_0158.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 159
++ '[' -f frames/f_0159.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 160
++ '[' -f frames/f_0160.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 161
++ '[' -f frames/f_0161.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 162
++ '[' -f frames/f_0162.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 163
++ '[' -f frames/f_0163.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 164
++ '[' -f frames/f_0164.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 165
++ '[' -f frames/f_0165.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 166
++ '[' -f frames/f_0166.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 167
++ '[' -f frames/f_0167.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 168
++ '[' -f frames/f_0168.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 169
++ '[' -f frames/f_0169.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 170
++ '[' -f frames/f_0170.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 171
++ '[' -f frames/f_0171.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 172
++ '[' -f frames/f_0172.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 173
++ '[' -f frames/f_0173.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 174
++ '[' -f frames/f_0174.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 175
++ '[' -f frames/f_0175.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 176
++ '[' -f frames/f_0176.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 177
++ '[' -f frames/f_0177.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 178
++ '[' -f frames/f_0178.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 179
++ '[' -f frames/f_0179.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 180
++ '[' -f frames/f_0180.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 181
++ '[' -f frames/f_0181.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 182
++ '[' -f frames/f_0182.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 183
++ '[' -f frames/f_0183.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 184
++ '[' -f frames/f_0184.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 185
++ '[' -f frames/f_0185.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 186
++ '[' -f frames/f_0186.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 187
++ '[' -f frames/f_0187.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 188
++ '[' -f frames/f_0188.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 189
++ '[' -f frames/f_0189.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 190
++ '[' -f frames/f_0190.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 191
++ '[' -f frames/f_0191.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 192
++ '[' -f frames/f_0192.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 193
++ '[' -f frames/f_0193.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 194
++ '[' -f frames/f_0194.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 195
++ '[' -f frames/f_0195.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 196
++ '[' -f frames/f_0196.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 197
++ '[' -f frames/f_0197.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 198
++ '[' -f frames/f_0198.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 199
++ '[' -f frames/f_0199.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 200
++ '[' -f frames/f_0200.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 201
++ '[' -f frames/f_0201.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 202
++ '[' -f frames/f_0202.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 203
++ '[' -f frames/f_0203.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 204
++ '[' -f frames/f_0204.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 205
++ '[' -f frames/f_0205.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 206
++ '[' -f frames/f_0206.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 207
++ '[' -f frames/f_0207.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 208
++ '[' -f frames/f_0208.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 209
++ '[' -f frames/f_0209.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 210
++ '[' -f frames/f_0210.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 211
++ '[' -f frames/f_0211.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 212
++ '[' -f frames/f_0212.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 213
++ '[' -f frames/f_0213.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 214
++ '[' -f frames/f_0214.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 215
++ '[' -f frames/f_0215.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 216
++ '[' -f frames/f_0216.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 217
++ '[' -f frames/f_0217.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 218
++ '[' -f frames/f_0218.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 219
++ '[' -f frames/f_0219.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 220
++ '[' -f frames/f_0220.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 221
++ '[' -f frames/f_0221.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 222
++ '[' -f frames/f_0222.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 223
++ '[' -f frames/f_0223.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 224
++ '[' -f frames/f_0224.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 225
++ '[' -f frames/f_0225.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 226
++ '[' -f frames/f_0226.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 227
++ '[' -f frames/f_0227.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 228
++ '[' -f frames/f_0228.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 229
++ '[' -f frames/f_0229.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 230
++ '[' -f frames/f_0230.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 231
++ '[' -f frames/f_0231.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 232
++ '[' -f frames/f_0232.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 233
++ '[' -f frames/f_0233.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 234
++ '[' -f frames/f_0234.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 235
++ '[' -f frames/f_0235.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 236
++ '[' -f frames/f_0236.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 237
++ '[' -f frames/f_0237.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 238
++ '[' -f frames/f_0238.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 239
++ '[' -f frames/f_0239.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 240
++ '[' -f frames/f_0240.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 241
++ '[' -f frames/f_0241.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 242
++ '[' -f frames/f_0242.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 243
++ '[' -f frames/f_0243.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 244
++ '[' -f frames/f_0244.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 245
++ '[' -f frames/f_0245.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 246
++ '[' -f frames/f_0246.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 247
++ '[' -f frames/f_0247.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 248
++ '[' -f frames/f_0248.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 249
++ '[' -f frames/f_0249.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 250
++ '[' -f frames/f_0250.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 251
++ '[' -f frames/f_0251.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 252
++ '[' -f frames/f_0252.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 253
++ '[' -f frames/f_0253.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 254
++ '[' -f frames/f_0254.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 255
++ '[' -f frames/f_0255.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 256
++ '[' -f frames/f_0256.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 257
++ '[' -f frames/f_0257.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 258
++ '[' -f frames/f_0258.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 259
++ '[' -f frames/f_0259.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 260
++ '[' -f frames/f_0260.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 261
++ '[' -f frames/f_0261.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 262
++ '[' -f frames/f_0262.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 263
++ '[' -f frames/f_0263.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 264
++ '[' -f frames/f_0264.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 265
++ '[' -f frames/f_0265.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 266
++ '[' -f frames/f_0266.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 267
++ '[' -f frames/f_0267.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 268
++ '[' -f frames/f_0268.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 269
++ '[' -f frames/f_0269.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 270
++ '[' -f frames/f_0270.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 271
++ '[' -f frames/f_0271.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 272
++ '[' -f frames/f_0272.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 273
++ '[' -f frames/f_0273.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 274
++ '[' -f frames/f_0274.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 275
++ '[' -f frames/f_0275.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 276
++ '[' -f frames/f_0276.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 277
++ '[' -f frames/f_0277.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 278
++ '[' -f frames/f_0278.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 279
++ '[' -f frames/f_0279.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 280
++ '[' -f frames/f_0280.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 281
++ '[' -f frames/f_0281.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 282
++ '[' -f frames/f_0282.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 283
++ '[' -f frames/f_0283.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 284
++ '[' -f frames/f_0284.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 285
++ '[' -f frames/f_0285.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 286
++ '[' -f frames/f_0286.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 287
++ '[' -f frames/f_0287.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 288
++ '[' -f frames/f_0288.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 289
++ '[' -f frames/f_0289.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 290
++ '[' -f frames/f_0290.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 291
++ '[' -f frames/f_0291.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 292
++ '[' -f frames/f_0292.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 293
++ '[' -f frames/f_0293.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 294
++ '[' -f frames/f_0294.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 295
++ '[' -f frames/f_0295.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 296
++ '[' -f frames/f_0296.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 297
++ '[' -f frames/f_0297.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 298
++ '[' -f frames/f_0298.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 299
++ '[' -f frames/f_0299.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 300
++ '[' -f frames/f_0300.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 301
++ '[' -f frames/f_0301.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 302
++ '[' -f frames/f_0302.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 303
++ '[' -f frames/f_0303.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 304
++ '[' -f frames/f_0304.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 305
++ '[' -f frames/f_0305.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 306
++ '[' -f frames/f_0306.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 307
++ '[' -f frames/f_0307.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 308
++ '[' -f frames/f_0308.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 309
++ '[' -f frames/f_0309.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 310
++ '[' -f frames/f_0310.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 311
++ '[' -f frames/f_0311.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 312
++ '[' -f frames/f_0312.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 313
++ '[' -f frames/f_0313.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 314
++ '[' -f frames/f_0314.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 315
++ '[' -f frames/f_0315.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 316
++ '[' -f frames/f_0316.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 317
++ '[' -f frames/f_0317.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 318
++ '[' -f frames/f_0318.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 319
++ '[' -f frames/f_0319.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 320
++ '[' -f frames/f_0320.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 321
++ '[' -f frames/f_0321.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 322
++ '[' -f frames/f_0322.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 323
++ '[' -f frames/f_0323.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 324
++ '[' -f frames/f_0324.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 325
++ '[' -f frames/f_0325.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 326
++ '[' -f frames/f_0326.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 327
++ '[' -f frames/f_0327.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 328
++ '[' -f frames/f_0328.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 329
++ '[' -f frames/f_0329.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 330
++ '[' -f frames/f_0330.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 331
++ '[' -f frames/f_0331.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 332
++ '[' -f frames/f_0332.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 333
++ '[' -f frames/f_0333.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 334
++ '[' -f frames/f_0334.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 335
++ '[' -f frames/f_0335.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 336
++ '[' -f frames/f_0336.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 337
++ '[' -f frames/f_0337.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 338
++ '[' -f frames/f_0338.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 339
++ '[' -f frames/f_0339.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 340
++ '[' -f frames/f_0340.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 341
++ '[' -f frames/f_0341.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 342
++ '[' -f frames/f_0342.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 343
++ '[' -f frames/f_0343.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 344
++ '[' -f frames/f_0344.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 345
++ '[' -f frames/f_0345.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 346
++ '[' -f frames/f_0346.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 347
++ '[' -f frames/f_0347.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 348
++ '[' -f frames/f_0348.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 349
++ '[' -f frames/f_0349.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 350
++ '[' -f frames/f_0350.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 351
++ '[' -f frames/f_0351.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 352
++ '[' -f frames/f_0352.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 353
++ '[' -f frames/f_0353.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 354
++ '[' -f frames/f_0354.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 355
++ '[' -f frames/f_0355.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 356
++ '[' -f frames/f_0356.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 357
++ '[' -f frames/f_0357.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 358
++ '[' -f frames/f_0358.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 359
++ '[' -f frames/f_0359.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 360
++ '[' -f frames/f_0360.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 361
++ '[' -f frames/f_0361.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 362
++ '[' -f frames/f_0362.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 363
++ '[' -f frames/f_0363.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 364
++ '[' -f frames/f_0364.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 365
++ '[' -f frames/f_0365.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 366
++ '[' -f frames/f_0366.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 367
++ '[' -f frames/f_0367.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 368
++ '[' -f frames/f_0368.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 369
++ '[' -f frames/f_0369.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 370
++ '[' -f frames/f_0370.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 371
++ '[' -f frames/f_0371.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 372
++ '[' -f frames/f_0372.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 373
++ '[' -f frames/f_0373.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 374
++ '[' -f frames/f_0374.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 375
++ '[' -f frames/f_0375.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 376
++ '[' -f frames/f_0376.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 377
++ '[' -f frames/f_0377.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 378
++ '[' -f frames/f_0378.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 379
++ '[' -f frames/f_0379.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 380
++ '[' -f frames/f_0380.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 381
++ '[' -f frames/f_0381.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 382
++ '[' -f frames/f_0382.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 383
++ '[' -f frames/f_0383.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 384
++ '[' -f frames/f_0384.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 385
++ '[' -f frames/f_0385.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 386
++ '[' -f frames/f_0386.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 387
++ '[' -f frames/f_0387.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 388
++ '[' -f frames/f_0388.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 389
++ '[' -f frames/f_0389.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 390
++ '[' -f frames/f_0390.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 391
++ '[' -f frames/f_0391.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 392
++ '[' -f frames/f_0392.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 393
++ '[' -f frames/f_0393.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 394
++ '[' -f frames/f_0394.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 395
++ '[' -f frames/f_0395.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 396
++ '[' -f frames/f_0396.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 397
++ '[' -f frames/f_0397.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 398
++ '[' -f frames/f_0398.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 399
++ '[' -f frames/f_0399.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 400
++ '[' -f frames/f_0400.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 401
++ '[' -f frames/f_0401.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 402
++ '[' -f frames/f_0402.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 403
++ '[' -f frames/f_0403.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 404
++ '[' -f frames/f_0404.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 405
++ '[' -f frames/f_0405.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 406
++ '[' -f frames/f_0406.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 407
++ '[' -f frames/f_0407.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 408
++ '[' -f frames/f_0408.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 409
++ '[' -f frames/f_0409.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 410
++ '[' -f frames/f_0410.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 411
++ '[' -f frames/f_0411.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 412
++ '[' -f frames/f_0412.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 413
++ '[' -f frames/f_0413.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 414
++ '[' -f frames/f_0414.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 415
++ '[' -f frames/f_0415.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 416
++ '[' -f frames/f_0416.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 417
++ '[' -f frames/f_0417.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 418
++ '[' -f frames/f_0418.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 419
++ '[' -f frames/f_0419.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 420
++ '[' -f frames/f_0420.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 421
++ '[' -f frames/f_0421.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 422
++ '[' -f frames/f_0422.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 423
++ '[' -f frames/f_0423.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 424
++ '[' -f frames/f_0424.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 425
++ '[' -f frames/f_0425.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 426
++ '[' -f frames/f_0426.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 427
++ '[' -f frames/f_0427.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 428
++ '[' -f frames/f_0428.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 429
++ '[' -f frames/f_0429.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 430
++ '[' -f frames/f_0430.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 431
++ '[' -f frames/f_0431.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 432
++ '[' -f frames/f_0432.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 433
++ '[' -f frames/f_0433.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 434
++ '[' -f frames/f_0434.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 435
++ '[' -f frames/f_0435.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 436
++ '[' -f frames/f_0436.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 437
++ '[' -f frames/f_0437.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 438
++ '[' -f frames/f_0438.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 439
++ '[' -f frames/f_0439.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 440
++ '[' -f frames/f_0440.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 441
++ '[' -f frames/f_0441.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 442
++ '[' -f frames/f_0442.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 443
++ '[' -f frames/f_0443.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 444
++ '[' -f frames/f_0444.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 445
++ '[' -f frames/f_0445.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 446
++ '[' -f frames/f_0446.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 447
++ '[' -f frames/f_0447.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 448
++ '[' -f frames/f_0448.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 449
++ '[' -f frames/f_0449.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 450
++ '[' -f frames/f_0450.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 451
++ '[' -f frames/f_0451.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 452
++ '[' -f frames/f_0452.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 453
++ '[' -f frames/f_0453.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 454
++ '[' -f frames/f_0454.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 455
++ '[' -f frames/f_0455.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 456
++ '[' -f frames/f_0456.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 457
++ '[' -f frames/f_0457.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 458
++ '[' -f frames/f_0458.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 459
++ '[' -f frames/f_0459.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 460
++ '[' -f frames/f_0460.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 461
++ '[' -f frames/f_0461.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 462
++ '[' -f frames/f_0462.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 463
++ '[' -f frames/f_0463.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 464
++ '[' -f frames/f_0464.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 465
++ '[' -f frames/f_0465.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 466
++ '[' -f frames/f_0466.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 467
++ '[' -f frames/f_0467.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 468
++ '[' -f frames/f_0468.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 469
++ '[' -f frames/f_0469.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 470
++ '[' -f frames/f_0470.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 471
++ '[' -f frames/f_0471.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 472
++ '[' -f frames/f_0472.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 473
++ '[' -f frames/f_0473.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 474
++ '[' -f frames/f_0474.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 475
++ '[' -f frames/f_0475.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 476
++ '[' -f frames/f_0476.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 477
++ '[' -f frames/f_0477.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 478
++ '[' -f frames/f_0478.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 479
++ '[' -f frames/f_0479.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 480
++ '[' -f frames/f_0480.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 481
++ '[' -f frames/f_0481.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 482
++ '[' -f frames/f_0482.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 483
++ '[' -f frames/f_0483.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 484
++ '[' -f frames/f_0484.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 485
++ '[' -f frames/f_0485.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 486
++ '[' -f frames/f_0486.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 487
++ '[' -f frames/f_0487.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 488
++ '[' -f frames/f_0488.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 489
++ '[' -f frames/f_0489.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 490
++ '[' -f frames/f_0490.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 491
++ '[' -f frames/f_0491.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 492
++ '[' -f frames/f_0492.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 493
++ '[' -f frames/f_0493.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 494
++ '[' -f frames/f_0494.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 495
++ '[' -f frames/f_0495.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 496
++ '[' -f frames/f_0496.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 497
++ '[' -f frames/f_0497.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 498
++ '[' -f frames/f_0498.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 499
++ '[' -f frames/f_0499.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 500
++ '[' -f frames/f_0500.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 501
++ '[' -f frames/f_0501.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 502
++ '[' -f frames/f_0502.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 503
++ '[' -f frames/f_0503.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 504
++ '[' -f frames/f_0504.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 505
++ '[' -f frames/f_0505.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 506
++ '[' -f frames/f_0506.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 507
++ '[' -f frames/f_0507.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 508
++ '[' -f frames/f_0508.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 509
++ '[' -f frames/f_0509.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 510
++ '[' -f frames/f_0510.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 511
++ '[' -f frames/f_0511.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 512
++ '[' -f frames/f_0512.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 513
++ '[' -f frames/f_0513.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 514
++ '[' -f frames/f_0514.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 515
++ '[' -f frames/f_0515.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 516
++ '[' -f frames/f_0516.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 517
++ '[' -f frames/f_0517.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 518
++ '[' -f frames/f_0518.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 519
++ '[' -f frames/f_0519.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 520
++ '[' -f frames/f_0520.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 521
++ '[' -f frames/f_0521.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 522
++ '[' -f frames/f_0522.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 523
++ '[' -f frames/f_0523.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 524
++ '[' -f frames/f_0524.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 525
++ '[' -f frames/f_0525.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 526
++ '[' -f frames/f_0526.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 527
++ '[' -f frames/f_0527.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 528
++ '[' -f frames/f_0528.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 529
++ '[' -f frames/f_0529.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 530
++ '[' -f frames/f_0530.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 531
++ '[' -f frames/f_0531.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 532
++ '[' -f frames/f_0532.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 533
++ '[' -f frames/f_0533.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 534
++ '[' -f frames/f_0534.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 535
++ '[' -f frames/f_0535.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 536
++ '[' -f frames/f_0536.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 537
++ '[' -f frames/f_0537.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 538
++ '[' -f frames/f_0538.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 539
++ '[' -f frames/f_0539.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 540
++ '[' -f frames/f_0540.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 541
++ '[' -f frames/f_0541.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 542
++ '[' -f frames/f_0542.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 543
++ '[' -f frames/f_0543.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 544
++ '[' -f frames/f_0544.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 545
++ '[' -f frames/f_0545.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 546
++ '[' -f frames/f_0546.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 547
++ '[' -f frames/f_0547.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 548
++ '[' -f frames/f_0548.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 549
++ '[' -f frames/f_0549.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 550
++ '[' -f frames/f_0550.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 551
++ '[' -f frames/f_0551.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 552
++ '[' -f frames/f_0552.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 553
++ '[' -f frames/f_0553.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 554
++ '[' -f frames/f_0554.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 555
++ '[' -f frames/f_0555.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 556
++ '[' -f frames/f_0556.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 557
++ '[' -f frames/f_0557.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 558
++ '[' -f frames/f_0558.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 559
++ '[' -f frames/f_0559.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 560
++ '[' -f frames/f_0560.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 561
++ '[' -f frames/f_0561.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 562
++ '[' -f frames/f_0562.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 563
++ '[' -f frames/f_0563.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 564
++ '[' -f frames/f_0564.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 565
++ '[' -f frames/f_0565.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 566
++ '[' -f frames/f_0566.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 567
++ '[' -f frames/f_0567.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 568
++ '[' -f frames/f_0568.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 569
++ '[' -f frames/f_0569.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 570
++ '[' -f frames/f_0570.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 571
++ '[' -f frames/f_0571.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 572
++ '[' -f frames/f_0572.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 573
++ '[' -f frames/f_0573.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 574
++ '[' -f frames/f_0574.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 575
++ '[' -f frames/f_0575.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 576
++ '[' -f frames/f_0576.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 577
++ '[' -f frames/f_0577.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 578
++ '[' -f frames/f_0578.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 579
++ '[' -f frames/f_0579.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 580
++ '[' -f frames/f_0580.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 581
++ '[' -f frames/f_0581.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 582
++ '[' -f frames/f_0582.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 583
++ '[' -f frames/f_0583.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 584
++ '[' -f frames/f_0584.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 585
++ '[' -f frames/f_0585.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 586
++ '[' -f frames/f_0586.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 587
++ '[' -f frames/f_0587.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 588
++ '[' -f frames/f_0588.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 589
++ '[' -f frames/f_0589.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 590
++ '[' -f frames/f_0590.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 591
++ '[' -f frames/f_0591.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 592
++ '[' -f frames/f_0592.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 593
++ '[' -f frames/f_0593.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 594
++ '[' -f frames/f_0594.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 595
++ '[' -f frames/f_0595.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 596
++ '[' -f frames/f_0596.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 597
++ '[' -f frames/f_0597.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 598
++ '[' -f frames/f_0598.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 599
++ '[' -f frames/f_0599.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 600
++ '[' -f frames/f_0600.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 601
++ '[' -f frames/f_0601.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 602
++ '[' -f frames/f_0602.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 603
++ '[' -f frames/f_0603.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 604
++ '[' -f frames/f_0604.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 605
++ '[' -f frames/f_0605.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 606
++ '[' -f frames/f_0606.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 607
++ '[' -f frames/f_0607.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 608
++ '[' -f frames/f_0608.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 609
++ '[' -f frames/f_0609.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 610
++ '[' -f frames/f_0610.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 611
++ '[' -f frames/f_0611.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 612
++ '[' -f frames/f_0612.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 613
++ '[' -f frames/f_0613.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 614
++ '[' -f frames/f_0614.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 615
++ '[' -f frames/f_0615.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 616
++ '[' -f frames/f_0616.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 617
++ '[' -f frames/f_0617.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 618
++ '[' -f frames/f_0618.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 619
++ '[' -f frames/f_0619.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 620
++ '[' -f frames/f_0620.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 621
++ '[' -f frames/f_0621.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 622
++ '[' -f frames/f_0622.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 623
++ '[' -f frames/f_0623.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 624
++ '[' -f frames/f_0624.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 625
++ '[' -f frames/f_0625.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 626
++ '[' -f frames/f_0626.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 627
++ '[' -f frames/f_0627.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 628
++ '[' -f frames/f_0628.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 629
++ '[' -f frames/f_0629.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 630
++ '[' -f frames/f_0630.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 631
++ '[' -f frames/f_0631.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 632
++ '[' -f frames/f_0632.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 633
++ '[' -f frames/f_0633.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 634
++ '[' -f frames/f_0634.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 635
++ '[' -f frames/f_0635.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 636
++ '[' -f frames/f_0636.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 637
++ '[' -f frames/f_0637.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 638
++ '[' -f frames/f_0638.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 639
++ '[' -f frames/f_0639.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 640
++ '[' -f frames/f_0640.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 641
++ '[' -f frames/f_0641.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 642
++ '[' -f frames/f_0642.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 643
++ '[' -f frames/f_0643.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 644
++ '[' -f frames/f_0644.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 645
++ '[' -f frames/f_0645.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 646
++ '[' -f frames/f_0646.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 647
++ '[' -f frames/f_0647.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 648
++ '[' -f frames/f_0648.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 649
++ '[' -f frames/f_0649.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 650
++ '[' -f frames/f_0650.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 651
++ '[' -f frames/f_0651.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 652
++ '[' -f frames/f_0652.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 653
++ '[' -f frames/f_0653.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 654
++ '[' -f frames/f_0654.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 655
++ '[' -f frames/f_0655.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 656
++ '[' -f frames/f_0656.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 657
++ '[' -f frames/f_0657.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 658
++ '[' -f frames/f_0658.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 659
++ '[' -f frames/f_0659.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 660
++ '[' -f frames/f_0660.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 661
++ '[' -f frames/f_0661.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 662
++ '[' -f frames/f_0662.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 663
++ '[' -f frames/f_0663.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 664
++ '[' -f frames/f_0664.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 665
++ '[' -f frames/f_0665.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 666
++ '[' -f frames/f_0666.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 667
++ '[' -f frames/f_0667.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 668
++ '[' -f frames/f_0668.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 669
++ '[' -f frames/f_0669.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 670
++ '[' -f frames/f_0670.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 671
++ '[' -f frames/f_0671.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 672
++ '[' -f frames/f_0672.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 673
++ '[' -f frames/f_0673.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 674
++ '[' -f frames/f_0674.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 675
++ '[' -f frames/f_0675.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 676
++ '[' -f frames/f_0676.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 677
++ '[' -f frames/f_0677.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 678
++ '[' -f frames/f_0678.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 679
++ '[' -f frames/f_0679.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 680
++ '[' -f frames/f_0680.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 681
++ '[' -f frames/f_0681.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 682
++ '[' -f frames/f_0682.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 683
++ '[' -f frames/f_0683.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 684
++ '[' -f frames/f_0684.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 685
++ '[' -f frames/f_0685.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 686
++ '[' -f frames/f_0686.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 687
++ '[' -f frames/f_0687.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 688
++ '[' -f frames/f_0688.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 689
++ '[' -f frames/f_0689.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 690
++ '[' -f frames/f_0690.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 691
++ '[' -f frames/f_0691.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 692
++ '[' -f frames/f_0692.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 693
++ '[' -f frames/f_0693.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 694
++ '[' -f frames/f_0694.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 695
++ '[' -f frames/f_0695.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 696
++ '[' -f frames/f_0696.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 697
++ '[' -f frames/f_0697.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 698
++ '[' -f frames/f_0698.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 699
++ '[' -f frames/f_0699.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 700
++ '[' -f frames/f_0700.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 701
++ '[' -f frames/f_0701.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 702
++ '[' -f frames/f_0702.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 703
++ '[' -f frames/f_0703.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 704
++ '[' -f frames/f_0704.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 705
++ '[' -f frames/f_0705.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 706
++ '[' -f frames/f_0706.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 707
++ '[' -f frames/f_0707.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 708
++ '[' -f frames/f_0708.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 709
++ '[' -f frames/f_0709.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 710
++ '[' -f frames/f_0710.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 711
++ '[' -f frames/f_0711.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 712
++ '[' -f frames/f_0712.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 713
++ '[' -f frames/f_0713.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 714
++ '[' -f frames/f_0714.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 715
++ '[' -f frames/f_0715.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 716
++ '[' -f frames/f_0716.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 717
++ '[' -f frames/f_0717.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 718
++ '[' -f frames/f_0718.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 719
++ '[' -f frames/f_0719.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 720
++ '[' -f frames/f_0720.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 721
++ '[' -f frames/f_0721.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 722
++ '[' -f frames/f_0722.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 723
++ '[' -f frames/f_0723.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 724
++ '[' -f frames/f_0724.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 725
++ '[' -f frames/f_0725.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 726
++ '[' -f frames/f_0726.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 727
++ '[' -f frames/f_0727.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 728
++ '[' -f frames/f_0728.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 729
++ '[' -f frames/f_0729.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 730
++ '[' -f frames/f_0730.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 731
++ '[' -f frames/f_0731.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 732
++ '[' -f frames/f_0732.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 733
++ '[' -f frames/f_0733.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 734
++ '[' -f frames/f_0734.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 735
++ '[' -f frames/f_0735.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 736
++ '[' -f frames/f_0736.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 737
++ '[' -f frames/f_0737.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 738
++ '[' -f frames/f_0738.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 739
++ '[' -f frames/f_0739.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 740
++ '[' -f frames/f_0740.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 741
++ '[' -f frames/f_0741.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 742
++ '[' -f frames/f_0742.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 743
++ '[' -f frames/f_0743.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 744
++ '[' -f frames/f_0744.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 745
++ '[' -f frames/f_0745.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 746
++ '[' -f frames/f_0746.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 747
++ '[' -f frames/f_0747.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 748
++ '[' -f frames/f_0748.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 749
++ '[' -f frames/f_0749.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 750
++ '[' -f frames/f_0750.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 751
++ '[' -f frames/f_0751.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 752
++ '[' -f frames/f_0752.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 753
++ '[' -f frames/f_0753.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 754
++ '[' -f frames/f_0754.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 755
++ '[' -f frames/f_0755.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 756
++ '[' -f frames/f_0756.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 757
++ '[' -f frames/f_0757.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 758
++ '[' -f frames/f_0758.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 759
++ '[' -f frames/f_0759.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 760
++ '[' -f frames/f_0760.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 761
++ '[' -f frames/f_0761.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 762
++ '[' -f frames/f_0762.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 763
++ '[' -f frames/f_0763.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 764
++ '[' -f frames/f_0764.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 765
++ '[' -f frames/f_0765.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 766
++ '[' -f frames/f_0766.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 767
++ '[' -f frames/f_0767.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 768
++ '[' -f frames/f_0768.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 769
++ '[' -f frames/f_0769.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 770
++ '[' -f frames/f_0770.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 771
++ '[' -f frames/f_0771.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 772
++ '[' -f frames/f_0772.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 773
++ '[' -f frames/f_0773.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 774
++ '[' -f frames/f_0774.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 775
++ '[' -f frames/f_0775.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 776
++ '[' -f frames/f_0776.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 777
++ '[' -f frames/f_0777.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 778
++ '[' -f frames/f_0778.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 779
++ '[' -f frames/f_0779.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 780
++ '[' -f frames/f_0780.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 781
++ '[' -f frames/f_0781.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 782
++ '[' -f frames/f_0782.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 783
++ '[' -f frames/f_0783.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 784
++ '[' -f frames/f_0784.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 785
++ '[' -f frames/f_0785.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 786
++ '[' -f frames/f_0786.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 787
++ '[' -f frames/f_0787.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 788
++ '[' -f frames/f_0788.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 789
++ '[' -f frames/f_0789.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 790
++ '[' -f frames/f_0790.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 791
++ '[' -f frames/f_0791.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 792
++ '[' -f frames/f_0792.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 793
++ '[' -f frames/f_0793.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 794
++ '[' -f frames/f_0794.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 795
++ '[' -f frames/f_0795.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 796
++ '[' -f frames/f_0796.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 797
++ '[' -f frames/f_0797.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 798
++ '[' -f frames/f_0798.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 799
++ '[' -f frames/f_0799.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 800
++ '[' -f frames/f_0800.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 801
++ '[' -f frames/f_0801.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 802
++ '[' -f frames/f_0802.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 803
++ '[' -f frames/f_0803.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 804
++ '[' -f frames/f_0804.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 805
++ '[' -f frames/f_0805.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 806
++ '[' -f frames/f_0806.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 807
++ '[' -f frames/f_0807.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 808
++ '[' -f frames/f_0808.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 809
++ '[' -f frames/f_0809.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 810
++ '[' -f frames/f_0810.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 811
++ '[' -f frames/f_0811.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 812
++ '[' -f frames/f_0812.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 813
++ '[' -f frames/f_0813.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 814
++ '[' -f frames/f_0814.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 815
++ '[' -f frames/f_0815.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 816
++ '[' -f frames/f_0816.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 817
++ '[' -f frames/f_0817.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 818
++ '[' -f frames/f_0818.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 819
++ '[' -f frames/f_0819.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 820
++ '[' -f frames/f_0820.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 821
++ '[' -f frames/f_0821.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 822
++ '[' -f frames/f_0822.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 823
++ '[' -f frames/f_0823.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 824
++ '[' -f frames/f_0824.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 825
++ '[' -f frames/f_0825.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 826
++ '[' -f frames/f_0826.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 827
++ '[' -f frames/f_0827.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 828
++ '[' -f frames/f_0828.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 829
++ '[' -f frames/f_0829.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 830
++ '[' -f frames/f_0830.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 831
++ '[' -f frames/f_0831.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 832
++ '[' -f frames/f_0832.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 833
++ '[' -f frames/f_0833.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 834
++ '[' -f frames/f_0834.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 835
++ '[' -f frames/f_0835.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 836
++ '[' -f frames/f_0836.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 837
++ '[' -f frames/f_0837.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 838
++ '[' -f frames/f_0838.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 839
++ '[' -f frames/f_0839.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 840
++ '[' -f frames/f_0840.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 841
++ '[' -f frames/f_0841.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 842
++ '[' -f frames/f_0842.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 843
++ '[' -f frames/f_0843.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 844
++ '[' -f frames/f_0844.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 845
++ '[' -f frames/f_0845.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 846
++ '[' -f frames/f_0846.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 847
++ '[' -f frames/f_0847.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 848
++ '[' -f frames/f_0848.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 849
++ '[' -f frames/f_0849.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 850
++ '[' -f frames/f_0850.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 851
++ '[' -f frames/f_0851.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 852
++ '[' -f frames/f_0852.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 853
++ '[' -f frames/f_0853.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 854
++ '[' -f frames/f_0854.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 855
++ '[' -f frames/f_0855.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 856
++ '[' -f frames/f_0856.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 857
++ '[' -f frames/f_0857.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 858
++ '[' -f frames/f_0858.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 859
++ '[' -f frames/f_0859.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 860
++ '[' -f frames/f_0860.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 861
++ '[' -f frames/f_0861.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 862
++ '[' -f frames/f_0862.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 863
++ '[' -f frames/f_0863.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 864
++ '[' -f frames/f_0864.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 865
++ '[' -f frames/f_0865.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 866
++ '[' -f frames/f_0866.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 867
++ '[' -f frames/f_0867.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 868
++ '[' -f frames/f_0868.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 869
++ '[' -f frames/f_0869.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 870
++ '[' -f frames/f_0870.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 871
++ '[' -f frames/f_0871.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 872
++ '[' -f frames/f_0872.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 873
++ '[' -f frames/f_0873.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 874
++ '[' -f frames/f_0874.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 875
++ '[' -f frames/f_0875.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 876
++ '[' -f frames/f_0876.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 877
++ '[' -f frames/f_0877.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 878
++ '[' -f frames/f_0878.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 879
++ '[' -f frames/f_0879.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 880
++ '[' -f frames/f_0880.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 881
++ '[' -f frames/f_0881.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 882
++ '[' -f frames/f_0882.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 883
++ '[' -f frames/f_0883.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 884
++ '[' -f frames/f_0884.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 885
++ '[' -f frames/f_0885.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 886
++ '[' -f frames/f_0886.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 887
++ '[' -f frames/f_0887.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 888
++ '[' -f frames/f_0888.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 889
++ '[' -f frames/f_0889.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 890
++ '[' -f frames/f_0890.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 891
++ '[' -f frames/f_0891.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 892
++ '[' -f frames/f_0892.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 893
++ '[' -f frames/f_0893.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 894
++ '[' -f frames/f_0894.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 895
++ '[' -f frames/f_0895.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 896
++ '[' -f frames/f_0896.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 897
++ '[' -f frames/f_0897.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 898
++ '[' -f frames/f_0898.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 899
++ '[' -f frames/f_0899.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 900
++ '[' -f frames/f_0900.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 901
++ '[' -f frames/f_0901.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 902
++ '[' -f frames/f_0902.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 903
++ '[' -f frames/f_0903.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 904
++ '[' -f frames/f_0904.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 905
++ '[' -f frames/f_0905.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 906
++ '[' -f frames/f_0906.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 907
++ '[' -f frames/f_0907.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 908
++ '[' -f frames/f_0908.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 909
++ '[' -f frames/f_0909.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 910
++ '[' -f frames/f_0910.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 911
++ '[' -f frames/f_0911.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 912
++ '[' -f frames/f_0912.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 913
++ '[' -f frames/f_0913.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 914
++ '[' -f frames/f_0914.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 915
++ '[' -f frames/f_0915.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 916
++ '[' -f frames/f_0916.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 917
++ '[' -f frames/f_0917.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 918
++ '[' -f frames/f_0918.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 919
++ '[' -f frames/f_0919.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 920
++ '[' -f frames/f_0920.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 921
++ '[' -f frames/f_0921.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 922
++ '[' -f frames/f_0922.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 923
++ '[' -f frames/f_0923.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 924
++ '[' -f frames/f_0924.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 925
++ '[' -f frames/f_0925.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 926
++ '[' -f frames/f_0926.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 927
++ '[' -f frames/f_0927.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 928
++ '[' -f frames/f_0928.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 929
++ '[' -f frames/f_0929.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 930
++ '[' -f frames/f_0930.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 931
++ '[' -f frames/f_0931.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 932
++ '[' -f frames/f_0932.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 933
++ '[' -f frames/f_0933.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 934
++ '[' -f frames/f_0934.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 935
++ '[' -f frames/f_0935.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 936
++ '[' -f frames/f_0936.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 937
++ '[' -f frames/f_0937.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 938
++ '[' -f frames/f_0938.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 939
++ '[' -f frames/f_0939.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 940
++ '[' -f frames/f_0940.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 941
++ '[' -f frames/f_0941.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 942
++ '[' -f frames/f_0942.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 943
++ '[' -f frames/f_0943.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 944
++ '[' -f frames/f_0944.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 945
++ '[' -f frames/f_0945.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 946
++ '[' -f frames/f_0946.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 947
++ '[' -f frames/f_0947.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 948
++ '[' -f frames/f_0948.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 949
++ '[' -f frames/f_0949.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 950
++ '[' -f frames/f_0950.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 951
++ '[' -f frames/f_0951.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 952
++ '[' -f frames/f_0952.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 953
++ '[' -f frames/f_0953.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 954
++ '[' -f frames/f_0954.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 955
++ '[' -f frames/f_0955.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 956
++ '[' -f frames/f_0956.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 957
++ '[' -f frames/f_0957.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 958
++ '[' -f frames/f_0958.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 959
++ '[' -f frames/f_0959.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 960
++ '[' -f frames/f_0960.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 961
++ '[' -f frames/f_0961.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 962
++ '[' -f frames/f_0962.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 963
++ '[' -f frames/f_0963.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 964
++ '[' -f frames/f_0964.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 965
++ '[' -f frames/f_0965.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 966
++ '[' -f frames/f_0966.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 967
++ '[' -f frames/f_0967.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 968
++ '[' -f frames/f_0968.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 969
++ '[' -f frames/f_0969.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 970
++ '[' -f frames/f_0970.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 971
++ '[' -f frames/f_0971.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 972
++ '[' -f frames/f_0972.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 973
++ '[' -f frames/f_0973.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 974
++ '[' -f frames/f_0974.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 975
++ '[' -f frames/f_0975.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 976
++ '[' -f frames/f_0976.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 977
++ '[' -f frames/f_0977.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 978
++ '[' -f frames/f_0978.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 979
++ '[' -f frames/f_0979.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 980
++ '[' -f frames/f_0980.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 981
++ '[' -f frames/f_0981.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 982
++ '[' -f frames/f_0982.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 983
++ '[' -f frames/f_0983.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 984
++ '[' -f frames/f_0984.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 985
++ '[' -f frames/f_0985.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 986
++ '[' -f frames/f_0986.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 987
++ '[' -f frames/f_0987.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 988
++ '[' -f frames/f_0988.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 989
++ '[' -f frames/f_0989.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 990
++ '[' -f frames/f_0990.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 991
++ '[' -f frames/f_0991.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 992
++ '[' -f frames/f_0992.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 993
++ '[' -f frames/f_0993.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 994
++ '[' -f frames/f_0994.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 995
++ '[' -f frames/f_0995.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 996
++ '[' -f frames/f_0996.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 997
++ '[' -f frames/f_0997.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 998
++ '[' -f frames/f_0998.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 999
++ '[' -f frames/f_0999.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1000
++ '[' -f frames/f_1000.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1001
++ '[' -f frames/f_1001.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1002
++ '[' -f frames/f_1002.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1003
++ '[' -f frames/f_1003.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1004
++ '[' -f frames/f_1004.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1005
++ '[' -f frames/f_1005.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1006
++ '[' -f frames/f_1006.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1007
++ '[' -f frames/f_1007.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1008
++ '[' -f frames/f_1008.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1009
++ '[' -f frames/f_1009.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1010
++ '[' -f frames/f_1010.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1011
++ '[' -f frames/f_1011.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1012
++ '[' -f frames/f_1012.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1013
++ '[' -f frames/f_1013.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1014
++ '[' -f frames/f_1014.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1015
++ '[' -f frames/f_1015.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1016
++ '[' -f frames/f_1016.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1017
++ '[' -f frames/f_1017.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1018
++ '[' -f frames/f_1018.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1019
++ '[' -f frames/f_1019.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1020
++ '[' -f frames/f_1020.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1021
++ '[' -f frames/f_1021.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1022
++ '[' -f frames/f_1022.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1023
++ '[' -f frames/f_1023.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1024
++ '[' -f frames/f_1024.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1025
++ '[' -f frames/f_1025.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1026
++ '[' -f frames/f_1026.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1027
++ '[' -f frames/f_1027.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1028
++ '[' -f frames/f_1028.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1029
++ '[' -f frames/f_1029.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1030
++ '[' -f frames/f_1030.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1031
++ '[' -f frames/f_1031.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1032
++ '[' -f frames/f_1032.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1033
++ '[' -f frames/f_1033.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1034
++ '[' -f frames/f_1034.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1035
++ '[' -f frames/f_1035.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1036
++ '[' -f frames/f_1036.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1037
++ '[' -f frames/f_1037.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1038
++ '[' -f frames/f_1038.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1039
++ '[' -f frames/f_1039.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1040
++ '[' -f frames/f_1040.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1041
++ '[' -f frames/f_1041.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1042
++ '[' -f frames/f_1042.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1043
++ '[' -f frames/f_1043.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1044
++ '[' -f frames/f_1044.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1045
++ '[' -f frames/f_1045.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1046
++ '[' -f frames/f_1046.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1047
++ '[' -f frames/f_1047.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1048
++ '[' -f frames/f_1048.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1049
++ '[' -f frames/f_1049.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1050
++ '[' -f frames/f_1050.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1051
++ '[' -f frames/f_1051.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1052
++ '[' -f frames/f_1052.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1053
++ '[' -f frames/f_1053.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1054
++ '[' -f frames/f_1054.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1055
++ '[' -f frames/f_1055.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1056
++ '[' -f frames/f_1056.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1057
++ '[' -f frames/f_1057.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1058
++ '[' -f frames/f_1058.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1059
++ '[' -f frames/f_1059.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1060
++ '[' -f frames/f_1060.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1061
++ '[' -f frames/f_1061.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1062
++ '[' -f frames/f_1062.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1063
++ '[' -f frames/f_1063.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1064
++ '[' -f frames/f_1064.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1065
++ '[' -f frames/f_1065.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1066
++ '[' -f frames/f_1066.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1067
++ '[' -f frames/f_1067.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1068
++ '[' -f frames/f_1068.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1069
++ '[' -f frames/f_1069.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1070
++ '[' -f frames/f_1070.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1071
++ '[' -f frames/f_1071.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1072
++ '[' -f frames/f_1072.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1073
++ '[' -f frames/f_1073.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1074
++ '[' -f frames/f_1074.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1075
++ '[' -f frames/f_1075.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1076
++ '[' -f frames/f_1076.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1077
++ '[' -f frames/f_1077.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1078
++ '[' -f frames/f_1078.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1079
++ '[' -f frames/f_1079.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1080
++ '[' -f frames/f_1080.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1081
++ '[' -f frames/f_1081.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1082
++ '[' -f frames/f_1082.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1083
++ '[' -f frames/f_1083.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1084
++ '[' -f frames/f_1084.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1085
++ '[' -f frames/f_1085.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1086
++ '[' -f frames/f_1086.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1087
++ '[' -f frames/f_1087.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1088
++ '[' -f frames/f_1088.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1089
++ '[' -f frames/f_1089.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1090
++ '[' -f frames/f_1090.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1091
++ '[' -f frames/f_1091.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1092
++ '[' -f frames/f_1092.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1093
++ '[' -f frames/f_1093.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1094
++ '[' -f frames/f_1094.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1095
++ '[' -f frames/f_1095.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1096
++ '[' -f frames/f_1096.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1097
++ '[' -f frames/f_1097.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1098
++ '[' -f frames/f_1098.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1099
++ '[' -f frames/f_1099.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1100
++ '[' -f frames/f_1100.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1101
++ '[' -f frames/f_1101.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1102
++ '[' -f frames/f_1102.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1103
++ '[' -f frames/f_1103.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1104
++ '[' -f frames/f_1104.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1105
++ '[' -f frames/f_1105.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1106
++ '[' -f frames/f_1106.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1107
++ '[' -f frames/f_1107.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1108
++ '[' -f frames/f_1108.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1109
++ '[' -f frames/f_1109.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1110
++ '[' -f frames/f_1110.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1111
++ '[' -f frames/f_1111.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1112
++ '[' -f frames/f_1112.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1113
++ '[' -f frames/f_1113.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1114
++ '[' -f frames/f_1114.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1115
++ '[' -f frames/f_1115.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1116
++ '[' -f frames/f_1116.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1117
++ '[' -f frames/f_1117.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1118
++ '[' -f frames/f_1118.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1119
++ '[' -f frames/f_1119.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1120
++ '[' -f frames/f_1120.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1121
++ '[' -f frames/f_1121.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1122
++ '[' -f frames/f_1122.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1123
++ '[' -f frames/f_1123.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1124
++ '[' -f frames/f_1124.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1125
++ '[' -f frames/f_1125.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1126
++ '[' -f frames/f_1126.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1127
++ '[' -f frames/f_1127.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1128
++ '[' -f frames/f_1128.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1129
++ '[' -f frames/f_1129.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1130
++ '[' -f frames/f_1130.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1131
++ '[' -f frames/f_1131.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1132
++ '[' -f frames/f_1132.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1133
++ '[' -f frames/f_1133.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1134
++ '[' -f frames/f_1134.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1135
++ '[' -f frames/f_1135.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1136
++ '[' -f frames/f_1136.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1137
++ '[' -f frames/f_1137.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1138
++ '[' -f frames/f_1138.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1139
++ '[' -f frames/f_1139.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1140
++ '[' -f frames/f_1140.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1141
++ '[' -f frames/f_1141.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1142
++ '[' -f frames/f_1142.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1143
++ '[' -f frames/f_1143.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1144
++ '[' -f frames/f_1144.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1145
++ '[' -f frames/f_1145.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1146
++ '[' -f frames/f_1146.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1147
++ '[' -f frames/f_1147.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1148
++ '[' -f frames/f_1148.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1149
++ '[' -f frames/f_1149.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1150
++ '[' -f frames/f_1150.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1151
++ '[' -f frames/f_1151.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1152
++ '[' -f frames/f_1152.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1153
++ '[' -f frames/f_1153.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1154
++ '[' -f frames/f_1154.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1155
++ '[' -f frames/f_1155.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1156
++ '[' -f frames/f_1156.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1157
++ '[' -f frames/f_1157.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1158
++ '[' -f frames/f_1158.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1159
++ '[' -f frames/f_1159.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1160
++ '[' -f frames/f_1160.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1161
++ '[' -f frames/f_1161.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1162
++ '[' -f frames/f_1162.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1163
++ '[' -f frames/f_1163.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1164
++ '[' -f frames/f_1164.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1165
++ '[' -f frames/f_1165.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1166
++ '[' -f frames/f_1166.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1167
++ '[' -f frames/f_1167.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1168
++ '[' -f frames/f_1168.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1169
++ '[' -f frames/f_1169.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1170
++ '[' -f frames/f_1170.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1171
++ '[' -f frames/f_1171.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1172
++ '[' -f frames/f_1172.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1173
++ '[' -f frames/f_1173.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1174
++ '[' -f frames/f_1174.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1175
++ '[' -f frames/f_1175.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1176
++ '[' -f frames/f_1176.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1177
++ '[' -f frames/f_1177.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1178
++ '[' -f frames/f_1178.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1179
++ '[' -f frames/f_1179.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1180
++ '[' -f frames/f_1180.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1181
++ '[' -f frames/f_1181.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1182
++ '[' -f frames/f_1182.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1183
++ '[' -f frames/f_1183.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1184
++ '[' -f frames/f_1184.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1185
++ '[' -f frames/f_1185.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1186
++ '[' -f frames/f_1186.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1187
++ '[' -f frames/f_1187.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1188
++ '[' -f frames/f_1188.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1189
++ '[' -f frames/f_1189.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1190
++ '[' -f frames/f_1190.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1191
++ '[' -f frames/f_1191.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1192
++ '[' -f frames/f_1192.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1193
++ '[' -f frames/f_1193.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1194
++ '[' -f frames/f_1194.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1195
++ '[' -f frames/f_1195.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1196
++ '[' -f frames/f_1196.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1197
++ '[' -f frames/f_1197.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1198
++ '[' -f frames/f_1198.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1199
++ '[' -f frames/f_1199.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1200
++ '[' -f frames/f_1200.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1201
++ '[' -f frames/f_1201.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1202
++ '[' -f frames/f_1202.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1203
++ '[' -f frames/f_1203.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1204
++ '[' -f frames/f_1204.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1205
++ '[' -f frames/f_1205.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1206
++ '[' -f frames/f_1206.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1207
++ '[' -f frames/f_1207.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1208
++ '[' -f frames/f_1208.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1209
++ '[' -f frames/f_1209.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1210
++ '[' -f frames/f_1210.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1211
++ '[' -f frames/f_1211.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1212
++ '[' -f frames/f_1212.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1213
++ '[' -f frames/f_1213.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1214
++ '[' -f frames/f_1214.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1215
++ '[' -f frames/f_1215.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1216
++ '[' -f frames/f_1216.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1217
++ '[' -f frames/f_1217.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1218
++ '[' -f frames/f_1218.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1219
++ '[' -f frames/f_1219.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1220
++ '[' -f frames/f_1220.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1221
++ '[' -f frames/f_1221.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1222
++ '[' -f frames/f_1222.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1223
++ '[' -f frames/f_1223.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1224
++ '[' -f frames/f_1224.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1225
++ '[' -f frames/f_1225.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1226
++ '[' -f frames/f_1226.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1227
++ '[' -f frames/f_1227.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1228
++ '[' -f frames/f_1228.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1229
++ '[' -f frames/f_1229.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1230
++ '[' -f frames/f_1230.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1231
++ '[' -f frames/f_1231.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1232
++ '[' -f frames/f_1232.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1233
++ '[' -f frames/f_1233.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1234
++ '[' -f frames/f_1234.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1235
++ '[' -f frames/f_1235.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1236
++ '[' -f frames/f_1236.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1237
++ '[' -f frames/f_1237.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1238
++ '[' -f frames/f_1238.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1239
++ '[' -f frames/f_1239.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1240
++ '[' -f frames/f_1240.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1241
++ '[' -f frames/f_1241.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1242
++ '[' -f frames/f_1242.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1243
++ '[' -f frames/f_1243.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1244
++ '[' -f frames/f_1244.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1245
++ '[' -f frames/f_1245.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1246
++ '[' -f frames/f_1246.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1247
++ '[' -f frames/f_1247.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1248
++ '[' -f frames/f_1248.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1249
++ '[' -f frames/f_1249.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1250
++ '[' -f frames/f_1250.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1251
++ '[' -f frames/f_1251.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1252
++ '[' -f frames/f_1252.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1253
++ '[' -f frames/f_1253.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1254
++ '[' -f frames/f_1254.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1255
++ '[' -f frames/f_1255.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1256
++ '[' -f frames/f_1256.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1257
++ '[' -f frames/f_1257.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1258
++ '[' -f frames/f_1258.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1259
++ '[' -f frames/f_1259.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1260
++ '[' -f frames/f_1260.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1261
++ '[' -f frames/f_1261.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1262
++ '[' -f frames/f_1262.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1263
++ '[' -f frames/f_1263.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1264
++ '[' -f frames/f_1264.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1265
++ '[' -f frames/f_1265.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1266
++ '[' -f frames/f_1266.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1267
++ '[' -f frames/f_1267.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1268
++ '[' -f frames/f_1268.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1269
++ '[' -f frames/f_1269.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1270
++ '[' -f frames/f_1270.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1271
++ '[' -f frames/f_1271.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1272
++ '[' -f frames/f_1272.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1273
++ '[' -f frames/f_1273.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1274
++ '[' -f frames/f_1274.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1275
++ '[' -f frames/f_1275.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1276
++ '[' -f frames/f_1276.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1277
++ '[' -f frames/f_1277.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1278
++ '[' -f frames/f_1278.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1279
++ '[' -f frames/f_1279.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1280
++ '[' -f frames/f_1280.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1281
++ '[' -f frames/f_1281.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1282
++ '[' -f frames/f_1282.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1283
++ '[' -f frames/f_1283.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1284
++ '[' -f frames/f_1284.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1285
++ '[' -f frames/f_1285.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1286
++ '[' -f frames/f_1286.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1287
++ '[' -f frames/f_1287.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1288
++ '[' -f frames/f_1288.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1289
++ '[' -f frames/f_1289.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1290
++ '[' -f frames/f_1290.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1291
++ '[' -f frames/f_1291.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1292
++ '[' -f frames/f_1292.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1293
++ '[' -f frames/f_1293.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1294
++ '[' -f frames/f_1294.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1295
++ '[' -f frames/f_1295.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1296
++ '[' -f frames/f_1296.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1297
++ '[' -f frames/f_1297.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1298
++ '[' -f frames/f_1298.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1299
++ '[' -f frames/f_1299.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1300
++ '[' -f frames/f_1300.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1301
++ '[' -f frames/f_1301.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1302
++ '[' -f frames/f_1302.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1303
++ '[' -f frames/f_1303.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1304
++ '[' -f frames/f_1304.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1305
++ '[' -f frames/f_1305.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1306
++ '[' -f frames/f_1306.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1307
++ '[' -f frames/f_1307.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1308
++ '[' -f frames/f_1308.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1309
++ '[' -f frames/f_1309.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1310
++ '[' -f frames/f_1310.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1311
++ '[' -f frames/f_1311.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1312
++ '[' -f frames/f_1312.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1313
++ '[' -f frames/f_1313.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1314
++ '[' -f frames/f_1314.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1315
++ '[' -f frames/f_1315.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1316
++ '[' -f frames/f_1316.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1317
++ '[' -f frames/f_1317.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1318
++ '[' -f frames/f_1318.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1319
++ '[' -f frames/f_1319.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1320
++ '[' -f frames/f_1320.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1321
++ '[' -f frames/f_1321.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1322
++ '[' -f frames/f_1322.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1323
++ '[' -f frames/f_1323.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1324
++ '[' -f frames/f_1324.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1325
++ '[' -f frames/f_1325.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1326
++ '[' -f frames/f_1326.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1327
++ '[' -f frames/f_1327.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1328
++ '[' -f frames/f_1328.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1329
++ '[' -f frames/f_1329.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1330
++ '[' -f frames/f_1330.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1331
++ '[' -f frames/f_1331.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1332
++ '[' -f frames/f_1332.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1333
++ '[' -f frames/f_1333.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1334
++ '[' -f frames/f_1334.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1335
++ '[' -f frames/f_1335.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1336
++ '[' -f frames/f_1336.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1337
++ '[' -f frames/f_1337.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1338
++ '[' -f frames/f_1338.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1339
++ '[' -f frames/f_1339.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1340
++ '[' -f frames/f_1340.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1341
++ '[' -f frames/f_1341.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1342
++ '[' -f frames/f_1342.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1343
++ '[' -f frames/f_1343.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1344
++ '[' -f frames/f_1344.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1345
++ '[' -f frames/f_1345.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1346
++ '[' -f frames/f_1346.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1347
++ '[' -f frames/f_1347.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1348
++ '[' -f frames/f_1348.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1349
++ '[' -f frames/f_1349.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1350
++ '[' -f frames/f_1350.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1351
++ '[' -f frames/f_1351.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1352
++ '[' -f frames/f_1352.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1353
++ '[' -f frames/f_1353.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1354
++ '[' -f frames/f_1354.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1355
++ '[' -f frames/f_1355.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1356
++ '[' -f frames/f_1356.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1357
++ '[' -f frames/f_1357.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1358
++ '[' -f frames/f_1358.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1359
++ '[' -f frames/f_1359.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1360
++ '[' -f frames/f_1360.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1361
++ '[' -f frames/f_1361.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1362
++ '[' -f frames/f_1362.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1363
++ '[' -f frames/f_1363.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1364
++ '[' -f frames/f_1364.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1365
++ '[' -f frames/f_1365.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1366
++ '[' -f frames/f_1366.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1367
++ '[' -f frames/f_1367.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1368
++ '[' -f frames/f_1368.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1369
++ '[' -f frames/f_1369.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1370
++ '[' -f frames/f_1370.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1371
++ '[' -f frames/f_1371.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1372
++ '[' -f frames/f_1372.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1373
++ '[' -f frames/f_1373.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1374
++ '[' -f frames/f_1374.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1375
++ '[' -f frames/f_1375.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1376
++ '[' -f frames/f_1376.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1377
++ '[' -f frames/f_1377.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1378
++ '[' -f frames/f_1378.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1379
++ '[' -f frames/f_1379.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1380
++ '[' -f frames/f_1380.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1381
++ '[' -f frames/f_1381.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1382
++ '[' -f frames/f_1382.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1383
++ '[' -f frames/f_1383.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1384
++ '[' -f frames/f_1384.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1385
++ '[' -f frames/f_1385.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1386
++ '[' -f frames/f_1386.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1387
++ '[' -f frames/f_1387.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1388
++ '[' -f frames/f_1388.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1389
++ '[' -f frames/f_1389.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1390
++ '[' -f frames/f_1390.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1391
++ '[' -f frames/f_1391.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1392
++ '[' -f frames/f_1392.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1393
++ '[' -f frames/f_1393.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1394
++ '[' -f frames/f_1394.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1395
++ '[' -f frames/f_1395.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1396
++ '[' -f frames/f_1396.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1397
++ '[' -f frames/f_1397.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1398
++ '[' -f frames/f_1398.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1399
++ '[' -f frames/f_1399.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1400
++ '[' -f frames/f_1400.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1401
++ '[' -f frames/f_1401.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1402
++ '[' -f frames/f_1402.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1403
++ '[' -f frames/f_1403.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1404
++ '[' -f frames/f_1404.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1405
++ '[' -f frames/f_1405.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1406
++ '[' -f frames/f_1406.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1407
++ '[' -f frames/f_1407.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1408
++ '[' -f frames/f_1408.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1409
++ '[' -f frames/f_1409.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1410
++ '[' -f frames/f_1410.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1411
++ '[' -f frames/f_1411.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1412
++ '[' -f frames/f_1412.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1413
++ '[' -f frames/f_1413.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1414
++ '[' -f frames/f_1414.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1415
++ '[' -f frames/f_1415.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1416
++ '[' -f frames/f_1416.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1417
++ '[' -f frames/f_1417.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1418
++ '[' -f frames/f_1418.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1419
++ '[' -f frames/f_1419.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1420
++ '[' -f frames/f_1420.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1421
++ '[' -f frames/f_1421.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1422
++ '[' -f frames/f_1422.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1423
++ '[' -f frames/f_1423.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1424
++ '[' -f frames/f_1424.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1425
++ '[' -f frames/f_1425.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1426
++ '[' -f frames/f_1426.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1427
++ '[' -f frames/f_1427.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1428
++ '[' -f frames/f_1428.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1429
++ '[' -f frames/f_1429.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1430
++ '[' -f frames/f_1430.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1431
++ '[' -f frames/f_1431.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1432
++ '[' -f frames/f_1432.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1433
++ '[' -f frames/f_1433.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1434
++ '[' -f frames/f_1434.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1435
++ '[' -f frames/f_1435.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1436
++ '[' -f frames/f_1436.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1437
++ '[' -f frames/f_1437.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1438
++ '[' -f frames/f_1438.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1439
++ '[' -f frames/f_1439.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1440
++ '[' -f frames/f_1440.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1441
++ '[' -f frames/f_1441.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1442
++ '[' -f frames/f_1442.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1443
++ '[' -f frames/f_1443.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1444
++ '[' -f frames/f_1444.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1445
++ '[' -f frames/f_1445.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1446
++ '[' -f frames/f_1446.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1447
++ '[' -f frames/f_1447.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1448
++ '[' -f frames/f_1448.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1449
++ '[' -f frames/f_1449.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1450
++ '[' -f frames/f_1450.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1451
++ '[' -f frames/f_1451.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1452
++ '[' -f frames/f_1452.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1453
++ '[' -f frames/f_1453.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1454
++ '[' -f frames/f_1454.jpg ']'
++ for i in $(seq 1 1455)
+++ printf %04d 1455
++ '[' -f frames/f_1455.jpg ']'
++ python reel_cooker/overlay_cooker.py en frames cooker_out/Pressure_Cooker_EN.mp4
++ wait
++ python reel_cooker/overlay_cooker.py hi frames cooker_out/Pressure_Cooker_HI.mp4
+missing 1456 using 1455
+missing 1456 using 1455
+done cooker_out/Pressure_Cooker_EN.mp4
+done cooker_out/Pressure_Cooker_HI.mp4
++ python reel_cooker/overlay_cooker.py en frames cooker_out 1085,1090,1098,1200,1300
++ ls -la cooker_out
+total 53636
+drwxr-xr-x  2 runner runner     4096 Dec 16 11:25 .
+drwxr-xr-x 35 runner runner     4096 Dec 16 11:22 ..
+-rw-r--r--  1 runner runner 27124700 Dec 16 11:25 Pressure_Cooker_EN.mp4
+-rw-r--r--  1 runner runner 27334693 Dec 16 11:25 Pressure_Cooker_HI.mp4
+-rw-r--r--  1 runner runner   131656 Dec 16 11:25 log.txt
+-rw-r--r--  1 runner runner    65156 Dec 16 11:25 o_en_1085.jpg
+-rw-r--r--  1 runner runner    65122 Dec 16 11:25 o_en_1090.jpg
+-rw-r--r--  1 runner runner    63745 Dec 16 11:25 o_en_1098.jpg
+-rw-r--r--  1 runner runner    61372 Dec 16 11:25 o_en_1200.jpg
+-rw-r--r--  1 runner runner    55226 Dec 16 11:25 o_en_1300.jpg
++ rm -f video_en.mp4 video_hi.mp4
++ git config user.name bot
++ git config user.email bot@x
++ git checkout -B cooker-out
+Switched to a new branch 'cooker-out'
++ git add -f cooker_out
