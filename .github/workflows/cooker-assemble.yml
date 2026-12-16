@@ -14,7 +14,7 @@ jobs:
       - run: |
           mkdir -p cooker_out; exec > cooker_out/log.txt 2>&1; set +e; set -x
           sudo apt-get -qq update; sudo apt-get -qq install -y ffmpeg; pip install -q pillow numpy
-          python reel_cooker/music_cooker.py; ls frames | wc -l; df -h . | tail -1
+          python reel_cooker/music_cooker.py; ls frames | wc -l; for i in $(seq 1 1455); do [ -f frames/f_$(printf %04d $i).jpg ] || echo MISSINGFRAME $i; done; df -h . | tail -1
           python reel_cooker/overlay_cooker.py en frames cooker_out/Pressure_Cooker_EN.mp4
           python reel_cooker/overlay_cooker.py hi frames cooker_out/Pressure_Cooker_HI.mp4
           ls -la cooker_out; rm -f video_*.mp4

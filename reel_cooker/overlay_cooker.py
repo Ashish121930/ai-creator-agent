@@ -69,8 +69,13 @@ VIG = vignette().point(lambda v: min(255, v + 150)); BLACK = Image.new("RGB", (W
 GT = Image.new("L", (1, 520)); [GT.putpixel((0, y), int(140 * (1 - y / 520))) for y in range(520)]; GT = GT.resize((W, 520))
 GB = Image.new("L", (1, 760)); [GB.putpixel((0, y), int(185 * (y / 760) ** 1.4)) for y in range(760)]; GB = GB.resize((W, 760))
 GTL = Image.merge("RGBA", [Image.new("L", (W, 520), 0)] * 3 + [GT]); GBL = Image.merge("RGBA", [Image.new("L", (W, 760), 0)] * 3 + [GB])
+def pick(f):
+    g = f
+    while g > 0 and not os.path.exists(os.path.join(FR, f"f_{g:04d}.jpg")): g -= 1
+    if g != f: print("missing", f, "using", g, flush=True)
+    return os.path.join(FR, f"f_{g:04d}.jpg")
 def frame(f):
-    t = (f - 1) / FPS; base = Image.open(os.path.join(FR, f"f_{f:04d}.jpg")).convert("RGB"); base = Image.composite(base, BLACK, VIG)
+    t = (f - 1) / FPS; base = Image.open(pick(f)).convert("RGB"); base = Image.composite(base, BLACK, VIG)
     img = base.convert("RGBA"); img.alpha_composite(GTL, (0, 0)); img.alpha_composite(GBL, (0, H - 760))
     chip(img, t, .15, B[1] - .1, T["c1"], "#E8453C", 290, "#FFFFFF", 64)
     chip(img, t, B[1] + .1, B[2] - .1, T["c2"], "#FFFFFF", 290, "#111111", 50)
@@ -99,7 +104,7 @@ if STILLS:
     for f in [int(x) for x in STILLS.split(",")]:
         if os.path.exists(os.path.join(FR, f"f_{f:04d}.jpg")): frame(f).resize((540, 960)).save(os.path.join(OUT, f"o_{LANG}_{f:04d}.jpg"), quality=88)
     sys.exit(0)
-n = len([x for x in os.listdir(FR) if x.endswith(".jpg")])
+n = TL["total"] and int(round(TL["total"] * FPS))
 p = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-", "-c:v", "libx264", "-preset", "slow", "-crf", "19", "-pix_fmt", "yuv420p", f"video_{LANG}.mp4"], stdin=subprocess.PIPE)
 for f in range(1, n + 1): p.stdin.write(frame(f).tobytes())
 p.stdin.close(); p.wait()
