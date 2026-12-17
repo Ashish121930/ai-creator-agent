@@ -1,144 +1,157 @@
-# 🕵️ News Hunter — 2026-12-16 20:25 UTC
+# 🕵️ News Hunter — 2026-12-17 17:20 UTC
 
-1203 headlines from 626 outlets, grouped into 912 stories. Score = how many outlets carry it + freshness + fit for a Lex case. **Check every fact in the original source before scripting.**
+1187 headlines from 657 outlets, grouped into 900 stories. Score = how many outlets carry it + freshness + fit for a Lex case. **Check every fact in the original source before scripting.**
 
-## 1. The $102 Billion Meltdown at Nvidia
-**Score 54.7** · type: company_story · 18 outlets · newest 0.1h ago
-- **Hook:** Nvidia’s boss just lost $100 billion, and now rumors threaten his control of the company.
-- **Why viewers care:** Tech stocks like Nvidia underpin millions of ordinary 401(k) retirement funds, making executive turmoil a risk to your savings.
-- **Format:** both · evergreen: False
-- **Verify first:** Forbes estimate of Jensen Huang net worth drop to $102 billion; Nvidia stock 50% drawdown claim from its historical peak; Official filings or reputable reporting regarding divorce or board status
-- ⚠️ **Care:** High defamation and sensationalism risk regarding unverified divorce or affair rumors; stick strictly to market performance and verified legal filings.
-  - [Jensen Huang Divorce Speculation As He Discloses More Affairs: Why Wife Lori Huang Could Walk Away With Half](https://news.google.com/rss/articles/CBMikgJBVV95cUxOdGhuNVEzbzZwS2w2dk1DM2otVEk3aS1HXzJWRjIwSVplYkVrbVEwNzJRUWo3SWxzbmktV21ZTHUwVzFJV0xhYm4wYlA1bGlUREIyOVNEQmFrMjlUT3F5MFNrNVgtX0dqdXF3b21KZ2RRN0M5eXQzLWhjQWwzdEU5RFZodDFYdlh4TVJxNWFBUUdzMkVTTjFBanJRMVN5QWExaE0tWmI5ZmpkU3M4a3Rwbk5tMy1QV0RkcmJaWUEza2tWU0pKczJ0UlVsOVRnOHBSVG9mbmxzbkw4U01QOWVQV2hmQnBBNl9hdTBrR3I3VU00UUVCZzh2c1BOamNScUJNMUZORUFlZ3djVWRJNjRiLWRR?oc=5) — Forbes
-  - [Nvidia CEO Jensen Huang reportedly admits to even more affairs](https://news.google.com/rss/articles/CBMiakFVX3lxTE5hTDdSRDRIaGtQQ1Z2Uk9OZW5sV2FTVnVjeXZES3dILTduZjBya3FfZW1TV2dDODJQMEhDaDU2c1hnNllTOHVua3E0ZVVQYU95ZmFHZHpscm5TMDBEMVRfLTZua2lEWHY0NVE?oc=5) — Mashable
-  - [Kathryn Minshew: Jensen Huang isn’t the problem with corporate America, he’s a symptom](https://www.cnbc.com/make-it/2026/12/16/jensen-huang-ceo-accountability.html) — CNBC Top
-  - [Jensen Huang has lost over $100 billion in 2 months. See where he now ranks among the richest Americans in history.](https://news.google.com/rss/articles/CBMizgFBVV95cUxOYjNKOW5yNzRQMHRvR1V1UUE1WHpGRUVnM25GdzFWQ19FX0YtZGtFM3lXLXN4ZG5CeklxT3RnNjRfSVRZUmZJQU9uWk9Wd3NfVXdzZ1phRlhQam43YjVGZFBuZWpzdlpfYjVWRFZLVkdjeFFMQml1OENBb2d5bnZzcnpfSnZKRy1sdURNUEhWcDRUUmNhRmVsWU5OOHJKTmxDaWpqcUFrTGU2QU43WFhSUENod0lvUkFMT2FPS3FRRjVtblFaaWpKRVFKSFB5dw?oc=5) — Business Insider Africa
-
-## 2. Why 22% Credit Card Rates Are Crushing Buyers
-**Score 54.4** · type: family_money · 11 outlets · newest 0.2h ago
-- **Hook:** Borrowing costs just topped 22%, silently draining cash from household budgets every single month.
-- **Why viewers care:** Carrying an average credit card balance now costs hundreds in annual interest that directly eats away household disposable income.
-- **Format:** short · evergreen: True
-- **Verify first:** Current average US credit card interest rate surpassing 22%; Q3 credit card delinquency and charge-off rates from bank issuer reports; Recent Fed consumer credit aggregate debt figures
-- ⚠️ **Care:** Avoid giving direct personal debt or financial advice; ensure no endorsement of gambling sites mentioned in headlines.
-  - [Fed Rate Hike Will Hit Those With Credit Card Debt Hardest](https://news.google.com/rss/articles/CBMihwFBVV95cUxPRXZWQ0RXc2pOQ1lpaE5YLTdINjY4Q1B5M2lrQTltN3Fvb01wMmVnTnZpWnFnc3RDdXNuTkpaM240dUI2UHozVkxKcnhYaThnaWcwWlY3eERTXzdLbXBodDlkUE5PcTQtRjVoRHNNX2k0a1RMc2s3aVRBUEJaNHFHeGtRaEpGWEk?oc=5) — The San Diego Voice & Viewpoint
-  - [Gold Slides As Much As 2.5%, Silver Below $42 On US Rate Hike Bets](https://news.google.com/rss/articles/CBMitAFBVV95cUxNbF9oNFMyTl9MNzlvcUI1TnRBTEVjRDFKUHJZT0N6MEdwekNZZF9UMFR6SlNtckNXRHQtLXRWZkxxdWhDZUd1UFZMb2ZtNEljanotdlhqZVRTUWxQdEU0RXM2RVl1bVJHSFNleFB1cFk5UzRaMEZTWllzVmdYOURNa2lmeC1hV1B4QXZMZV9sNzFaS1VOXzFQamlzalhFM3Z1bzVwYkRDZXltcXJNcG9FUDVTMkM?oc=5) — Forbes Middle East
-  - [Why Is Silver Down Today? Futures Fall 2.9% to $41.70 as the Dollar Nears a 21-Month High on Rate Hike Bets](https://news.google.com/rss/articles/CBMirwFBVV95cUxPc1dBTUtXNk5tUG9PUzlJcHFNV2FEOU14SWpLNThRSjZTZ1ZIcmZza2hKZ0FPSFRlYnZiRjc4TDQ2WHJKNFR5WG11ZDJCRkNqVW16ZFZkZ1NITHVMdHB6SVhwMkh0RGRzbXhBdTZLNjRiUW14aE83Z2I4bFZxSkltb1lVUWNUdnhvemtNRHpvbTBPLXVJbU1JRGE3dGR4Wl8wdzlPZFdJb1R6X3BfNkxz?oc=5) — Around Prague
-  - [Why Is Gold Down Today? Futures Fall 2.4% to $3,649.20 as the Dollar Nears a 21-Month High on Rate Hike Bets](https://news.google.com/rss/articles/CBMisAFBVV95cUxOOF9HQlZzRUtxczBmbFZiNWM5dEZDaHN3SWZfM2NuUkZsNUtpZWpFUG9kWDdWYloxV210MVMxdlBCenhHT3lnaU1IVUhuWnBFeXBjVkRCQmh1NkEwb29GMkNONUhGMC1FbUlzblRkVzFtazJ2WHlMT3RUZlB5X2VJejZZOFJWN005RWVlZlpuLVZKaVozbDJZYVo4eWVvVy1WSnhEc1dEV3Jqbkg3eS13YQ?oc=5) — Around Prague
-
-## 3. The Telecom Debt Trap: Brightspeed Goes Bust
-**Score 38.7** · type: company_story · 8 outlets · newest 5.0h ago
-- **Hook:** A multi-billion-dollar fiber broadband project just collapsed into bankruptcy court.
-- **Why viewers care:** When regional fiber and telecom infrastructure providers go broke, consumers face potential service disruptions and higher broadband bills.
+## 1. Hong Kong's Billion-Dollar IPO Comeback
+**Score 47.6** · type: family_money · 5 outlets · newest 1.8h ago
+- **Hook:** Billions in corporate listings are shifting back east, but can everyday investors trust the rebound?
+- **Why viewers care:** Shifts in global capital markets influence international pension holdings and the performance of emerging-market funds in retirement portfolios.
 - **Format:** short · evergreen: False
-- **Verify first:** Brightspeed Chapter 11 filing court records and jurisdiction; Details of the $2.5 billion debtor-in-possession financing package; Apollo Global Management role and equity exposure in Brightspeed
-  - [Caesarstone Files for Chapter 11 Bankruptcy, Secures Up to $35 Million in Financing and Warns of Limited Shareholder Recovery](https://news.google.com/rss/articles/CBMipwFBVV95cUxQUTRGN2JNSXM4M0pPSE5ENG5fNGJfNTNWZnI4TjU1RHpURUJ6ZlltMV9FTUVVNDF0ZEFLZ2kxbGphdEsydTBiN2NZZ3FfWFR4QmpQMkt0VXJzeE5xQ1JBM3RLRVYtcG5aWHlyMHBWYk1WekZ3dTFpY0xIZlZ3aW1ad0RhaTZPLXg2NUI1amljTFNMaG1UTWpVVGdQX2xZYzQxN0JTQTFaaw?oc=5) — Yahoo Finance
-  - [Brightspeed Files Chapter 11 With 2.5 Billion Dollar Financing](https://news.google.com/rss/articles/CBMibkFVX3lxTE51eml6ZzRLUkc2eGh0bTAtT3RDTEdZRXd6Z2VadmJwR3NsMG5iX1NfZHRiS1B5MVdqUGZIbkc5c0h0OC1HYmtVTm4tb3p3U0tTRVdfdnNvYVBrcGhKWVY0N0xlTzlLMk9qXzdpZFh3?oc=5) — Peradaban.id
-  - [A 1987-Founded Aircraft Maintenance Company Files for Chapter 11 Bankruptcy](https://news.google.com/rss/articles/CBMisgFBVV95cUxQSmIxUnppNnZKN2RKeDFKemR3cGkweWp3cUhTc3ZRWWkyOEFBeHVqN0xrWG1kbTROYVdZMTVGVElQU2pzVFhrb01pM1lXTk1xMWV1dGxxS2tTU2w4WXZRM25vRVJTVjZub3FZcmpicjZsZ2ZYRDUyZ0JwZFVXVFlwWUs0czV5RmNLYm90NGdfTHIzMnBWckpGVmU0VlllOS1xb3RiNURRdHlxeE1EeEZsM1hB?oc=5) — Whatnow
-  - [Japan's Sogo Igakusha, Medical Book Publisher, Files for Bankruptcy with ¥170 Million in Debt as E-Books Erode Sales](https://news.google.com/rss/articles/CBMidkFVX3lxTE5BOEFUVUFDd1BJaS1rREY1VG5mRXRobC1lakJCNV9YVHRsS3M0aEVJMHFOYS1SOC1JT2JrWUFRQlo3TEtaU2s5Qy1DQjJOaFBpbGxSczU4WVBHb1FlVVViZW91WHhYZ1NIdXR0dnNpNmQ0d0Iwd3c?oc=5) — BigGo Finance
+- **Verify first:** Deloitte's official forecast of HK$420 billion raised for 2026; Hong Kong Stock Exchange's official 2026 global IPO ranking; Details of China SCE Group Holdings' US$2.27 billion restructuring scheme
+  - [Hong Kong Court Sanctions US$2.27 Billion Scheme For China SCE Group Holdings Limited](https://news.google.com/rss/articles/CBMi_AFBVV95cUxOMUZVTjNVZXozT1I1c25PUUVqVnJCbXBjMHdJRWFBaVFPMGZTNVdqVTJMTHFRdVVmX2Z1Y0VhTzJaMXptLV81VVhrcnhYVTBVR2JIaGJIOTZ4MTlfWGJEVjlMWnUyWkRCTWY5TUNaU3dKRlVHWTBGU0MwVFlYb1ZHT1owS1U0dGEzOEVEVG5pemtBX1p3WXJ4cnpnUjNUOEwyVmEtYi02X2lZSDNJYnlibnRCXzg4M2lFMzFScGxlZm13NVZHcnNQZmZ6OUZ5UWQ4em56bDRUb3hGTzRsSGVhY1dTOXhyNHZDcXp3SllQQm1MdnlLbjZMSktQVkY?oc=5) — Legal 500
+  - [Deloitte Forecasts Hong Kong IPO Fundraising of HK$420 Billion in 2026, Up 47% Year-on-Year and Ranking Second Globally](https://news.google.com/rss/articles/CBMidkFVX3lxTFBfZm9PVXhBYjJBaFZ4VVUwZGtSNGtsLWx1QlJEdEpQV3pab0tFRndTZjd3X29fTjZUZlJyTUROdzRfYU1LNjNQYXJCemVmZERuM1Z1UFpDTnM4VVRaa2ZyWF9CMkoxWWhxTGkwQmhoQXpoaThDUEE?oc=5) — BigGo Finance
+  - [Hong Kong IPO market likely to moderate in 2027, Deloitte says](https://news.google.com/rss/articles/CBMiWEFVX3lxTE9QSC1qOF83c0c1bDh2bDVKXzRDX01fNnA3cDRYT3pyeTJNUlV5UHNBRGxvLUJTT0RDeXBvdUhvUEY5MldGMnpyLWJpMEdnMHNaTXpRWkpKV2g?oc=5) — chinadailyhk
+  - [Hong Kong pension regulator plans MPF fee cuts after US$13b loss](https://news.google.com/rss/articles/CBMi8gFBVV95cUxNTVBYbEI0UWNtZ2ttWjhIZVNWMGRZcWJtUnV0czlwM3Y1TmVUaUJmZS13YXpHYWJDbDRlT2t2OTNfX3Z5NHZOTWRaa0F2QjlkSkFxT2RYUkdCU2xlM0pYVFQxUjluV2hBOEszaHNHTGtIbXRUVXZYTE5LTTVtb3BDV284ZjVfelprallpelJ6TUZkSkF0WlZnWnVQazNVYzByMWJOcDRXSlhRWTBrZnlJNTl5TmpFdHhPSjVsaC1mVGpjaDhqal82dWYzSU94eE1yX0UyWGtBZXoyUlFaV1BmRTdRZkdRdDY5RVFHOF9WX0xfUQ?oc=5) — South China Morning Post
 
-## 4. Inside Europe's New Circular Economy Act
-**Score 38.2** · type: markets · 18 outlets · newest 3.2h ago
-- **Hook:** Europe wants to end resource dependence by forcing companies to reuse, rebuild, and remanufacture.
-- **Why viewers care:** Stricter recycling and manufacturing regulations will change product lifespans and the repair costs of everyday appliances and electronics.
-- **Format:** skip · evergreen: True
-- **Verify first:** Official European Commission proposal text for the Circular Economy Act; FEFCO trade body statements regarding paper trade rules; Timeline and binding requirements for EU industrial remanufacturing
-- ⚠️ **Care:** Regulatory draft coverage can be dry; avoid speculative policy timelines.
-  - [EU Unveils Circular Economy Act to Boost Recycling](https://news.google.com/rss/articles/CBMifEFVX3lxTE50R0dkZ0NlWTdiaTBVTVJSWFc0T1YxbWlRWmJyOHRCMDU1emptcE9UU20tWERHejhKUVFHRzNDNmxrTloyN0dValY1UlNiZVRRb3pkb2twUWE0bFFmUmhvMjdLQTF3bHpUX3NMOERBMXNmTXV6MmJreUhzU3M?oc=5) — Impakter
-  - [The Circular Economy Act 2026: can Europe recycle its way out of overconsumption?](https://news.google.com/rss/articles/CBMirAFBVV95cUxOeU12em83SV9VNlNYZk1zVllNRzFCOVY0cWZYaDhPWVpUYTV2OFdITDRMNkNSZXkyZXlGcFBDSUoxY1NVamF1Mnh0akcxRXhaRlBhWnhrV20ydWhERVBGcTJ4US10SWlWdE5XUkRTSkNWcHoxeE1OZUFkR0d3UkUtTUZ6QWpxTTJkUjlLb09uem9SMXQxb044bUFOTUpSNmpjY0RIZjFjd0RnR210?oc=5) — Lampoon Magazine
-  - [EU Circular Economy Act divides industry over recycled material demand and EPR](https://news.google.com/rss/articles/CBMimwFBVV95cUxPOFZ4R1N1cTRGRW0yRUxETWlkU1JNeVJfaGFmbTZyZ0g4dHZDMWFMaS1VRjNYX2FNMTZzeG5fUUlESThiYnB3TXNqYnloZ0lERGtod2hOeUY2MVVWRkF3dWxaUVFFQ2ZVLTB5QTY4bHpQbVRpQXhPTThCa0xEMDZScTNLT29KajFzZmgyRXhzUVNpemxTa0xZTFF0QQ?oc=5) — Packaging Insights
-  - [EU's Circular Economy Act to supercharge recycling](https://news.google.com/rss/articles/CBMisAFBVV95cUxNUzRsbHF4U0NOSGdQaElwejRpTjNLUDN2emI4bUlOdmpBckRWa3NIWWhaRWlMMFo0enlGZk1ZVFVFN2d1YXlta1hCQnlRcWNLTHVneU9IbFlpU0lGdUtiWFl4UF9lRmtkbzl1LVVZQkNwYnlwZUVIaDJibUpyTDd2SUVSTDZxTDQxbXFmY3FRcmo3d2paLWlWLVhaNzU1RHNYWEhzYTVTaXp3TENfSHNRSg?oc=5) — Mining Magazine
-
-## 5. Google's $1 Billion Child Privacy Settlement
-**Score 37.7** · type: billionaire · 9 outlets · newest 0.8h ago
-- **Hook:** Google just agreed to pay $1 billion over child privacy and AI search tools.
-- **Why viewers care:** Parents and schools gain direct control over whether AI systems collect data on children during everyday homework searches.
+## 2. Is the AI Investment Boom Driving Your Debt Up?
+**Score 41.7** · type: markets · 5 outlets · newest 2.3h ago
+- **Hook:** The Federal Reserve is watching tech spending closely, and your credit card APR is on the line.
+- **Why viewers care:** Persistent interest rate hikes directly raise the monthly cost of borrowing on credit cards, car loans, and adjustable-rate mortgages.
 - **Format:** both · evergreen: False
-- **Verify first:** FTC official consent decree or press release confirming the $1 billion settlement; Specific provisions allowing educational institutions to opt out of AI search; Child privacy statutes cited in the underlying regulatory action
-- ⚠️ **Care:** Ensure strict reporting accuracy on legal terms without overstating final court approvals.
-  - [EXCLUSIVE: Google to pay $1 billion, let schools opt out of AI mode in FTC settlement](https://news.google.com/rss/articles/CBMirAFBVV95cUxQMTFXUjJ6Rk5iaE5mZURmWVdrNnZDMm14XzB1UDVwak11YUM2cXFpd1RiQ2tVMGNsay1VdThYSks0RU1xeWx2TVVGakxrQmhaQVFiNklfa1kyV1pXUWhVQmhmNVh0R1VoeVVUSDRSU3Nmb2I4aXg0WFA0c19KenVlMmZnOUtFN1g1VURBdFVudkV3cWdoeHFjVzZPLTdLdDVXMHBxaUxDQ1QwZjZK?oc=5) — Reuters
-  - [Google to allow schools to opt out of its AI features in billion-dollar FTC settlement](https://news.google.com/rss/articles/CBMivAFBVV95cUxOTTd0OEF3azZvSGxsN1VfSFNadTIzbWZoeVJiRHRib2h6bjFYMEVYbmw3VHlwM3puVHV4RlZ3ZXJsekdfbTFmclJLSVF6eDNiNFBOTVMxOUtTdFRwc21KaFF0UTNWTGtOeFRtTU5hWGtBeVk0dnRaUGtoM3NVOElFU21pckJOSEE2S2x5SGtZTTZtbzVjSmJMcHYwMkV6TlB5MnNIc3ZYU2tabDVXa3dNMlhiT3k0LXZwNHBXWA?oc=5) — Stateline
-  - [Google to pay $1 billion, let schools opt out of AI mode in FTC settlement](https://www.cnbc.com/2026/12/16/google-to-pay-1-billion-let-schools-opt-out-of-ai-mode-in-ftc-settlement.html) — CNBC Top
-  - [Google Has Agreed To Pay $1 Billion To Settle FTC Case Involving AI And Child Privacy](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOUjE3SGI1QlZwTHRteTdtX3l3d0NUWVNYck1XOHpsVVVnNGtYOUFDSlFIakIzR1VwVFRWaDBSeWZUaF9UbXBRTzVsY3h3MTZGTFo2MXgxUVowenhZaGlLRGpzWXIxei1XYkYxZkZaYWZVTEU4M1dqWjhueEpPUnp5a0EwNUMzeEZpSnh6Vk5QNGRFcHJ1dEJCMkQ1RkJOeFFpWXQ2NWQxNHJsV3lYUWFnVTNqNFYtbkR6NndF?oc=5) — Engadget
+- **Verify first:** Official transcript of the Chicago Fed President's statements on AI spending; Current Federal Reserve benchmark interest rate decision and minutes; Average national credit card APR data from central bank releases
+- ⚠️ **Care:** Avoid giving forward-looking investment or debt advice.
+  - [Chicago Fed President Says Rate Hike Size Hinges on Inflation Cooling, Warns of AI Investment Overheating](https://news.google.com/rss/articles/CBMidkFVX3lxTE1BN0xMRS1VN1RMd0ZaZ1VwbG42cnhtVk4yTWk1MjdKYlBmRXBSenlwa1FESjBET1hRYkhaS0ZVWDd3ZFRDSmZBMEdHczBldWtBeC01U1Jxa0ZXSzlpdV9JUzJtNzdzb3NkTmRVNm5Ba0hxVkxzRnc?oc=5) — BigGo Finance
+  - [Chicago Fed President: Size of Rate Hikes Depends on Inflation, Warns of Prolonged "Low-Hire, Low-Fire" Labor Market](https://news.google.com/rss/articles/CBMidkFVX3lxTE1iS2dYTUZ1Sk56d29NdnZNTThLOVBWbWZjQTY4VjhEZXEyV2FadWlxQ0R2Sy02R0diOHZJblAwQms3UUtUbW92Umtidkc0aUx3YTFUNGxCVHlxWk85QzlMV3F6TS04bXRsSFljSkJjUUlPZkhuVUE?oc=5) — BigGo Finance
+  - [Fed Rate Hike Leaves Inflation and Interest Rate Questions Unresolved](https://news.google.com/rss/articles/CBMingFBVV95cUxQTDU3WW9qcnpTS3lqMThnTmNHTW45ajlSWnBGYUFTTEdtM2xscjVFdnh5Ty1IcWQ4c004R2FraElDWFk1M0xPNTFfc1JtNU1xZ09EZU45WFVWRUpEeFVVZWVCd1JZQzN2LXJOUVpVb245dTVUcDFyUXZRRkdQdmhTcVNKY01BdkhmWGlpdEJrY0NVV2c3Z2wwMEVDa1RRUQ?oc=5) — LinkedIn
+  - [A Cooling AI Investment Boom Will Send Interest Rates Lower](https://news.google.com/rss/articles/CBMimAFBVV95cUxPbHZ6Q1hsRWc4Ty1GVXhJUFA0TFkwNktiN2cwU2M1Z016aTNqbzM1elhKT0hCLXFrcm9QYlBmbDlKeUFGLUowRU9jMEZjMnNPb2lqRDYxbXdYMkNqRTA3ZjlLalBWV2FQcWRrTno3c1VoZzIzRjA0U19xUWo4eEtvTXRNQ3BBVzl3dTcxaWlCOGxLVlkwSTJDeA?oc=5) — Morningstar
 
-## 6. The Global Threat of Relentless Rate Hikes
-**Score 36.5** · type: markets · 7 outlets · newest 3.4h ago
-- **Hook:** Central banks warn interest rates could climb even higher, sending currency shockwaves worldwide.
-- **Why viewers care:** Higher benchmark borrowing rates raise car loans, mortgages, and business debt while strengthening the dollar against foreign currencies.
-- **Format:** short · evergreen: False
-- **Verify first:** Official quotes and transcripts from Federal Reserve Governor Bowman; Bank Indonesia recent policy rate decision announcements; Official New York Fed commentary on future monetary policy paths
-- ⚠️ **Care:** Avoid presenting monetary policy forecasts as absolute guarantees.
-  - [The Federal Reserve Plans to Hike Interest Rates Again. What Does That Mean for the Crypto Market in 2027?](https://news.google.com/rss/articles/CBMi4AFBVV95cUxNQk9ZRkF3aDNUbXI1OHFPQ3BSei1NNlRfT3BDQzNVeHFDV0ZpZXdBYi1lZExLY0RCVGM5S053NGZtb2lKcmxZMXdrNFEtcmgwb3RFTUsxVXBPVEI0U0pxWGpicWh1c3V2UXVabXVpTlI1VHR1U0JGdW5feGNhbWpfaUxTeWwzWkhCeUhMaHR5OWxsamp0Q3JvZW5RaDNkLUtZd3dVcVpUc0dOWmo4WUkwdk13bUJiY2ZYUGVMa1NWZU1rY2w0eDhid2tJQTA0YXdmYXNVMm5VX0dEb2o1Rk52cQ?oc=5) — The Motley Fool
-  - [Bowman from the Fed: It’s Important to Monitor Conditions Before Raising Interest Rates Again](https://news.google.com/rss/articles/CBMiWEFVX3lxTE1Ib05OLXh2NFJxUHI0WmNmR1ZTNWRXc0VKbW1JUnVtbFE0a01aNXl6a21vdmNBNm5naFdRRXVYNG9pbV90QnMzMjhFOTU1a2RvbHluYXpwcFk?oc=5) — Cryptonews.net
-  - [The New 401(k) Rule Opens the Door to Crypto. The Last 2 Times Retirement Plans Opened Up, Savers Learned Hard Lessons.](https://news.google.com/rss/articles/CBMi7wFBVV95cUxPOG12dW5IOUJfc3gtWElTYzB4WjF6akRQLUpRekpmZzFxRDlpYnV5ajhNUFVQcWI1c0tCUFFia2VjcEJneTI2OTNIWmtiRG1oV3p0dVdydlhGeERQZWZQRXBBQmhvTGV5VUkxbnItMzRhRzRfdV9YZzY5emxiSk04Mno4NTU4UF9TdXNkUVlxbWtwVXVfSXNiUi1RMkplcFV3QmN4aWpuNFU3MThsdzljbWZuTFJTM0k5bUFvekZYY3YyT3F1cG8zOW0yTzZfYTR3Tk5UU1FFaGdpc3J5RmhsaU1ublFZT2I2eUJ0TU9waw?oc=5) — 24/7 Wall St.
-  - [Higher Interest Rates Would Tighten Financial Conditions. The Economy Can Handle It.](https://news.google.com/rss/articles/CBMiogFBVV95cUxNb0J4R2U5SW1IRjVsaGx5RVJNZWgtek1ESTU1b3YxNGhoRXl6cExBY2V4cXkyN2dHQ1YyUDd1T2gxTDkxRUZsdUpJaEdFZVljMm5USzRSNEgwTFNJUGVpQnloLS1fUzFmaVhfSXVhdTVuV3JRVVN1QXdaZ0dPb1F2a0ZQQVZzbE5vQkVfTWVWVnpSdjM3c3NZVldDTG9fQWxlSWc?oc=5) — Barron's
-
-## 7. Retirement Tax Traps That Cost Families Thousands
-**Score 34.2** · type: billionaire · 3 outlets · newest 6.7h ago
-- **Hook:** A single mistake with stock sales or conversions can trigger thousands in unnecessary taxes.
-- **Why viewers care:** Misunderstanding capital gains rules or retirement account conversions can wipe out a significant portion of family inheritances.
-- **Format:** long 12-18 min · evergreen: True
-- **Verify first:** IRS rules regarding step-up in basis for inherited stock assets; Roth conversion marginal tax bracket mechanics and timing; Current legal taxation thresholds for US Social Security benefits
-- ⚠️ **Care:** Must include clear disclaimers that educational content is not individualized tax or legal advice.
-  - [Trump Keeps Saying ‘No Tax on Social Security.’ Yours Can Still Be Taxed: 5 Ways to Pay Less](https://news.google.com/rss/articles/CBMiugFBVV95cUxON3ZVVXdzVjJoYUl5M3R0VHBLeVd5WVZhMEN6LWxnaWtFR3Q5d0MxWW1CUHlacUpIcFRVS3dwcnNoTjJib3Z4TFphY3plZHlnaUNDM0RyajlZNkF2NERGVmE0VTNFT1lORTRwV2VPVXZOS3p6M3VyelpNMWdVTlp2WVp0TmlKS1M3aDRUcmRNMFBKMWQ3ZGhZejJja04zZzdwWWZBZ0VsTHp1OFFnSnF3RHVscHlUekVxYWc?oc=5) — Money Talks News
-  - [They Will Convert $100,000 in His Last Year of Work and Pay $24,000 in Tax. One Year Later, Retired, the Same Conversion Would Have Cost $7,504](https://news.google.com/rss/articles/CBMikwJBVV95cUxPYTF3Zng3STBEeXpXbzZEVVNnZ0loN013UmNMSzRXQ0dGaEdLRjdtazR0S2lJVG1aN3lXWXQyT3hwc1dWaGEwaDVQLTJmVE1BMF85WEdieERqdUV2VVJWNXdBYVV2SzlSLUY0ZFR3VFdFMVhqb3RSR204eGlmbUxadFlCYVFnbmN6czk2M0FVOFc4OTJNT3lwQ1R1UERUTFdwMjNuZl9XUXZ4X2FhOFhLWkEzX0dTdlhwc25HZ3FPSHlCQkZEU1ZzY2d5Z3Q5SUZxbkZ1bXJtR0dXNnFQUmVQWm5UR1RkMk9qbGhia3VmeVNRMzhfekc1Z2FJZVhwMXBhc1BKU1g1N0RRWWZfSVRBQUV3VQ?oc=5) — 24/7 Wall St.
-  - [An 85-Year-Old Will Sell $600,000 of Apple Stock to Make Things Simpler for Her Kids. She Will Pay Capital Gains Tax That Would Have Disappeared the Day She Died](https://news.google.com/rss/articles/CBMi4AJBVV95cUxOMFVJTkh0STJWczkxNEU5R3J5NHZvNDJSMURjOGI4VjQ0UFJmYW5CVjlXc0xPYlhxeFN0SUFWT3U1VmZ6T3VlN2xseG53N2VMdWhYSFNhZWp4WW1oWXFBWFRDSzBRaER4clc3ZmsyY2RJZ2pjRGQ2bHR3bWN1SGlFX1prUnBiZ2N3cWJoTGRtaGRLZ1FzeDNSM2E1dXdMUG9hNU5iRWliYTc4eS12ZG1UMXRSempxTjhkamRiSUdsWndjbnlld2VlNVlEbmJTZExHZ0xwMWt0Q3hDVThhcmkzRFVxcWRjYk9YRHZ3SEhjX1dNSFFOdDJveW5EMVA4OE5Dem9nZVU1SjhiLVFEenRma2w1Z0xCeEpzc2hCWmw5UVZ6d2w3c3lfTTQtREFKN2lxQjRjSlFfUGVzQU5vdWJuYnlmNm1sY1VPZWZlWm1OSEpTc1JDWS1RMk9RdUdObjhi?oc=5) — The Globe and Mail
-
-## 8. Why Falling Mortgage Rates Aren't Fixing Housing
-**Score 34.0** · type: markets · 4 outlets · newest 2.9h ago
-- **Hook:** Mortgage rates are inching down, but home buyers are still completely frozen out.
-- **Why viewers care:** Even modest interest rate drops aren't making homes affordable while prices and inventory remain historically constrained.
-- **Format:** long 12-18 min · evergreen: True
-- **Verify first:** Mortgage Bankers Association refinance and purchase application index data; Current benchmark 30-year fixed refinance and purchase rates; Historical home affordability index figures
-  - [Mortgage Rates Continue Weighing On Indiana Housing Market](https://news.google.com/rss/articles/CBMinwFBVV95cUxOMU94V0Ewc29DU09TT0Fya3N3dWVzRC1xU0xvN2VWUFJ4cmI5em5GakJhNUE0djMwbFJqM1pjc0dCcFRVWkUycTlJTll6ckkydHMzd1prblM3Vi1Ua1hyc1VpNHRwb015S2wzWUpmQ21uVDBMcFRtY2doSWNTUHlwazE2X2VZZDRrVXZVOXlud3pndUNHaFFYWWhlTWRuMXM?oc=5) — InkFreeNews.com
-  - [The US Housing Recession Takes Hold Amid High Mortgage Rates and Uncertainty](https://news.google.com/rss/articles/CBMitgFBVV95cUxPVWNPaktYNGZWNlVLaFRDN3pUc0xkMkRqUkdTdko5Vm5uRm5zV3ViQnY0bW0tcUdqdjJNQkk3TzZNalhIQXVNS0ZtRjV2TlpCLWNXbnBPYm0wZ0N4V3NtYWVmR0xzZXJCVEM4clNhZlh6SV9CcXhDYXFUMW5zczRab3FyS3IzT0hIWTNvLUhhVFU2QlN5amVzWmxKTHQ5YW9YSGVJckt1ZEhOZjZjRFQzRmFvcU0yZw?oc=5) — Bloomberg.com
-  - [Refinance Demand Drops Despite Lower Mortgage Rates as MBA Calls Market Frozen](https://news.google.com/rss/articles/CBMitAFBVV95cUxPY3UzUUdRMDhpTTVSWVBZVkpMc3N6QlJQd1lxUWJzdVZrc19yUXJxdXkzbWtFaTB5b2t2S1d6eFZwRUxod21WTFVZalFvbkpETjFUbzhWaEh0a3ZpY0JYRjItOVFIUUVsa0tXSFRKa3BNMFF5YmNkYkNVRi1JMjl2Y2hiRjNLbVptU1ZxREtKZ056T1dmQS1FWXRJaWFEQUw4TDRsLS1XalVwMjFsTTJVMzhxRHA?oc=5) — Norada Real Estate Investments
-  - [Mortgage Rates Fall but Buyers See Little Relief as Applications Drop](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPUUNyUTZhVXplbTlXMEhFeDdtVU1oVTJuWkdWMFZqUWxnUkdMbG04ZXBKU1ZRbFNsOGp1MG1MZWQ0RXhjRlhuc2pGVXpoX0dWbUpuSGNNcnNrcENSRGxobklCRDFzTUw5QnluUlk1RVJrU0hRWWpPUFJsYi1nWlRHdDJSaVBzakRVTHF0cnhGQS02MGszN1Q1a3hZcDRwNGNZM09RMUlabmc?oc=5) — Norada Real Estate Investments
-
-## 9. The Battle Over $170 Billion in Tariff Cash
-**Score 33.1** · type: prices · 3 outlets · newest 3.0h ago
-- **Hook:** Billions in disputed tariff funds have major retailers and lawmakers fighting over the refund.
-- **Why viewers care:** If retail giants recover billions in import tariffs, shoppers will watch closely to see if consumer prices actually come down.
-- **Format:** both · evergreen: False
-- **Verify first:** Details of Walmart's $2.9 billion tariff refund legal filing; Public letter or demands from Senator Ed Markey regarding $170 billion in refunds; Court rulings or government escrow status regarding contested tariff collections
-- ⚠️ **Care:** Political sensitivity around tariffs; focus strictly on corporate balance sheet impacts and legal arguments.
-  - [Who Gets The $170 Billion In Trump Tariff Refunds? Markey Presses Amazon, Walmart And 9 Corporate Giants](https://news.google.com/rss/articles/CBMixAFBVV95cUxNOWUyUTMtRHZCbDlNZUh1dlNITkZxcmdTNHpfb253UzAtM2hUcXlOSVE2NVBwNUd0RnNLTnJyT3lUNHJoajVMOXAtbEhyMWJmd2ExUVJhajNzckJzSG5xY2ljRlE3QzYteHA4MHVDZ2owZ003OXVoTm90M3ZhaEFFVHpNeUVpTjVVNjgydzF1R3NueGN5MjlXRzNuT2FidXc2TGRLYWRrSENNQk9qbm1RbFZFMUk5bjlHS3loaUJmd3ZWSW94?oc=5) — Tampa Free Press
-  - [Trump’s Tariff Deals Undermine U.S. Economic and Strategic Interests](https://news.google.com/rss/articles/CBMiakFVX3lxTFBoSU85Z0VxaENtQUp3X0l6SGdZbVdKNnJGd1FWYmd2Y245OHRFVVAwMmdyY09UZDhmZ0tSTnF1TEFIeTl5cUw2X0pJcEtyZ1RIZzZtRnBFMFhfaTVwaFluM0NpbTI3YV92OUE?oc=5) — National Review
-  - [Walmart Stock Falls For Fifth Session As $2.9 Billion Tariff Refund Lawsuit Raises Investor Concerns](https://news.google.com/rss/articles/CBMi3gFBVV95cUxNYnRDRWFJVDZNSGxSYjdNZ01GRXJQTmtIb2U5RmN2VTlRaE9vY1Bya2hoaTV6V0JlQkRBODhkTV9nMDkzYzVSa3J6RmUyS2d1bFFjNkxEYjM4b25INTdiVm1TNVNLczgzWVlydG80aDg1V2VhLXhSczQ2bjVfYXp5T2JEcml3Z3FKUWRPLVFTLWxHb1dhOHpoXzZGc2tWbHdkR25qcjVJV2FvQTZPb0JScXRLNnZqQTA3dDhPN1VVQ2FlWDlGTWgyLS0wYmU4Yy1MWGU0Rk03bEIwQXp2Z0E?oc=5) — Kotak Neo
-
-## 10. The Billion-Dollar Refinery Gamble in Africa
-**Score 31.9** · type: billionaire · 2 outlets · newest 2.8h ago
-- **Hook:** Africa’s richest man poured billions into a massive oil refinery, but the market is nervous.
-- **Why viewers care:** Major shifts in regional fuel refining capacity directly influence global supply chains and international fuel benchmark pricing.
+## 3. Why Major Telecoms Are Collapsing Under Debt
+**Score 41.1** · type: company_story · 6 outlets · newest 2.6h ago
+- **Hook:** A massive wave of corporate bankruptcies is hitting basic utilities, from your cable connection to daycare.
+- **Why viewers care:** Corporate bankruptcies in essential services can lead to service interruptions, localized job losses, and higher monthly customer bills.
 - **Format:** long 12-18 min · evergreen: False
-- **Verify first:** Dangote Refinery public share price and IPO trading valuation data; Official shipping records of the 30,000-tonne fuel delivery to Cameroon; Statements by Adebayo Ogunlesi regarding his investment views on the project
-- ⚠️ **Care:** Foreign exchange figures and share prices in Nigerian Naira require precise conversion rates.
-  - [US-based Nigerian billionaire Adebayo Ogunlesi, who built a $12.5 billion infrastructure empire, reveals he doubted Dangote's $20 billion refinery and wishes he invested in it](https://news.google.com/rss/articles/CBMizgFBVV95cUxNdGpEbFZyc3dINHIxb0NNZVdUVUxBaXVLODRQNmk0V1IxN2l4WG5sZm0xVUhQZzlvUERWVVdoZ1VKemFXcjdmd05UaS04RXNKOTZNT3FzSUxSZkt6UXlNMDJRbFlDdEROcmVVU1dJNlNhd3gwUDh2cGhOc3E0ZTBJbXdMYUhha1E1NHlLSU9uUW9MdTBVZnprSXBpOXkyYlVJZGlVQ0w3cTA0eFk5WFJmeGU2Y1FySVhob1FlSDlKN29YWnRmWHJ6QUczNXprUQ?oc=5) — Business Insider Africa
-  - [Nigerian billionaire Aliko Dangote's refinery shares fall to just ₦4 above IPO price](https://news.google.com/rss/articles/CBMixgFBVV95cUxPVU03XzQwRFEyXzhjQ3dEWl9xYlhHSXlDRXhKY1dOMnIweU1pY3ZwMi1Xbmp6NWFULXBOeGZGX3pweVVsV05KLXJWeEFJRUM0OF9CNndvS2l1MVd3ZGl6UEpzOEltc3FXQUdpN2sySzhiUjNfNFdzazFldTRyckFJUHBBcXdGMFgyeXZLMDFTQ1lGOUEtRU5ZQkJjOUZoTXdRelpLMy1zLXdOMlU5VmpMWXhBYnFHUm0xOGw1X1NOdUc0cXdTd2c?oc=5) — Billionaires.Africa
-  - [Nigerian billionaire Aliko Dangote's refinery ships first 30,000 tonnes of petrol to Cameroon](https://news.google.com/rss/articles/CBMi0gFBVV95cUxPVlMzRFFvTHVaSFowUmdIdXBPblZOblZ3VjRwcG4zcTVscWhvLXJmRnZSUXBxUF9HdDlnNXVFQUUtdnpmLW9mcHZvMThmUHVJbFpBU2RzTTI1S0lUZnphQWlLMUFSdUVCdWJrMmZxNFUycFRaaGdzZ0JsT284WS1KUnZLYjVYNlo1ZjJnNi1EdTlNaGJTX294a0dJODE1SnFiSVRPQTdvbjJhbk9xaUtyQXM4ZjRfd3NMekU3TUxzeU5CT2pRTWJKSWJDY0J0NEdKMXc?oc=5) — Billionaires.Africa
-  - [Nigerian billionaire Bayo Ogunlesi regrets not investing in Dangote's $48 billion refinery](https://news.google.com/rss/articles/CBMizAFBVV95cUxPbFdISEFuTUVqd3VOaDF3UFl0S3Qwak1rZ215S09ZOE5JVTlSRnFGUmN4eGl4ZVRXcUZCLVJ3bnRtOVRxS01rdnFTYnNNa0VXZEJadlpyM2VUUmd0Y3hQWFh1THIxVVFrdnQtWTJGblZrMm5FanNiYks1R1FYSU5pb2hmZGhwSERkOWJFWkRhakVhRXU3dDRVU0w5Ukd3M183elU0YlJid2pEQ0Nlb0w1UzBrUGRrdDFxM0dySmx6MFVIODhoYVRnUlpNdXg?oc=5) — Billionaires.Africa
+- **Verify first:** Optimum Chapter 11 bankruptcy court filing detailing the $17.9 billion debt reduction; Yamanokokai Civil Rehabilitation filing figures in Japanese legal registries; Court documents identifying the creditor takeover plan for the unnamed cable provider
+  - [Major Telecom Company Files for Chapter 11 Bankruptcy While Keeping Customer Services Running](https://news.google.com/rss/articles/CBMimwFBVV95cUxNSEhQakZicVZybUtQUGMwenluOFI1Ulh6SHFhdTMyY2dHaTc4TlpzWTNkZmhlVnZyMVM3Z0hiVDVYSzIzN2ZSYk5ZY3I0aVB0ZkNXcDF1S3R6MjNlWS15TWRjc0xzcVRDMmF0eHdVRURPbG5DbndhOHpVVTNxVWx1Ui02WWl2V3QycXEydG5DZHdnNXRxYUU4V2h6TQ?oc=5) — Whatnow
+  - [Optimum Files Chapter 11 to Cut $17.9 Billion From Its Debt](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNckdUeVZtM2M5VmMwakcyYlMzWU5STG41Y2MzQUExeWlPZlZIOTN3a1ROWnlxcUNGcXV2dXdvREt6WDNWcVJEakdmSUZwUzVidHpkaGIyTjFmV3RZeFRHaC1xSXpMRVlILWZrRml1UnZ0Y2I2MF9YQU1rSjFnWjR1dUVyVUJuV0lXS1BEb1c1bzlodl9mYzVJREhiNmZXTHVrLWMtbW5wd28?oc=5) — The South Shore Press
+  - [Optimum Files for Chapter 11 Bankruptcy](https://news.google.com/rss/articles/CBMid0FVX3lxTE9LQW9MVkdrMUEtTVgxMW1TRUphNlZ6czR3WFY0MlpCdDlLTzIxM0U3WGM0VnBVNmRiVFVuSnZTOTE4NG5HOVF5eVMyNEFrX1d4S2F1VlA5cUZONlM3aGpqcG14cGNvUnZHOVlWR1ozYXFOTmNrS2RB?oc=5) — TheWrap
+  - [Santa Barbara-Based Mattress Company Files for Chapter 11 Bankruptcy Protection](https://news.google.com/rss/articles/CBMicEFVX3lxTE5RaHlZeEc4R2pQa1RnaVJBLVR0MTFYSkVVMzhKQUZnb0I1ZUlfb0M0UnpiOEJVWkFFVDBMb2xuYmlyLTFTVDB3dmV0UTR3R0VDOGNFTU1DdzlOQVhTTzRfYnJ5cWRkRFdjSzZIVTRROVc?oc=5) — edhat
 
-## 11. A Century-Old Market Signal Just Flashed Red
-**Score 29.3** · type: markets · 3 outlets · newest 9.7h ago
-- **Hook:** A rare market warning created a century ago is signaling potential trouble for investors.
-- **Why viewers care:** Major technical breakdowns historically precede broader market corrections that hit retirement accounts and index fund portfolios.
-- **Format:** short · evergreen: False
-- **Verify first:** Specific historical 100-year market indicator referenced in market reports; Anthropic valuation and post-IPO quiet period analyst target reports; Social Security early-claim penalty percentages vs full retirement age
-- ⚠️ **Care:** Do not frame historical technical indicators as definite predictions of market crashes.
-  - [A 100-year old Wall Street signal flashes red as U.S. rates head higher, may foretell deeper slide](https://news.google.com/rss/articles/CBMi1wFBVV95cUxObGRpa21KYXR5VFdZVkg0QWZWYUFLQUJZYjExSDFDRFNvWTJJMDB5SXhMLXMwWkRlelJSWFpZRXVhTWlpRnhtdnVvZUZGS2Z1LVRLRkI1cUctZEdOWlBCdVNlQkRDNk9UMU8wVENFZm5hVnJDSTlIanE2N3RKRkhvMXVZUnRFdHRlUHZsdGJrdktQeHBwMDBjaG1wdjJTWjRQNTZlMEFVR3dBVi1iNGtsblFBX0gyS0NrZzNKLXp2a2NZaUhxV3JLeFg5dWtwUDNuVWNGT1JfVQ?oc=5) — CoinDesk
-  - [Pros and Cons of Early Social Security | The Wall Street Journal - newspaper](https://news.google.com/rss/articles/CBMipwFBVV95cUxNSWlUMGtodDRYUjh1VXNqMWFjZE41TWx3eHdvNkdKdzNiUmlKdTRHa0pwbjBuS0hsandTWS11b0kyV24yRTNROF9qeU1oUV9oNmJpMWxDTXJyQTN1ZVRDMDY0MXFLY1FIaTFZemk4WnpOZ09RN3hsbDVRODIyZm1fS0dXT2VDLXVqYU5qNm1UQjBrOE1vWFRyNEVSY0UyVGxHeURGZFhSQQ?oc=5) — Magzter
-  - [Anthropic Stock Draws Bullish Wall Street Price Targets Up To $300 After IPO Quiet Period](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNTEM5RUR3ZjIwUjJFVVBOX0xwcHp5MWl5UVg0WjFVbjZmZEdSVGs3RTh6Rl83WlZXZV9nOGNGLWtBMWxWbDV5b1BnWnNIYXdJc2xsTWJfdi1uV3BxQVc1U1F6SmtpOHdNcFdxNEtYa0k2dVNNVXJFRENLRzlmdmlCRmJaVC0wcGJy?oc=5) — Yahoo Finance
+## 4. The EU's New Recycling Law and Your Wallet
+**Score 40.0** · type: billionaire · 11 outlets · newest 2.4h ago
+- **Hook:** Europe's new circular economy rules aim to cut waste, but businesses warn prices could climb.
+- **Why viewers care:** New corporate compliance mandates and recycling requirements often get passed down to consumers as higher retail packaging and construction costs.
+- **Format:** short · evergreen: True
+- **Verify first:** Official draft or passed text of the EU Circular Economy Act; Statements and economic impact reports issued by Cement Europe; Projected compliance cost estimates for EU manufacturers under the directive
+  - [Circular Economy Act: Europe must support circularity without creating needless costs and red tape](https://news.google.com/rss/articles/CBMixAFBVV95cUxQbktBZnVubXJIZDJsVVVlQXJCM0JWQVdGRmlLY01IUzJCUmpsQlhHLXAtOVBDQV9lOXQyZncwT0VMMUgtRlZHalR0a3pWdWJXeFdVMXhac1pndVRHSzJvWTY3Z0kzRkdJeFh0aVVaNUN4dERmOC13bVFJalNILWpWV1h3cldfaWthX0VESkNaUWFzbndfem83SjZvLUk4MVE4SjltM0FhY2pZeGE2V1pzTUc2TlYxMmpVR1d3T3U0MTFjQy14?oc=5) — WindEurope
+  - [Time to get smarter on Europe’s resources: The role of the Circular Economy Act](https://news.google.com/rss/articles/CBMirgFBVV95cUxPZWRZRlI3V09KNUhBVUREM1RBYVhlaTEzV2pTR0tibnFUd3R2Y0tDa0Z1VWlkLWVhdHpuYnRPeGZ0a3BKYzRrNHM5Y1pHOEExRzJIaGh5V3JaYXBYdG12VU9PWFQ1Um9HN2xNeUhXZVhESXRXM254Z1JTSWduejdEemhWMTJqeW5DU1R0ZDc5T240dVJUb0o1YWpidE01eElYeDVXcVRGVmZLcnVyTXc?oc=5) — EPC, European Policy Centre
+  - [EU Circular Economy Act that will reduce resource dependence and boost European independence](https://news.google.com/rss/articles/CBMi0wFBVV95cUxOQlM4STljelpLLTMwRU92T1BzcDhzVllxVE0zUGoxN0xxdGlCZHVlUzkwaTBIR0VrLXFQazV5VE1yQUdoajBxSU9DREF2VWc4blNHQWJKbUkwdWtBeUplbTU2ME56ei1pWERRckozMC1aR0U0dFplWTM5WGJyVHBEZHE0STdaZnJhUjJXV0FZeUtvX2dqU3FERllNU04xN245eHBfZ3BXQ2ZzbUVjQW9fdHpDZlhlclRGbGFpUlhFZloxVGdtOU4xemFCRzdmWWNPYjk4?oc=5) — Open Access Government
+  - [EU Circular Economy Act sets up ‘single market’ for recycled materials](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNWU1mRmZySXltUDRjNjZCVTl6SEh4Y2E4WC1qUVBFaWZCZEdiNHBfc0dzTFdMODhUZVBnZzhQT0lhWjFZMWQ4R0dqZENqOGVlRXJfRTBWWVdUT3I2S3haRS02cmFYTnBnY250ZHpnSEZFMDg3RDZ0Q0d2VGpDSzRIQW9vNHNqR1JSNXlyb2pFQ0R5YXFZbVlNLU83X2x0YzlyVThheFhOUmlBdw?oc=5) — Responsible Investor
 
-## 12. Deliveroo's €700 Million Labor Showdown
-**Score 29.0** · type: markets · 3 outlets · newest 5.9h ago
-- **Hook:** Gig economy giant Deliveroo faces a staggering €700 million social security demand.
-- **Why viewers care:** Government crackdowns on gig worker classifications will increase delivery fees and reshape independent contracting across industries.
+## 5. Why Amazon Pay's Longtime Chief Just Resigned
+**Score 38.6** · type: company_story · 15 outlets · newest 4.7h ago
+- **Hook:** After eleven years at the retail giant, Amazon Pay's chief executive suddenly walked away.
+- **Why viewers care:** Leadership departures at dominant digital payment processors can signal upcoming platform fee hikes or changes in checkout security.
+- **Format:** skip · evergreen: False
+- **Verify first:** Amazon corporate press release confirming Vikas Bansal's resignation; Vikas Bansal's official tenure dates and past roles at Amazon Pay; Details of Amazon's interim leadership or succession plan
+  - [Amazon Pay India CEO Vikas Bansal resigns: What the company said](https://news.google.com/rss/articles/CBMi3wFBVV95cUxQQVo5cnU5Ni1SUjVJbUFSWGVQbENGcHZjMGJsd2o0ZFNpVEIzY2N6Z24yUTRsREdmeThIcmE1bUp5NUhjaWp5XzJMYndDbVZJdTJLWDM4bU5nTFMtZ3lRMkc5eXNabUc1WDRyUDVEQTJyeXotMHZqQ1p1LVZfRHFZVXphZzd1VUNfRTFwbHcwcmR1RXVyZXhEUmtQOGNJcEpXam03clppMk1qVnBpLVZFeXZvRlBCbXhpUWI1WFBjeUQ1eHdTd2Rqa0tjc1M5b0otZTBSeVd3WHEyWGdPSl9z0gHkAUFVX3lxTE1MOUt4VlItZlpDOUVpNGRVYS1CWVFWMGctSVNxOVBqYUpFbklTa211eWdycE41b1VTdXFyMHo0QmFFZmczYVlYSDdJbE9LcW4wa1l4UVpDWnNBTjl1VjREV3RWbkhpcE9uaXVzTFB2Y3Q0aEZLcFV1R2l6LXNyako2V1Y1a0tfdDNHalB5bW5kLU9peWlFWjcyR25EbnVMSVJ5al8xU0FBVWFycl9TQXlUMFVUNFdnZkxPZHQ3TFAza1dIVmZiemJBNlRDSE9iTzBhQ21hamFvSXdvcG9zUnU2OUZteQ?oc=5) — The Times of India
+  - [Amazon Pay India CEO Vikas Bansal resigns, with no successor named](https://news.google.com/rss/articles/CBMiUkFVX3lxTE1jOEZvNl8wLUhJT003V1BxWDlCQ0RjeXdfVzI1UTVvbF9hcmstNHV2eF9DaVpSd0VDdUU2WjJlR0tBNUVaWktxeEw1VkR4N1dLRFE?oc=5) — Digg
+  - [Amazon Pay India CEO Vikas Bansal quits; Mahendra Nerurkar to oversee operations](https://news.google.com/rss/articles/CBMiygFBVV95cUxNQUhvbzA1WndyZGZDZTRDUjJxempmQTRyb1JwdG1sdFE4TzV3UFFvZnR1bko4U1NJZmRWcHY4d3paYjlGVzdEeklvckhUcmJBdjdXODEzN1BtTzBvb0pzU013TW9RRWFoa0JmeTJGcVMxOVVCRUNubG1SeGNVN00xTks5SklETlFvUk5INV9qdTZpOFBGckJ2eXU1ZTJqR2kxcGdFUzBuUXRMbTdRRG1CLVA5MjRoUkQwVWxoWG92eldzUnJpYmR1X1ZB0gHQAUFVX3lxTE9uX1hrT0hJLVVlS0F1Qk02Zko3Wk9NRjlBWDlkelB3cS1TdGdHZXluSHRqaWlLSGRoTXExWmdKQWZxV1JqR3hWU1FiVk5oSGg3eGNJODNmTHA5bUM5VUl4TER1NmZGSFlkYWZ2VFN2RzNxQnBwQXducmYzbXE3c3lfSWFzY3RBMmtoRWcxRUU3YVVyYTFxaUFQZ2FyYnpMUXZxbTFKeXdURmFFUWFGQUNmWWo4Vnc4cGhfbDQ0X2lTYjlNdzFjNzkxNUNfdTR5cjg?oc=5) — The Financial Express
+  - [Amazon Pay India CEO Vikas Bansal resigns](https://news.google.com/rss/articles/CBMirAFBVV95cUxQTFltT0hfUGtmendWUVhsV1U0ckoyVkI5UUFqY0lYNk9YWnBnb3RTWVZPMDNYV0hIVlRvazJUb3pNTTFiblVhSHd3V21QRGJNa1FZZFY0REVtZTJzRmMtcTU4RDQ3Q21WbV9qdkhzSGgwalZVZFNfc3BVbFZZMlRNRXp3TDhqdDNmOWxVV3gzNHlhUnRiMGRVQXpvamV6TmV6eC1jb1RmZVd0MkF5?oc=5) — BusinessLine
+
+## 6. The Scandal Shaking Nvidia's Executive Suite
+**Score 37.4** · type: company_story · 8 outlets · newest 1.8h ago
+- **Hook:** Allegations and political scrutiny have put one of tech's most powerful chief executives under the microscope.
+- **Why viewers care:** Executive instability at major tech bellwethers can spark massive swings in broad index funds holding household retirement savings.
+- **Format:** skip · evergreen: False
+- **Verify first:** Official congressional record or statements from Senator John Fetterman regarding Jensen Huang; Official Nvidia regulatory filings (Form 8-K) regarding executive leadership or resignation; Court records confirming any divorce or personal asset filings
+- ⚠️ **Care:** Extreme risk of defamation, unverified personal allegations, and violating YouTube policies on harassment and sensational misinformation.
+  - [Nvidia’s stock heads for its biggest gain since the day of Jensen Huang’s return](https://www.marketwatch.com/story/nvidias-stock-is-on-track-for-its-biggest-gain-since-the-day-of-jensen-huangs-return-759828c6?mod=mw_rss_topstories) — MarketWatch
+  - [Jensen Huang resigns as Nvidia CEO amid investigation](https://news.google.com/rss/articles/CBMiXkFVX3lxTE1uQV9zQnBDbXR3c1hsejFjbjh5X3JjVUdZSUxIX0hTWk9qZVByYjhKWm4wSjNwNTNTNFp5VDVsT0pWX2pJNjZ4MzBaX21mQkMtRTU0N0dkNGZ1X0xfeEE?oc=5) — USA Today
+  - [‘I don’t bet on the wrong horse’: Trump sticks to his decision to reinstall billionaire Jensen Huang atop Nvidia](https://news.google.com/rss/articles/CBMijwFBVV95cUxNUHV1OGtxb3lmbXZLSTN4R0x5RjV3bVhCUTlhckZNdi1OdkFHLVktVXZoNnFkYjhBVHdyUFFhM2I4VDBaOHhMME93a3pjSVRvVmcyVGFZUXh3LWw5eFFsZjhROG9SX0c5Q09Fd2VHNER5NGdUajFmUEJLOXNadzJCNDFJMjZFNm42NERyY2pzbw?oc=5) — Yahoo Finance
+  - [Nvidia’s stock plunge: How the Jensen Huang scandal unfolded](https://news.google.com/rss/articles/CBMinAFBVV95cUxOTHNVZGNEZ09QNkdXTnhhM0hWRmlpUWFSNEJVWmZzejU0bzNpVW1JV3ZpV0lCNGRjTHUtQlBuYTVROTlEVXE4LU9hXzI0YXRhOXJhbXdLN1VXSUtOelBSNGRpcnJoZ2RzX25Xc1NYcnVZc2RJSlNqRVdmTktkaS1NNHBld0JaSTZmYXozclI3dTFHRHA2X2tES3EzQUU?oc=5) — CNN
+
+## 7. Why Mortgage Rates Still Refuse to Drop
+**Score 37.0** · type: markets · 7 outlets · newest 0.2h ago
+- **Hook:** Homebuyers waiting for relief got hit with another setback as mortgage rates hold near painful highs.
+- **Why viewers care:** Elevated mortgage rates lock buyers out of the market and freeze home equity for families wanting to move.
 - **Format:** both · evergreen: False
-- **Verify first:** Italian social security authority (INPS) legal claim documentation against Deliveroo; Carl Icahn reported investment losses against Federal Reserve policy shifts; Deliveroo formal response and planned appellate filings
-- ⚠️ **Care:** Avoid taking a side in active labor classification disputes; report facts of the claim objectively.
-  - [Deliveroo Vows To Fight €700 Million Italian Social Security Bill](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNYjZ3YnRfQVNhX1hXRFcyLTlSR1pwLUlaaEhTWlBHdnoxcUJxYnlLcGs3NXY4UzJxTGdrT0dLZ0dpSzMwaU1zUmdXRnVuQklNdm5ZTDZwMzJRMXlsOGtrVWVxM0FSTkp4bk1DbUR0U2E4WHdwalBVaUdPVVBtUUZOZUxrM2VHVmtH?oc=5) — Yahoo
-  - [Deliveroo vows to fight €700m Italian social security bill](https://news.google.com/rss/articles/CBMimAFBVV95cUxPVXZOYXJUT3dWR2Zib0NEd3RMbVM0WjZwT3JnV1NhQm1DaHdjd0NqaGR3TWhPeHpHWW5QNFJFb0FubXc3MHB6am9ZamlzdXNZaU1aTXc0OExkazh1ODdhbjhrLThMcUlJM3hKTWYwRzlLSHNZWXBhX1p2dUFvR1BCT0VZYTYwSmpiSXgwUFROTVctNEhkWkRGdQ?oc=5) — Euronews.com
-  - [Carl Icahn Lost About $9 Billion Before Admitting 'Don't Fight the Fed.' The Fed Is Raising Rates Again. Here's the Rule for a 68-Year-Old With $1 Million](https://news.google.com/rss/articles/CBMimgJBVV95cUxNeHc5UmlHNG9CR2RVZlJabVUwM1B3ZVd6Nnl3QTUwSUNtRWpiN3pHWFZUaUpiUnd1b0hpaXFCZGNJcXBuZXc4cElYWl93eVNGQlhXVUxOaGtfZHlqT28yejl5QUtQTmMzQzF4ZVdYd2xyeUpuUXBMQ1dMWlV5Wjl1ZmM3Rnk1WDNYcnU2Q0VCX0U0UXhaT3ExSDRvMWo5T3hlbnJaNXFaeWNnSXE5QTlaSFhiSjRVZkhZVHNqZDZBSmRSU0h5V0dvcHlnbW1laXJBTTR3UFpQdEpvS3AwLUg4WXpJcTlQVV9yZXcwdkZEaG5WZHlOZU1VUXlkVzlMYWUxSWZRdHZhblZUU0RIeDdFYmozeXEzOXRFSlE?oc=5) — 24/7 Wall St.
+- **Verify first:** Current Freddie Mac Primary Mortgage Market Survey average rates; Regional housing activity data for Indiana and New Jersey; Recent 10-year US Treasury yield movements during market volatility
+  - [Mortgage Rates Slip to 7.15% as Fed Hike Plays Out as Expected](https://news.google.com/rss/articles/CBMigwFBVV95cUxQUHZaTHUzYzFTRHQwZDhpRjJULU56dmpqdHk1cWEzU196aUwxTTNRejlYWVg5TFZadjNHTWdXNlltOWNmeFJlRFFMSndBM3duMG9aLTVNeUxJU3BseE1yekxmalg2SHR6SHluWWdnT1pySGIzYUgzclB1OUhlOVFWYXRtQQ?oc=5) — Realtor.com
+  - [Mortgage Rates Drop as Investors Flee to Treasury Bonds Amid Market Volatility](https://news.google.com/rss/articles/CBMihAFBVV95cUxNMDktdm1pOEYzWnFXV1hFaFdTQ3M2S19CRzFtcFVyZlU0YlAyeldqejdoaXVVSjR1OUQwZ1RxczJqYnBXNnBtay1oSldLcmJaVk5WNGppV0hIZ2dIRHp3c0pYVWRja29lN1IzN0hEWVdaWWl6RFVDbVlVMDhzeEdiQU03bkU?oc=5) — Realtor.com
+  - [The Fed Raised Rates Again. But Small Businesses Have a New Way to Avoid the Next Hike](https://news.google.com/rss/articles/CBMingFBVV95cUxPRzN5YTR5eElnbzZMaE9pQTd0SzNxeUlyWFNTR2VJRDVJNDJlWlB0Rlk1eVZWR3J2bkNpNnAwWnplRC0tU3lES2tfeFo1NzlHZU5tb1IyNF9kbGYtUDdmTURXU0pyelZ2R2JKSzM4QXJCSU5CVkMwMFFUenotU1NCMXZWQUd3NVVTNkNjSTUyTzBGb05IX3JfSEY3TmpaQQ?oc=5) — Inc.com
+  - [Compare Today's Mortgage Rates](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBZWTRCWTZjV2FtYlpMOFBxWjVNRF9EbGN0QUJYRHVXY1VyMTdSdGc2blVoM2lFYkI0elJNRVY2VER1RTJZNGEwendkNEFGejdfZkNOVTRTa3FWSkdISHNTcmNfYlBTY3M?oc=5) — Forbes
+
+## 8. The Slow Death of a Historic Department Store
+**Score 36.5** · type: company_story · 9 outlets · newest 10.4h ago
+- **Hook:** Over a century of retail history is vanishing as receivers shut dozens of department store branches.
+- **Why viewers care:** Store liquidations eliminate thousands of retail jobs and depress commercial foot traffic in suburban shopping hubs.
+- **Format:** short · evergreen: False
+- **Verify first:** FTI Consulting's official receiver announcement regarding the four store closures; Exact count of remaining open stores out of the 38-store David Jones network; Historical founding date and operational timeline of David Jones
+- ⚠️ **Care:** Exercise sensitivity regarding seasonal holiday layoffs and affected retail workers.
+  - [‘Regrettable’: four more David Jones stores to close – AAP](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQdTE5S0h3UVVOTzI1VXpkVjVQeXhTYmFBT3RjcmJfS2ZlQlZmSmFOQ0xUWDBMMVRHOUJHVlFFMk0waGxrUWVzMDU3TU5Ec29sS05raHJwWEVONlVUbWRkdHpaU3RiVlNrbDgxaGdqTUk2SEFsTVI4WkRva0NnMHlIMjhpZ2hyV2U5?oc=5) — Michael West Media
+  - [Who is buying David Jones? Former owner Anchorage reportedly leads with two bids as rivals walk away](https://news.google.com/rss/articles/CBMinAFBVV95cUxQSU1LalJfTG5qQlhYVmRFYmdHZExDSFZzeWNqOFpxVXpGRlVpWWtZenNsVUdjS0MzTlBPMDhsQ28zRWl3enVDTTE3aU5PMHBVaElBZTJDS1BzVENvRGxyQmV4M3JFN0VfY2xNSG1vdGRsTnAxVjJWOENsS3VKSDdhZlpIR1FuRWgtb1JIaGZEcmlOZFZzRm5UY29KZWM?oc=5) — Nacionale
+  - [Carindale David Jones to close as retail collapse deepens
+
+DAVID Jones will close its Carindale store, leaving workers facing an uncertain future just days before Christmas.
+
+The Brisbane east department store is one of four additional outlets set to shut as receivers try to secure a buyer for the 188-year-old retailer.
+
+The Indooroopilly store in Brisbane, Adelaide Central Plaza and Southland in Melbourne will also close.
+
+The latest decision brings the number of David Jones stores earmarked for closure to 23 of its 38 outlets across Australia and New Zealand.
+
+It is unclear when the Carindale store will close or how many staff will be affected.
+
+Receivers FTI Consulting said the decision followed a sales process run by the voluntary administrators and feedback from interested buyers about their preferred store network.
+
+“The receivers recognise the store closures will have a material impact on members of the David Jones team, particularly given the time of year, and commit to treatin](https://news.google.com/rss/articles/CBMi4wFBVV95cUxNSHVSRGpIbUwtSWtyMjBIbDJWQ19fdjJzaXRMYTVOOW9WSHRfQVRtYS12eklGS3ZIc1d2QjFrVW9XSjJsWmcxUHppRlp0WHk4Z3l2ZmgyaHlHTldKa3N1MWd2TU80SEtpOUx5S3JYaTh5ZDVfam5adzdjMWJDYkdQSHIwN2t4WGNjbUFEOG5BdGQ0aDMwb0t0XzBKdmpMZWxSODdSbVN0cXoyS2M5aEh3blU0SFpOTC1TMktvWVljSXRDWmpCYTd4M3JpaWhBMUlwYVN2WktVSUdJcng5SDdYNTlCRQ?oc=5) — Facebook
+  - ['Regrettable': four more David Jones stores to close](https://news.google.com/rss/articles/CBMinwFBVV95cUxOQk5sWEtIdWM5MndfR1FDbGRlYzZkXzQxd0szVkJMeUpsclNxZUJtbWttZnNYVVRaSzAyeW1fd1dVSEl6b195NG5vaU5JM2tlU3c4NHd4N1lCNGRRTS11cFRzMnZjVW9fOWF4ZW1BZFNaMG5yTFR3RFZ6c2NNU2gtOFdXMFRaTmpteDZxWEhNeHlYeFZlTTcyUGU4UTc5aG8?oc=5) — Lithgow Mercury
+
+## 9. Google's $1 Billion Fine for Tracking Students
+**Score 36.0** · type: billionaire · 8 outlets · newest 1.2h ago
+- **Hook:** Google agreed to hand over one billion dollars after putting experimental artificial intelligence in front of schoolkids.
+- **Why viewers care:** The settlement forces tech giants to protect your children's search history and personal data in classroom environments.
+- **Format:** long 12-18 min · evergreen: True
+- **Verify first:** Official FTC or court settlement agreement specifying the $1 billion payment terms; Specific policy changes regarding the opt-out mechanism for Gemini in schools; Statutory basis of the privacy violations cited in the original complaint
+- ⚠️ **Care:** Do not imply guilt beyond what is stipulated in the official signed settlement document.
+  - [Google Agrees to Pay $1 Billion and Let Students Search Online Without A.I.](https://news.google.com/rss/articles/CBMigAFBVV95cUxQT1VqZWdhZ3h0NXJCUGlsa0tPRHYzZDZQZ3RVLWJjd216LW92dkctY1FrV1NaTTU0eWFuaDBiSWhtZ3dNdkhGZmFkQUJ4VlRFNmNkNi12dUR5ckNiUXZXSXhJVkZzdmR2M3pBd1Zlbk4wbmcwODJLdXl2bnZ4c3lZNw?oc=5) — The New York Times
+  - [Google to Change School Search Engine After $1 Billion U.S. Settlement](https://news.google.com/rss/articles/CBMiaEFVX3lxTFB2eWUxckZFZndzVkhoY09KZmNGWmxSUkI0WHFhVDZhcWJYOVFtR0JEcGNKeVZBeHJmanhjZmF6QW9hYTJ0MGVMd1gwazVmdzNISGNYOGNYTW9VUk5GSzNiakRkY0pRam5x?oc=5) — International Business Times
+  - [Google Says It Will Let Schools Turn Off Its AI Features Following a $1 Billion Settlement](https://news.google.com/rss/articles/CBMivgFBVV95cUxOSnBTdm11OGEwYkhzZnZJWENvTFVfMWtuY2tCaGJwVWVvS01XT3hVOVQyR2poTmp1MllaclhBS0VDdnZIbFh3elVLSnZweXVGLV96bnV2Uk9RVm9SbklBaVh2Z0RQRkZCcnhmMVJWTGw1Y0tHekVlZlhyQjcwWXdCVkF1VmJhaV9LcGtSZWx3bjN2ZU5yTmVhSU82OHo1YkxYOU5xOGRSbE9CR2ptczF0QXJtbmZ4ZDROVlEzaVZR?oc=5) — Broadband Breakfast
+  - [Google Agrees to $1 Billion Settlement in Gemini Privacy Case](https://news.google.com/rss/articles/CBMingFBVV95cUxNWlVoQ2FFZUlMbk0yVEFnN0ktaW1ZQU14a3hRV2M3QXhmQXJ6aFMwQWRPekhsN2VfUDVjVnBiRkpvekVfU3ltTl80Z056eFJPZ1BKendVYUhpeTk3RHIwSExGZDl6YW1uOWFNUHo2RjZRQ0NSck5LOUJUWHhYU2NJd2RYWjZXbDRhQXFGMlZKOFAyWjQ0cUVRUWJkdUt4QQ?oc=5) — RS Web Solutions
+
+## 10. Can Retirees Safely Live Off Cash Yields Today?
+**Score 35.6** · type: markets · 4 outlets · newest 1.0h ago
+- **Hook:** Cash funds pay real interest again, but relying on them could derail your retirement if rates drop.
+- **Why viewers care:** Relying on temporary high yields in money market accounts can leave retirees exposed when central banks pivot back to cuts.
+- **Format:** both · evergreen: True
+- **Verify first:** Average 7-day SEC yields across major retail money market funds; Official transcript of Senator Elizabeth Warren's statements on Social Security; Current Federal Reserve dot plot projections for future interest rate paths
+- ⚠️ **Care:** Must include a clear disclaimer that scenarios discussed are educational and not personalized financial advice.
+  - [Money Market Funds Are Paying Retirees Real Interest Again. Is $500,000 in Them Enough to Live On?](https://news.google.com/rss/articles/CBMi3gFBVV95cUxPU3dDaFNOa010M005YmJWT0lVdGYxVm1qbmxCa09KVVZ0ZzQxSjJJaF9OZ2xsbzlnRHEwd2JJc29IYzRHaVd1UFFCTzR6WUYwaURUV2pSUjdIMkp2ME9MNGROR05Od3JZMk9yUjJhT19RWHZwckVmWjR2ZWhCeUhIQXNUNUkxa25wNHJCcTltTTJfY0c0dEk0MkltUzFYZENwNFZYSlFobDNtSS0tRHJ3X0JyUnI4ZWV0NTBPM3VWWHI0NF9CRHR4R3R4dDVVcTBrY2JzWmJCQ0pTSm9hUWc?oc=5) — 24/7 Wall St.
+  - [What Elizabeth Warren Said About Social Security Should Have Retirees Paying Attention](https://news.google.com/rss/articles/CBMiU0FVX3lxTFA0OTdhakNQQUdvWFN5Tk96dU5SRTdrbVhpVnhVbGNUSUR3ZXpXN3BVcFB5RzlVNVNWUXpsNVNjMklPcXFHQUdwTUFxd19RM1Bray13?oc=5) — شبكة تواصل الإخبارية
+  - [Real Estate: Why Price Drops Are No Longer Enough to Boost Sales](https://news.google.com/rss/articles/CBMiwAFBVV95cUxONHZjekpVZ196a1ZZMm1GVWVtbjc3LUR5Ml9vZlYxN3NSbVp0N1RsSjZlaHBQbGRUd1JWZmthYVhoVFVSSnZfaDlWNVowOEV3N1drZ3ZxZ1B1WWdjd3JUUFM3X3RtbHdaUlFqMWxBQmw3Q3kwdm9ESkd4WHRHRDZxR19mZE8wbjlSS0dHSk5RTkVhRVZrWHpRNTBnZGFsWERJelFPOUxHR1lVdjhoaEtsUTMyQktESnpXOVJrWVQwWEI?oc=5) — Idéal Investisseur
+  - [The Federal Reserve Plans to Hike Interest Rates Again. What Does That Mean for the Crypto Market in 2027?](https://news.google.com/rss/articles/CBMikAJBVV95cUxPQTl5bzRsSnpZejVuV041cU9zQ1NmemZ6T2lCNmREQURtbWpYQmt1ZUtrYl9hT3B2aF9mMmtHeU93dldNakYtWHVUbEhEXzl1Wm41eXR6TmdEcjdXVGRXRzZQY3pTYjZsR2VKcG5rSXRiUk9HOGVuOV84R295MHQ4NGE2RDRxZjlXYnlrZTYyS2RoMTJjRjdQT25SUzhpZzhJeUtkenFpVm5jRjlwRHg2aU5UeWVrUUhaZjM4bmxid0hlSjlSekFCUEptUlpZN0Vpcjhxa0pxaWZzNlZKU2dycUdISWtFaEF3RmVfc09LWWNaSVcydmlhOEZyeW1xRlJ5dDlJU1VrWmNscW85cVdlWg?oc=5) — The Globe and Mail
+
+## 11. The $18 Billion Debt Bust of Optimum Cable
+**Score 35.0** · type: company_story · 4 outlets · newest 2.1h ago
+- **Hook:** A billionaire's empire of cheap-money debt just unraveled into an eighteen-billion-dollar bankruptcy filing.
+- **Why viewers care:** Massive debt restructurings in private telecommunications often lead to customer fee hikes and reduced infrastructure maintenance.
+- **Format:** long 12-18 min · evergreen: False
+- **Verify first:** Optimum Communications Chapter 11 bankruptcy petition filed in US bankruptcy court; Patrick Drahi's ownership stake and equity position in the restructuring agreement; Exact debt reduction target and creditor agreement details
+  - [Optimum Communications files for bankruptcy, plans restructure](https://news.google.com/rss/articles/CBMibEFVX3lxTE9ESkNlYXdSQ1RrVm52cTBQU3cxVmp4dm1jN0xEZHdfdWItUnJlTXg3N0pfVHg5d3V3NU5WMll1RVZFMnlzY2pFVUtKWV8yLWo0Q1dCeW9MYjkzWXhTb2c2YkJpYjE0V3dKQWRlVA?oc=5) — Newsday
+  - [Drahi’s Optimum Communications Files Bankruptcy to Cut Debt by $18 Billion](https://news.google.com/rss/articles/CBMinwFBVV95cUxONWZ4MVc2QTEwbEExaUJSOEV3UGMwQ0c3dm1VWEdnOXMwZzZMMFdsTXIyRU1sOXdlWGNWWVJ5MmI3RG9wTVZvSjhwemVJRjhRVFJyaXB5d1hxckFYRXJBSmdHWjU4YWI0Z3dfVjZZWDBtWUNyYnJ5SEdnOFNrRnFCaUhZRFZnSS1LWWliVjIyTTJ2RDhKMzVNUk91WHNVdkU?oc=5) — WSJ
+  - [Billionaire Drahi’s Optimum Communications Files for Bankruptcy](https://news.google.com/rss/articles/CBMitAFBVV95cUxPVE1XNWtlbXlGU3VpQVBRWFEzVmlkMVBFcTBjNm9maWlDTVpRVzBxZEFjalRQZ3BiT05XdmV3SGVuM29rSDNXS2JxQ1dZNlhvOTVPUURNMWVONzJXWU1XaGdYWlhuRHZla29fZXV6MW1RSEZ4RDlfLUR4TWRUWjVsMHU4emk2emlKVDRoSGgyVWU3UDdvOXF0SVYtVTR5SGhCMGlGRVhmMlNIYkZzUHJDSndOWFo?oc=5) — Bloomberg
+  - [Drahi’s Optimum Communications files for bankruptcy](https://news.google.com/rss/articles/CBMie0FVX3lxTE9PdklCN19xS1NtOEpNQ2t3aFNESG0tVjBnNEozZ0RiZ2lCZnhtVnhhWU9DbnFoaVVQMjFsdFo3SmJBeGVILUV1QnhLSFF2cU1HMVFDanNTT0dxMEh3YWVrUHRSblhXOEFuekJhcEtiaUs5Ml9xN0lwdDRSUQ?oc=5) — SRN News
+
+## 12. Why the Surging Dollar Is Crushing Gold
+**Score 33.1** · type: markets · 6 outlets · newest 0.4h ago
+- **Hook:** Investors rushed back to the US dollar, wiping out gold's rally in a matter of days.
+- **Why viewers care:** Currency strength changes the price of essential commodities, altering inflation rates and hedging strategies for retirement accounts.
+- **Format:** short · evergreen: False
+- **Verify first:** US Dollar Index (DXY) high mark over the cited 21-month period; Spot gold price two-week low level and recent intraday recovery numbers; Fed funds futures implied probability for upcoming interest rate hikes
+  - [Dollar Strength and Rising Rate-Hike Expectations Send International Gold Prices Tumbling to Two-Week Low](https://news.google.com/rss/articles/CBMidkFVX3lxTE1USTY1WXBxWTJ1cVpkeDlKNi1kYUhuS2c4c1F1d2VjN1V4Y3FnTkJFX25PQ3JuU2d6dE1MZFpDODFld2ViaHFlU1NSNWlBcTFQaUp1c0NWenRoRmgtWVFTMVI1WG1qdUk2emNCaTZ6V1VIeTB2LXc?oc=5) — BigGo Finance
+  - [Gold Prices Today: What Investors Need to Know About Gold’s Latest Move](https://news.google.com/rss/articles/CBMitgFBVV95cUxPLWZTbXFMN3JyOXIwQmdTZEpPR0RGUVJIUTlMNFBFel9MY2VtcHN2a0RvNl9heV9VTDhuSGhUVW4tck9zR2VzWTUwOEtLWXo2cl9KN2FYc3VkcXFPQlRrbU9jeE82M1h6RWdLbUx5cjZMSy0zZUhEdlhTS2VUVjZ1b3F5NHhKbmQtSGlFamZtN3NSWEtrN2FnbUM1Q3JsZjJEV2FkcjBuN05kTXZpNm4zM051a1E4QQ?oc=5) — 24/7 Wall St.
+  - [Gold Prices Recover as Stronger US Dollar and Expectations of Further Fed Rate Hikes Limit Gains](https://news.google.com/rss/articles/CBMiowFBVV95cUxQazZaOWNJQzYzVFg2M3U1b1p1RkRIRXV5WWVwY1luR1BxbDV2SlpPNUN0Ujl1Z1R5WFFkd2NFaUljYWV0NExXeUJSd3dFSUlybjhjUXR5Z0Q1c083eGtMQnpXQ3I1UGNYYkcwX3NubllNMW5fOXV2YXpSeFktUGhhWTBydWNIaUVHRmpaS042dC1fdEpNaUlacEliTmIxZy1VaWFz?oc=5) — Yahoo Finance
+  - [Gold Edges Higher on Dip-Buying After Falling on Dollar Strength](https://news.google.com/rss/articles/CBMitgFBVV95cUxPdzZzR0tpS0JSSkk0cmpDR3Qwc0lFS09IWENhS2FNLUxvVzhiRXo2WDhvdU9sRVZQbjNXZ2lTYTlXRnNsenBxWTIxTm5rMFNYcFRVbjA2eFVjdmsxRzdrdDVnb3VUX0ZaMUQ4SGtYQ0lsNThZT3JDeS13bWxOZElSbFIwNnBhRmRJdUowbzkzcV8xS0hod2hiS0NHWmVwdklUMk9IQ21yVy1JR29ZYkZza3JSNUlBUQ?oc=5) — Bloomberg
 
 ## Google Trends US right now
-mirandés - deportivo (200+), scarlett johansson joins batman sequel (500+), is luka playing tonight (200+), sant andreu - valencia c. f. (1000+), rayo majadahonda - osasuna (1000+), kim jong un (500+), appling county football (200+), psv - vitesse (500+), landman season 3 release date (500+), severance (500+)
+connected vehicle security act 2026 (200+), camila morrone (200+), bears playoff tickets (200+), buffalo bills dell pettus signing (200+), senator cramer (200+), senator moreno (1000+), south park (1000+), whoopi goldberg (200+), estados unidos (2000+), truth social (200+)

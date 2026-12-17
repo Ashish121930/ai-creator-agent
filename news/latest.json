@@ -1,32 +1,436 @@
 {
- "generated": "2026-12-16T20:25:51.145161+00:00",
+ "generated": "2026-12-17T17:20:42.801369+00:00",
  "stories": [
   {
    "rank": 1,
-   "score": 54.7,
-   "type": "company_story",
+   "score": 47.6,
+   "type": "family_money",
    "outlets": [
-    "Billionaires.Africa",
-    "Business Insider Africa",
-    "CNBC Top",
-    "Crypto Briefing",
-    "Facebook",
-    "Forbes",
-    "Forbes Middle East",
-    "Gambling911",
-    "GamesRadar+",
-    "Gulte",
-    "Investing.com",
-    "Mashable",
-    "SFL Media",
-    "The Verge",
-    "WPDE",
-    "www.mltzm.com",
-    "\u0418\u0424\u0417 \u0420\u0410\u041d",
-    "\u671d\u65e5\u65b0\u805e"
+    "BigGo Finance",
+    "China Labour Bulletin",
+    "Legal 500",
+    "South China Morning Post",
+    "chinadailyhk"
    ],
    "trend": false,
    "headlines": [
+    {
+     "title": "Hong Kong Court Sanctions US$2.27 Billion Scheme For China SCE Group Holdings Limited",
+     "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOMUZVTjNVZXozT1I1c25PUUVqVnJCbXBjMHdJRWFBaVFPMGZTNVdqVTJMTHFRdVVmX2Z1Y0VhTzJaMXptLV81VVhrcnhYVTBVR2JIaGJIOTZ4MTlfWGJEVjlMWnUyWkRCTWY5TUNaU3dKRlVHWTBGU0MwVFlYb1ZHT1owS1U0dGEzOEVEVG5pemtBX1p3WXJ4cnpnUjNUOEwyVmEtYi02X2lZSDNJYnlibnRCXzg4M2lFMzFScGxlZm13NVZHcnNQZmZ6OUZ5UWQ4em56bDRUb3hGTzRsSGVhY1dTOXhyNHZDcXp3SllQQm1MdnlLbjZMSktQVkY?oc=5",
+     "outlet": "Legal 500",
+     "date": "2026-12-17T15:35:34+00:00"
+    },
+    {
+     "title": "Deloitte Forecasts Hong Kong IPO Fundraising of HK$420 Billion in 2026, Up 47% Year-on-Year and Ranking Second Globally",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBfZm9PVXhBYjJBaFZ4VVUwZGtSNGtsLWx1QlJEdEpQV3pab0tFRndTZjd3X29fTjZUZlJyTUROdzRfYU1LNjNQYXJCemVmZERuM1Z1UFpDTnM4VVRaa2ZyWF9CMkoxWWhxTGkwQmhoQXpoaThDUEE?oc=5",
+     "outlet": "BigGo Finance",
+     "date": "2026-12-17T12:25:00+00:00"
+    },
+    {
+     "title": "Hong Kong IPO market likely to moderate in 2027, Deloitte says",
+     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9QSC1qOF83c0c1bDh2bDVKXzRDX01fNnA3cDRYT3pyeTJNUlV5UHNBRGxvLUJTT0RDeXBvdUhvUEY5MldGMnpyLWJpMEdnMHNaTXpRWkpKV2g?oc=5",
+     "outlet": "chinadailyhk",
+     "date": "2026-12-17T10:59:42+00:00"
+    },
+    {
+     "title": "Hong Kong pension regulator plans MPF fee cuts after US$13b loss",
+     "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNTVBYbEI0UWNtZ2ttWjhIZVNWMGRZcWJtUnV0czlwM3Y1TmVUaUJmZS13YXpHYWJDbDRlT2t2OTNfX3Z5NHZOTWRaa0F2QjlkSkFxT2RYUkdCU2xlM0pYVFQxUjluV2hBOEszaHNHTGtIbXRUVXZYTE5LTTVtb3BDV284ZjVfelprallpelJ6TUZkSkF0WlZnWnVQazNVYzByMWJOcDRXSlhRWTBrZnlJNTl5TmpFdHhPSjVsaC1mVGpjaDhqal82dWYzSU94eE1yX0UyWGtBZXoyUlFaV1BmRTdRZkdRdDY5RVFHOF9WX0xfUQ?oc=5",
+     "outlet": "South China Morning Post",
+     "date": "2026-12-17T10:30:15+00:00"
+    },
+    {
+     "title": "Hong Kong pension authority proposes six fee-cutting measures to boost retirement savings",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQcUo0UXJuS3B3X1RLaVJvOXpSN3BBQnozeWR4c1N6SnZSZm9iUVJyZDdNOU5JdkU5aFB2blFHWmlVWDBJbnM2bnNubnU5dVItNVFMQmVPM3dkaFl2aVJBdWdpSDZCN25lN1I3cnZjMjZEUEtJYWEzbVMtMVlCbmJpeloxLXlTUHRKOVpiRXVULURCWnNsMU16TXZUWVlSR3Rq?oc=5",
+     "outlet": "China Labour Bulletin",
+     "date": "2026-12-17T09:07:03+00:00"
+    },
+    {
+     "title": "Hong Kong listing reforms needed to attract more mega foreign IPOs: Deloitte",
+     "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQOXVZeUpIVFNoMUp1OUFUWVJXWlNxdUxnazB3Qy1DdTg1VF91RTdKOWphUjc5NWV1OTVRM2ptNXVWQWROMjBDUkpXZmx4dDZyaHAtenVKT2xZWDVTMDBuc0pCcWlHcE1zTFI4SXZORHgtTmxRZTZod20yekZXR1lCNkVkZF9xemJEQURlbWYtd2VhblRVa1JjUVNGZzdYZTdwdjRMM21pRmNUTVl3LUdkelJCbnJQNElUSEVFSEpYNTVJdU05MDNmWWR0SjFvMExzU1RnSTRsYjE4UdIB2gFBVV95cUxNak4wVXdfdGNHSVRiZkRUVFYtbkljVnNocTVWQm5Dc0FxdlFidDE2bjRwZlVkSk9ZM2daWk52T0xDc1RyeXV0WVBIMG85OEx0bHViVW5Qclg2akU1eHgxRWxaMkZmNTg1cV9GeFJvbTNJRzMwS0ZuYkVNTEpVWTEwS1QtNVlraGI4S29aa2xwZ1p5SXRTMXRRamhCTTVyZldEdF9GNDhTUFc1RU1vTDlSWTNVaXA0NzVxRWVVMFp3WUtqSTBMcXh1QndfWlFVNWRDc1RhN2R4MmlkUQ?oc=5",
+     "outlet": "South China Morning Post",
+     "date": "2026-12-17T08:31:57+00:00"
+    },
+    {
+     "title": "Deloitte: Hong Kong Stock Exchange ranks second globally in IPO fundraising for 2026, expected to stay in top three next year",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNdk5JU0dIbTRPeXo5M0N1VnhrTW4xMDVlSDBiX0tQejRoTXY2VHNjMGxOVGF0bFh1ek5kb2lINjVsRy1QNWFCSWZuUUF4YzNkbUpyOVZGbUJ4ekFPb09fVWstbGNGXzh4cE11MDNrY2l2R3FYQjVtMTJsMzdpWnJIVFN2UnpWYzVVbDl3ZHF4MVJIR2VLNi1XdUJUbkd4ZGM?oc=5",
+     "outlet": "China Labour Bulletin",
+     "date": "2026-12-17T05:52:22+00:00"
+    }
+   ],
+   "angle": {
+    "n": 1,
+    "case_title": "Hong Kong's Billion-Dollar IPO Comeback",
+    "hook": "Billions in corporate listings are shifting back east, but can everyday investors trust the rebound?",
+    "why_viewers_care": "Shifts in global capital markets influence international pension holdings and the performance of emerging-market funds in retirement portfolios.",
+    "format": "short",
+    "evergreen": false,
+    "verify": [
+     "Deloitte's official forecast of HK$420 billion raised for 2026",
+     "Hong Kong Stock Exchange's official 2026 global IPO ranking",
+     "Details of China SCE Group Holdings' US$2.27 billion restructuring scheme"
+    ],
+    "risk": ""
+   }
+  },
+  {
+   "rank": 2,
+   "score": 41.7,
+   "type": "markets",
+   "outlets": [
+    "BigGo Finance",
+    "InsuranceNewsNet",
+    "LinkedIn",
+    "Morningstar",
+    "The San Diego Voice & Viewpoint"
+   ],
+   "trend": false,
+   "headlines": [
+    {
+     "title": "Chicago Fed President Says Rate Hike Size Hinges on Inflation Cooling, Warns of AI Investment Overheating",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1BN0xMRS1VN1RMd0ZaZ1VwbG42cnhtVk4yTWk1MjdKYlBmRXBSenlwa1FESjBET1hRYkhaS0ZVWDd3ZFRDSmZBMEdHczBldWtBeC01U1Jxa0ZXSzlpdV9JUzJtNzdzb3NkTmRVNm5Ba0hxVkxzRnc?oc=5",
+     "outlet": "BigGo Finance",
+     "date": "2026-12-17T15:05:00+00:00"
+    },
+    {
+     "title": "Chicago Fed President: Size of Rate Hikes Depends on Inflation, Warns of Prolonged \"Low-Hire, Low-Fire\" Labor Market",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1iS2dYTUZ1Sk56d29NdnZNTThLOVBWbWZjQTY4VjhEZXEyV2FadWlxQ0R2Sy02R0diOHZJblAwQms3UUtUbW92Umtidkc0aUx3YTFUNGxCVHlxWk85QzlMV3F6TS04bXRsSFljSkJjUUlPZkhuVUE?oc=5",
+     "outlet": "BigGo Finance",
+     "date": "2026-12-17T15:05:00+00:00"
+    },
+    {
+     "title": "Fed Rate Hike Leaves Inflation and Interest Rate Questions Unresolved",
+     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQTDU3WW9qcnpTS3lqMThnTmNHTW45ajlSWnBGYUFTTEdtM2xscjVFdnh5Ty1IcWQ4c004R2FraElDWFk1M0xPNTFfc1JtNU1xZ09EZU45WFVWRUpEeFVVZWVCd1JZQzN2LXJOUVpVb245dTVUcDFyUXZRRkdQdmhTcVNKY01BdkhmWGlpdEJrY0NVV2c3Z2wwMEVDa1RRUQ?oc=5",
+     "outlet": "LinkedIn",
+     "date": "2026-12-17T11:00:59+00:00"
+    },
+    {
+     "title": "A Cooling AI Investment Boom Will Send Interest Rates Lower",
+     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPbHZ6Q1hsRWc4Ty1GVXhJUFA0TFkwNktiN2cwU2M1Z016aTNqbzM1elhKT0hCLXFrcm9QYlBmbDlKeUFGLUowRU9jMEZjMnNPb2lqRDYxbXdYMkNqRTA3ZjlLalBWV2FQcWRrTno3c1VoZzIzRjA0U19xUWo4eEtvTXRNQ3BBVzl3dTcxaWlCOGxLVlkwSTJDeA?oc=5",
+     "outlet": "Morningstar",
+     "date": "2026-12-17T11:00:00+00:00"
+    },
+    {
+     "title": "USD/CHF Forecast: Dollar Retreats After Fed Rate Hike As SNB Decision Looms",
+     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOV1hFN0VUNXpLQTVtRFBfV2F3bGNUSXdmb2lmcUNyOHZHbUtEOUhJRUNDYWctLUtXZ0tVWWE1aGg0MDFRS3l1cm40WXpqaHFQS3lmbUl5WlhUNE51OWItb1ZpdjIyTEJBcmNrNE1pN21LaWZUajN0Y0RyMExiRkpwVlY2YVo4TEtnOG94eEJOMnIyczJXZ0RwMG1kNEpzN2lObWRqSFJGN21GaWdmYktTUDdR?oc=5",
+     "outlet": "InsuranceNewsNet",
+     "date": "2026-12-17T09:26:48+00:00"
+    },
+    {
+     "title": "Fed Rate Hike Will Hit Those With Credit Card Debt Hardest",
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPRXZWQ0RXc2pOQ1lpaE5YLTdINjY4Q1B5M2lrQTltN3Fvb01wMmVnTnZpWnFnc3RDdXNuTkpaM240dUI2UHozVkxKcnhYaThnaWcwWlY3eERTXzdLbXBodDlkUE5PcTQtRjVoRHNNX2k0a1RMc2s3aVRBUEJaNHFHeGtRaEpGWEk?oc=5",
+     "outlet": "The San Diego Voice & Viewpoint",
+     "date": "2026-12-16T20:15:00+00:00"
+    }
+   ],
+   "angle": {
+    "n": 2,
+    "case_title": "Is the AI Investment Boom Driving Your Debt Up?",
+    "hook": "The Federal Reserve is watching tech spending closely, and your credit card APR is on the line.",
+    "why_viewers_care": "Persistent interest rate hikes directly raise the monthly cost of borrowing on credit cards, car loans, and adjustable-rate mortgages.",
+    "format": "both",
+    "evergreen": false,
+    "verify": [
+     "Official transcript of the Chicago Fed President's statements on AI spending",
+     "Current Federal Reserve benchmark interest rate decision and minutes",
+     "Average national credit card APR data from central bank releases"
+    ],
+    "risk": "Avoid giving forward-looking investment or debt advice."
+   }
+  },
+  {
+   "rank": 3,
+   "score": 41.1,
+   "type": "company_story",
+   "outlets": [
+    "BigGo Finance",
+    "The South Shore Press",
+    "TheWrap",
+    "Whatnow",
+    "edhat",
+    "| Cord Cutters News"
+   ],
+   "trend": false,
+   "headlines": [
+    {
+     "title": "Major Telecom Company Files for Chapter 11 Bankruptcy While Keeping Customer Services Running",
+     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNSEhQakZicVZybUtQUGMwenluOFI1Ulh6SHFhdTMyY2dHaTc4TlpzWTNkZmhlVnZyMVM3Z0hiVDVYSzIzN2ZSYk5ZY3I0aVB0ZkNXcDF1S3R6MjNlWS15TWRjc0xzcVRDMmF0eHdVRURPbG5DbndhOHpVVTNxVWx1Ui02WWl2V3QycXEydG5DZHdnNXRxYUU4V2h6TQ?oc=5",
+     "outlet": "Whatnow",
+     "date": "2026-12-17T14:44:48+00:00"
+    },
+    {
+     "title": "Optimum Files Chapter 11 to Cut $17.9 Billion From Its Debt",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNckdUeVZtM2M5VmMwakcyYlMzWU5STG41Y2MzQUExeWlPZlZIOTN3a1ROWnlxcUNGcXV2dXdvREt6WDNWcVJEakdmSUZwUzVidHpkaGIyTjFmV3RZeFRHaC1xSXpMRVlILWZrRml1UnZ0Y2I2MF9YQU1rSjFnWjR1dUVyVUJuV0lXS1BEb1c1bzlodl9mYzVJREhiNmZXTHVrLWMtbW5wd28?oc=5",
+     "outlet": "The South Shore Press",
+     "date": "2026-12-17T14:15:33+00:00"
+    },
+    {
+     "title": "Optimum Files for Chapter 11 Bankruptcy",
+     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9LQW9MVkdrMUEtTVgxMW1TRUphNlZ6czR3WFY0MlpCdDlLTzIxM0U3WGM0VnBVNmRiVFVuSnZTOTE4NG5HOVF5eVMyNEFrX1d4S2F1VlA5cUZONlM3aGpqcG14cGNvUnZHOVlWR1ozYXFOTmNrS2RB?oc=5",
+     "outlet": "TheWrap",
+     "date": "2026-12-17T14:12:46+00:00"
+    },
+    {
+     "title": "Santa Barbara-Based Mattress Company Files for Chapter 11 Bankruptcy Protection",
+     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5RaHlZeEc4R2pQa1RnaVJBLVR0MTFYSkVVMzhKQUZnb0I1ZUlfb0M0UnpiOEJVWkFFVDBMb2xuYmlyLTFTVDB3dmV0UTR3R0VDOGNFTU1DdzlOQVhTTzRfYnJ5cWRkRFdjSzZIVTRROVc?oc=5",
+     "outlet": "edhat",
+     "date": "2026-12-17T14:09:13+00:00"
+    },
+    {
+     "title": "10 Major U.S. Companies That Filed for Chapter 11 Bankruptcy in 2026",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQOVJHc1dxcGhCNWt2SllPNkZycEt1U3VuMHFQS3EzcWF4TzM3NDg5Y0U2Y2JsSkpVWnVPX2pIWlMtMmpuZ0NEUlU3RG9BWXliSUl3OGsxanR4VWFPV3pVQUFjdDZnekZBTHJUU2tLM19DN2pGUzZTWXFPakN4VkpJYW42M0wwVVlYUnIwb2Q1QlNpTVg2MGxnNU5nT1M1MW5VbHNzMUVpSQ?oc=5",
+     "outlet": "Whatnow",
+     "date": "2026-12-17T12:57:41+00:00"
+    },
+    {
+     "title": "A Major Cable TV Company Enters Bankruptcy & Its Creditors Are Taking Over The Company",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPaXhaSWdyc3dPNU9UQlJaNEJvdnJiRkhJWkdTMzQ4QmRyRFpLcUZkeGpHWDBRcjhFMHpLanc2TXd5TUgxN2pCTFRzMzRFZTcxQl90VUZsNlVCSURCcG00dk1TNlpSamlZb3lrLW04QmZwUTdRNlVxZUZhdVFCajdHTGpoQ1JYcjlQYlIwaVJ1WmpacUc1a1JRZENqbGItR0swZ3hVeUdWUnFsbFZ1NjNTNUNuWdIBuwFBVV95cUxQWGh2TFU4Qk9yX1diRGI0Z0JKNlJ2b2Y5dFBJaWU1aWRwRmp6Y2dZVlZiekdYMTJ0QS03Nm5ZdF9maWZ4eWZHY3JhSnJwTkk5M3o3MDlfeFFjWlQ3ZUlXdWE1NUhkdmZVTnpLS3ZoQUF2cVlnSGZLdVB5TE1xNWMyOVZQWUZWc295RS1CTVh1emRPMUNldUgyTGdRU213YnpnckplLWNncC1fU21XYlUtdjVvdW9FOUpBU1JZ?oc=5",
+     "outlet": "| Cord Cutters News",
+     "date": "2026-12-17T12:26:20+00:00"
+    },
+    {
+     "title": "Japan's Yamanokokai, a Nursery School Operator, Files for Civil Rehabilitation with About \u00a53 Billion in Debt, the Largest Bankruptcy of a Childcare Facility Operator on Record",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5JcThZOEJUWjRkZ25SbEdrU0R2N3dFdE43SGVNSFV2Vy1jdldMZUg1cWI1YmIydmRSRG9TamZKR0FNRFJCWDdYVlk0MVFHa1EwcjNRc09obE85MTdpZWNJQktPaFRwX2xoWTJ1aHA5UEdZOTBWU0E?oc=5",
+     "outlet": "BigGo Finance",
+     "date": "2026-12-17T09:35:00+00:00"
+    }
+   ],
+   "angle": {
+    "n": 3,
+    "case_title": "Why Major Telecoms Are Collapsing Under Debt",
+    "hook": "A massive wave of corporate bankruptcies is hitting basic utilities, from your cable connection to daycare.",
+    "why_viewers_care": "Corporate bankruptcies in essential services can lead to service interruptions, localized job losses, and higher monthly customer bills.",
+    "format": "long 12-18 min",
+    "evergreen": false,
+    "verify": [
+     "Optimum Chapter 11 bankruptcy court filing detailing the $17.9 billion debt reduction",
+     "Yamanokokai Civil Rehabilitation filing figures in Japanese legal registries",
+     "Court documents identifying the creditor takeover plan for the unnamed cable provider"
+    ],
+    "risk": ""
+   }
+  },
+  {
+   "rank": 4,
+   "score": 40.0,
+   "type": "billionaire",
+   "outlets": [
+    "EEAS",
+    "EPC, European Policy Centre",
+    "Innovation News Network",
+    "Open Access Government",
+    "Packaging Europe",
+    "Responsible Investor",
+    "SteelOrbis",
+    "To the point",
+    "WindEurope",
+    "World Cement",
+    "\u0627\u0633\u0644\u0627\u0645 \u062a\u0627\u064a\u0645\u0632"
+   ],
+   "trend": false,
+   "headlines": [
+    {
+     "title": "Circular Economy Act: Europe must support circularity without creating needless costs and red tape",
+     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQbktBZnVubXJIZDJsVVVlQXJCM0JWQVdGRmlLY01IUzJCUmpsQlhHLXAtOVBDQV9lOXQyZncwT0VMMUgtRlZHalR0a3pWdWJXeFdVMXhac1pndVRHSzJvWTY3Z0kzRkdJeFh0aVVaNUN4dERmOC13bVFJalNILWpWV1h3cldfaWthX0VESkNaUWFzbndfem83SjZvLUk4MVE4SjltM0FhY2pZeGE2V1pzTUc2TlYxMmpVR1d3T3U0MTFjQy14?oc=5",
+     "outlet": "WindEurope",
+     "date": "2026-12-17T14:58:58+00:00"
+    },
+    {
+     "title": "Time to get smarter on Europe\u2019s resources: The role of the Circular Economy Act",
+     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPZWRZRlI3V09KNUhBVUREM1RBYVhlaTEzV2pTR0tibnFUd3R2Y0tDa0Z1VWlkLWVhdHpuYnRPeGZ0a3BKYzRrNHM5Y1pHOEExRzJIaGh5V3JaYXBYdG12VU9PWFQ1Um9HN2xNeUhXZVhESXRXM254Z1JTSWduejdEemhWMTJqeW5DU1R0ZDc5T240dVJUb0o1YWpidE01eElYeDVXcVRGVmZLcnVyTXc?oc=5",
+     "outlet": "EPC, European Policy Centre",
+     "date": "2026-12-17T14:14:38+00:00"
+    },
+    {
+     "title": "EU Circular Economy Act that will reduce resource dependence and boost European independence",
+     "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOQlM4STljelpLLTMwRU92T1BzcDhzVllxVE0zUGoxN0xxdGlCZHVlUzkwaTBIR0VrLXFQazV5VE1yQUdoajBxSU9DREF2VWc4blNHQWJKbUkwdWtBeUplbTU2ME56ei1pWERRckozMC1aR0U0dFplWTM5WGJyVHBEZHE0STdaZnJhUjJXV0FZeUtvX2dqU3FERllNU04xN245eHBfZ3BXQ2ZzbUVjQW9fdHpDZlhlclRGbGFpUlhFZloxVGdtOU4xemFCRzdmWWNPYjk4?oc=5",
+     "outlet": "Open Access Government",
+     "date": "2026-12-17T13:08:13+00:00"
+    },
+    {
+     "title": "EU Circular Economy Act sets up \u2018single market\u2019 for recycled materials",
+     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNWU1mRmZySXltUDRjNjZCVTl6SEh4Y2E4WC1qUVBFaWZCZEdiNHBfc0dzTFdMODhUZVBnZzhQT0lhWjFZMWQ4R0dqZENqOGVlRXJfRTBWWVdUT3I2S3haRS02cmFYTnBnY250ZHpnSEZFMDg3RDZ0Q0d2VGpDSzRIQW9vNHNqR1JSNXlyb2pFQ0R5YXFZbVlNLU83X2x0YzlyVThheFhOUmlBdw?oc=5",
+     "outlet": "Responsible Investor",
+     "date": "2026-12-17T13:03:36+00:00"
+    },
+    {
+     "title": "Cement Europe responds to the new Circular Economy Act",
+     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOUEtOUFNPX0J3cl9xanFfaEdBOUpCX1FwMmsyUFA5dkl0QmVZVFVDOEYyWUlZRHYyXzl5dmE4X1dfQmstSEpZTnpKNEQ4ajlGQkMwMW85a0JwU0s5SWdBMnRzZ3VRdEdIRC0teHgyNlpsUUd0U1hXVTE0ZHg3NGVRbGhaX3FLYmN4MTl4Ym5xYk1HaWFTZ1RsY094T1Znc1hrY0p0OGpn?oc=5",
+     "outlet": "World Cement",
+     "date": "2026-12-17T09:49:02+00:00"
+    },
+    {
+     "title": "How will the Circular Economy Act affect the PPWR?",
+     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPUkM0N2FZQk9JVTZldG1GRkpfRXNkXzZrd1A5V2F0T2NPbmZzX1RuZGNqMm03d0tyN2lhUUtUZVlDLUVXRDJja0JxQlFRc3pzU18xTEJTMVNoT09PdDlnbV90bHB6a0FGWlFjZGg4MXlDQkx1NTIxa0NZVUxjLWJKSUdMOHY5YUp5b2c?oc=5",
+     "outlet": "Packaging Europe",
+     "date": "2026-12-17T09:23:34+00:00"
+    },
+    {
+     "title": "EU proposes new metal scrap sorting and recovery measures under Circular Economy Act",
+     "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNbjBrcXdVck1xeTYwTHRlQVZvUUFLb2ZvbnpxMXkzTmtSNGl2Z0dQaDFkVFRIS005ZElCZ2xnamtRcjlZRFU2WS15ODdhdWFxbkZhb2syNFh1MDgyeFVOVU5rYVFQR1lPX1FrWEpwMU9HWk9uYzdaSHpidl9pQ0t5bWRnWDFBUGZxSy13bHUxUm5aNV9ORElOYXRuUlZJZEw2cEx3dlA2MXNtaXBNazAzekZnSTNvSlZ1Tkk5WV90UnpBQnZtRVRmVzNkVjdDRDBUdldBQnJ1aVRROHh3UGhv?oc=5",
+     "outlet": "SteelOrbis",
+     "date": "2026-12-17T08:54:26+00:00"
+    },
+    {
+     "title": "EU proposes Circular Economy Act to transform waste management and resource recovery",
+     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1tRmk0ajJXUXZNUW9GQzFJYk1wdXdKallEbFNlRkhjUTBITG1VR0hIZWJxc1ZobmtOZjk4U1ZlZk02NjV2dzhmN3hGVXE5WXVHVklCdWhKeDJBTmQ1dXdLR1lNdHEycjF6VGRNc3FQS3RweVdKMmpGSGktbkhpdw?oc=5",
+     "outlet": "Innovation News Network",
+     "date": "2026-12-17T08:48:54+00:00"
+    }
+   ],
+   "angle": {
+    "n": 4,
+    "case_title": "The EU's New Recycling Law and Your Wallet",
+    "hook": "Europe's new circular economy rules aim to cut waste, but businesses warn prices could climb.",
+    "why_viewers_care": "New corporate compliance mandates and recycling requirements often get passed down to consumers as higher retail packaging and construction costs.",
+    "format": "short",
+    "evergreen": true,
+    "verify": [
+     "Official draft or passed text of the EU Circular Economy Act",
+     "Statements and economic impact reports issued by Cement Europe",
+     "Projected compliance cost estimates for EU manufacturers under the directive"
+    ],
+    "risk": ""
+   }
+  },
+  {
+   "rank": 5,
+   "score": 38.6,
+   "type": "company_story",
+   "outlets": [
+    "BW Marketing World",
+    "Business Standard",
+    "Business Upturn",
+    "BusinessLine",
+    "DQ",
+    "Digg",
+    "ET Now",
+    "Exchange4Media",
+    "Firstpost",
+    "Hindusthan Samachar English",
+    "Livemint",
+    "NDTV Profit",
+    "Rediff MoneyWiz",
+    "The Financial Express",
+    "The Times of India"
+   ],
+   "trend": false,
+   "headlines": [
+    {
+     "title": "Amazon Pay India CEO Vikas Bansal resigns: What the company said",
+     "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQQVo5cnU5Ni1SUjVJbUFSWGVQbENGcHZjMGJsd2o0ZFNpVEIzY2N6Z24yUTRsREdmeThIcmE1bUp5NUhjaWp5XzJMYndDbVZJdTJLWDM4bU5nTFMtZ3lRMkc5eXNabUc1WDRyUDVEQTJyeXotMHZqQ1p1LVZfRHFZVXphZzd1VUNfRTFwbHcwcmR1RXVyZXhEUmtQOGNJcEpXam03clppMk1qVnBpLVZFeXZvRlBCbXhpUWI1WFBjeUQ1eHdTd2Rqa0tjc1M5b0otZTBSeVd3WHEyWGdPSl9z0gHkAUFVX3lxTE1MOUt4VlItZlpDOUVpNGRVYS1CWVFWMGctSVNxOVBqYUpFbklTa211eWdycE41b1VTdXFyMHo0QmFFZmczYVlYSDdJbE9LcW4wa1l4UVpDWnNBTjl1VjREV3RWbkhpcE9uaXVzTFB2Y3Q0aEZLcFV1R2l6LXNyako2V1Y1a0tfdDNHalB5bW5kLU9peWlFWjcyR25EbnVMSVJ5al8xU0FBVWFycl9TQXlUMFVUNFdnZkxPZHQ3TFAza1dIVmZiemJBNlRDSE9iTzBhQ21hamFvSXdvcG9zUnU2OUZteQ?oc=5",
+     "outlet": "The Times of India",
+     "date": "2026-12-17T12:36:00+00:00"
+    },
+    {
+     "title": "Amazon Pay India CEO Vikas Bansal resigns, with no successor named",
+     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1jOEZvNl8wLUhJT003V1BxWDlCQ0RjeXdfVzI1UTVvbF9hcmstNHV2eF9DaVpSd0VDdUU2WjJlR0tBNUVaWktxeEw1VkR4N1dLRFE?oc=5",
+     "outlet": "Digg",
+     "date": "2026-12-17T12:29:09+00:00"
+    },
+    {
+     "title": "Amazon Pay India CEO Vikas Bansal quits; Mahendra Nerurkar to oversee operations",
+     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNQUhvbzA1WndyZGZDZTRDUjJxempmQTRyb1JwdG1sdFE4TzV3UFFvZnR1bko4U1NJZmRWcHY4d3paYjlGVzdEeklvckhUcmJBdjdXODEzN1BtTzBvb0pzU013TW9RRWFoa0JmeTJGcVMxOVVCRUNubG1SeGNVN00xTks5SklETlFvUk5INV9qdTZpOFBGckJ2eXU1ZTJqR2kxcGdFUzBuUXRMbTdRRG1CLVA5MjRoUkQwVWxoWG92eldzUnJpYmR1X1ZB0gHQAUFVX3lxTE9uX1hrT0hJLVVlS0F1Qk02Zko3Wk9NRjlBWDlkelB3cS1TdGdHZXluSHRqaWlLSGRoTXExWmdKQWZxV1JqR3hWU1FiVk5oSGg3eGNJODNmTHA5bUM5VUl4TER1NmZGSFlkYWZ2VFN2RzNxQnBwQXducmYzbXE3c3lfSWFzY3RBMmtoRWcxRUU3YVVyYTFxaUFQZ2FyYnpMUXZxbTFKeXdURmFFUWFGQUNmWWo4Vnc4cGhfbDQ0X2lTYjlNdzFjNzkxNUNfdTR5cjg?oc=5",
+     "outlet": "The Financial Express",
+     "date": "2026-12-17T11:56:21+00:00"
+    },
+    {
+     "title": "Amazon Pay India CEO Vikas Bansal resigns",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQTFltT0hfUGtmendWUVhsV1U0ckoyVkI5UUFqY0lYNk9YWnBnb3RTWVZPMDNYV0hIVlRvazJUb3pNTTFiblVhSHd3V21QRGJNa1FZZFY0REVtZTJzRmMtcTU4RDQ3Q21WbV9qdkhzSGgwalZVZFNfc3BVbFZZMlRNRXp3TDhqdDNmOWxVV3gzNHlhUnRiMGRVQXpvamV6TmV6eC1jb1RmZVd0MkF5?oc=5",
+     "outlet": "BusinessLine",
+     "date": "2026-12-17T11:48:28+00:00"
+    },
+    {
+     "title": "Amazon Pay CEO Vikas Bansal Resigns; Company Yet to Announce Successor",
+     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOWmVsSHpZdTRjYzYzcGFSaFFfeE1LcTVXcWRwOHFnTmVKeDBIeEhVS1lYOWtteEFqVmdLaUZVX3hzdTZtcENzYzVyUUJJU003MFZHa1ZtX1VUT1hCclo3VndSQkktaTQzVXJvaHJ2dGRSWkhLQ2pxTEdmXzB5NjlGNm5KSi1MSm81ZFdwbEsyUFhUc0E?oc=5",
+     "outlet": "Hindusthan Samachar English",
+     "date": "2026-12-17T11:21:04+00:00"
+    },
+    {
+     "title": "Amazon Pay India CEO Vikas Bansal resigns after a decade with company",
+     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQMnFpWGp1UlJDZjh0cDJXRjBnOTN5N1NYV1Fmb2JKbzhUTTlHcVhXM2YwRUUteHJHY3Z2NHN5WjM0UlVLaU1JTTBOZkduV2x2T2c1bHU3ejdyYjkxZG1pbl9zRXZMSlc2RWtuRHlVSWhHWWRLSkNfcHJ0NC1YazY3Z0tfM1RNUdIBhgFBVV95cUxQMnFpWGp1UlJDZjh0cDJXRjBnOTN5N1NYV1Fmb2JKbzhUTTlHcVhXM2YwRUUteHJHY3Z2NHN5WjM0UlVLaU1JTTBOZkduV2x2T2c1bHU3ejdyYjkxZG1pbl9zRXZMSlc2RWtuRHlVSWhHWWRLSkNfcHJ0NC1YazY3Z0tfM1RNUQ?oc=5",
+     "outlet": "DQ",
+     "date": "2026-12-17T09:28:52+00:00"
+    },
+    {
+     "title": "Amazon Pay's India CEO Vikas Bansal resigns: Who is he, why did he step down, and what's next?",
+     "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQWDlJRTI3SmZMVnpKRGtmU2ZnV0RQVWQtVThJR0FSVEg1NHVyd0t1UkM4N3l5a245Z0VfWkdaT2YzSlp4YWFWbmg5OURYUHYtS2Y2NDBsd09qM1BJZHBPSnVoRFlFcklNVm1iU096VXJRRUk1LVJpbm5JRmx1clk4SURieFJFMVRKUmE1c1pIZ3BTSTg4YVRaaTFpZFJYdlo5VzdKbFJGTGs1WUJrODdXbGRwRkh1cE1rc0dDV241eGFZU0xFM2N5UDVDc3Zkc1IwTjJ5a0tSaG95c1AzRGRqbWVLX3fSAeoBQVVfeXFMT0ZQUWFPZjVvTzJkMUViU0RCVzYzM2RRenlMdFRKM2dRUTJRb2c4TV9hM2NhV3lteF9VaU5RY0pHZXBBNzJfRjhKODdfV182aDRndFU4bDluU0lRdXNUMTJMTWR4elZTNkJQTHJZY1NLZ19hdmx0WkVWbDA1aGNtOVJxc2JaUXViRUluU2hxTGo0Tm16NEJTa3RhV0NnNE5va3hVZC0yN2tJdnFuQ1NPM3RUZTFVM3hjWWZUMTJXaFdTVkcxaXFBbXU1d1lFcUtrNVptX3pNdDdXQXRGT3FBZm1uYVNSVS16aW93?oc=5",
+     "outlet": "Livemint",
+     "date": "2026-12-17T08:52:58+00:00"
+    },
+    {
+     "title": "Vikas Bansal Resigns As Amazon Pay India CEO",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQZzk3VXdxcHRaOUg3eDk4YUhGWUl4SmsyM0RhWUZ4c2R4WkNGQVcwRENCODdnRjRjRFQ4UGtQZXlzZHhNdlV3VTE2STVMQTA3RFQ5QUtGbk50N0J2b3h6c1JOM29vOE82ZDNhLU1kRDdXQWgyWnowUHlKOUxqb0d6eFpTa3RnWTJIVHJFOU41WmxkbmJXYmp2cTJDNEZvMVBI?oc=5",
+     "outlet": "BW Marketing World",
+     "date": "2026-12-17T08:49:16+00:00"
+    }
+   ],
+   "angle": {
+    "n": 5,
+    "case_title": "Why Amazon Pay's Longtime Chief Just Resigned",
+    "hook": "After eleven years at the retail giant, Amazon Pay's chief executive suddenly walked away.",
+    "why_viewers_care": "Leadership departures at dominant digital payment processors can signal upcoming platform fee hikes or changes in checkout security.",
+    "format": "skip",
+    "evergreen": false,
+    "verify": [
+     "Amazon corporate press release confirming Vikas Bansal's resignation",
+     "Vikas Bansal's official tenure dates and past roles at Amazon Pay",
+     "Details of Amazon's interim leadership or succession plan"
+    ],
+    "risk": ""
+   }
+  },
+  {
+   "rank": 6,
+   "score": 37.4,
+   "type": "company_story",
+   "outlets": [
+    "BBC Business",
+    "CNN",
+    "Forbes",
+    "Howl.Link",
+    "MarketWatch",
+    "NewsBreak: Local News & Alerts",
+    "USA Today",
+    "Yahoo Finance"
+   ],
+   "trend": false,
+   "headlines": [
+    {
+     "title": "Nvidia\u2019s stock heads for its biggest gain since the day of Jensen Huang\u2019s return",
+     "link": "https://www.marketwatch.com/story/nvidias-stock-is-on-track-for-its-biggest-gain-since-the-day-of-jensen-huangs-return-759828c6?mod=mw_rss_topstories",
+     "outlet": "MarketWatch",
+     "date": "2026-12-17T15:35:00+00:00"
+    },
+    {
+     "title": "Jensen Huang resigns as Nvidia CEO amid investigation",
+     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1uQV9zQnBDbXR3c1hsejFjbjh5X3JjVUdZSUxIX0hTWk9qZVByYjhKWm4wSjNwNTNTNFp5VDVsT0pWX2pJNjZ4MzBaX21mQkMtRTU0N0dkNGZ1X0xfeEE?oc=5",
+     "outlet": "USA Today",
+     "date": "2026-12-17T11:38:37+00:00"
+    },
+    {
+     "title": "\u2018I don\u2019t bet on the wrong horse\u2019: Trump sticks to his decision to reinstall billionaire Jensen Huang atop Nvidia",
+     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNUHV1OGtxb3lmbXZLSTN4R0x5RjV3bVhCUTlhckZNdi1OdkFHLVktVXZoNnFkYjhBVHdyUFFhM2I4VDBaOHhMME93a3pjSVRvVmcyVGFZUXh3LWw5eFFsZjhROG9SX0c5Q09Fd2VHNER5NGdUajFmUEJLOXNadzJCNDFJMjZFNm42NERyY2pzbw?oc=5",
+     "outlet": "Yahoo Finance",
+     "date": "2026-12-17T10:30:00+00:00"
+    },
+    {
+     "title": "Nvidia\u2019s stock plunge: How the Jensen Huang scandal unfolded",
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOTHNVZGNEZ09QNkdXTnhhM0hWRmlpUWFSNEJVWmZzejU0bzNpVW1JV3ZpV0lCNGRjTHUtQlBuYTVROTlEVXE4LU9hXzI0YXRhOXJhbXdLN1VXSUtOelBSNGRpcnJoZ2RzX25Xc1NYcnVZc2RJSlNqRVdmTktkaS1NNHBld0JaSTZmYXozclI3dTFHRHA2X2tES3EzQUU?oc=5",
+     "outlet": "CNN",
+     "date": "2026-12-17T09:22:45+00:00"
+    },
+    {
+     "title": "Fetterman questions Huang\u2019s future as Nvidia CEO",
+     "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBEeXloWXVDb09ybkFKa215X2VnNHM2eFB0YW1TME5QMWhDU0FYanZyM0pVQzdVdURUcE5v?oc=5",
+     "outlet": "Howl.Link",
+     "date": "2026-12-17T06:30:00+00:00"
+    },
+    {
+     "title": "Nvidia boss Huang admitted more sexual encounters with foreigners to members of US Congress",
+     "link": "https://www.bbc.co.uk/news/articles/crly5ke0gx7eo?at_medium=RSS&at_campaign=rss",
+     "outlet": "BBC Business",
+     "date": "2026-12-17T00:18:13+00:00"
+    },
     {
      "title": "Jensen Huang Divorce Speculation As He Discloses More Affairs: Why Wife Lori Huang Could Walk Away With Half",
      "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxOdGhuNVEzbzZwS2w2dk1DM2otVEk3aS1HXzJWRjIwSVplYkVrbVEwNzJRUWo3SWxzbmktV21ZTHUwVzFJV0xhYm4wYlA1bGlUREIyOVNEQmFrMjlUT3F5MFNrNVgtX0dqdXF3b21KZ2RRN0M5eXQzLWhjQWwzdEU5RFZodDFYdlh4TVJxNWFBUUdzMkVTTjFBanJRMVN5QWExaE0tWmI5ZmpkU3M4a3Rwbk5tMy1QV0RkcmJaWUEza2tWU0pKczJ0UlVsOVRnOHBSVG9mbmxzbkw4U01QOWVQV2hmQnBBNl9hdTBrR3I3VU00UUVCZzh2c1BOamNScUJNMUZORUFlZ3djVWRJNjRiLWRR?oc=5",
@@ -34,774 +438,435 @@
      "date": "2026-12-16T20:17:47+00:00"
     },
     {
-     "title": "Nvidia CEO Jensen Huang reportedly admits to even more affairs",
-     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5hTDdSRDRIaGtQQ1Z2Uk9OZW5sV2FTVnVjeXZES3dILTduZjBya3FfZW1TV2dDODJQMEhDaDU2c1hnNllTOHVua3E0ZVVQYU95ZmFHZHpscm5TMDBEMVRfLTZua2lEWHY0NVE?oc=5",
-     "outlet": "Mashable",
-     "date": "2026-12-16T20:07:56+00:00"
-    },
-    {
-     "title": "Kathryn Minshew: Jensen Huang isn\u2019t the problem with corporate America, he\u2019s a symptom",
-     "link": "https://www.cnbc.com/make-it/2026/12/16/jensen-huang-ceo-accountability.html",
-     "outlet": "CNBC Top",
-     "date": "2026-12-16T19:40:34+00:00"
-    },
-    {
-     "title": "Jensen Huang has lost over $100 billion in 2 months. See where he now ranks among the richest Americans in history.",
-     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOYjNKOW5yNzRQMHRvR1V1UUE1WHpGRUVnM25GdzFWQ19FX0YtZGtFM3lXLXN4ZG5CeklxT3RnNjRfSVRZUmZJQU9uWk9Wd3NfVXdzZ1phRlhQam43YjVGZFBuZWpzdlpfYjVWRFZLVkdjeFFMQml1OENBb2d5bnZzcnpfSnZKRy1sdURNUEhWcDRUUmNhRmVsWU5OOHJKTmxDaWpqcUFrTGU2QU43WFhSUENod0lvUkFMT2FPS3FRRjVtblFaaWpKRVFKSFB5dw?oc=5",
-     "outlet": "Business Insider Africa",
-     "date": "2026-12-16T19:29:21+00:00"
-    },
-    {
-     "title": "The New York Times. . Jensen Huang helped found Nvidia in the 1990s to build chips for video games. So how did these chips become a critical part of the A.I. revolution? Our technology reporter Cade Metz explains. \n\nRead our guide to Nvidia chips' crucial role in the A.I. race: https://nytimes.visitlink.me/1NlLsx\n\nVideo by Cade Metz, Chris Whitworth, June Kim and Karl Mollohan/The New York Times",
-     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNdlNyVjFBZEZfdjFBZUlmZUs0c1VwaWdncnZseW9LUDlpNy02Qk9OcWNpVzc4Ym5NWUFuYVZiNTdmS0ZLT21LZ1dTWmFMV0NnTTFjT0pEcF9aU2JsNW0tUVpmN1FWcXFnTlVnUUltUG5INFA0Ty1vZW0wM0R5a0VFYmF6LUVPN2hBb2hlSkJ3TkFzNHQyc05YbUdiZ1dHTmR2RkVN?oc=5",
-     "outlet": "Facebook",
-     "date": "2026-12-16T17:53:01+00:00"
-    },
-    {
-     "title": "Jensen Huang\u2019s future at Nvidia in question after congressional testimony",
-     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQdGR1cExydWlVZ0oyRGZYMElQUGJOenhDZTd1dDdoTG1Ddm1TZkdhNk1MeHczZjBIMWVQa2Qybzllb0tlQ2VYdW9GY2dGZXF6RFZJSHhkR2R6STIxN2hYc0Vmcnl1Qjh2ZWNoN3pBTWFMN0x3TFROU3dFUEJyUmxsTklob2pRU29wTUZ1VDhReENialZLLVdSWXk5NFdBclh2cGc?oc=5",
-     "outlet": "Crypto Briefing",
-     "date": "2026-12-16T15:37:08+00:00"
-    },
-    {
-     "title": "Nvidia CEO Jensen Huang testifies before Congress",
-     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOU2llVFEzTzBjQ2VGVjBFbTFScmR1NjVfbFY1MHc3eHFEc3NMWHIySnZZVEUtb2xKc0p5UmRoYkFSbWpuVldIMHNRVFJhc2tlaHUzVDNfZ3p6MkprcDZ4MTI5V2JrTDhXSG9Ja211enlHd201SmFxemZvbHF5ZTVMNHpYTmlRVDZMQmR1dG1fWGhXWnFqU1NLcy11WENrV3haVWc?oc=5",
-     "outlet": "The Verge",
-     "date": "2026-12-16T15:13:08+00:00"
-    },
-    {
-     "title": "Nvidia CEO Jensen Huang Reportedly Admits to More Affairs With Foreign Nationals as Chinese Espionage and AI Chip Smuggling Investigation Deepens",
-     "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNQjIyaHQyaTVRel9YOWhJeGpEaExQR3l0dzN0eGN2UG8yZnBYOEZmZjJNc2NWeC13RU91a3ZsSFdnQkljcUJmRnlYUTl0SXEzWkloTUtyUUNKbmxSNy1mVlcyVHFnY29vV3RhcmZZdE9JaVp2NWJjZmMwSTRySjQxU1RwQzl0aWdyVzltTG1nTWVGRGN6LTFJc0daNVVMN213cVQxUVY5UGUxMjFDS2w0Vk1aWjdWQmJiYVl0MEw0S2ViNG16d3FDaHhVVmlfQjRtU3I1LWlsdkxUYkVkSUtwTzNpb1JocTFrVzVFMjN3bTlPTTdPNGg0?oc=5",
-     "outlet": "SFL Media",
-     "date": "2026-12-16T15:08:20+00:00"
+     "title": "Nvidia CEO Huang admits to more affairs: report",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPVGl1QlNVX2xlbkwwZEVMWGlsNDRabDVrREhXLXR6VlJpRTd0T1VxakR2RnJCbTVFMFdiVno0Ykc5VVVwWldUVjYzMF9WU3NoTTJGTTdGb01GUndFVTU1THA4TlZINm9sMVF5RGp2djRLVmRVeHRja0VRcjY2QXYyRzFnZzVHeTd5OU05eG16eld3VWtoQ3FWaFhISnhkM2RM?oc=5",
+     "outlet": "NewsBreak: Local News & Alerts",
+     "date": "2026-12-16T19:13:34+00:00"
     }
    ],
    "angle": {
-    "n": 1,
-    "case_title": "The $102 Billion Meltdown at Nvidia",
-    "hook": "Nvidia\u2019s boss just lost $100 billion, and now rumors threaten his control of the company.",
-    "why_viewers_care": "Tech stocks like Nvidia underpin millions of ordinary 401(k) retirement funds, making executive turmoil a risk to your savings.",
+    "n": 6,
+    "case_title": "The Scandal Shaking Nvidia's Executive Suite",
+    "hook": "Allegations and political scrutiny have put one of tech's most powerful chief executives under the microscope.",
+    "why_viewers_care": "Executive instability at major tech bellwethers can spark massive swings in broad index funds holding household retirement savings.",
+    "format": "skip",
+    "evergreen": false,
+    "verify": [
+     "Official congressional record or statements from Senator John Fetterman regarding Jensen Huang",
+     "Official Nvidia regulatory filings (Form 8-K) regarding executive leadership or resignation",
+     "Court records confirming any divorce or personal asset filings"
+    ],
+    "risk": "Extreme risk of defamation, unverified personal allegations, and violating YouTube policies on harassment and sensational misinformation."
+   }
+  },
+  {
+   "rank": 7,
+   "score": 37.0,
+   "type": "markets",
+   "outlets": [
+    "Forbes",
+    "Inc.com",
+    "InkFreeNews.com",
+    "MONEY",
+    "Norada Real Estate Investments",
+    "Realtor.com",
+    "Urban Milwaukee"
+   ],
+   "trend": false,
+   "headlines": [
+    {
+     "title": "Mortgage Rates Slip to 7.15% as Fed Hike Plays Out as Expected",
+     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQUHZaTHUzYzFTRHQwZDhpRjJULU56dmpqdHk1cWEzU196aUwxTTNRejlYWVg5TFZadjNHTWdXNlltOWNmeFJlRFFMSndBM3duMG9aLTVNeUxJU3BseE1yekxmalg2SHR6SHluWWdnT1pySGIzYUgzclB1OUhlOVFWYXRtQQ?oc=5",
+     "outlet": "Realtor.com",
+     "date": "2026-12-17T17:11:32+00:00"
+    },
+    {
+     "title": "Mortgage Rates Drop as Investors Flee to Treasury Bonds Amid Market Volatility",
+     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNMDktdm1pOEYzWnFXV1hFaFdTQ3M2S19CRzFtcFVyZlU0YlAyeldqejdoaXVVSjR1OUQwZ1RxczJqYnBXNnBtay1oSldLcmJaVk5WNGppV0hIZ2dIRHp3c0pYVWRja29lN1IzN0hEWVdaWWl6RFVDbVlVMDhzeEdiQU03bkU?oc=5",
+     "outlet": "Realtor.com",
+     "date": "2026-12-17T17:00:00+00:00"
+    },
+    {
+     "title": "The Fed Raised Rates Again. But Small Businesses Have a New Way to Avoid the Next Hike",
+     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPRzN5YTR5eElnbzZMaE9pQTd0SzNxeUlyWFNTR2VJRDVJNDJlWlB0Rlk1eVZWR3J2bkNpNnAwWnplRC0tU3lES2tfeFo1NzlHZU5tb1IyNF9kbGYtUDdmTURXU0pyelZ2R2JKSzM4QXJCSU5CVkMwMFFUenotU1NCMXZWQUd3NVVTNkNjSTUyTzBGb05IX3JfSEY3TmpaQQ?oc=5",
+     "outlet": "Inc.com",
+     "date": "2026-12-17T16:54:46+00:00"
+    },
+    {
+     "title": "Compare Today's Mortgage Rates",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBZWTRCWTZjV2FtYlpMOFBxWjVNRF9EbGN0QUJYRHVXY1VyMTdSdGc2blVoM2lFYkI0elJNRVY2VER1RTJZNGEwendkNEFGejdfZkNOVTRTa3FWSkdISHNTcmNfYlBTY3M?oc=5",
+     "outlet": "Forbes",
+     "date": "2026-12-17T13:51:00+00:00"
+    },
+    {
+     "title": "Today\u2019s Mortgage Rates, December 17: Adjustable Rate Drops Sharply 31 Basis Points",
+     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNTTYwcFZ5R0xBNWd0Y3diZkdvV0xrTG1zTjN1WW9EaExhdkVIRXlBdUpQaWgyMEpxUnAyNy05RDZabXE0bHRCMnZqYTdRbEZpNEszVl9waHpDXzhFdWZhQ0dzUjRab0tVUjY5cl9ORDhZLVhNaFV3SF9LRVJHY29iUkJ6cVlpN25GR29jbQ?oc=5",
+     "outlet": "Norada Real Estate Investments",
+     "date": "2026-12-17T13:32:47+00:00"
+    },
+    {
+     "title": "Mortgage Rates Remain High in November, Softening the Housing Market",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPUWV0U0ZCelNEV0Zwa0hHYVJuWHl4WFJCTjFOTVBld205Q1czWDV5c0N6SHBpV0RIMFdoVjdGelB6UDVGakpla21VeGQ4TTlLdkw1Y3ljTGNmUkhwc2V4VXFQMHY1X0FxX2tUUHFfd3U4OVlYSnpDZUNRSVBfOVhqSEhOdFY5UWJleS15ZUxSNUFMYjJwMUltVHpZRFJmakQ1Q1k5bnJmdHZSc01u?oc=5",
+     "outlet": "Urban Milwaukee",
+     "date": "2026-12-17T13:09:00+00:00"
+    },
+    {
+     "title": "Today's Mortgage Rates: December 17, 2026",
+     "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5rdmpsVUwtTnZNcjlIbUQ5a0oyZDlUSV9IV1ZYQy0yOHViOEttMVlsTXlfUVEwcXBibVcycFRJZTY2WEhfM2Voby0xbVpIVUtMZ05j?oc=5",
+     "outlet": "MONEY",
+     "date": "2026-12-17T12:47:00+00:00"
+    },
+    {
+     "title": "Mortgage Rates Today, December 17, 2026: 30-Year Refinance Rate Drops 5 Basis Points",
+     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNcXU4WDJUc1dFa3Fsa281SzZaNS1vVjFEdmttWW43ZmJYWlZDZHhUQnNVT25EbUJDdng0Nzc2VHRiZUlZX3ZtNVNNU3lwcF82a0QwN3ZTNHFzUDhJZ28yY21oUnNKeXVVWVgtOUFkaTRyOHpXQk1yZ0lnczRYa042VUYxY1Q0Mk9pUTREODE3NA?oc=5",
+     "outlet": "Norada Real Estate Investments",
+     "date": "2026-12-17T11:33:21+00:00"
+    }
+   ],
+   "angle": {
+    "n": 7,
+    "case_title": "Why Mortgage Rates Still Refuse to Drop",
+    "hook": "Homebuyers waiting for relief got hit with another setback as mortgage rates hold near painful highs.",
+    "why_viewers_care": "Elevated mortgage rates lock buyers out of the market and freeze home equity for families wanting to move.",
     "format": "both",
     "evergreen": false,
     "verify": [
-     "Forbes estimate of Jensen Huang net worth drop to $102 billion",
-     "Nvidia stock 50% drawdown claim from its historical peak",
-     "Official filings or reputable reporting regarding divorce or board status"
-    ],
-    "risk": "High defamation and sensationalism risk regarding unverified divorce or affair rumors; stick strictly to market performance and verified legal filings."
-   }
-  },
-  {
-   "rank": 2,
-   "score": 54.4,
-   "type": "family_money",
-   "outlets": [
-    "24/7 Wall St.",
-    "Around Prague",
-    "Credit Union Daily",
-    "FF News",
-    "FinanceBuzz",
-    "Forbes Middle East",
-    "Houston Press",
-    "Investing.com",
-    "LiveChennai",
-    "PR Newswire",
-    "The San Diego Voice & Viewpoint"
-   ],
-   "trend": false,
-   "headlines": [
-    {
-     "title": "Fed Rate Hike Will Hit Those With Credit Card Debt Hardest",
-     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPRXZWQ0RXc2pOQ1lpaE5YLTdINjY4Q1B5M2lrQTltN3Fvb01wMmVnTnZpWnFnc3RDdXNuTkpaM240dUI2UHozVkxKcnhYaThnaWcwWlY3eERTXzdLbXBodDlkUE5PcTQtRjVoRHNNX2k0a1RMc2s3aVRBUEJaNHFHeGtRaEpGWEk?oc=5",
-     "outlet": "The San Diego Voice & Viewpoint",
-     "date": "2026-12-16T20:15:00+00:00"
-    },
-    {
-     "title": "Gold Slides As Much As 2.5%, Silver Below $42 On US Rate Hike Bets",
-     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNbF9oNFMyTl9MNzlvcUI1TnRBTEVjRDFKUHJZT0N6MEdwekNZZF9UMFR6SlNtckNXRHQtLXRWZkxxdWhDZUd1UFZMb2ZtNEljanotdlhqZVRTUWxQdEU0RXM2RVl1bVJHSFNleFB1cFk5UzRaMEZTWllzVmdYOURNa2lmeC1hV1B4QXZMZV9sNzFaS1VOXzFQamlzalhFM3Z1bzVwYkRDZXltcXJNcG9FUDVTMkM?oc=5",
-     "outlet": "Forbes Middle East",
-     "date": "2026-12-16T18:38:02+00:00"
-    },
-    {
-     "title": "Why Is Silver Down Today? Futures Fall 2.9% to $41.70 as the Dollar Nears a 21-Month High on Rate Hike Bets",
-     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPc1dBTUtXNk5tUG9PUzlJcHFNV2FEOU14SWpLNThRSjZTZ1ZIcmZza2hKZ0FPSFRlYnZiRjc4TDQ2WHJKNFR5WG11ZDJCRkNqVW16ZFZkZ1NITHVMdHB6SVhwMkh0RGRzbXhBdTZLNjRiUW14aE83Z2I4bFZxSkltb1lVUWNUdnhvemtNRHpvbTBPLXVJbU1JRGE3dGR4Wl8wdzlPZFdJb1R6X3BfNkxz?oc=5",
-     "outlet": "Around Prague",
-     "date": "2026-12-16T16:13:43+00:00"
-    },
-    {
-     "title": "Why Is Gold Down Today? Futures Fall 2.4% to $3,649.20 as the Dollar Nears a 21-Month High on Rate Hike Bets",
-     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOOF9HQlZzRUtxczBmbFZiNWM5dEZDaHN3SWZfM2NuUkZsNUtpZWpFUG9kWDdWYloxV210MVMxdlBCenhHT3lnaU1IVUhuWnBFeXBjVkRCQmh1NkEwb29GMkNONUhGMC1FbUlzblRkVzFtazJ2WHlMT3RUZlB5X2VJejZZOFJWN005RWVlZlpuLVZKaVozbDJZYVo4eWVvVy1WSnhEc1dEV3Jqbkg3eS13YQ?oc=5",
-     "outlet": "Around Prague",
-     "date": "2026-12-16T15:51:34+00:00"
-    },
-    {
-     "title": "Bitcoin Falls Further as Fed Rate Hike Bets Hit Sentiment: More Downside to Come?",
-     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOdi1aWWJFd1hXQjgzbkZyMWZKbHNvcnNUc3dfdjNobmZjSTVZbDBzZHgxLTBKTmhaT2thY01xQmpDdVltVmpCcFdqRjIzVElKVUhTa3BDbWM3UzZtZjdxZnZFbzQwSFFVaGViQXcxVEhpLTRfb2kzZ1dhblNjTXVWVHBVR3lCbGRzWlJTVEJZMW5oWjhLSURQaFllMGRJSDIwbFVSekU3bS1xZjc0Mk5QbWM4QmZZbjBMN0lhRHU0dXhSZw?oc=5",
-     "outlet": "Investing.com",
-     "date": "2026-12-16T15:46:17+00:00"
-    },
-    {
-     "title": "Anthropic Just Hit an $81 Billion Run Rate\u2014Why Wall Street\u2019s Post-IPO Jitters Are a Gift",
-     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQc0dNalREYmtpNVE4YVZVb01uX3llYnhBY1ZtQW5La2pjNlI0emUtSUhUWmpRTWUzV0ZaYjFlODRhMzExUjNZTm1NNzRMdzlnQ1hQUEZWc3htTF85eGtGc2ZmUUF0dF9yaEdsRE82WTFqUHM2LUdxVWQyLVoyek1JWDZ0MXU3eVFsYTEyQ3E4bDJwV3hTcTV4MWR4all0bl9LaVhnZjQyZVA5TVY4Z3ZvTVoyc2JoNjlwTkluTVA3bnZCc1RiSHZ5YWlXSUg?oc=5",
-     "outlet": "24/7 Wall St.",
-     "date": "2026-12-16T13:19:00+00:00"
-    },
-    {
-     "title": "Credit Card Delinquencies Among Bank Issuers Rose in Q3, but Charge-Offs Declined, Report Reveals",
-     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOQ1ZBUDdwM0ZhbnpocjE3blc3ODVDSk0yZEtSeXJvR3lZY2ptWjVYXzQ0V2kzaDE2X0k0VHRpdWl5NjAzSUItZVlxNjhHNXFUUGE1dFRyT2FyVGhjaF9Bb2tZOFUzM015V3BGTy1ONXNJcXlVc2F0NTBCbTUwRnNWWWhCMUcxSXpoM0t3dlhMaG5jemZ1WXNYUDlOSUNJcWd0a2k3ejdlWWtMVjFNVEpvN3FvXzIzbU92Wkxr?oc=5",
-     "outlet": "Credit Union Daily",
-     "date": "2026-12-16T09:27:29+00:00"
-    },
-    {
-     "title": "Best Credit Card Casinos UK \u2013 Secure Payments, Faster Payouts & Fewer Limits",
-     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQSkVzQXJpT1Jval9rMHZGVGxhTDNWcFNpaGdYeEIyTF9MY3h1NWRheGxmOGhaOVZYZk1tYU5GTDlvRkxPRW9PWEd6Zk9wbmRwZUx0ZF92YU9SYnc4SUYzbU4yU1IxQjBhNlpLeWswbzVxNUptZ0hfR2NkYXdQV0ttVzNocnN1TEZYMkxaMUhYUWR5cUp0Sjd0ZFlZUjY4bS1hdDNXUVAtY1VuTzQ0eWJTNQ?oc=5",
-     "outlet": "Houston Press",
-     "date": "2026-12-15T19:07:47+00:00"
-    }
-   ],
-   "angle": {
-    "n": 2,
-    "case_title": "Why 22% Credit Card Rates Are Crushing Buyers",
-    "hook": "Borrowing costs just topped 22%, silently draining cash from household budgets every single month.",
-    "why_viewers_care": "Carrying an average credit card balance now costs hundreds in annual interest that directly eats away household disposable income.",
-    "format": "short",
-    "evergreen": true,
-    "verify": [
-     "Current average US credit card interest rate surpassing 22%",
-     "Q3 credit card delinquency and charge-off rates from bank issuer reports",
-     "Recent Fed consumer credit aggregate debt figures"
-    ],
-    "risk": "Avoid giving direct personal debt or financial advice; ensure no endorsement of gambling sites mentioned in headlines."
-   }
-  },
-  {
-   "rank": 3,
-   "score": 38.7,
-   "type": "company_story",
-   "outlets": [
-    "BigGo Finance",
-    "Bloomberg.com",
-    "Broadband Breakfast",
-    "Legal 500",
-    "Peradaban.id",
-    "TradingView",
-    "Whatnow",
-    "Yahoo Finance"
-   ],
-   "trend": false,
-   "headlines": [
-    {
-     "title": "Caesarstone Files for Chapter 11 Bankruptcy, Secures Up to $35 Million in Financing and Warns of Limited Shareholder Recovery",
-     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQUTRGN2JNSXM4M0pPSE5ENG5fNGJfNTNWZnI4TjU1RHpURUJ6ZlltMV9FTUVVNDF0ZEFLZ2kxbGphdEsydTBiN2NZZ3FfWFR4QmpQMkt0VXJzeE5xQ1JBM3RLRVYtcG5aWHlyMHBWYk1WekZ3dTFpY0xIZlZ3aW1ad0RhaTZPLXg2NUI1amljTFNMaG1UTWpVVGdQX2xZYzQxN0JTQTFaaw?oc=5",
-     "outlet": "Yahoo Finance",
-     "date": "2026-12-16T15:26:17+00:00"
-    },
-    {
-     "title": "Brightspeed Files Chapter 11 With 2.5 Billion Dollar Financing",
-     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE51eml6ZzRLUkc2eGh0bTAtT3RDTEdZRXd6Z2VadmJwR3NsMG5iX1NfZHRiS1B5MVdqUGZIbkc5c0h0OC1HYmtVTm4tb3p3U0tTRVdfdnNvYVBrcGhKWVY0N0xlTzlLMk9qXzdpZFh3?oc=5",
-     "outlet": "Peradaban.id",
-     "date": "2026-12-16T15:24:47+00:00"
-    },
-    {
-     "title": "A 1987-Founded Aircraft Maintenance Company Files for Chapter 11 Bankruptcy",
-     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQSmIxUnppNnZKN2RKeDFKemR3cGkweWp3cUhTc3ZRWWkyOEFBeHVqN0xrWG1kbTROYVdZMTVGVElQU2pzVFhrb01pM1lXTk1xMWV1dGxxS2tTU2w4WXZRM25vRVJTVjZub3FZcmpicjZsZ2ZYRDUyZ0JwZFVXVFlwWUs0czV5RmNLYm90NGdfTHIzMnBWckpGVmU0VlllOS1xb3RiNURRdHlxeE1EeEZsM1hB?oc=5",
-     "outlet": "Whatnow",
-     "date": "2026-12-16T11:10:53+00:00"
-    },
-    {
-     "title": "Japan's Sogo Igakusha, Medical Book Publisher, Files for Bankruptcy with \u00a5170 Million in Debt as E-Books Erode Sales",
-     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5BOEFUVUFDd1BJaS1rREY1VG5mRXRobC1lakJCNV9YVHRsS3M0aEVJMHFOYS1SOC1JT2JrWUFRQlo3TEtaU2s5Qy1DQjJOaFBpbGxSczU4WVBHb1FlVVViZW91WHhYZ1NIdXR0dnNpNmQ0d0Iwd3c?oc=5",
-     "outlet": "BigGo Finance",
-     "date": "2026-12-16T10:35:00+00:00"
-    },
-    {
-     "title": "Yarway Files For Bankruptcy, Citing Asbestos-Related Litigation",
-     "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPRUZ3LUhSRF9oOTQ0Zy1LZmZaWFNFc3BTUFZQV2lRZGY4V0pHd0hIZUlHMmZCdjNVSWhlSnRHMU52d3lFWTZqWXBkRVp1N0lDeHdEQ2lBb1lPWW11MC1KZkk0S0psQWdGdW9wNVVUSlZ0ZUM2TC1CckFxX1dvMzRpRnBkTUNGRXNTV0M4VzNjT2J6bUFUUmhZSXluNmI3VFhzVW5aNFlfX0VfNG1lM2ZFWmV3OHhnVVZzandFSXVKY0Y0ZXgxVXVpMlFkOFJydy1valkyckJ4OWtLem43NmNFbUk1RkRpdw?oc=5",
-     "outlet": "Legal 500",
-     "date": "2026-12-16T08:48:52+00:00"
-    },
-    {
-     "title": "Caesarstone files for Chapter 11 bankruptcy, secures up to $35M in DIP financing",
-     "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPQUV4a2JRdHlub3pqaTBJeWVqejlDWVRzS09pRWtnc1FvUFpLaVhob01xbmQ1ZEZYR0FpR2xQdC1OVXVMeG0tLUtfMXNIMzc1aFNQa2J5cXNzR2g5QVdKaF9UcHBuc25kSWxSYlJpbXAzY0hMd2Vod212dHhfTUI5d3RBTWh2SFlxSHNZcTd0Ykl1Sy03OW9kc3JsWGU5NklNM3FOYUhjTXBXWWstN01SZEIxbk9JWTFnZm5weXZkN29iSEx5NWVEN001dkMtWFpxMzhwMXhaTTk?oc=5",
-     "outlet": "TradingView",
-     "date": "2026-12-16T08:02:44+00:00"
-    },
-    {
-     "title": "Apollo\u2019s Brightspeed Files Chapter 11 Amid Costly Fiber Rollout",
-     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOQzdnenR6QTVGZ1pZOVBDek1fVG9lQ05aeF85dU5POUQxTWVlUFZyV2oxaW1pdzFVTTktVndDMkxQLVVsWDN2c1lfczZmaDZ5MkwyWl9DSmJmZ0xNT01fR3pLSTJDRnY2alI0TTFJdUpXcGlKc0VNVU9XRWZZRXNlbTdFMDlDcmtWVmhSTXNjQ3J1VmsyM01BWTVVOG5IemdlLWY0YzhjQ1JpMVllRDVrdEI1dWU?oc=5",
-     "outlet": "Bloomberg.com",
-     "date": "2026-12-15T23:00:04+00:00"
-    },
-    {
-     "title": "Brightspeed Files for Bankruptcy",
-     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFAtcXVhVUlUa2VfTlpjaVU2S1dHeFNrbWRxeXp3Y0NUbE5LLUtmeEZ5ODFLZmVNTWJXOHF2R0FSZjBHWXoydWdWeFk3bzdUTzllTi1UaWZ1SDNSVFkwcVBObTRkTVBoVjBkVmU0N00wSG5XZw?oc=5",
-     "outlet": "Broadband Breakfast",
-     "date": "2026-12-15T22:54:06+00:00"
-    }
-   ],
-   "angle": {
-    "n": 3,
-    "case_title": "The Telecom Debt Trap: Brightspeed Goes Bust",
-    "hook": "A multi-billion-dollar fiber broadband project just collapsed into bankruptcy court.",
-    "why_viewers_care": "When regional fiber and telecom infrastructure providers go broke, consumers face potential service disruptions and higher broadband bills.",
-    "format": "short",
-    "evergreen": false,
-    "verify": [
-     "Brightspeed Chapter 11 filing court records and jurisdiction",
-     "Details of the $2.5 billion debtor-in-possession financing package",
-     "Apollo Global Management role and equity exposure in Brightspeed"
+     "Current Freddie Mac Primary Mortgage Market Survey average rates",
+     "Regional housing activity data for Indiana and New Jersey",
+     "Recent 10-year US Treasury yield movements during market volatility"
     ],
     "risk": ""
    }
   },
   {
-   "rank": 4,
-   "score": 38.2,
-   "type": "markets",
+   "rank": 8,
+   "score": 36.5,
+   "type": "company_story",
    "outlets": [
-    "Auto Recycling World",
-    "CLEPA | European Association of Automotive Suppliers",
-    "Circular Online",
-    "ESG Today",
-    "Envirotec Magazine",
-    "Glass International",
-    "Impakter",
-    "Lampoon Magazine",
-    "Materia Rinnovabile | Renewable Matter",
-    "Mining Magazine",
-    "Packaging Insights",
-    "Papnews",
-    "Recyclingportal",
-    "Table.Briefings",
-    "The European Sting",
-    "glassonweb.com",
-    "letsrecycle.com",
-    "openPR.com"
+    "ABC News & Headlines \u2013 Australian Broadcasting Corporation",
+    "CoStar",
+    "Daily Mail",
+    "Facebook",
+    "Inside Retail Australia",
+    "Lithgow Mercury",
+    "Michael West Media",
+    "Nacionale",
+    "\u0634\u0628\u0643\u0629 \u062a\u0648\u0627\u0635\u0644 \u0627\u0644\u0625\u062e\u0628\u0627\u0631\u064a\u0629"
    ],
    "trend": false,
    "headlines": [
     {
-     "title": "EU Unveils Circular Economy Act to Boost Recycling",
-     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE50R0dkZ0NlWTdiaTBVTVJSWFc0T1YxbWlRWmJyOHRCMDU1emptcE9UU20tWERHejhKUVFHRzNDNmxrTloyN0dValY1UlNiZVRRb3pkb2twUWE0bFFmUmhvMjdLQTF3bHpUX3NMOERBMXNmTXV6MmJreUhzU3M?oc=5",
-     "outlet": "Impakter",
-     "date": "2026-12-16T17:11:26+00:00"
+     "title": "\u2018Regrettable\u2019: four more David Jones stores to close \u2013 AAP",
+     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQdTE5S0h3UVVOTzI1VXpkVjVQeXhTYmFBT3RjcmJfS2ZlQlZmSmFOQ0xUWDBMMVRHOUJHVlFFMk0waGxrUWVzMDU3TU5Ec29sS05raHJwWEVONlVUbWRkdHpaU3RiVlNrbDgxaGdqTUk2SEFsTVI4WkRva0NnMHlIMjhpZ2hyV2U5?oc=5",
+     "outlet": "Michael West Media",
+     "date": "2026-12-17T06:58:38+00:00"
     },
     {
-     "title": "The Circular Economy Act 2026: can Europe recycle its way out of overconsumption?",
-     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOeU12em83SV9VNlNYZk1zVllNRzFCOVY0cWZYaDhPWVpUYTV2OFdITDRMNkNSZXkyZXlGcFBDSUoxY1NVamF1Mnh0akcxRXhaRlBhWnhrV20ydWhERVBGcTJ4US10SWlWdE5XUkRTSkNWcHoxeE1OZUFkR0d3UkUtTUZ6QWpxTTJkUjlLb09uem9SMXQxb044bUFOTUpSNmpjY0RIZjFjd0RnR210?oc=5",
-     "outlet": "Lampoon Magazine",
-     "date": "2026-12-16T16:44:15+00:00"
+     "title": "Who is buying David Jones? Former owner Anchorage reportedly leads with two bids as rivals walk away",
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQSU1LalJfTG5qQlhYVmRFYmdHZExDSFZzeWNqOFpxVXpGRlVpWWtZenNsVUdjS0MzTlBPMDhsQ28zRWl3enVDTTE3aU5PMHBVaElBZTJDS1BzVENvRGxyQmV4M3JFN0VfY2xNSG1vdGRsTnAxVjJWOENsS3VKSDdhZlpIR1FuRWgtb1JIaGZEcmlOZFZzRm5UY29KZWM?oc=5",
+     "outlet": "Nacionale",
+     "date": "2026-12-17T05:54:28+00:00"
     },
     {
-     "title": "EU Circular Economy Act divides industry over recycled material demand and EPR",
-     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPOFZ4R1N1cTRGRW0yRUxETWlkU1JNeVJfaGFmbTZyZ0g4dHZDMWFMaS1VRjNYX2FNMTZzeG5fUUlESThiYnB3TXNqYnloZ0lERGtod2hOeUY2MVVWRkF3dWxaUVFFQ2ZVLTB5QTY4bHpQbVRpQXhPTThCa0xEMDZScTNLT29KajFzZmgyRXhzUVNpemxTa0xZTFF0QQ?oc=5",
-     "outlet": "Packaging Insights",
-     "date": "2026-12-16T16:30:00+00:00"
+     "title": "Carindale David Jones to close as retail collapse deepens\n\nDAVID Jones will close its Carindale store, leaving workers facing an uncertain future just days before Christmas.\n\nThe Brisbane east department store is one of four additional outlets set to shut as receivers try to secure a buyer for the 188-year-old retailer.\n\nThe Indooroopilly store in Brisbane, Adelaide Central Plaza and Southland in Melbourne will also close.\n\nThe latest decision brings the number of David Jones stores earmarked for closure to 23 of its 38 outlets across Australia and New Zealand.\n\nIt is unclear when the Carindale store will close or how many staff will be affected.\n\nReceivers FTI Consulting said the decision followed a sales process run by the voluntary administrators and feedback from interested buyers about their preferred store network.\n\n\u201cThe receivers recognise the store closures will have a material impact on members of the David Jones team, particularly given the time of year, and commit to treatin",
+     "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNSHVSRGpIbUwtSWtyMjBIbDJWQ19fdjJzaXRMYTVOOW9WSHRfQVRtYS12eklGS3ZIc1d2QjFrVW9XSjJsWmcxUHppRlp0WHk4Z3l2ZmgyaHlHTldKa3N1MWd2TU80SEtpOUx5S3JYaTh5ZDVfam5adzdjMWJDYkdQSHIwN2t4WGNjbUFEOG5BdGQ0aDMwb0t0XzBKdmpMZWxSODdSbVN0cXoyS2M5aEh3blU0SFpOTC1TMktvWVljSXRDWmpCYTd4M3JpaWhBMUlwYVN2WktVSUdJcng5SDdYNTlCRQ?oc=5",
+     "outlet": "Facebook",
+     "date": "2026-12-17T05:38:47+00:00"
     },
     {
-     "title": "EU's Circular Economy Act to supercharge recycling",
-     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNUzRsbHF4U0NOSGdQaElwejRpTjNLUDN2emI4bUlOdmpBckRWa3NIWWhaRWlMMFo0enlGZk1ZVFVFN2d1YXlta1hCQnlRcWNLTHVneU9IbFlpU0lGdUtiWFl4UF9lRmtkbzl1LVVZQkNwYnlwZUVIaDJibUpyTDd2SUVSTDZxTDQxbXFmY3FRcmo3d2paLWlWLVhaNzU1RHNYWEhzYTVTaXp3TENfSHNRSg?oc=5",
-     "outlet": "Mining Magazine",
-     "date": "2026-12-16T15:42:24+00:00"
+     "title": "'Regrettable': four more David Jones stores to close",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOQk5sWEtIdWM5MndfR1FDbGRlYzZkXzQxd0szVkJMeUpsclNxZUJtbWttZnNYVVRaSzAyeW1fd1dVSEl6b195NG5vaU5JM2tlU3c4NHd4N1lCNGRRTS11cFRzMnZjVW9fOWF4ZW1BZFNaMG5yTFR3RFZ6c2NNU2gtOFdXMFRaTmpteDZxWEhNeHlYeFZlTTcyUGU4UTc5aG8?oc=5",
+     "outlet": "Lithgow Mercury",
+     "date": "2026-12-17T05:24:33+00:00"
     },
     {
-     "title": "EU Circular Economy Act Raises Concerns Over Demand For Recycled Materials",
-     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOeFItRnlSSE9xZHhtNnI4UFpIZVNfdEk4blZ1Nk1FQUNLWDNMTWN2LTdlX2s1LW5FSUpoRjJIZ2pvU2FJZUd3dEZSWVQ3bGFfVHF5NDVMM1FPX18ybV82Z2RRb3N6V1VfQTczeVE3am9OMFRzRnFfcmdYdS1DYlRxRDFYR195RXZDcDNXdEVTeGF5and6X3RHQ3RQTEVnNzRPU3lZQ1Zxc0Fzdw?oc=5",
-     "outlet": "Auto Recycling World",
-     "date": "2026-12-16T14:31:05+00:00"
+     "title": "Four more David Jones stores to close",
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPOUxjMWFXRlZRU01lWmp4bm1CWUNaVXJYRnExRThjQmpTTFZZQmZxUVVhaFBEMzlWVEpUZFZpMlNFYjR5Sk5EdDM4RTZBSHVjZ0RWOGttdTdwTmFHLUY4ZmFoWG5xLXRZSWNDcmdBRzBZTzlNYW83TTI1ekF5YWRwLVJjYnBaTUk?oc=5",
+     "outlet": "Inside Retail Australia",
+     "date": "2026-12-17T05:21:06+00:00"
     },
     {
-     "title": "EU Circular Economy Act falls short on measures to stimulate demand, say critics",
-     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQMU0wVzYyOFpTMi0zU040Ym8yWGlEdmtGZ2UzVXZLeDFZVUFESGdKM2dtWS15VmNnOURnbE5VRC11b3BKeERUaGZDZFBRUWI1bVItZWVhTDdUZTRpVUZidTdsRnR4TU8ta2R1ZDA4azJRcTJHbElULXlFVld4ZmE5eGhVLWtDWl94Rm1LT3Qwc0RsRmZ0Rk5lc09NYkh3STl5djRHXzRfWmdQeHBDem1GTU80d1d0SHNDWmpDQ1N3?oc=5",
-     "outlet": "Envirotec Magazine",
-     "date": "2026-12-16T13:44:06+00:00"
+     "title": "Which David Jones stores are closing? Four more, including Adelaide Central Plaza, taking the total to 23",
+     "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1pdmJNVmxpN2dwaDdGOFNsdGRxRnhPeEJvandtenRfTmpiVV9oQzlDbHE1X1lOdWhXYjZhMldzbVlkSUc2NWFYLUtMSjZURnZpSnJj?oc=5",
+     "outlet": "\u0634\u0628\u0643\u0629 \u062a\u0648\u0627\u0635\u0644 \u0627\u0644\u0625\u062e\u0628\u0627\u0631\u064a\u0629",
+     "date": "2026-12-17T04:55:08+00:00"
     },
     {
-     "title": "EU adopts Circular Economy Act with new EPR rules and landfill levy",
-     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNd0ppRXJyb2RTa3lodWFObl93VmI2cFhUendZWkl3NTlLNWo5ejFDMlZraU9hNDZCTUtOZHVmY2tEeFVwZXU5TFpkQTgyYV9KRlloa3djQzNOTE5WUXB6N3BnQ2JfYzdud3hhSVRTemJXaDhDTjRIc2huSzNYclZfT3VjZWhWUVhXZXBJMDRqdExvd2dLTTQ5LVJGZ2lPNTlDSHVB?oc=5",
-     "outlet": "letsrecycle.com",
-     "date": "2026-12-16T13:36:37+00:00"
+     "title": "News | David Jones to close four more stores as buyers push for smaller network",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNMlJOcHEyZzh2Um1LQmR1MjFudS1abS1EVzlsRkFRUncyM1d1MnY2alNLVUY2VTRMZXNuTi1oR1NtZmNKQm40QXdhdk5EMlpXSGo3MnBOT19SR1ZrbjZBelNkZFFpYVVSVzhYTEJYQmlscXg3UnBQeDhCN2VOU2JzMXdGZEVKWGFkVG84UVl4bEVaVEx4dHdJekF2UVRMMG9CdzlBTjNBVGVrbWxTWDNBMA?oc=5",
+     "outlet": "CoStar",
+     "date": "2026-12-17T04:29:49+00:00"
     },
     {
-     "title": "Circular Economy Act should ease paper trade, says FEFCO",
-     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9RczBtY08wdnFab05aZmk0cDh5b0NoNmdaVFZfUDJiRnQxT21OQVhCdmpWaExhYlpoNXRvOEFocm10c2Mzd014eDR2TEFpNDcyX3RMQlg0bXM4OG5SX2FIdENjTVVyYmdCMDZrLVJjTzNiblFiSWc?oc=5",
-     "outlet": "Papnews",
-     "date": "2026-12-16T12:27:16+00:00"
+     "title": "Another blow for David Jones workers as four more stores are axed",
+     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOemx4Y1plN0E5S1daaElERmVGNzREQ1Q2b2RTc2dOLVlfblZZazhGbk0zay1pVWtQYlFnNW9Hcm8wbnhUVHhWdkw5R3ZXVVQ2OERFT1NobUR4b3NGa2VZRFhqcUJVazBPa25NaHZtbjdmQS13MkxoQWpSeEw5WTJvNVR6eTFwai11bXRvTm5ScEFTbWgzd2xVU19WQVRRdw?oc=5",
+     "outlet": "Daily Mail",
+     "date": "2026-12-17T04:16:00+00:00"
     }
    ],
    "angle": {
-    "n": 4,
-    "case_title": "Inside Europe's New Circular Economy Act",
-    "hook": "Europe wants to end resource dependence by forcing companies to reuse, rebuild, and remanufacture.",
-    "why_viewers_care": "Stricter recycling and manufacturing regulations will change product lifespans and the repair costs of everyday appliances and electronics.",
-    "format": "skip",
-    "evergreen": true,
-    "verify": [
-     "Official European Commission proposal text for the Circular Economy Act",
-     "FEFCO trade body statements regarding paper trade rules",
-     "Timeline and binding requirements for EU industrial remanufacturing"
-    ],
-    "risk": "Regulatory draft coverage can be dry; avoid speculative policy timelines."
-   }
-  },
-  {
-   "rank": 5,
-   "score": 37.7,
-   "type": "billionaire",
-   "outlets": [
-    "Bloomberg.com",
-    "CNBC Top",
-    "Engadget",
-    "Fortune",
-    "Newsmax",
-    "PBS",
-    "Reuters",
-    "Stateline",
-    "TVC News"
-   ],
-   "trend": false,
-   "headlines": [
-    {
-     "title": "EXCLUSIVE: Google to pay $1 billion, let schools opt out of AI mode in FTC settlement",
-     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQMTFXUjJ6Rk5iaE5mZURmWVdrNnZDMm14XzB1UDVwak11YUM2cXFpd1RiQ2tVMGNsay1VdThYSks0RU1xeWx2TVVGakxrQmhaQVFiNklfa1kyV1pXUWhVQmhmNVh0R1VoeVVUSDRSU3Nmb2I4aXg0WFA0c19KenVlMmZnOUtFN1g1VURBdFVudkV3cWdoeHFjVzZPLTdLdDVXMHBxaUxDQ1QwZjZK?oc=5",
-     "outlet": "Reuters",
-     "date": "2026-12-16T19:40:36+00:00"
-    },
-    {
-     "title": "Google to allow schools to opt out of its AI features in billion-dollar FTC settlement",
-     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOTTd0OEF3azZvSGxsN1VfSFNadTIzbWZoeVJiRHRib2h6bjFYMEVYbmw3VHlwM3puVHV4RlZ3ZXJsekdfbTFmclJLSVF6eDNiNFBOTVMxOUtTdFRwc21KaFF0UTNWTGtOeFRtTU5hWGtBeVk0dnRaUGtoM3NVOElFU21pckJOSEE2S2x5SGtZTTZtbzVjSmJMcHYwMkV6TlB5MnNIc3ZYU2tabDVXa3dNMlhiT3k0LXZwNHBXWA?oc=5",
-     "outlet": "Stateline",
-     "date": "2026-12-16T19:28:22+00:00"
-    },
-    {
-     "title": "Google to pay $1 billion, let schools opt out of AI mode in FTC settlement",
-     "link": "https://www.cnbc.com/2026/12/16/google-to-pay-1-billion-let-schools-opt-out-of-ai-mode-in-ftc-settlement.html",
-     "outlet": "CNBC Top",
-     "date": "2026-12-16T18:06:55+00:00"
-    },
-    {
-     "title": "Google Has Agreed To Pay $1 Billion To Settle FTC Case Involving AI And Child Privacy",
-     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOUjE3SGI1QlZwTHRteTdtX3l3d0NUWVNYck1XOHpsVVVnNGtYOUFDSlFIakIzR1VwVFRWaDBSeWZUaF9UbXBRTzVsY3h3MTZGTFo2MXgxUVowenhZaGlLRGpzWXIxei1XYkYxZkZaYWZVTEU4M1dqWjhueEpPUnp5a0EwNUMzeEZpSnh6Vk5QNGRFcHJ1dEJCMkQ1RkJOeFFpWXQ2NWQxNHJsV3lYUWFnVTNqNFYtbkR6NndF?oc=5",
-     "outlet": "Engadget",
-     "date": "2026-12-16T18:06:54+00:00"
-    },
-    {
-     "title": "Google will pay $1 billion in a record FTC settlement and let schools turn off AI in Search",
-     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQQ1ZGak8wRndUcE5lRU9uel90Z2l1aFlPSDEyWGVOck90Z0xvUm80MkVxWElJVHozUEY2RDhVQzBCS3lXTzIxU2dEX2MwNk9rOFBmSWRpNXpLWG1SZlQ5MHY1ODJkYy1vaVV1dlBoSFg4dDRtMUhpeWw1bTRUNjNWblFoLWQ0UGotcTN4T3dhdEF0QTRyUkxQRmJPUGhCZ0JnVVJkekVBMA?oc=5",
-     "outlet": "Fortune",
-     "date": "2026-12-16T18:00:00+00:00"
-    },
-    {
-     "title": "Google says it will allow schools using its search tool to opt out of AI in an FTC settlement",
-     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOMDZhTXR2cjZ2elBCNE9QLVE1Q1NRSVowYVdBQVhseDFYZnBYU3pCdlZUSjU1b3JjUTZjOHRSRWpRWFVkRjFRVEFnUUNsbXVEVDNQMmhzd2tVQU05OTYtRU5mXzRxbmR3MlFGU3dVU2NuaGUtMDY0X1RiNHlpWGZpaVllYUl0eEVqaUpoUE5BNThNOWl2MndaRm1xVEVzM0hhTi1QZlRBdkdkQzZITHFiNzRucVRJLVUzVHp0RE9pdjR0RWx5RVVkbVZrdUM?oc=5",
-     "outlet": "PBS",
-     "date": "2026-12-16T17:53:24+00:00"
-    },
-    {
-     "title": "Google to Let Schools Opt Out of AI in Search Under FTC Deal",
-     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQd0FtRGxYSklZVmlFTlk3NmVxdkU3bTI2X1ZjYWQ4XzlSOFRhREVkQ3k5UTV5VU8xbUx0Z0tneWM1LS1wcVhmMzRPRzZJTnFTSDQydVo4c2VfRm1JeEE5NFRibjBnWGV5eURPU29qSVFzd1h4Y05QaV90QnZHSjNDQTgxbWJnVEdtQ3pBdmY5UjhUc2lPZlBmSHFxZ1RmcUdjZl9rUno4NkpVOGZ3R2RoTg?oc=5",
-     "outlet": "Bloomberg.com",
-     "date": "2026-12-16T17:48:55+00:00"
-    },
-    {
-     "title": "Google Agrees To $1bn FTC Settlement, Offers Schools AI-Free Search -",
-     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNMTRpNXFCQjdIMjAxUTlvbC1tRkJNcFhUVkFNei1qcEdFUl9FX2pZWjUxb01rM3hGNkRRRHkxRjJ4aEpJaTdkNXhoNXdnaUM5b3NzSU56Q2lfbE9CRTdCRWdIdHRIci0tZUxxUkZmcGdIVDJHQTlaLUlSYnNOcUMtZzQ3TWJtMTdvZmZvMWpZRVA4ZTQ?oc=5",
-     "outlet": "TVC News",
-     "date": "2026-12-16T17:04:00+00:00"
-    }
-   ],
-   "angle": {
-    "n": 5,
-    "case_title": "Google's $1 Billion Child Privacy Settlement",
-    "hook": "Google just agreed to pay $1 billion over child privacy and AI search tools.",
-    "why_viewers_care": "Parents and schools gain direct control over whether AI systems collect data on children during everyday homework searches.",
-    "format": "both",
+    "n": 8,
+    "case_title": "The Slow Death of a Historic Department Store",
+    "hook": "Over a century of retail history is vanishing as receivers shut dozens of department store branches.",
+    "why_viewers_care": "Store liquidations eliminate thousands of retail jobs and depress commercial foot traffic in suburban shopping hubs.",
+    "format": "short",
     "evergreen": false,
     "verify": [
-     "FTC official consent decree or press release confirming the $1 billion settlement",
-     "Specific provisions allowing educational institutions to opt out of AI search",
-     "Child privacy statutes cited in the underlying regulatory action"
+     "FTI Consulting's official receiver announcement regarding the four store closures",
+     "Exact count of remaining open stores out of the 38-store David Jones network",
+     "Historical founding date and operational timeline of David Jones"
     ],
-    "risk": "Ensure strict reporting accuracy on legal terms without overstating final court approvals."
+    "risk": "Exercise sensitivity regarding seasonal holiday layoffs and affected retail workers."
    }
   },
   {
-   "rank": 6,
-   "score": 36.5,
-   "type": "markets",
+   "rank": 9,
+   "score": 36.0,
+   "type": "billionaire",
    "outlets": [
-    "24/7 Wall St.",
-    "Barron's",
-    "Benzinga",
-    "Cryptonews.net",
-    "The Hill",
-    "The Motley Fool",
+    "Bloomberg",
+    "Broadband Breakfast",
+    "International Business Times",
+    "Law Commentary",
+    "RS Web Solutions",
+    "SSBCrack",
+    "The New York Times",
     "WSJ"
    ],
    "trend": false,
    "headlines": [
     {
-     "title": "The Federal Reserve Plans to Hike Interest Rates Again. What Does That Mean for the Crypto Market in 2027?",
-     "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNQk9ZRkF3aDNUbXI1OHFPQ3BSei1NNlRfT3BDQzNVeHFDV0ZpZXdBYi1lZExLY0RCVGM5S053NGZtb2lKcmxZMXdrNFEtcmgwb3RFTUsxVXBPVEI0U0pxWGpicWh1c3V2UXVabXVpTlI1VHR1U0JGdW5feGNhbWpfaUxTeWwzWkhCeUhMaHR5OWxsamp0Q3JvZW5RaDNkLUtZd3dVcVpUc0dOWmo4WUkwdk13bUJiY2ZYUGVMa1NWZU1rY2w0eDhid2tJQTA0YXdmYXNVMm5VX0dEb2o1Rk52cQ?oc=5",
-     "outlet": "The Motley Fool",
-     "date": "2026-12-16T17:00:02+00:00"
+     "title": "Google Agrees to Pay $1 Billion and Let Students Search Online Without A.I.",
+     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQT1VqZWdhZ3h0NXJCUGlsa0tPRHYzZDZQZ3RVLWJjd216LW92dkctY1FrV1NaTTU0eWFuaDBiSWhtZ3dNdkhGZmFkQUJ4VlRFNmNkNi12dUR5ckNiUXZXSXhJVkZzdmR2M3pBd1Zlbk4wbmcwODJLdXl2bnZ4c3lZNw?oc=5",
+     "outlet": "The New York Times",
+     "date": "2026-12-17T16:08:00+00:00"
     },
     {
-     "title": "Bowman from the Fed: It\u2019s Important to Monitor Conditions Before Raising Interest Rates Again",
-     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1Ib05OLXh2NFJxUHI0WmNmR1ZTNWRXc0VKbW1JUnVtbFE0a01aNXl6a21vdmNBNm5naFdRRXVYNG9pbV90QnMzMjhFOTU1a2RvbHluYXpwcFk?oc=5",
-     "outlet": "Cryptonews.net",
-     "date": "2026-12-16T16:29:47+00:00"
+     "title": "Google to Change School Search Engine After $1 Billion U.S. Settlement",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB2eWUxckZFZndzVkhoY09KZmNGWmxSUkI0WHFhVDZhcWJYOVFtR0JEcGNKeVZBeHJmanhjZmF6QW9hYTJ0MGVMd1gwazVmdzNISGNYOGNYTW9VUk5GSzNiakRkY0pRam5x?oc=5",
+     "outlet": "International Business Times",
+     "date": "2026-12-17T16:00:39+00:00"
     },
     {
-     "title": "The New 401(k) Rule Opens the Door to Crypto. The Last 2 Times Retirement Plans Opened Up, Savers Learned Hard Lessons.",
-     "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPOG12dW5IOUJfc3gtWElTYzB4WjF6akRQLUpRekpmZzFxRDlpYnV5ajhNUFVQcWI1c0tCUFFia2VjcEJneTI2OTNIWmtiRG1oV3p0dVdydlhGeERQZWZQRXBBQmhvTGV5VUkxbnItMzRhRzRfdV9YZzY5emxiSk04Mno4NTU4UF9TdXNkUVlxbWtwVXVfSXNiUi1RMkplcFV3QmN4aWpuNFU3MThsdzljbWZuTFJTM0k5bUFvekZYY3YyT3F1cG8zOW0yTzZfYTR3Tk5UU1FFaGdpc3J5RmhsaU1ublFZT2I2eUJ0TU9waw?oc=5",
-     "outlet": "24/7 Wall St.",
-     "date": "2026-12-16T13:03:00+00:00"
+     "title": "Google Says It Will Let Schools Turn Off Its AI Features Following a $1 Billion Settlement",
+     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOSnBTdm11OGEwYkhzZnZJWENvTFVfMWtuY2tCaGJwVWVvS01XT3hVOVQyR2poTmp1MllaclhBS0VDdnZIbFh3elVLSnZweXVGLV96bnV2Uk9RVm9SbklBaVh2Z0RQRkZCcnhmMVJWTGw1Y0tHekVlZlhyQjcwWXdCVkF1VmJhaV9LcGtSZWx3bjN2ZU5yTmVhSU82OHo1YkxYOU5xOGRSbE9CR2ptczF0QXJtbmZ4ZDROVlEzaVZR?oc=5",
+     "outlet": "Broadband Breakfast",
+     "date": "2026-12-17T13:10:14+00:00"
     },
     {
-     "title": "Higher Interest Rates Would Tighten Financial Conditions. The Economy Can Handle It.",
-     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNb0J4R2U5SW1IRjVsaGx5RVJNZWgtek1ESTU1b3YxNGhoRXl6cExBY2V4cXkyN2dHQ1YyUDd1T2gxTDkxRUZsdUpJaEdFZVljMm5USzRSNEgwTFNJUGVpQnloLS1fUzFmaVhfSXVhdTVuV3JRVVN1QXdaZ0dPb1F2a0ZQQVZzbE5vQkVfTWVWVnpSdjM3c3NZVldDTG9fQWxlSWc?oc=5",
-     "outlet": "Barron's",
-     "date": "2026-12-16T10:45:00+00:00"
+     "title": "Google Agrees to $1 Billion Settlement in Gemini Privacy Case",
+     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNWlVoQ2FFZUlMbk0yVEFnN0ktaW1ZQU14a3hRV2M3QXhmQXJ6aFMwQWRPekhsN2VfUDVjVnBiRkpvekVfU3ltTl80Z056eFJPZ1BKendVYUhpeTk3RHIwSExGZDl6YW1uOWFNUHo2RjZRQ0NSck5LOUJUWHhYU2NJd2RYWjZXbDRhQXFGMlZKOFAyWjQ0cUVRUWJkdUt4QQ?oc=5",
+     "outlet": "RS Web Solutions",
+     "date": "2026-12-17T11:00:00+00:00"
     },
     {
-     "title": "Bank Indonesia Tightens Again as Fed Rates, Dollar Pressure Rupiah",
-     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPendXdmpEN3NveTdrUkh0ZlFlZTlIa0hybms3aFZSbzVfMjFsN3RkMkwzckZ2QnNUYkpFaHI2bXMxaE5QMC1lUWE1QXFCVTFaeUQtTzRfREpzajliaWV5Y0dwN012eDgzNGhIWmpLUHI1bU1ITXM4ekduM1h6UkRFaHlrSjRpT0IyUGhNR1RxdUcxQ0V3MnFnbmdmRFJUYVd0cVdxazVJRTZQaUR6ekNnOEZTc1Z3RWRIbmc?oc=5",
+     "title": "Google Agrees to Record $1 Billion Settlement Over AI for Kids",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOTUNCQU9JbHhxYmlnOVFFYkNxb1doUWlIWnJXV1BDa0RGeWNyRTRfUVhlWXlOZWtPbHJIRFUtak1OZG9sTG95bTc1c3lsR1V1bWhPOFF5TUpmZkloNFNrWHU0LVgwTHZla3cwWlBmY1N0T29zdzQ2VzFEa0NxQUpSZVJKRkFaS01YaGd4NWg0bUZuSGFIODk3Y1lUMjdpTWZf?oc=5",
      "outlet": "WSJ",
-     "date": "2026-12-16T09:44:00+00:00"
+     "date": "2026-12-16T22:28:00+00:00"
     },
     {
-     "title": "\u2018It\u2019s Always the Fed\u2019: Ross Gerber Accuses Federal Reserve of Causing Recessions and Crises",
-     "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPS3p6bGlSNWh5Z1hxOXB4VXd2Y3l3bkl4UkVScE5lZTFrSmYtWktpYTlmNXdpZ1lRWXdYYlNqS1lVa2FrT0pWbG80eWg0ZDZWU01WeGF6bVg5c3lzdjJpQTFtbDFmczN4eHRVV0I1Y1ZZWk9iMEhMSjNsTGpmWmxsVmpET0RFNHV3RDBXY20wdTd3MGdSUGk5dzZaUVBLUzFWMWRKeEpjVy1La1VHdlN3Q1hDWXF2OTRSazNPcU1ZVXZRYTR5enc0TXIxRzFOckRfMzRIVTlvaml1U3pTNUoyUmV6bXpUOFFvSERGS193?oc=5",
-     "outlet": "Benzinga",
-     "date": "2026-12-16T09:17:35+00:00"
+     "title": "Google Drops AI Search Requirement for Schools in $1 Billion FTC Deal",
+     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQR0lYYnZycFRPMElUeUhjbUxlS1dTWElKWjhuaVZnZnZXa3d2T2d0dVNJdG5xYy1VUFVYazYzdWYtaHBXSm9FT3NvNEtPR2VlNlFxQ0NUT1hZRGVOY3g0VTZoZEJyU0dBa1VqdmpwUGxHSC1OZ29HdHNjX2dBSFpGdENyVTNQYXNDb20wTXJkcXRDUQ?oc=5",
+     "outlet": "Law Commentary",
+     "date": "2026-12-16T20:44:00+00:00"
     },
     {
-     "title": "The Federal Reserve Keeps Hiking Interest Rates: Will It Crash the Stock Market?",
-     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNREljX28yQmFUMDB1Nm9ydzZ6QmF5enVTcExKeS1mWjM5ZTRETmlSX3RZUDNkRlBmSEFVN3ZxR2llbHZ1SkZnRExvX2lXQms4Wi1pSkFVSW5xWkpZVnZvV1BLQ29VUW1wUEl5MG1mX2xMcWNVUHctdS05eGxRWVE0R05RNXQ1TDl2LU9PZ3BqZmlWR3ZzVU5zTXBtcGRHZ3pucnl4Z3EwSXRjb3RHLXBrS2NfV0tvaG94ZW9ZWUpn?oc=5",
-     "outlet": "The Motley Fool",
-     "date": "2026-12-16T01:00:00+00:00"
+     "title": "Google to Let Schools Disable AI Search Features Under $1 Billion FTC Settlement",
+     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOeUo3dy02MGJNMURGVzl6YmpzYVhENjBzbVFiaklMdE9LV2VGejRvSWhrZGV0emdNOUpoY2Q1YnVKa2dranBmeWpVaTJwcGJQLTB0bGJiWEdYV05BS19VWFkzTU1JNUlQVlRMMkNVYzdKdlc1alplV19Ya0Ftd2FXcl84WXdoSk5aVjdXX0JFSDhZWUl6bm5vNllvRGt2cTctRU1hLWNWT1lXZw?oc=5",
+     "outlet": "SSBCrack",
+     "date": "2026-12-16T20:05:16+00:00"
     },
     {
-     "title": "New York Federal Reserve president forecasts more rate hikes in 2027",
-     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPUHVNelo1UmRFOC1lSzJ2VG4ybU1hYUxnX3huX21KbDJLUENQMzBKN1VsMmNyb3RmT05jMmR0SDh3V1dKUmtGNlJiNlhJWjlIY0xkbVVoY2drWUNJaUJ3Uk1QZzhqUGotMXFRLUdYek00cUZ2NjZMX2tPdGdKUVVOR21fLW7SAYoBQVVfeXFMTWRqeVlXb3h0T3IwejZvZ1ZjSG9aWXdHZkI0cElETlk2c1BsbUNXRGF2X28wbzBXdmp4WE0xdGtFWXBEVEdaNjdEcWlfNG9nelg1bUtkVF9TYXFMSlJPamthRHIyUGhlU19YeV83a3VfYUdpZ2pnS2NyVE1OSi1IWW5zWGtRUm5oM193?oc=5",
-     "outlet": "The Hill",
-     "date": "2026-12-15T21:02:00+00:00"
+     "title": "Google to Let Schools Opt Out of AI in Search Under FTC Deal",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQd0FtRGxYSklZVmlFTlk3NmVxdkU3bTI2X1ZjYWQ4XzlSOFRhREVkQ3k5UTV5VU8xbUx0Z0tneWM1LS1wcVhmMzRPRzZJTnFTSDQydVo4c2VfRm1JeEE5NFRibjBnWGV5eURPU29qSVFzd1h4Y05QaV90QnZHSjNDQTgxbWJnVEdtQ3pBdmY5UjhUc2lPZlBmSHFxZ1RmcUdjZl9rUno4NkpVOGZ3R2RoTg?oc=5",
+     "outlet": "Bloomberg",
+     "date": "2026-12-16T20:04:43+00:00"
     }
    ],
    "angle": {
-    "n": 6,
-    "case_title": "The Global Threat of Relentless Rate Hikes",
-    "hook": "Central banks warn interest rates could climb even higher, sending currency shockwaves worldwide.",
-    "why_viewers_care": "Higher benchmark borrowing rates raise car loans, mortgages, and business debt while strengthening the dollar against foreign currencies.",
-    "format": "short",
-    "evergreen": false,
-    "verify": [
-     "Official quotes and transcripts from Federal Reserve Governor Bowman",
-     "Bank Indonesia recent policy rate decision announcements",
-     "Official New York Fed commentary on future monetary policy paths"
-    ],
-    "risk": "Avoid presenting monetary policy forecasts as absolute guarantees."
-   }
-  },
-  {
-   "rank": 7,
-   "score": 34.2,
-   "type": "billionaire",
-   "outlets": [
-    "24/7 Wall St.",
-    "Money Talks News",
-    "The Globe and Mail"
-   ],
-   "trend": false,
-   "headlines": [
-    {
-     "title": "Trump Keeps Saying \u2018No Tax on Social Security.\u2019 Yours Can Still Be Taxed: 5 Ways to Pay Less",
-     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxON3ZVVXdzVjJoYUl5M3R0VHBLeVd5WVZhMEN6LWxnaWtFR3Q5d0MxWW1CUHlacUpIcFRVS3dwcnNoTjJib3Z4TFphY3plZHlnaUNDM0RyajlZNkF2NERGVmE0VTNFT1lORTRwV2VPVXZOS3p6M3VyelpNMWdVTlp2WVp0TmlKS1M3aDRUcmRNMFBKMWQ3ZGhZejJja04zZzdwWWZBZ0VsTHp1OFFnSnF3RHVscHlUekVxYWc?oc=5",
-     "outlet": "Money Talks News",
-     "date": "2026-12-16T13:45:31+00:00"
-    },
-    {
-     "title": "They Will Convert $100,000 in His Last Year of Work and Pay $24,000 in Tax. One Year Later, Retired, the Same Conversion Would Have Cost $7,504",
-     "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxPYTF3Zng3STBEeXpXbzZEVVNnZ0loN013UmNMSzRXQ0dGaEdLRjdtazR0S2lJVG1aN3lXWXQyT3hwc1dWaGEwaDVQLTJmVE1BMF85WEdieERqdUV2VVJWNXdBYVV2SzlSLUY0ZFR3VFdFMVhqb3RSR204eGlmbUxadFlCYVFnbmN6czk2M0FVOFc4OTJNT3lwQ1R1UERUTFdwMjNuZl9XUXZ4X2FhOFhLWkEzX0dTdlhwc25HZ3FPSHlCQkZEU1ZzY2d5Z3Q5SUZxbkZ1bXJtR0dXNnFQUmVQWm5UR1RkMk9qbGhia3VmeVNRMzhfekc1Z2FJZVhwMXBhc1BKU1g1N0RRWWZfSVRBQUV3VQ?oc=5",
-     "outlet": "24/7 Wall St.",
-     "date": "2026-12-16T11:08:00+00:00"
-    },
-    {
-     "title": "An 85-Year-Old Will Sell $600,000 of Apple Stock to Make Things Simpler for Her Kids. She Will Pay Capital Gains Tax That Would Have Disappeared the Day She Died",
-     "link": "https://news.google.com/rss/articles/CBMi4AJBVV95cUxOMFVJTkh0STJWczkxNEU5R3J5NHZvNDJSMURjOGI4VjQ0UFJmYW5CVjlXc0xPYlhxeFN0SUFWT3U1VmZ6T3VlN2xseG53N2VMdWhYSFNhZWp4WW1oWXFBWFRDSzBRaER4clc3ZmsyY2RJZ2pjRGQ2bHR3bWN1SGlFX1prUnBiZ2N3cWJoTGRtaGRLZ1FzeDNSM2E1dXdMUG9hNU5iRWliYTc4eS12ZG1UMXRSempxTjhkamRiSUdsWndjbnlld2VlNVlEbmJTZExHZ0xwMWt0Q3hDVThhcmkzRFVxcWRjYk9YRHZ3SEhjX1dNSFFOdDJveW5EMVA4OE5Dem9nZVU1SjhiLVFEenRma2w1Z0xCeEpzc2hCWmw5UVZ6d2w3c3lfTTQtREFKN2lxQjRjSlFfUGVzQU5vdWJuYnlmNm1sY1VPZWZlWm1OSEpTc1JDWS1RMk9RdUdObjhi?oc=5",
-     "outlet": "The Globe and Mail",
-     "date": "2026-12-16T10:51:10+00:00"
-    }
-   ],
-   "angle": {
-    "n": 7,
-    "case_title": "Retirement Tax Traps That Cost Families Thousands",
-    "hook": "A single mistake with stock sales or conversions can trigger thousands in unnecessary taxes.",
-    "why_viewers_care": "Misunderstanding capital gains rules or retirement account conversions can wipe out a significant portion of family inheritances.",
+    "n": 9,
+    "case_title": "Google's $1 Billion Fine for Tracking Students",
+    "hook": "Google agreed to hand over one billion dollars after putting experimental artificial intelligence in front of schoolkids.",
+    "why_viewers_care": "The settlement forces tech giants to protect your children's search history and personal data in classroom environments.",
     "format": "long 12-18 min",
     "evergreen": true,
     "verify": [
-     "IRS rules regarding step-up in basis for inherited stock assets",
-     "Roth conversion marginal tax bracket mechanics and timing",
-     "Current legal taxation thresholds for US Social Security benefits"
+     "Official FTC or court settlement agreement specifying the $1 billion payment terms",
+     "Specific policy changes regarding the opt-out mechanism for Gemini in schools",
+     "Statutory basis of the privacy violations cited in the original complaint"
     ],
-    "risk": "Must include clear disclaimers that educational content is not individualized tax or legal advice."
+    "risk": "Do not imply guilt beyond what is stipulated in the official signed settlement document."
    }
   },
   {
-   "rank": 8,
-   "score": 34.0,
+   "rank": 10,
+   "score": 35.6,
    "type": "markets",
    "outlets": [
-    "Bloomberg.com",
-    "InkFreeNews.com",
-    "KVIA",
-    "Norada Real Estate Investments"
+    "24/7 Wall St.",
+    "Id\u00e9al Investisseur",
+    "The Globe and Mail",
+    "\u0634\u0628\u0643\u0629 \u062a\u0648\u0627\u0635\u0644 \u0627\u0644\u0625\u062e\u0628\u0627\u0631\u064a\u0629"
    ],
    "trend": false,
    "headlines": [
     {
-     "title": "Mortgage Rates Continue Weighing On Indiana Housing Market",
-     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOMU94V0Ewc29DU09TT0Fya3N3dWVzRC1xU0xvN2VWUFJ4cmI5em5GakJhNUE0djMwbFJqM1pjc0dCcFRVWkUycTlJTll6ckkydHMzd1prblM3Vi1Ua1hyc1VpNHRwb015S2wzWUpmQ21uVDBMcFRtY2doSWNTUHlwazE2X2VZZDRrVXZVOXlud3pndUNHaFFYWWhlTWRuMXM?oc=5",
-     "outlet": "InkFreeNews.com",
-     "date": "2026-12-16T17:30:00+00:00"
+     "title": "Money Market Funds Are Paying Retirees Real Interest Again. Is $500,000 in Them Enough to Live On?",
+     "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPU3dDaFNOa010M005YmJWT0lVdGYxVm1qbmxCa09KVVZ0ZzQxSjJJaF9OZ2xsbzlnRHEwd2JJc29IYzRHaVd1UFFCTzR6WUYwaURUV2pSUjdIMkp2ME9MNGROR05Od3JZMk9yUjJhT19RWHZwckVmWjR2ZWhCeUhIQXNUNUkxa25wNHJCcTltTTJfY0c0dEk0MkltUzFYZENwNFZYSlFobDNtSS0tRHJ3X0JyUnI4ZWV0NTBPM3VWWHI0NF9CRHR4R3R4dDVVcTBrY2JzWmJCQ0pTSm9hUWc?oc=5",
+     "outlet": "24/7 Wall St.",
+     "date": "2026-12-17T16:22:00+00:00"
     },
     {
-     "title": "The US Housing Recession Takes Hold Amid High Mortgage Rates and Uncertainty",
-     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPVWNPaktYNGZWNlVLaFRDN3pUc0xkMkRqUkdTdko5Vm5uRm5zV3ViQnY0bW0tcUdqdjJNQkk3TzZNalhIQXVNS0ZtRjV2TlpCLWNXbnBPYm0wZ0N4V3NtYWVmR0xzZXJCVEM4clNhZlh6SV9CcXhDYXFUMW5zczRab3FyS3IzT0hIWTNvLUhhVFU2QlN5amVzWmxKTHQ5YW9YSGVJckt1ZEhOZjZjRFQzRmFvcU0yZw?oc=5",
-     "outlet": "Bloomberg.com",
-     "date": "2026-12-16T15:31:09+00:00"
+     "title": "What Elizabeth Warren Said About Social Security Should Have Retirees Paying Attention",
+     "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFA0OTdhakNQQUdvWFN5Tk96dU5SRTdrbVhpVnhVbGNUSUR3ZXpXN3BVcFB5RzlVNVNWUXpsNVNjMklPcXFHQUdwTUFxd19RM1Bray13?oc=5",
+     "outlet": "\u0634\u0628\u0643\u0629 \u062a\u0648\u0627\u0635\u0644 \u0627\u0644\u0625\u062e\u0628\u0627\u0631\u064a\u0629",
+     "date": "2026-12-17T13:38:46+00:00"
     },
     {
-     "title": "Refinance Demand Drops Despite Lower Mortgage Rates as MBA Calls Market Frozen",
-     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPY3UzUUdRMDhpTTVSWVBZVkpMc3N6QlJQd1lxUWJzdVZrc19yUXJxdXkzbWtFaTB5b2t2S1d6eFZwRUxod21WTFVZalFvbkpETjFUbzhWaEh0a3ZpY0JYRjItOVFIUUVsa0tXSFRKa3BNMFF5YmNkYkNVRi1JMjl2Y2hiRjNLbVptU1ZxREtKZ056T1dmQS1FWXRJaWFEQUw4TDRsLS1XalVwMjFsTTJVMzhxRHA?oc=5",
-     "outlet": "Norada Real Estate Investments",
-     "date": "2026-12-16T15:29:34+00:00"
+     "title": "Real Estate: Why Price Drops Are No Longer Enough to Boost Sales",
+     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxONHZjekpVZ196a1ZZMm1GVWVtbjc3LUR5Ml9vZlYxN3NSbVp0N1RsSjZlaHBQbGRUd1JWZmthYVhoVFVSSnZfaDlWNVowOEV3N1drZ3ZxZ1B1WWdjd3JUUFM3X3RtbHdaUlFqMWxBQmw3Q3kwdm9ESkd4WHRHRDZxR19mZE8wbjlSS0dHSk5RTkVhRVZrWHpRNTBnZGFsWERJelFPOUxHR1lVdjhoaEtsUTMyQktESnpXOVJrWVQwWEI?oc=5",
+     "outlet": "Id\u00e9al Investisseur",
+     "date": "2026-12-17T10:01:00+00:00"
     },
     {
-     "title": "Mortgage Rates Fall but Buyers See Little Relief as Applications Drop",
-     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPUUNyUTZhVXplbTlXMEhFeDdtVU1oVTJuWkdWMFZqUWxnUkdMbG04ZXBKU1ZRbFNsOGp1MG1MZWQ0RXhjRlhuc2pGVXpoX0dWbUpuSGNNcnNrcENSRGxobklCRDFzTUw5QnluUlk1RVJrU0hRWWpPUFJsYi1nWlRHdDJSaVBzakRVTHF0cnhGQS02MGszN1Q1a3hZcDRwNGNZM09RMUlabmc?oc=5",
-     "outlet": "Norada Real Estate Investments",
-     "date": "2026-12-16T14:01:50+00:00"
-    },
-    {
-     "title": "Today\u2019s Mortgage Rates, December 16: Adjustable Rate Drops 11 Basis Points",
-     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNQ3RtajlNUjNCYThMcjNWMVFiNmt1U0F3UEliOVJnanBKSm1CNlhIMkc5S182dlp5R3F1YURoMXhJOWFoRWNVdVhwcUpiaXpkd0V2a0JFemZHYlE4cVVaYjhlWXlYWnNBczFSNjdVYjFrdnlqclBIdnBGb3F2T19DRFdDMWdBRV9PTUp3cw?oc=5",
-     "outlet": "Norada Real Estate Investments",
-     "date": "2026-12-16T13:31:49+00:00"
-    },
-    {
-     "title": "Mortgage Rates Today, December 16, 2026: Fixed Refinance Rate Drops 15 Basis Points",
-     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQbUl5N1hUY1FrZ0d4QnVsZjJjeC14bTR4NkptcXRMYTd1TE5Od002eTd3aUJJMDM0YW5wS0xOVUJHUTcxX003TkFmRFg5akYyNHpLbGNJRVBzdklCYmRaRW1tUUg4NHJRRXNZS0JyQTJ6NjhEeFNOY1d3WVlIdF9SeTk2amN0SWlBSXItRE14cw?oc=5",
-     "outlet": "Norada Real Estate Investments",
-     "date": "2026-12-16T11:31:45+00:00"
-    },
-    {
-     "title": "Rates, Affordability, and Equity: 4 Housing Market Predictions for 2027",
-     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOeHl2SEdCX2xITzJScC1iRmRWY2h3NjdZTFBTMnlwZUN4VER1dlFVTlZZQlFuVHk0NGYyTm1TRDBzZTdMRzU2WllpeGJCelJ0Vk04VnZITDdjNDNSbldSWGVOTW5wYnVVNE15VFNRX3RxVlVfRk9lOUpzdlg1c0w4M1JWcW1QOWFIRGxzaUpGa1Y5SzgtMmhWOVgwcEtKUllfZ2Z2MTMzS2I0RFpQUnIwVWhhMWhLcmMy?oc=5",
-     "outlet": "KVIA",
-     "date": "2026-12-16T09:51:22+00:00"
+     "title": "The Federal Reserve Plans to Hike Interest Rates Again. What Does That Mean for the Crypto Market in 2027?",
+     "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPQTl5bzRsSnpZejVuV041cU9zQ1NmemZ6T2lCNmREQURtbWpYQmt1ZUtrYl9hT3B2aF9mMmtHeU93dldNakYtWHVUbEhEXzl1Wm41eXR6TmdEcjdXVGRXRzZQY3pTYjZsR2VKcG5rSXRiUk9HOGVuOV84R295MHQ4NGE2RDRxZjlXYnlrZTYyS2RoMTJjRjdQT25SUzhpZzhJeUtkenFpVm5jRjlwRHg2aU5UeWVrUUhaZjM4bmxid0hlSjlSekFCUEptUlpZN0Vpcjhxa0pxaWZzNlZKU2dycUdISWtFaEF3RmVfc09LWWNaSVcydmlhOEZyeW1xRlJ5dDlJU1VrWmNscW85cVdlWg?oc=5",
+     "outlet": "The Globe and Mail",
+     "date": "2026-12-16T17:31:20+00:00"
     }
    ],
    "angle": {
-    "n": 8,
-    "case_title": "Why Falling Mortgage Rates Aren't Fixing Housing",
-    "hook": "Mortgage rates are inching down, but home buyers are still completely frozen out.",
-    "why_viewers_care": "Even modest interest rate drops aren't making homes affordable while prices and inventory remain historically constrained.",
-    "format": "long 12-18 min",
+    "n": 10,
+    "case_title": "Can Retirees Safely Live Off Cash Yields Today?",
+    "hook": "Cash funds pay real interest again, but relying on them could derail your retirement if rates drop.",
+    "why_viewers_care": "Relying on temporary high yields in money market accounts can leave retirees exposed when central banks pivot back to cuts.",
+    "format": "both",
     "evergreen": true,
     "verify": [
-     "Mortgage Bankers Association refinance and purchase application index data",
-     "Current benchmark 30-year fixed refinance and purchase rates",
-     "Historical home affordability index figures"
+     "Average 7-day SEC yields across major retail money market funds",
+     "Official transcript of Senator Elizabeth Warren's statements on Social Security",
+     "Current Federal Reserve dot plot projections for future interest rate paths"
+    ],
+    "risk": "Must include a clear disclaimer that scenarios discussed are educational and not personalized financial advice."
+   }
+  },
+  {
+   "rank": 11,
+   "score": 35.0,
+   "type": "company_story",
+   "outlets": [
+    "Bloomberg",
+    "Newsday",
+    "SRN News",
+    "WSJ"
+   ],
+   "trend": false,
+   "headlines": [
+    {
+     "title": "Optimum Communications files for bankruptcy, plans restructure",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9ESkNlYXdSQ1RrVm52cTBQU3cxVmp4dm1jN0xEZHdfdWItUnJlTXg3N0pfVHg5d3V3NU5WMll1RVZFMnlzY2pFVUtKWV8yLWo0Q1dCeW9MYjkzWXhTb2c2YkJpYjE0V3dKQWRlVA?oc=5",
+     "outlet": "Newsday",
+     "date": "2026-12-17T15:15:59+00:00"
+    },
+    {
+     "title": "Drahi\u2019s Optimum Communications Files Bankruptcy to Cut Debt by $18 Billion",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxONWZ4MVc2QTEwbEExaUJSOEV3UGMwQ0c3dm1VWEdnOXMwZzZMMFdsTXIyRU1sOXdlWGNWWVJ5MmI3RG9wTVZvSjhwemVJRjhRVFJyaXB5d1hxckFYRXJBSmdHWjU4YWI0Z3dfVjZZWDBtWUNyYnJ5SEdnOFNrRnFCaUhZRFZnSS1LWWliVjIyTTJ2RDhKMzVNUk91WHNVdkU?oc=5",
+     "outlet": "WSJ",
+     "date": "2026-12-17T14:01:00+00:00"
+    },
+    {
+     "title": "Billionaire Drahi\u2019s Optimum Communications Files for Bankruptcy",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPVE1XNWtlbXlGU3VpQVBRWFEzVmlkMVBFcTBjNm9maWlDTVpRVzBxZEFjalRQZ3BiT05XdmV3SGVuM29rSDNXS2JxQ1dZNlhvOTVPUURNMWVONzJXWU1XaGdYWlhuRHZla29fZXV6MW1RSEZ4RDlfLUR4TWRUWjVsMHU4emk2emlKVDRoSGgyVWU3UDdvOXF0SVYtVTR5SGhCMGlGRVhmMlNIYkZzUHJDSndOWFo?oc=5",
+     "outlet": "Bloomberg",
+     "date": "2026-12-17T10:37:15+00:00"
+    },
+    {
+     "title": "Drahi\u2019s Optimum Communications files for bankruptcy",
+     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9PdklCN19xS1NtOEpNQ2t3aFNESG0tVjBnNEozZ0RiZ2lCZnhtVnhhWU9DbnFoaVVQMjFsdFo3SmJBeGVILUV1QnhLSFF2cU1HMVFDanNTT0dxMEh3YWVrUHRSblhXOEFuekJhcEtiaUs5Ml9xN0lwdDRSUQ?oc=5",
+     "outlet": "SRN News",
+     "date": "2026-12-17T07:39:00+00:00"
+    }
+   ],
+   "angle": {
+    "n": 11,
+    "case_title": "The $18 Billion Debt Bust of Optimum Cable",
+    "hook": "A billionaire's empire of cheap-money debt just unraveled into an eighteen-billion-dollar bankruptcy filing.",
+    "why_viewers_care": "Massive debt restructurings in private telecommunications often lead to customer fee hikes and reduced infrastructure maintenance.",
+    "format": "long 12-18 min",
+    "evergreen": false,
+    "verify": [
+     "Optimum Communications Chapter 11 bankruptcy petition filed in US bankruptcy court",
+     "Patrick Drahi's ownership stake and equity position in the restructuring agreement",
+     "Exact debt reduction target and creditor agreement details"
     ],
     "risk": ""
    }
   },
   {
-   "rank": 9,
+   "rank": 12,
    "score": 33.1,
-   "type": "prices",
-   "outlets": [
-    "Kotak Neo",
-    "National Review",
-    "Tampa Free Press"
-   ],
-   "trend": false,
-   "headlines": [
-    {
-     "title": "Who Gets The $170 Billion In Trump Tariff Refunds? Markey Presses Amazon, Walmart And 9 Corporate Giants",
-     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNOWUyUTMtRHZCbDlNZUh1dlNITkZxcmdTNHpfb253UzAtM2hUcXlOSVE2NVBwNUd0RnNLTnJyT3lUNHJoajVMOXAtbEhyMWJmd2ExUVJhajNzckJzSG5xY2ljRlE3QzYteHA4MHVDZ2owZ003OXVoTm90M3ZhaEFFVHpNeUVpTjVVNjgydzF1R3NueGN5MjlXRzNuT2FidXc2TGRLYWRrSENNQk9qbm1RbFZFMUk5bjlHS3loaUJmd3ZWSW94?oc=5",
-     "outlet": "Tampa Free Press",
-     "date": "2026-12-16T17:25:55+00:00"
-    },
-    {
-     "title": "Trump\u2019s Tariff Deals Undermine U.S. Economic and Strategic Interests",
-     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBoSU85Z0VxaENtQUp3X0l6SGdZbVdKNnJGd1FWYmd2Y245OHRFVVAwMmdyY09UZDhmZ0tSTnF1TEFIeTl5cUw2X0pJcEtyZ1RIZzZtRnBFMFhfaTVwaFluM0NpbTI3YV92OUE?oc=5",
-     "outlet": "National Review",
-     "date": "2026-12-16T11:00:00+00:00"
-    },
-    {
-     "title": "Walmart Stock Falls For Fifth Session As $2.9 Billion Tariff Refund Lawsuit Raises Investor Concerns",
-     "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNYnRDRWFJVDZNSGxSYjdNZ01GRXJQTmtIb2U5RmN2VTlRaE9vY1Bya2hoaTV6V0JlQkRBODhkTV9nMDkzYzVSa3J6RmUyS2d1bFFjNkxEYjM4b25INTdiVm1TNVNLczgzWVlydG80aDg1V2VhLXhSczQ2bjVfYXp5T2JEcml3Z3FKUWRPLVFTLWxHb1dhOHpoXzZGc2tWbHdkR25qcjVJV2FvQTZPb0JScXRLNnZqQTA3dDhPN1VVQ2FlWDlGTWgyLS0wYmU4Yy1MWGU0Rk03bEIwQXp2Z0E?oc=5",
-     "outlet": "Kotak Neo",
-     "date": "2026-12-16T05:22:45+00:00"
-    }
-   ],
-   "angle": {
-    "n": 9,
-    "case_title": "The Battle Over $170 Billion in Tariff Cash",
-    "hook": "Billions in disputed tariff funds have major retailers and lawmakers fighting over the refund.",
-    "why_viewers_care": "If retail giants recover billions in import tariffs, shoppers will watch closely to see if consumer prices actually come down.",
-    "format": "both",
-    "evergreen": false,
-    "verify": [
-     "Details of Walmart's $2.9 billion tariff refund legal filing",
-     "Public letter or demands from Senator Ed Markey regarding $170 billion in refunds",
-     "Court rulings or government escrow status regarding contested tariff collections"
-    ],
-    "risk": "Political sensitivity around tariffs; focus strictly on corporate balance sheet impacts and legal arguments."
-   }
-  },
-  {
-   "rank": 10,
-   "score": 31.9,
-   "type": "billionaire",
-   "outlets": [
-    "Billionaires.Africa",
-    "Business Insider Africa"
-   ],
-   "trend": false,
-   "headlines": [
-    {
-     "title": "US-based Nigerian billionaire Adebayo Ogunlesi, who built a $12.5 billion infrastructure empire, reveals he doubted Dangote's $20 billion refinery and wishes he invested in it",
-     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNdGpEbFZyc3dINHIxb0NNZVdUVUxBaXVLODRQNmk0V1IxN2l4WG5sZm0xVUhQZzlvUERWVVdoZ1VKemFXcjdmd05UaS04RXNKOTZNT3FzSUxSZkt6UXlNMDJRbFlDdEROcmVVU1dJNlNhd3gwUDh2cGhOc3E0ZTBJbXdMYUhha1E1NHlLSU9uUW9MdTBVZnprSXBpOXkyYlVJZGlVQ0w3cTA0eFk5WFJmeGU2Y1FySVhob1FlSDlKN29YWnRmWHJ6QUczNXprUQ?oc=5",
-     "outlet": "Business Insider Africa",
-     "date": "2026-12-16T17:35:20+00:00"
-    },
-    {
-     "title": "Nigerian billionaire Aliko Dangote's refinery shares fall to just \u20a64 above IPO price",
-     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPVU03XzQwRFEyXzhjQ3dEWl9xYlhHSXlDRXhKY1dOMnIweU1pY3ZwMi1Xbmp6NWFULXBOeGZGX3pweVVsV05KLXJWeEFJRUM0OF9CNndvS2l1MVd3ZGl6UEpzOEltc3FXQUdpN2sySzhiUjNfNFdzazFldTRyckFJUHBBcXdGMFgyeXZLMDFTQ1lGOUEtRU5ZQkJjOUZoTXdRelpLMy1zLXdOMlU5VmpMWXhBYnFHUm0xOGw1X1NOdUc0cXdTd2c?oc=5",
-     "outlet": "Billionaires.Africa",
-     "date": "2026-12-16T14:39:41+00:00"
-    },
-    {
-     "title": "Nigerian billionaire Aliko Dangote's refinery ships first 30,000 tonnes of petrol to Cameroon",
-     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPVlMzRFFvTHVaSFowUmdIdXBPblZOblZ3VjRwcG4zcTVscWhvLXJmRnZSUXBxUF9HdDlnNXVFQUUtdnpmLW9mcHZvMThmUHVJbFpBU2RzTTI1S0lUZnphQWlLMUFSdUVCdWJrMmZxNFUycFRaaGdzZ0JsT284WS1KUnZLYjVYNlo1ZjJnNi1EdTlNaGJTX294a0dJODE1SnFiSVRPQTdvbjJhbk9xaUtyQXM4ZjRfd3NMekU3TUxzeU5CT2pRTWJKSWJDY0J0NEdKMXc?oc=5",
-     "outlet": "Billionaires.Africa",
-     "date": "2026-12-16T14:39:41+00:00"
-    },
-    {
-     "title": "Nigerian billionaire Bayo Ogunlesi regrets not investing in Dangote's $48 billion refinery",
-     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPbFdISEFuTUVqd3VOaDF3UFl0S3Qwak1rZ215S09ZOE5JVTlSRnFGUmN4eGl4ZVRXcUZCLVJ3bnRtOVRxS01rdnFTYnNNa0VXZEJadlpyM2VUUmd0Y3hQWFh1THIxVVFrdnQtWTJGblZrMm5FanNiYks1R1FYSU5pb2hmZGhwSERkOWJFWkRhakVhRXU3dDRVU0w5Ukd3M183elU0YlJid2pEQ0Nlb0w1UzBrUGRrdDFxM0dySmx6MFVIODhoYVRnUlpNdXg?oc=5",
-     "outlet": "Billionaires.Africa",
-     "date": "2026-12-16T14:29:53+00:00"
-    }
-   ],
-   "angle": {
-    "n": 10,
-    "case_title": "The Billion-Dollar Refinery Gamble in Africa",
-    "hook": "Africa\u2019s richest man poured billions into a massive oil refinery, but the market is nervous.",
-    "why_viewers_care": "Major shifts in regional fuel refining capacity directly influence global supply chains and international fuel benchmark pricing.",
-    "format": "long 12-18 min",
-    "evergreen": false,
-    "verify": [
-     "Dangote Refinery public share price and IPO trading valuation data",
-     "Official shipping records of the 30,000-tonne fuel delivery to Cameroon",
-     "Statements by Adebayo Ogunlesi regarding his investment views on the project"
-    ],
-    "risk": "Foreign exchange figures and share prices in Nigerian Naira require precise conversion rates."
-   }
-  },
-  {
-   "rank": 11,
-   "score": 29.3,
    "type": "markets",
    "outlets": [
-    "CoinDesk",
-    "Magzter",
+    "24/7 Wall St.",
+    "BigGo Finance",
+    "Bloomberg",
+    "Livemint",
+    "News18",
     "Yahoo Finance"
    ],
    "trend": false,
    "headlines": [
     {
-     "title": "A 100-year old Wall Street signal flashes red as U.S. rates head higher, may foretell deeper slide",
-     "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxObGRpa21KYXR5VFdZVkg0QWZWYUFLQUJZYjExSDFDRFNvWTJJMDB5SXhMLXMwWkRlelJSWFpZRXVhTWlpRnhtdnVvZUZGS2Z1LVRLRkI1cUctZEdOWlBCdVNlQkRDNk9UMU8wVENFZm5hVnJDSTlIanE2N3RKRkhvMXVZUnRFdHRlUHZsdGJrdktQeHBwMDBjaG1wdjJTWjRQNTZlMEFVR3dBVi1iNGtsblFBX0gyS0NrZzNKLXp2a2NZaUhxV3JLeFg5dWtwUDNuVWNGT1JfVQ?oc=5",
-     "outlet": "CoinDesk",
-     "date": "2026-12-16T10:45:46+00:00"
+     "title": "Dollar Strength and Rising Rate-Hike Expectations Send International Gold Prices Tumbling to Two-Week Low",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1USTY1WXBxWTJ1cVpkeDlKNi1kYUhuS2c4c1F1d2VjN1V4Y3FnTkJFX25PQ3JuU2d6dE1MZFpDODFld2ViaHFlU1NSNWlBcTFQaUp1c0NWenRoRmgtWVFTMVI1WG1qdUk2emNCaTZ6V1VIeTB2LXc?oc=5",
+     "outlet": "BigGo Finance",
+     "date": "2026-12-17T16:55:00+00:00"
     },
     {
-     "title": "Pros and Cons of Early Social Security | The Wall Street Journal - newspaper",
-     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNSWlUMGtodDRYUjh1VXNqMWFjZE41TWx3eHdvNkdKdzNiUmlKdTRHa0pwbjBuS0hsandTWS11b0kyV24yRTNROF9qeU1oUV9oNmJpMWxDTXJyQTN1ZVRDMDY0MXFLY1FIaTFZemk4WnpOZ09RN3hsbDVRODIyZm1fS0dXT2VDLXVqYU5qNm1UQjBrOE1vWFRyNEVSY0UyVGxHeURGZFhSQQ?oc=5",
-     "outlet": "Magzter",
-     "date": "2026-12-16T09:53:49+00:00"
-    },
-    {
-     "title": "Anthropic Stock Draws Bullish Wall Street Price Targets Up To $300 After IPO Quiet Period",
-     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNTEM5RUR3ZjIwUjJFVVBOX0xwcHp5MWl5UVg0WjFVbjZmZEdSVGs3RTh6Rl83WlZXZV9nOGNGLWtBMWxWbDV5b1BnWnNIYXdJc2xsTWJfdi1uV3BxQVc1U1F6SmtpOHdNcFdxNEtYa0k2dVNNVXJFRENLRzlmdmlCRmJaVC0wcGJy?oc=5",
-     "outlet": "Yahoo Finance",
-     "date": "2026-12-16T08:00:23+00:00"
-    }
-   ],
-   "angle": {
-    "n": 11,
-    "case_title": "A Century-Old Market Signal Just Flashed Red",
-    "hook": "A rare market warning created a century ago is signaling potential trouble for investors.",
-    "why_viewers_care": "Major technical breakdowns historically precede broader market corrections that hit retirement accounts and index fund portfolios.",
-    "format": "short",
-    "evergreen": false,
-    "verify": [
-     "Specific historical 100-year market indicator referenced in market reports",
-     "Anthropic valuation and post-IPO quiet period analyst target reports",
-     "Social Security early-claim penalty percentages vs full retirement age"
-    ],
-    "risk": "Do not frame historical technical indicators as definite predictions of market crashes."
-   }
-  },
-  {
-   "rank": 12,
-   "score": 29.0,
-   "type": "markets",
-   "outlets": [
-    "24/7 Wall St.",
-    "Euronews.com",
-    "Yahoo"
-   ],
-   "trend": false,
-   "headlines": [
-    {
-     "title": "Deliveroo Vows To Fight \u20ac700 Million Italian Social Security Bill",
-     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNYjZ3YnRfQVNhX1hXRFcyLTlSR1pwLUlaaEhTWlBHdnoxcUJxYnlLcGs3NXY4UzJxTGdrT0dLZ0dpSzMwaU1zUmdXRnVuQklNdm5ZTDZwMzJRMXlsOGtrVWVxM0FSTkp4bk1DbUR0U2E4WHdwalBVaUdPVVBtUUZOZUxrM2VHVmtH?oc=5",
-     "outlet": "Yahoo",
-     "date": "2026-12-16T14:30:00+00:00"
-    },
-    {
-     "title": "Deliveroo vows to fight \u20ac700m Italian social security bill",
-     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPVXZOYXJUT3dWR2Zib0NEd3RMbVM0WjZwT3JnV1NhQm1DaHdjd0NqaGR3TWhPeHpHWW5QNFJFb0FubXc3MHB6am9ZamlzdXNZaU1aTXc0OExkazh1ODdhbjhrLThMcUlJM3hKTWYwRzlLSHNZWXBhX1p2dUFvR1BCT0VZYTYwSmpiSXgwUFROTVctNEhkWkRGdQ?oc=5",
-     "outlet": "Euronews.com",
-     "date": "2026-12-16T10:57:21+00:00"
-    },
-    {
-     "title": "Carl Icahn Lost About $9 Billion Before Admitting 'Don't Fight the Fed.' The Fed Is Raising Rates Again. Here's the Rule for a 68-Year-Old With $1 Million",
-     "link": "https://news.google.com/rss/articles/CBMimgJBVV95cUxNeHc5UmlHNG9CR2RVZlJabVUwM1B3ZVd6Nnl3QTUwSUNtRWpiN3pHWFZUaUpiUnd1b0hpaXFCZGNJcXBuZXc4cElYWl93eVNGQlhXVUxOaGtfZHlqT28yejl5QUtQTmMzQzF4ZVdYd2xyeUpuUXBMQ1dMWlV5Wjl1ZmM3Rnk1WDNYcnU2Q0VCX0U0UXhaT3ExSDRvMWo5T3hlbnJaNXFaeWNnSXE5QTlaSFhiSjRVZkhZVHNqZDZBSmRSU0h5V0dvcHlnbW1laXJBTTR3UFpQdEpvS3AwLUg4WXpJcTlQVV9yZXcwdkZEaG5WZHlOZU1VUXlkVzlMYWUxSWZRdHZhblZUU0RIeDdFYmozeXEzOXRFSlE?oc=5",
+     "title": "Gold Prices Today: What Investors Need to Know About Gold\u2019s Latest Move",
+     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPLWZTbXFMN3JyOXIwQmdTZEpPR0RGUVJIUTlMNFBFel9MY2VtcHN2a0RvNl9heV9VTDhuSGhUVW4tck9zR2VzWTUwOEtLWXo2cl9KN2FYc3VkcXFPQlRrbU9jeE82M1h6RWdLbUx5cjZMSy0zZUhEdlhTS2VUVjZ1b3F5NHhKbmQtSGlFamZtN3NSWEtrN2FnbUM1Q3JsZjJEV2FkcjBuN05kTXZpNm4zM051a1E4QQ?oc=5",
      "outlet": "24/7 Wall St.",
-     "date": "2026-12-16T10:12:00+00:00"
+     "date": "2026-12-17T14:25:00+00:00"
+    },
+    {
+     "title": "Gold Prices Recover as Stronger US Dollar and Expectations of Further Fed Rate Hikes Limit Gains",
+     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQazZaOWNJQzYzVFg2M3U1b1p1RkRIRXV5WWVwY1luR1BxbDV2SlpPNUN0Ujl1Z1R5WFFkd2NFaUljYWV0NExXeUJSd3dFSUlybjhjUXR5Z0Q1c083eGtMQnpXQ3I1UGNYYkcwX3NubllNMW5fOXV2YXpSeFktUGhhWTBydWNIaUVHRmpaS042dC1fdEpNaUlacEliTmIxZy1VaWFz?oc=5",
+     "outlet": "Yahoo Finance",
+     "date": "2026-12-17T10:22:50+00:00"
+    },
+    {
+     "title": "Gold Edges Higher on Dip-Buying After Falling on Dollar Strength",
+     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPdzZzR0tpS0JSSkk0cmpDR3Qwc0lFS09IWENhS2FNLUxvVzhiRXo2WDhvdU9sRVZQbjNXZ2lTYTlXRnNsenBxWTIxTm5rMFNYcFRVbjA2eFVjdmsxRzdrdDVnb3VUX0ZaMUQ4SGtYQ0lsNThZT3JDeS13bWxOZElSbFIwNnBhRmRJdUowbzkzcV8xS0hod2hiS0NHWmVwdklUMk9IQ21yVy1JR29ZYkZza3JSNUlBUQ?oc=5",
+     "outlet": "Bloomberg",
+     "date": "2026-12-17T10:09:51+00:00"
+    },
+    {
+     "title": "India Real Estate 2026: Premium Homes, Rising Prices Reshape Housing Market; What Lies Ahead in 2027?",
+     "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOY1FKRGxoTUdJSENnVFppVUIzRkR4MXpaeURkTTB3dThOenJCNVRnaEJQTG1pQ1VlQ2JhNEdjWmQ3U25QTnZ3bl9iMGtkTnMtdDZDZTctQi14bXZFb3NTWTNWSWFyZmVpQnBLdkxHTFJTVnZfNzY4dC0zeEYwckM2RXMzYWpFM2JhaEZUektxcWxOYWwxa281aW9PY21HNG9wV1NmRnZXeUdZekF4QUUzUy1PempxY3JPR2RudHBjWmktNE05LTQtaEdGajVaRFdZaEN0dTRIQzRBcm15cmVwcUJJcVFrTVk5UDNr?oc=5",
+     "outlet": "News18",
+     "date": "2026-12-17T07:51:38+00:00"
+    },
+    {
+     "title": "Gold price forecast: US Dollar at 21-month high, Fed rate hike bets rise; what's next for yellow metal rates? Key levels",
+     "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxNOWJCV2QxMUYwMTY1dmtoNmNtdXBERnNXMGk5NVk2ZG5rTkNEa01SbUZ4ZFpVYWR6VnhXSTEwb3dOdmJ1ZjVjdFl2WGxPdjQwbHJEb0RZVVR3bHZXTEVmdE1hbWNQekllbnJ2ck1BeFB3bEtBV29tNkpITDBESWlpNk5aWmRLRnhSdURzLU9FQTgwOTViOVBOSk1BUV9ZRWxyRW44RVJZZGp2dWlEdUhyQUxnWDVjNXRKenhUdWpUUmFSZmtUYTRsbGQwYVZaNm5JMEV0X0tRY1NETWlLakRWaDZCdFZlSkFNOWd4R2ZoUFJOUUlqMjJwNGRkNlU4Z0d0NXctM0MzSlUzd1FRWW9qdmZjc9IBmAJBVV95cUxNT0ViUjdQcHdpUTctY1FqYUw2Umx0WTJ4dzJ5d1BSZmNKOFJiMDRtcHpSNVR5ZFNXbXotaWtLYnFDSXFtVVExNUJQRkNiWkhPSmNIZEpaNUJtV1VNTkt0c3RXZ1JSemVvOE1yNmFsb0RTeG1IVkREWVB0czdkR05rY080UDdMbjlfbFVHbnVDMmVwUkEtVTR5bzNKNFNSaWFWUnFhbW0ySVNqMGR4LTN2ZG5zbktyZnpVb0V4dTJwMmJQdHhhb1pIaVQ1RTFUSVFCbkJoNWljdkVkTk4zdjU3dVQ5ZXRvd0prXzNvZXB0bzU5TmZRMWRmTEotekI3aDRfMWFfM21RcFM4VnZ4WG01azgtOFU1TE5u?oc=5",
+     "outlet": "Livemint",
+     "date": "2026-12-17T04:34:53+00:00"
     }
    ],
    "angle": {
     "n": 12,
-    "case_title": "Deliveroo's \u20ac700 Million Labor Showdown",
-    "hook": "Gig economy giant Deliveroo faces a staggering \u20ac700 million social security demand.",
-    "why_viewers_care": "Government crackdowns on gig worker classifications will increase delivery fees and reshape independent contracting across industries.",
-    "format": "both",
+    "case_title": "Why the Surging Dollar Is Crushing Gold",
+    "hook": "Investors rushed back to the US dollar, wiping out gold's rally in a matter of days.",
+    "why_viewers_care": "Currency strength changes the price of essential commodities, altering inflation rates and hedging strategies for retirement accounts.",
+    "format": "short",
     "evergreen": false,
     "verify": [
-     "Italian social security authority (INPS) legal claim documentation against Deliveroo",
-     "Carl Icahn reported investment losses against Federal Reserve policy shifts",
-     "Deliveroo formal response and planned appellate filings"
+     "US Dollar Index (DXY) high mark over the cited 21-month period",
+     "Spot gold price two-week low level and recent intraday recovery numbers",
+     "Fed funds futures implied probability for upcoming interest rate hikes"
     ],
-    "risk": "Avoid taking a side in active labor classification disputes; report facts of the claim objectively."
+    "risk": ""
    }
   }
  ]
