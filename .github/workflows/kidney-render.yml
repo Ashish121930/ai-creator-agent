@@ -1,0 +1,53 @@
+name: Kidney Render
+on:
+  workflow_dispatch:
+    inputs:
+      total: { description: "total frames", default: "180" }
+      samples: { description: "Cycles samples", default: "48" }
+      scale: { description: "1.0 = 1080x1920", default: "1.0" }
+permissions: { contents: read }
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    strategy: { fail-fast: false, matrix: { part: [0,1,2,3,4,5,6,7,8,9,10,11] } }
+    steps:
+      - uses: actions/checkout@v4
+      - name: Blender
+        run: |
+          curl -sSL -o b.tar.xz https://download.blender.org/release/Blender4.2/blender-4.2.3-linux-x64.tar.xz
+          tar -xf b.tar.xz && mv blender-4.2.3-linux-x64 blender_app
+          sudo apt-get -qq update && sudo apt-get -qq install -y libxi6 libxxf86vm1 libxfixes3 libxrender1 libgl1 libxkbcommon0 libsm6 >/dev/null
+      - name: BodyParts3D assets (CC BY 4.0, DBCLS)
+        run: |
+          curl -sSL -o bp.zip https://dbarchive.biosciencedbc.jp/data/bodyparts3d/LATEST/isa_BP3D_4.0_obj_99.zip
+          echo "ac7d9ab0b3d75b4c75445f0f39e3782f309bbb321d2191f449773107ae504793  bp.zip" | sha256sum -c -
+          mkdir -p assets/isa_BP3D_4.0_obj_99
+          python3 - <<'PY'
+          import json,zipfile,os
+          z=zipfile.ZipFile('bp.zip'); names={os.path.basename(n):n for n in z.namelist() if n.endswith('.obj')}
+          ids=[f for _,_,fs in json.load(open('kidney_video/selection.json')) for f in fs]+[f for v in json.load(open('kidney_video/context_organs.json')).values() for f in v]
+          for f in set(ids):
+              open(f'assets/isa_BP3D_4.0_obj_99/{f}.obj','wb').write(z.read(names[f+'.obj']))
+          print(len(set(ids)),'meshes extracted')
+          PY
+          cp kidney_video/selection.json kidney_video/context_organs.json assets/
+      - name: Render part
+        run: |
+          N=${{ inputs.total }}; P=${{ matrix.part }}; per=$(( (N + 11) / 12 )); s=$(( P * per + 1 )); e=$(( s + per - 1 )); [ $e -gt $N ] && e=$N
+          mkdir -p out && KIDNEY_ASSETS=$PWD/assets ./blender_app/blender -b -P kidney_video/kidney_test.py -- $s $e $PWD/out ${{ inputs.samples }} ${{ inputs.scale }} 2>&1 | grep -E "rendered|Error|Traceback|File" | tail -30
+          ls out | wc -l
+      - uses: actions/upload-artifact@v4
+        with: { name: "part-${{ matrix.part }}", path: out/ }
+  assemble:
+    needs: render
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/download-artifact@v4
+        with: { path: parts, pattern: "part-*", merge-multiple: true }
+      - run: |
+          sudo apt-get -qq install -y ffmpeg >/dev/null
+          ls parts | wc -l
+          ffmpeg -y -loglevel error -framerate 30 -i parts/f_%04d.png -c:v libx264 -preset slow -crf 18 -pix_fmt yuv420p motion-test-v1.mp4 && ls -la motion-test-v1.mp4
+      - uses: actions/upload-artifact@v4
+        with: { name: video, path: motion-test-v1.mp4 }
