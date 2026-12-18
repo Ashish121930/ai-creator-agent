@@ -1,0 +1,50 @@
+name: Rail Render
+on:
+  workflow_dispatch:
+    inputs:
+      total: { description: "frames (1..646)", default: "646" }
+      samples: { description: "Cycles samples", default: "32" }
+      width: { description: "width", default: "1280" }
+      height: { description: "height", default: "720" }
+permissions: { contents: read }
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs:
+      parts: ${{ steps.p.outputs.parts }}
+    steps:
+      - id: p
+        run: echo "parts=$(python3 -c "print(list(range(min(int('${{ inputs.total }}'),20))))")" >> $GITHUB_OUTPUT
+  render:
+    needs: plan
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    strategy: { fail-fast: false, matrix: { part: "${{ fromJSON(needs.plan.outputs.parts) }}" } }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.13" }
+      - name: System libs
+        run: sudo apt-get -qq update && sudo apt-get -qq install -y libxi6 libxxf86vm1 libxfixes3 libxrender1 libgl1 libegl1 libxkbcommon0 libsm6 libx11-6 libxext6 >/dev/null
+      - name: Install bpy + opencv
+        run: pip install bpy==5.3.1 opencv-python-headless numpy 2>&1 | tail -2
+      - name: Render frames (part ${{ matrix.part }} of 20)
+        run: |
+          mkdir -p out
+          python -I cherenkov_video/rail_shot.py -- $(( ${{ matrix.part }} + 1 )) ${{ inputs.total }} $PWD/out ${{ inputs.samples }} ${{ inputs.width }} ${{ inputs.height }} 20 > log.txt 2>&1 || echo "python exit code $?"
+          grep -vE "EGL|Deprecat" log.txt | tail -25
+          ls out
+      - uses: actions/upload-artifact@v4
+        with: { name: "part-${{ matrix.part }}", path: out/ }
+  assemble:
+    needs: render
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/download-artifact@v4
+        with: { path: parts, pattern: "part-*", merge-multiple: true }
+      - run: |
+          sudo apt-get -qq install -y ffmpeg >/dev/null
+          ls parts | wc -l
+          mkdir -p an && cp parts/anchors_*.json an/ ; ffmpeg -y -loglevel error -framerate 12 -i parts/f_%04d.png -c:v libx264 -preset slow -crf 18 -pix_fmt yuv420p rail-test.mp4 && ls -la rail-test.mp4
+      - uses: actions/upload-artifact@v4
+        with: { name: video, path: rail-test.mp4 }
