@@ -8,11 +8,18 @@ on:
       height: { description: "height", default: "720" }
 permissions: { contents: read }
 jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs:
+      parts: ${{ steps.p.outputs.parts }}
+    steps:
+      - id: p
+        run: echo "parts=$(python3 -c "print(list(range(min(int('${{ inputs.total }}'),20))))")" >> $GITHUB_OUTPUT
   render:
-    if: ${{ matrix.part < fromJSON(inputs.total) }}
+    needs: plan
     runs-on: ubuntu-latest
     timeout-minutes: 180
-    strategy: { fail-fast: false, matrix: { part: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19] } }
+    strategy: { fail-fast: false, matrix: { part: "${{ fromJSON(needs.plan.outputs.parts) }}" } }
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
