@@ -238,7 +238,7 @@ def prism(bm, poly, x0, x1):
 XS0, XS1 = 0.0, 2.6
 b1 = bmesh.new(); prism(b1, [(-3.2, -1.5), (3.2, -1.5), (3.2, -0.62), (-3.2, -0.62)], XS0, XS1); soil = obj_from_bm('soil', b1, M_dirt)
 b2 = bmesh.new(); prism(b2, [(-3.2, -0.62), (3.2, -0.62), (3.2, -0.38), (-3.2, -0.38)], XS0, XS1); subb = obj_from_bm('subb', b2, M_sub)
-b3 = bmesh.new(); prism(b3, [(-3.2, -0.38), (3.2, -0.38), (2.0, 0.12), (-2.0, 0.12)], XS0, XS1); ball = obj_from_bm('ball_core', b3, M_cut)
+b3 = bmesh.new(); prism(b3, [(-3.2, -0.38), (3.2, -0.38), (2.0, 0.12), (-2.0, 0.12)], XS0, XS1); ball = obj_from_bm('ball_core', b3, M_stone)
 for o in (soil, subb, ball): o.location = (0, CY, 0)
 # stones in ballast layer (front face)
 bm = bmesh.new()
@@ -250,24 +250,24 @@ for xx in [0.1 + 0.19 * i for i in range(14)]:
         if abs(yy) < 1.4 and z > 0.0 and False: continue
         add_stone(bm, random.choice(VAR), Vector((xx + random.uniform(-0.05, 0.05), yy, z)), random.uniform(0.09, 0.14), (random.uniform(0, 6), random.uniform(0, 6), random.uniform(0, 6)))
 # dense front row so the face reads as stones
-for yy in [(-3.1 + 0.17 * i) for i in range(38)]:
-    for zz in (-0.31, -0.19, -0.07, 0.05):
+for yy in [(-3.1 + 0.2 * i) for i in range(32)]:
+    for zz in (-0.33, -0.21, -0.09, 0.03):
         half = 3.2 - (zz + 0.38) * 2.4
         if abs(yy) > half - 0.1: continue
-        add_stone(bm, random.choice(VAR), Vector((0.06 + random.uniform(-0.03, 0.03), yy + random.uniform(-0.05, 0.05), zz + random.uniform(-0.02, 0.02))), random.uniform(0.085, 0.115), (random.uniform(0, 6), random.uniform(0, 6), random.uniform(0, 6)))
+        add_stone(bm, random.choice(VAR), Vector((0.06 + random.uniform(-0.03, 0.03), yy + random.uniform(-0.05, 0.05), zz + random.uniform(-0.02, 0.02))), random.uniform(0.11, 0.15), (random.uniform(0, 6), random.uniform(0, 6), random.uniform(0, 6)))
 bs = obj_from_bm('ballast_cut', bm, M_stone); bs.location = (0, CY, 0)
 # sleeper + rails + wheel
-sl = box('sleeper_c', (0.65, CY, 0.18 + 0.12), (0.5, 2.6, 0.22), M_conc)
+sl = box('sleeper_c', (0.3, CY, 0.12 + 0.11), (0.6, 2.6, 0.22), M_conc)
 bm = bmesh.new()
 for yy in (-0.7175, 0.7175):
-    for (zc, sx, sz) in ((0.57, 0.07, 0.16), (0.48, 0.035, 0.1), (0.42, 0.15, 0.03)):
-        bmesh.ops.create_cube(bm, size=1.0, matrix=__import__('mathutils').Matrix.LocRotScale((1.3, yy, zc), None, (2.6, sx if zc > 0.5 else (0.035 if zc > 0.45 else 0.15), sz)))
-rl = obj_from_bm('rails_c', bm, M_rail); rl.location = (0, CY, -0.12 + 0.0)
-wheelA = cyl('wheelA', (0.65, CY - 0.7175, 0.0), 0.46, 0.1, M_wheel); wheelB = cyl('wheelB', (0.65, CY + 0.7175, 0.0), 0.46, 0.1, M_wheel)
-axle = cyl('axle', (0.65, CY, 0.0), 0.06, 1.55, M_wheel)
-body = box('trainbody', (0.65, CY, 1.9), (1.4, 2.0, 1.1), M_loco)
+    for (zc, sx, sz) in ((0.57, 0.12, 0.2), (0.46, 0.06, 0.16), (0.355, 0.26, 0.05)):
+        bmesh.ops.create_cube(bm, size=1.0, matrix=__import__('mathutils').Matrix.LocRotScale((1.3, yy, zc), None, (2.6, sx, sz)))
+rl = obj_from_bm('rails_c', bm, M_rail); rl.location = (0, CY, -0.17)
+wheelA = cyl('wheelA', (0.3, CY - 0.7175, 0.92), 0.46, 0.1, M_wheel); wheelB = cyl('wheelB', (0.3, CY + 0.7175, 0.92), 0.46, 0.1, M_wheel)
+axle = cyl('axle', (0.3, CY, 0.92), 0.07, 1.55, M_wheel)
+body = box('trainbody', (0.3, CY, 1.45), (1.2, 2.1, 0.7), M_loco)
 SEC_TRAIN = [wheelA, wheelB, axle, body]
-for o in SEC_TRAIN: o.location.z += 0.9
+for o in SEC_TRAIN: o.location.z += 0.0
 # load wedge (orange translucent, front of cut face)
 bm = bmesh.new()
 poly = [(-1.3, 0.12), (1.3, 0.12), (3.0, -1.5), (-3.0, -1.5)]
@@ -318,7 +318,7 @@ lb.rotation_euler = (math.radians(50), 0, math.radians(-30))
 box('dback', (0, DY + 14, 3.0), (50, 0.3, 14), mat('dbk', (0.55, 0.66, 0.78), 1))
 
 # ---- camera ----
-bpy.ops.object.camera_add(location=(0, 0, 5)); cam = bpy.context.object; cam.data.lens = 28; cam.data.clip_end = 600; sc.camera = cam
+bpy.ops.object.camera_add(location=(0, 0, 5)); cam = bpy.context.object; cam.data.lens = 30; cam.data.clip_end = 600; sc.camera = cam
 bpy.ops.object.empty_add(location=(0, 0, 0)); tgt = bpy.context.object
 tc = cam.constraints.new('TRACK_TO'); tc.target = tgt; tc.track_axis = 'TRACK_NEGATIVE_Z'; tc.up_axis = 'UP_Y'
 
@@ -351,14 +351,14 @@ def set_scene(f):
         cam.location = lerp(V(-5.5, -2.6, 0.62), V(-1.2, -2.3, 0.55), ease(u)); tgt.location = V(2.5, 0.2, 0.18)
         labels = [('Ballast', V(1.1, -1.25, 0.16), 1.0, 'up'), ('Sleeper', V(1.5, 1.1, 0.14), 3.8, 'up'), ('Rail', V(3.0, 0.7175, 0.36), 5.4, 'up')]
     elif s == 2:
-        cam.location = lerp(V(-8.6, CY - 1.4, 0.55), V(-6.8, CY - 0.4, 0.35), ease(u)); tgt.location = V(0, CY, -0.15)
+        cam.location = lerp(V(-8.8, CY - 1.2, 0.3), V(-7.0, CY - 0.3, 0.15), ease(u)); tgt.location = V(0, CY, 0.0)
         grow = ease(min(1, max(0, (t - 3.6) / 2.4)))
         wedge.scale = (1, 1, max(0.001, grow)); wedge.location = (0, 0, 0.12 * (1 - grow)); wedge.location.z = 0.12 * (1 - grow)
         # wedge scale around top: shift so top stays at z=0.12
         wedge.location = V(0, 0, 0.12 * (1 - grow))
         press = 0.04 * math.sin(max(0, t - 2.5) * 5) * (1 if t > 2.5 else 0)
         for o in SEC_TRAIN: o.location.z = (o.location.z if False else o.location.z)
-        labels = [('Rail', V(0, CY + 0.72, 0.7), 0.6, 'up'), ('Sleeper (concrete)', V(0.0, CY - 1.0, 0.25), 1.5, 'left'),
+        labels = [('Train wheel', V(0.3, CY + 0.72, 1.2), 0.6, 'up'), ('Sleeper (concrete)', V(0.0, CY - 1.0, 0.25), 1.5, 'left'),
                   ('Ballast', V(0, CY - 2.0, -0.18), 2.4, 'left'), ('Soft ground', V(0, CY + 2.0, -1.1), 3.2, 'right'),
                   ('Load spreads out', V(0, CY + 2.2, -0.7), 4.6, 'right')]
     elif s == 3:
