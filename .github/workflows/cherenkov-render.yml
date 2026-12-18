@@ -1,0 +1,51 @@
+name: Cherenkov Render
+on:
+  workflow_dispatch:
+    inputs:
+      total: { description: "frames to render (1..96)", default: "4" }
+      samples: { description: "Cycles samples", default: "32" }
+      width: { description: "width", default: "1280" }
+      height: { description: "height", default: "720" }
+permissions: { contents: read }
+jobs:
+  render:
+    if: ${{ matrix.part < fromJSON(inputs.total) }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    strategy: { fail-fast: false, matrix: { part: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19] } }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.13" }
+      - name: Install bpy + opencv
+        run: pip install bpy==5.3.1 opencv-python-headless numpy 2>&1 | tail -2
+      - name: Render frames (part ${{ matrix.part }} of 20)
+        run: |
+          mkdir -p out
+          python -I cherenkov_video/pool_shot.py -- $(( ${{ matrix.part }} + 1 )) ${{ inputs.total }} $PWD/out ${{ inputs.samples }} ${{ inputs.width }} ${{ inputs.height }} 20 2>&1 | grep -E "rendered|Traceback|Error|line " | grep -v EGL
+          ls out
+      - name: Soft glow (post)
+        run: |
+          python3 - <<'PY'
+          import cv2,numpy as np,glob
+          for p in sorted(glob.glob('out/f_*.png')):
+              f=cv2.imread(p).astype(np.float32)/255
+              br=np.clip(f-0.35,0,None)
+              s=f.shape[1]/960
+              g=sum(cv2.GaussianBlur(br,(0,0),sg*s)*w for sg,w in((3,.4),(10,.4),(28,.4)))
+              cv2.imwrite(p,(np.clip(f+g,0,1)*255).astype(np.uint8))
+          PY
+      - uses: actions/upload-artifact@v4
+        with: { name: "part-${{ matrix.part }}", path: out/ }
+  assemble:
+    needs: render
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/download-artifact@v4
+        with: { path: parts, pattern: "part-*", merge-multiple: true }
+      - run: |
+          sudo apt-get -qq install -y ffmpeg >/dev/null
+          ls parts | wc -l
+          ffmpeg -y -loglevel error -framerate 12 -i parts/f_%04d.png -c:v libx264 -preset slow -crf 18 -pix_fmt yuv420p cherenkov-pool-test.mp4 && ls -la cherenkov-pool-test.mp4
+      - uses: actions/upload-artifact@v4
+        with: { name: video, path: cherenkov-pool-test.mp4 }
