@@ -1,93 +1,106 @@
-# 🔎 YouTube Research — Thu, Dec 17 2026
-_English money videos from the last 48 hours · 30 videos analysed · ~69 quota units_
+# 🔎 YouTube Research — Fri, Dec 18 2026
+_English money videos from the last 48 hours · 120 videos analysed · ~509 quota units_
 
 ## What's winning right now
-
-*   **The "Systemic Heist" Narrative:** High-performing videos like Andrei Jikh’s "Your Wealth Is About To Be Extracted" (40.4x outlier) use high-stakes, investigative language to explain macro-economic shifts. Viewers are looking for someone to "uncover" hidden truths.
-*   **Accountability & Audits:** Caleb Hammer’s "Financial Audit" series continues to dominate (55k+ VPH) by focusing on personal financial choices and "historical" mistakes. There is a massive appetite for analyzing financial behavior through a critical lens.
-*   **The "Why" Behind Inflation:** Search demand is peaking for "Why is everything so expensive" and "Why is money worthless." Content that provides a logical "trail" for where the value of money has gone is seeing high retention.
-*   **Future-Proofing (Jan 1st Deadline):** With the date being Dec 17, 2026, videos focusing on the "2027 Plan" or "Prepare Now" (Minority Mindset) are gaining traction as viewers look for a roadmap for the upcoming year.
+- **High-Stakes Personal Finance Drama:** Caleb Hammer’s "Financial Audit" style content is dominating by an absolute landslide (VPH over 112,000), proving viewers are hooked on real-life budget trainwrecks, turning down large sums of money, and extreme personal accountability.
+- **Geopolitical "Follow-the-Money" Pipelines:** Videos tracking massive capital flows across borders—such as billions leaving for Mexico, trade blockades on Iran, and AI chip export hearings—are pulling massive views by connecting macro-politics directly to wallets.
+- **Market Pessimism & Bubble Correction:** Content addressing whether the AI bubble is bursting or if markets are at "peak pessimism" is outperforming generic stock advice by leaning into curiosity and data-driven reality checks rather than blind hype.
 
 ## 5 video ideas for Lex
 
-### 1. Case Title: Who Stole the Value of Your Dollar?
-*   **Why it will work:** Directly addresses the high search demand for "why is money worthless" and "why is everything so expensive."
-*   **The Lex Angle:** Instead of a rant about inflation, Lex treats the loss of purchasing power as a "missing persons" case. He follows the trail from the central bank to the grocery store shelf.
-*   **The Hook:** "The dollar in your pocket has a secret. Since last year, it’s lost a chunk of its soul. I’m Detective Lex, and today we’re tracking down exactly where that value disappeared to."
-*   **Thumbnail Text:** THE DOLLAR HEIST
+### 1. **Case title:** The Mystery of the $30,000 Rejection
+- **Why it will work:** Capitalizes on the massive gap and viral velocity of Caleb Hammer-style financial audits (VPH 112,000+), specifically the "turns $30,000" and "financial audit guest" search gaps.
+- **The Angle Competitors Missed:** Human audit channels rely on screaming and shaming; Lex will use his detective lens to trace the *behavioral psychology and math* behind why people walk away from life-changing cash.
+- **The Hook Line:** "A guest just walked away from thirty thousand dollars cold cash... Let's sniff out why their math didn't add up."
+- **Thumbnail text:** WALKED AWAY? ($30K)
 
-### 2. Case Title: The Billionaire Tax Loophole Mystery
-*   **Why it will work:** Taps into the high search volume for "how do billionaires avoid paying taxes" (a top search demand item).
-*   **The Lex Angle:** Lex uses his "Follow the Money" board to show the legal but complex "Buy, Borrow, Die" strategy. It’s a "how-it-done" mystery rather than a political attack.
-*   **The Hook:** "How do the world's richest people pay less in taxes than a lynx detective? It’s not a crime—it’s a series of clever maneuvers. Let’s look at the evidence."
-*   **Thumbnail Text:** TAX-FREE SECRETS
+### 2. **Case title:** Where Did the $62 Billion Actually Go?
+- **Why it will work:** Piggybacks on the viral trend of cross-border money flows (e.g., "$62 Billion Leaves for Mexico" getting massive outlier traction).
+- **The Angle Competitors Missed:** News outlets focus purely on political rhetoric; Lex will follow the actual supply chain and ledger entries to show how cross-border trade dollars transform into local economic power.
+- **The Hook Line:** "Sixty-two billion dollars crossed the border, but where does every single penny actually land? Let's trace the trail."
+- **Thumbnail text:** FOLLOW THE BILLIONS
 
-### 3. Case Title: The Case of the 2027 Wealth Extraction
-*   **Why it will work:** Leverages the "Wealth Extraction" viral trend (40x outlier) and the "Trump 2027 Plan" (14k VPH) without the partisan fear-mongering.
-*   **The Lex Angle:** Lex investigates the upcoming policy changes and tax sunsets scheduled for January 1st, 2027. He treats the calendar as the "crime scene" to watch.
-*   **The Hook:** "A major shift is coming on January 1st. New laws, new rules, and a new way your money is being moved. I’ve gathered the files on what’s actually changing."
-*   **Thumbnail Text:** 2027 FILE OPEN
+### 3. **Case title:** Is the AI Bubble About to Pop?
+- **Why it will work:** Taps into the high-performing "AI Bubble Is Bursting" topic from Prof G Markets and high search demand for "is the stock market in a bubble."
+- **The Angle Competitors Missed:** Tech channels either hyper-ventilate about doom or pump the stock blindly; Lex will investigate historical tech manias (like the dot-com era) to decode the exact warning signs of a deflating bubble.
+- **The Hook Line:** "Silicon Valley is sweating, but is the AI balloon really popping or just leaking a little air? Let's check the gauges."
+- **Thumbnail text:** BUBBLE OR BURST?
 
-### 4. Case Title: The Housing Market’s Secret Evidence
-*   **Why it will work:** "Should I pay off my mortgage" and "Housing market" are high-intent search terms, and Meet Kevin's housing video is currently viral.
-*   **The Lex Angle:** Lex investigates the "inventory mystery." Why are prices high when interest rates are up? He looks for the "hidden clues" in corporate buying and zoning laws.
-*   **The Hook:** "The housing market doesn't make sense on the surface. But when you look at the paper trail of who is actually buying the homes, the mystery starts to unravel."
-*   **Thumbnail Text:** HOUSING COLD CASE
+### 4. **Case title:** Why Is Everything Suddenly So Expensive?
+- **Why it will work:** Directly answers the massive search demand for "why are prices so high" and "why is everything so expensive."
+- **The Angle Competitors Missed:** Standard finance videos give dry textbook definitions of inflation; Lex will act as a retail detective, hunting down the hidden supply chain bottlenecks inflating everyday grocery and housing tags.
+- **The Hook Line:** "Your grocery bill is acting suspicious. Let's follow the supply chain to find out who's pocketing the difference."
+- **Thumbnail text:** WHERE'S THE MONEY?
 
-### 5. Case Title: The "Audit History" of a Financial Disaster
-*   **Why it will work:** Captures the "Audit History" gap (55k VPH) and the "Is the stock market a scam" search demand.
-*   **The Lex Angle:** Lex re-opens the file on a famous historical financial bubble (like the South Sea Bubble or 2008) to show viewers the "fingerprints" of a crash before it happens.
-*   **The Hook:** "To see a crash coming, you have to know what the fingerprints look like. Today, we’re analyzing a historical financial crime scene to see if the same culprits are at work today."
-*   **Thumbnail Text:** CRASH FINGERPRINTS
+### 5. **Case title:** How Billionaires Hide in Plain Sight
+- **Why it will work:** Aligns with the evergreen, high-volume search intent around "how do billionaires avoid paying taxes" and manage their money.
+- **The Angle Competitors Missed:** Most content leans into clickbaity conspiracy theories; Lex will break down legitimate, legal financial structures (like asset-backed borrowing) using simple, brand-safe animation.
+- **The Hook Line:** "Billionaires often show a yearly salary of zero dollars. As a detective, I had to ask: where are they hiding the loot?"
+- **Thumbnail text:** ZERO DOLLAR SALARY
 
 ## Avoid
-
-*   **Hyper-Partisan Doom-Posting:** While "The Fall of the US Empire" is trending, it often leads to brand-safety issues and demonetization. Lex should stay "Detective-neutral," focusing on the *mechanics* of the money rather than political blame.
-*   **Crypto "To the Moon" Content:** The current data shows a shift toward "Wealth Extraction" and "Junk Bonds" (Wall Street Millennial). Speculative crypto content is currently being outperformed by macro-economic and "audit-style" accountability content.
-*   **Vague "How to Save" Tips:** Search demand for "how to save money" is high, but the viral videos are all "High IQ" or "Most Hated" (Caleb Hammer). Avoid generic advice; instead, frame saving as "Protecting your evidence" or "Building your case."
+- **Fear-Baiting Market Crashes:** Steer clear of sensationalized predictions claiming the stock market is "guaranteed to collapse tomorrow," which violates brand safety and relies on cheap panic.
+- **Direct Stock Recommendations:** Avoid telling viewers what specific tickers to buy or sell, as it crosses into risky financial advice territory. Stick strictly to investigative tracking, education, and financial literacy.
 
 ## 🚀 Viral right now (views per hour)
-1. **The Most Hated Couple In Financial Audit History** — Caleb Hammer · 822.3K views in 15h (55.3K/h) · 2.4× their usual · [watch](https://www.youtube.com/watch?v=oeaf7mRp5Cc)
-2. **Your Wealth Is About To Be Extracted** — Andrei Jikh · 924.1K views in 37h (25.3K/h) · 40.5× their usual · [watch](https://www.youtube.com/watch?v=kogjyJTh9fg)
-3. **Financial Audit Million Dollar Studio Tour!** — Caleb Hammer · 176.5K views in 11h (16.3K/h) · 0.5× their usual · [watch](https://www.youtube.com/watch?v=LW20OWcFsi0)
-4. **Trump's 2027 Plan Starts On January 1st (Prepare Now)** — Minority Mindset · 267.2K views in 18h (14.5K/h) · 1.2× their usual · [watch](https://www.youtube.com/watch?v=feVE15lwD4g)
-5. **Financial Audit's Highest IQ EVER** — Caleb Hammer · 372.2K views in 33h (11.2K/h) · 1.1× their usual · [watch](https://www.youtube.com/watch?v=tgE6QqdZb6M)
-6. **Financial Audit Guest Refused $15,000** — Caleb Hammer · 91.0K views in 9h (9.7K/h) · 0.3× their usual · [watch](https://www.youtube.com/watch?v=I0iphrmGKZw)
-7. **The Secret Reason Everything Is Getting Worse** — Two Cents · 128.8K views in 14h (9.0K/h) · 1.1× their usual · [watch](https://www.youtube.com/watch?v=JUjcoI1iOgU)
-8. **AL'S New Girlfriend CRASHES OUT on Stella!** — Caleb Hammer · 107.7K views in 14h (7.8K/h) · 0.3× their usual · [watch](https://www.youtube.com/watch?v=IN-zP63wEhc)
-9. **Millionaire Secretly Gives Away $1,000** — Mark Tilbury · 93.3K views in 15h (6.2K/h) · 0.0× their usual · [watch](https://www.youtube.com/watch?v=-hSm-KckbDo)
-10. **Couple On The Verge of Getting Evicted From an RV** — Caleb Hammer · 220.6K views in 38h (5.8K/h) · 0.6× their usual · [watch](https://www.youtube.com/watch?v=4ipFJt5FDz8)
-11. **Food Stamps Couple Commits FRAUD** — Caleb Hammer · 163.1K views in 35h (4.7K/h) · 0.5× their usual · [watch](https://www.youtube.com/watch?v=fWmAIQBfaTo)
-12. **Waymo Resorts To Junk Bonds As Google Cash Crunch Intensifies** — Wall Street Millennial · 144.0K views in 35h (4.2K/h) · 0.8× their usual · [watch](https://www.youtube.com/watch?v=X5dgVeGRo2E)
+1. **Financial Audit Guest Turns Down $30,000** — Caleb Hammer · 1.5M views in 13h (112.1K/h) · 3.7× their usual · [watch](https://www.youtube.com/watch?v=ybAV-khDkUE)
+2. **Financial Audit's Most Ungrateful GF** — Caleb Hammer · 256.8K views in 7h (35.5K/h) · 0.6× their usual · [watch](https://www.youtube.com/watch?v=sYHliggRibY)
+3. **The Most Hated Couple In Financial Audit History** — Caleb Hammer · 1.3M views in 38h (32.8K/h) · 3.1× their usual · [watch](https://www.youtube.com/watch?v=oeaf7mRp5Cc)
+4. **Cost vs Price: MrBeast Chocolate 🤨** — Mark Tilbury · 206.9K views in 9h (23.3K/h) · 0.1× their usual · [watch](https://www.youtube.com/watch?v=XqPWwCyNVIw)
+5. **This Is What ALWAYS Happens Before A Bubble Pops** — Graham Stephan · 214.9K views in 9h (23.2K/h) · 2.7× their usual · [watch](https://www.youtube.com/watch?v=WAGYtN8vmqA)
+6. **Largest U.S. Banks PLUMMET OVER 20% In MAJOR CRASH** — Breaking Points · 647.9K views in 37h (17.4K/h) · 2.8× their usual · [watch](https://www.youtube.com/watch?v=X34PKq0ujew)
+7. **Financial Audit Million Dollar Studio Tour!** — Caleb Hammer · 396.5K views in 34h (11.6K/h) · 1.0× their usual · [watch](https://www.youtube.com/watch?v=LW20OWcFsi0)
+8. **The AI Bubble Is Bursting (And That Might Be Good News)** — Prof G Markets · 208.1K views in 18h (11.4K/h) · 10.2× their usual · [watch](https://www.youtube.com/watch?v=1pQB1MgcNt8)
+9. **$62 Billion Leaves for Mexico — Should Trump Tax It?** — News Forge · 360.5K views in 35h (10.2K/h) · 15.9× their usual · [watch](https://www.youtube.com/watch?v=nl2W2LJUDXI)
+10. **Financial Audit Guest Refused $15,000** — Caleb Hammer · 329.2K views in 33h (10.1K/h) · 0.8× their usual · [watch](https://www.youtube.com/watch?v=I0iphrmGKZw)
+11. **Carney Asked How U.S. Policies Could Impact Canada** — iPolitics · 317.3K views in 32h (9.8K/h) · 44.0× their usual · [watch](https://www.youtube.com/watch?v=aIGxARtc-4A)
+12. **Trump's 2027 Plan Starts On January 1st (Prepare Now)** — Minority Mindset · 398.3K views in 42h (9.5K/h) · 1.7× their usual · [watch](https://www.youtube.com/watch?v=feVE15lwD4g)
 
 ## 🎯 Breakout videos (beat their own channel's normal)
-1. **Your Wealth Is About To Be Extracted** — Andrei Jikh (3.4M subs) · **40.5×** · 924.1K views · [watch](https://www.youtube.com/watch?v=kogjyJTh9fg)
-2. **The Most Hated Couple In Financial Audit History** — Caleb Hammer (4.2M subs) · **2.4×** · 822.3K views · [watch](https://www.youtube.com/watch?v=oeaf7mRp5Cc)
-3. **America's Hidden Currency Deal** — Andrei Jikh (3.4M subs) · **1.8×** · 40.4K views · [watch](https://www.youtube.com/watch?v=6ZEfPGtHKZQ)
-4. **going to zero...** — Meet Kevin (2.1M subs) · **1.6×** · 145.3K views · [watch](https://www.youtube.com/watch?v=2tRjQD1WKLI)
-5. **China Won't Repeat Japan's Mistake** — Andrei Jikh (3.4M subs) · **1.3×** · 29.9K views · [watch](https://www.youtube.com/watch?v=4dFg2PxCocU)
-6. **The Fall Of The US Empire** — Andrei Jikh (3.4M subs) · **1.3×** · 29.1K views · [watch](https://www.youtube.com/watch?v=gy65GSHsLgs)
-7. **The UNTHINKABLE is About to Happen to Housing.** — Meet Kevin (2.1M subs) · **1.2×** · 108.7K views · [watch](https://www.youtube.com/watch?v=atln6cb8CDM)
-8. **Trump's 2027 Plan Starts On January 1st (Prepare Now)** — Minority Mindset (2.5M subs) · **1.2×** · 267.2K views · [watch](https://www.youtube.com/watch?v=feVE15lwD4g)
-9. **If You Want Different Results, Stop Doing What's Normal | December 15, 2026** — The Ramsey Show (1.2M subs) · **1.1×** · 46.3K views · [watch](https://www.youtube.com/watch?v=1PRWZZsGYKM)
-10. **Financial Audit's Highest IQ EVER** — Caleb Hammer (4.2M subs) · **1.1×** · 372.2K views · [watch](https://www.youtube.com/watch?v=tgE6QqdZb6M)
+1. **He Said This 11 Years Ago… Why The System Keeps Sub-Saharan Africa Poor 🌍 #system #economy #wealth** — Forgotten African Heroes And Villains (3.9K subs) · **248.5×** · 158.6K views · [watch](https://www.youtube.com/watch?v=OY6J4ZItb2c)
+2. **Carney Asked How U.S. Policies Could Impact Canada** — iPolitics (10.0K subs) · **44.0×** · 317.3K views · [watch](https://www.youtube.com/watch?v=aIGxARtc-4A)
+3. **Commerce Sec. Howard Lutnick testifies on his handling of AI chip exports — 12/17/2026** — CNBC Television (3.4M subs) · **38.8×** · 111.1K views · [watch](https://www.youtube.com/watch?v=8rfPOTqJ6A4)
+4. **We're at peak pessimism with the markets, says Morgan Stanley's Toomey** — CNBC Television (3.4M subs) · **26.5×** · 75.8K views · [watch](https://www.youtube.com/watch?v=rX5R3T4YJ4M)
+5. **CNBC Today On NVIDIA Stock, Micron Stock, Anthropic, Memory Stocks - NVDA Update** — SEBI Experts (13.0K subs) · **18.3×** · 75.0K views · [watch](https://www.youtube.com/watch?v=LL8SI75nivo)
+6. **$62 Billion Leaves for Mexico — Should Trump Tax It?** — News Forge (2.7K subs) · **15.9×** · 360.5K views · [watch](https://www.youtube.com/watch?v=nl2W2LJUDXI)
+7. **'More bad news than good' ahead for Australia's job market: economist | ABC NEWS** — ABC News (Australia) (2.6M subs) · **15.0×** · 70.0K views · [watch](https://www.youtube.com/watch?v=XabF4wTpT8k)
+8. **The AI Bubble Is Bursting (And That Might Be Good News)** — Prof G Markets (159.0K subs) · **10.2×** · 208.1K views · [watch](https://www.youtube.com/watch?v=1pQB1MgcNt8)
+9. **Au revoir, Emily in Paris! The series' economic and cultural impact on France • FRANCE 24 English** — FRANCE 24 English (3.7M subs) · **9.4×** · 25.8K views · [watch](https://www.youtube.com/watch?v=CAp9bmNR7ko)
+10. **Something UNTHINKABLE Is About To Happen To The Stock Market…** — Next Domino (1.6K subs) · **8.4×** · 53.7K views · [watch](https://www.youtube.com/watch?v=tfd5Dm-DRaI)
 
 ## 🔥 Hot topics (many creators + big views)
-- **financial** — 4 videos, avg 23.1K views/h · e.g. _Financial Audit Guest Refused $15,000_
+- **financial audit** — 5 videos, avg 33.3K views/h · e.g. _Why Are You Changing Every Answer On Camera - Financial Audit #shorts_
+- **000** — 5 videos, avg 25.3K views/h · e.g. _How to Save $10,000 Fast: $27.40 a Day_
+- **stock** — 4 videos, avg 5.1K views/h · e.g. _CNBC Today On NVIDIA Stock, Micron Stock, Anthropic, Memory Stocks - NVDA Update_
+- **market** — 4 videos, avg 4.1K views/h · e.g. _Something UNTHINKABLE Is About To Happen To The Stock Market…_
+- **news** — 8 videos, avg 2.6K views/h · e.g. _The AI Bubble Is Bursting (And That Might Be Good News)_
+- **economy** — 6 videos, avg 1.7K views/h · e.g. _China Economy Explained: Record Exports, Weak Demand_
+- **december** — 4 videos, avg 2.0K views/h · e.g. _Iran Threatens US and Israel; US Blockade Hits Iran Economy | CBN NewsWatch - December 17, 2026_
+- **economic** — 4 videos, avg 1.6K views/h · e.g. _Economic pressure mounts on Iran amid ongoing naval blockade_
+- **wealth** — 6 videos, avg 956 views/h · e.g. _The Psychology of Money Explained: 7 Lessons That Change How You Think About Wealth_
+- **money** — 30 videos, avg 360 views/h · e.g. _Ducati's big-money Marquez replacement move explained_
+- **explained** — 15 videos, avg 212 views/h · e.g. _Ducati's big-money Marquez replacement move explained_
+- **bank** — 7 videos, avg 270 views/h · e.g. _Why Everyone Ran to the Bank at Once: Bank Runs Explained by a Small Town_
 
 ## 💎 Gaps (big views, few videos → best openings)
-- **audit history** — 1 video(s), avg 55.3K views/h · _The Most Hated Couple In Financial Audit History_
-- **couple financial** — 1 video(s), avg 55.3K views/h · _The Most Hated Couple In Financial Audit History_
-- **hated couple** — 1 video(s), avg 55.3K views/h · _The Most Hated Couple In Financial Audit History_
-- **wealth extracted** — 1 video(s), avg 25.3K views/h · _Your Wealth Is About To Be Extracted_
-- **million dollar** — 1 video(s), avg 16.3K views/h · _Financial Audit Million Dollar Studio Tour!_
-- **audit million** — 1 video(s), avg 16.3K views/h · _Financial Audit Million Dollar Studio Tour!_
-- **dollar studio** — 1 video(s), avg 16.3K views/h · _Financial Audit Million Dollar Studio Tour!_
-- **studio tour** — 1 video(s), avg 16.3K views/h · _Financial Audit Million Dollar Studio Tour!_
-- **january 1st** — 1 video(s), avg 14.5K views/h · _Trump's 2027 Plan Starts On January 1st (Prepare Now)_
-- **1st prepare** — 1 video(s), avg 14.5K views/h · _Trump's 2027 Plan Starts On January 1st (Prepare Now)_
+- **turns $30** — 1 video(s), avg 112.1K views/h · _Financial Audit Guest Turns Down $30,000_
+- **$30 000** — 1 video(s), avg 112.1K views/h · _Financial Audit Guest Turns Down $30,000_
+- **guest turns** — 1 video(s), avg 112.1K views/h · _Financial Audit Guest Turns Down $30,000_
+- **audit guest** — 2 video(s), avg 61.1K views/h · _Financial Audit Guest Turns Down $30,000_
+- **audit's ungrateful** — 1 video(s), avg 35.5K views/h · _Financial Audit's Most Ungrateful GF_
+- **financial audit's** — 1 video(s), avg 35.5K views/h · _Financial Audit's Most Ungrateful GF_
+- **hated couple** — 1 video(s), avg 32.8K views/h · _The Most Hated Couple In Financial Audit History_
+- **audit history** — 1 video(s), avg 32.8K views/h · _The Most Hated Couple In Financial Audit History_
+- **couple financial** — 1 video(s), avg 32.8K views/h · _The Most Hated Couple In Financial Audit History_
+- **price mrbeast** — 1 video(s), avg 23.3K views/h · _Cost vs Price: MrBeast Chocolate 🤨_
 
 ## 🌱 Small channels punching above their weight (study the format)
+- **$62 Billion Leaves for Mexico — Should Trump Tax It?** — News Forge (2.7K subs) · 360.5K views · [watch](https://www.youtube.com/watch?v=nl2W2LJUDXI)
+- **He Said This 11 Years Ago… Why The System Keeps Sub-Saharan Africa Poor 🌍 #system #economy #wealth** — Forgotten African Heroes And Villains (3.9K subs) · 158.6K views · [watch](https://www.youtube.com/watch?v=OY6J4ZItb2c)
+- **Something UNTHINKABLE Is About To Happen To The Stock Market…** — Next Domino (1.6K subs) · 53.7K views · [watch](https://www.youtube.com/watch?v=tfd5Dm-DRaI)
+- **Carney Asked How U.S. Policies Could Impact Canada** — iPolitics (10.0K subs) · 317.3K views · [watch](https://www.youtube.com/watch?v=aIGxARtc-4A)
+- **CNBC Today On NVIDIA Stock, Micron Stock, Anthropic, Memory Stocks - NVDA Update** — SEBI Experts (13.0K subs) · 75.0K views · [watch](https://www.youtube.com/watch?v=LL8SI75nivo)
+- **Ducati's big-money Marquez replacement move explained** — The Race MotoGP (37.6K subs) · 28.5K views · [watch](https://www.youtube.com/watch?v=90WQcTy-BNk)
 
 ## 🔍 What people type into YouTube search
 - _why is money…_ → why is money so important · why is money important · why is money so hard to get · why is money worthless · why is money dirty · why is moneyball so good
@@ -95,8 +108,8 @@ _English money videos from the last 48 hours · 30 videos analysed · ~69 quota 
 - _how do billionaires…_ → how do billionaires avoid paying taxes · how do billionaires live · how do billionaires think · how do billionaires become billionaires · how do billionaires spend their money · how do billionaires use astrology
 - _is the stock market…_ → is the stock market crashing · is the stock market going to crash soon · is the stock market overvalued · is the stock market going to crash · is the stock market a scam · is the stock market open today
 - _should i pay off…_ → should i pay off my mortgage early · should i pay off my car loan early · should i pay off my mortgage or invest · should i pay off my house · should i pay off my student loans early · should i pay off debt or invest
-- _how to save money…_ → how to save money · how to save money fast · how to save money as a teenager · how to save money on groceries · how to save money as a kid · how to save money on gta 6
-- _why is everything…_ → why is everything phonk · why is everything chrome · why is everything so heavy · why is everything so expensive · why is everything in america orange · why is everything made in china
-- _what happens if…_ → what happens if you delete the app store · what happens if · what happens if you abuse a robot · what happens if you don't sleep · what happens if you drink too much water · what happens if you don't brush your teeth
+- _how to save money…_ → how to save money · how to save money as a teenager · how to save money fast · how to save money on groceries · how to save money with low income · how to save money as a kid
+- _why is everything…_ → why is everything chrome · why is everything phonk · why is everything funk · why is everything so heavy · why is everything so expensive · why is everything in america orange
+- _what happens if…_ → what happens if you delete the app store · what happens if you abuse a robot · what happens if · what happens if you don't sleep · what happens if you drink too much water · what happens if you don't brush your teeth
 
 _Use this to pick the topic; then make it better: real sources, a sharper angle, Lex's case format. Never copy titles or scripts._
