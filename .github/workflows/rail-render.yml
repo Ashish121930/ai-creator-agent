@@ -47,4 +47,6 @@ jobs:
           ls parts | wc -l
           mkdir -p an && cp parts/anchors_*.json an/ ; ffmpeg -y -loglevel error -framerate 12 -i parts/f_%04d.png -c:v libx264 -preset slow -crf 18 -pix_fmt yuv420p rail-test.mp4 && ls -la rail-test.mp4
       - uses: actions/upload-artifact@v4
-        with: { name: video, path: rail-test.mp4 }
+        with: { name: video, path: |
+            rail-test.mp4
+            an/ }
