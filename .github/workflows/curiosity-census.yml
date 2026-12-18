@@ -1,0 +1,24 @@
+name: Curiosity Census
+on:
+  workflow_dispatch:
+    inputs:
+      nq: { description: "search calls (100 units each)", default: "55" }
+      days: { description: "look back days", default: "30" }
+permissions:
+  contents: write
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.11" }
+      - run: pip install -q requests
+      - env:
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python -m lex_tools.curiosity_census --out curiosity --nq ${{ inputs.nq }} --days ${{ inputs.days }}
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: curiosity, path: curiosity/ }
