@@ -29,7 +29,8 @@ jobs:
       - name: Render frames (part ${{ matrix.part }} of 20)
         run: |
           mkdir -p out
-          python -I cherenkov_video/pool_shot.py -- $(( ${{ matrix.part }} + 1 )) ${{ inputs.total }} $PWD/out ${{ inputs.samples }} ${{ inputs.width }} ${{ inputs.height }} 20 2>&1 | grep -E "rendered|Traceback|Error|line " | grep -v EGL
+          python -I cherenkov_video/pool_shot.py -- $(( ${{ matrix.part }} + 1 )) ${{ inputs.total }} $PWD/out ${{ inputs.samples }} ${{ inputs.width }} ${{ inputs.height }} 20 > log.txt 2>&1 || echo "python exit code $?"
+          grep -vE "EGL|Deprecat" log.txt | tail -25
           ls out
       - name: Soft glow (post)
         run: |
