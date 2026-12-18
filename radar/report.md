@@ -1,82 +1,82 @@
-# Lex Niche Radar — 2026-12-17 15:46 UTC
+# Lex Niche Radar — 2026-12-18 15:43 UTC
 
-Channels tracked: **190** (English, US/UK/EU, ≥5,000 subs) · videos analysed: **2785** (long 1603, shorts 1182) · API units used: 2657
+Channels tracked: **181** (English, US/UK/EU, ≥5,000 subs) · videos analysed: **2651** (long 1573, shorts 1078) · API units used: 172
 
 ## Content type: how often it goes viral (long videos, outlier ≥3× channel median)
 
 | Type | Videos | Viral % | Median outlier | Median length |
 |---|---:|---:|---:|---:|
-| trending_news | 493 | 10% | 1.00 | 18.0 min |
-| company_story | 162 | 17% | 1.06 | 21.5 min |
-| personal_finance | 304 | 12% | 1.00 | 16.5 min |
-| investing | 433 | 11% | 1.00 | 17.8 min |
-| economy | 260 | 12% | 1.00 | 18.6 min |
-| billionaires | 217 | 11% | 1.00 | 21.0 min |
-| scams_fraud | 56 | 12% | 1.00 | 16.9 min |
-| crypto | 32 | 6% | 1.17 | 21.1 min |
-| other | 341 | 13% | 0.99 | 19.0 min |
+| trending_news | 483 | 10% | 1.00 | 18.0 min |
+| company_story | 162 | 17% | 1.08 | 20.9 min |
+| personal_finance | 300 | 12% | 1.00 | 16.8 min |
+| investing | 435 | 11% | 1.00 | 17.9 min |
+| economy | 261 | 11% | 1.02 | 18.0 min |
+| billionaires | 216 | 10% | 1.00 | 20.2 min |
+| scams_fraud | 58 | 12% | 1.00 | 16.5 min |
+| crypto | 28 | 7% | 1.00 | 20.5 min |
+| other | 334 | 12% | 1.00 | 18.2 min |
 
 ## Top 30 viral long videos (outlier)
 
 | × | Views | Channel (subs) | Title | Len | Type |
 |---:|---:|---|---|---:|---|
-| 332.2 | 2,398,687 | Mama’s Truths (51,700) | Millionaire Son Comes Home Early and Finds His Mother Buying Insulin on Credit While His Wife Lies | 67:21 | company_story|personal_finance |
-| 70.3 | 1,369,916 | Hedge Fund Explained (15,300) | Wall Street Is Selling Tech Stocks. Here's Why. | 12:34 | trending_news|investing |
-| 47.6 | 308,656 | BRAD LEA TV (388,000) | Why Discovery Banned Richard Rawlings From Joe Rogan & YouTube | 73:44 | trending_news|company_story |
-| 30.1 | 1,736,840 | Mark Ai Guy (106,000) | How to Make Viral Stickman Animated Shorts Using FREE AI TOOLS (NO CLAUDE CODE) | 12:25 | trending_news |
-| 29.3 | 130,386 | Financial Fast Lane (377,000) | Congress Just Passed a Social Security Bill — Here's What Changes | 13:56 | trending_news|personal_finance |
-| 29.3 | 394,751 | Why X (49,800) | America Dropped Every Penalty on India... So Why Won't India Sign the Trade Deal? | 18:55 | trending_news |
-| 24.5 | 477,429 | Hedge Fund Explained (15,300) | Berkshire Bought Google at $350. Now It's Under $300. What's the Catch? | 9:53 | trending_news|company_story|investing |
-| 22.2 | 1,506,622 | HiddenGuy Explainer  (10,000) | The Dark Side of Viral Memes Explained [2] | 9:01 | other |
-| 21.8 | 390,482 | The Tally Press (13,400) | Older Women Reveal Money Lessons They Learned the HARD WAY | 21:21 | other |
-| 21.3 | 399,457 | Florida Real Estate Insider (35,900) | The Amendment 3 Fallout: Why DeSantis Is Taking Action Now! | 10:03 | trending_news |
-| 20.8 | 461,236 | Tony Fiddis (9,410) | You Stopped Using AI. It Worked. | 20:09 | investing|billionaires |
-| 20.2 | 338,254 | The Rich Dad Channel (3,640,000) | Robert Kiyosaki: Why Rising Interest Rates Could Be the Rich's Next Big Opportunity | 24:50 | personal_finance|investing|economy|billionaires |
-| 19.0 | 140,245 | Money Chuck (21,700) | What Really Happened to Every Product Trump Put His Name On Explained Like You're 5 | 12:40 | other |
-| 18.1 | 1,310,777 | Shady (90,100) | I Solo Robbed 13 BANKS Undetected in GTA6 | 38:32 | trending_news |
-| 17.4 | 1,263,388 | Shady (90,100) | I Solo Robbed GTA 6’s Biggest Vaults Undetected | 27:21 | trending_news |
-| 16.4 | 1,107,770 | Beyond Black & Gold (16,700) | Billionaire Pretended His Card Bounced... His Date Laughed on Camera, Then a Young Waitress Paid | 16:55 | billionaires |
-| 16.1 | 250,482 | Martik Finance (109,000) | How Options Really Work (Full Beginner's Guide) | 20:36 | economy |
-| 15.2 | 80,182 | B-Gaming101 (17,300) | Hunting on GTA 6's Most REMOTE Islands Made Me RICH! | 30:40 | billionaires |
-| 14.5 | 444,076 | Tony StrongStyle (76,200) | GTA 6 - Best Way To Get Money in Chapter 2 Guide - $20000+ in 1 Sitting! 4 EASY Cars Sell To Moses | 4:39 | trending_news |
-| 13.9 | 920,706 | The Swedish Investor (1,020,000) | How to Tell When a Stock is Cheap/Expensive (Masterclass in Stock Valuation) | 36:05 | investing|economy |
-| 13.8 | 165,431 | Karla Kim (19,300) | The Worst-Case Scenario for the 99% Already Happened. | 25:53 | trending_news|billionaires |
-| 13.3 | 144,388 | Money Moves With K (173,000) | 3 Government Websites Selling Foreclosed Homes With Land Included! | 10:54 | other |
-| 13.0 | 175,401 | Why X (49,800) | China Said No to Nvidia... And That Should Worry Trump | 20:01 | economy |
-| 12.6 | 170,375 | Why X (49,800) | The Fed Is About to Do the One Thing Gold Can't Survive | 17:40 | trending_news|investing |
-| 12.5 | 403,652 | Kiran Kaur (109,000) | 6 Income Streams HMRC Won't Tax | 8:49 | investing |
-| 12.5 | 906,424 | Shady (90,100) | The $1,000,000 Undetected Solo Bank Heist in GTA 6 | 43:40 | trending_news |
-| 12.0 | 695,260 | Mark Ai Guy (106,000) | How to Create Stickman Animation with AI 100% FREE | 15:52 | other |
-| 11.8 | 379,012 | Kiran Kaur (109,000) | What Happens to Your Money if Britain Goes to War? (Accountant Explains) | 9:50 | investing |
-| 11.4 | 177,150 | Martik Finance (109,000) | What If You Only Invested at All-Time Highs? (Based on Research) | 8:47 | investing |
-| 11.3 | 175,531 | Martik Finance (109,000) | How Investment Banks Actually Make Money | 9:23 | investing |
+| 326.0 | 2,432,376 | Mama’s Truths (52,000) | Millionaire Son Comes Home Early and Finds His Mother Buying Insulin on Credit While His Wife Lies | 67:21 | company_story|personal_finance |
+| 69.6 | 1,370,249 | Hedge Fund Explained (15,300) | Wall Street Is Selling Tech Stocks. Here's Why. | 12:34 | trending_news|investing |
+| 31.6 | 130,389 | Financial Fast Lane (377,000) | Congress Just Passed a Social Security Bill — Here's What Changes | 13:56 | trending_news|personal_finance |
+| 30.4 | 1,771,536 | Mark Ai Guy (107,000) | How to Make Viral Stickman Animated Shorts Using FREE AI TOOLS (NO CLAUDE CODE) | 12:25 | trending_news |
+| 29.3 | 394,877 | Why X (49,800) | America Dropped Every Penalty on India... So Why Won't India Sign the Trade Deal? | 18:55 | trending_news |
+| 24.5 | 483,179 | Hedge Fund Explained (15,300) | Berkshire Bought Google at $350. Now It's Under $300. What's the Catch? | 9:53 | trending_news|company_story|investing |
+| 22.2 | 1,511,092 | HiddenGuy Explainer  (10,100) | The Dark Side of Viral Memes Explained [2] | 9:01 | other |
+| 21.8 | 392,067 | The Tally Press (13,500) | Older Women Reveal Money Lessons They Learned the HARD WAY | 21:21 | other |
+| 21.3 | 340,674 | The Rich Dad Channel (3,640,000) | Robert Kiyosaki: Why Rising Interest Rates Could Be the Rich's Next Big Opportunity | 24:50 | personal_finance|investing|economy|billionaires |
+| 20.8 | 461,316 | Tony Fiddis (9,470) | You Stopped Using AI. It Worked. | 20:09 | investing|billionaires |
+| 20.8 | 144,648 | Money Chuck (21,700) | What Really Happened to Every Product Trump Put His Name On Explained Like You're 5 | 12:40 | other |
+| 20.7 | 399,598 | Florida Real Estate Insider (35,900) | The Amendment 3 Fallout: Why DeSantis Is Taking Action Now! | 10:03 | trending_news |
+| 20.2 | 447,187 | Tony StrongStyle (76,200) | GTA 6 - Best Way To Get Money in Chapter 2 Guide - $20000+ in 1 Sitting! 4 EASY Cars Sell To Moses | 4:39 | trending_news |
+| 16.1 | 251,366 | Martik Finance (110,000) | How Options Really Work (Full Beginner's Guide) | 20:36 | economy |
+| 14.6 | 1,109,002 | Beyond Black & Gold (16,800) | Billionaire Pretended His Card Bounced... His Date Laughed on Camera, Then a Young Waitress Paid | 16:55 | billionaires |
+| 13.9 | 921,189 | The Swedish Investor (1,020,000) | How to Tell When a Stock is Cheap/Expensive (Masterclass in Stock Valuation) | 36:05 | investing|economy |
+| 13.9 | 308,246 | Tony StrongStyle (76,200) | GTA 6 - Best Way To Get Money in Chapter 2 Guide - $3500+ Cash from 8 Port Gellhorn Cards Locations! | 3:18 | other |
+| 13.7 | 166,613 | Karla Kim (19,300) | The Worst-Case Scenario for the 99% Already Happened. | 25:53 | trending_news|billionaires |
+| 13.3 | 144,529 | Money Moves With K (173,000) | 3 Government Websites Selling Foreclosed Homes With Land Included! | 10:54 | other |
+| 13.0 | 175,430 | Why X (49,800) | China Said No to Nvidia... And That Should Worry Trump | 20:01 | economy |
+| 12.7 | 170,385 | Why X (49,800) | The Fed Is About to Do the One Thing Gold Can't Survive | 17:40 | trending_news|investing |
+| 12.5 | 403,775 | Kiran Kaur (109,000) | 6 Income Streams HMRC Won't Tax | 8:49 | investing |
+| 12.0 | 697,772 | Mark Ai Guy (107,000) | How to Create Stickman Animation with AI 100% FREE | 15:52 | other |
+| 11.8 | 379,754 | Kiran Kaur (109,000) | What Happens to Your Money if Britain Goes to War? (Accountant Explains) | 9:50 | investing |
+| 11.4 | 177,177 | Martik Finance (110,000) | What If You Only Invested at All-Time Highs? (Based on Research) | 8:47 | investing |
+| 11.3 | 175,585 | Martik Finance (110,000) | How Investment Banks Actually Make Money | 9:23 | investing |
+| 11.0 | 89,469 | TSCS (17,600) | Is This The End Of Malaysia's Economic Miracle? | 16:17 | investing|economy|billionaires |
+| 10.8 | 483,050 | Build Inc. (33,100) | Vans Is Losing Everything: Sneakers, Skaters & Shareholders on the Brink | 33:54 | trending_news|company_story|economy|billionaires |
+| 10.7 | 481,646 | Build Inc. (33,100) | The $100 Billion Fashion Scam: How Shein Fooled the World | 29:33 | company_story|economy|billionaires|scams_fraud |
+| 10.6 | 1,320,151 | Shady (90,500) | I Solo Robbed 13 BANKS Undetected in GTA6 | 38:32 | trending_news |
 
 ## Title formula (viral vs all long videos)
 
 - Median words: viral **10** vs all 10
 - Has a number: viral 43% vs all 39%
 - Has $: viral 14% vs all 9%
-- Starts with Why/How/What/Who: viral 19% vs all 18%
-- Question mark: viral 11% vs all 14%
+- Starts with Why/How/What/Who: viral 18% vs all 18%
+- Question mark: viral 11% vs all 15%
 
-Words that repeat in viral titles: his (16), gta (12), money (11), about (10), explained (10), here's (9), guide (8), from (7), 000 (7), using (7), every (7), retirement (7), viral (7), before (6), best (6), 2027 (6), everything (6), really (6), most (6), million (5), gold (5), next (5), make (5), crash (5), her (5)
+Words that repeat in viral titles: his (12), gta (12), explained (10), about (9), here's (9), money (9), guide (9), using (8), from (7), make (7), before (7), best (7), 000 (7), every (7), million (6), market (6), everything (6), viral (6), year (5), gold (5), next (5), crash (5), 2027 (5), her (5), one (5)
 
 ## Length that wins (viral long videos)
 
-- 3–8 min: 9 viral of 91 (10%)
+- 3–8 min: 9 viral of 85 (11%)
 - 8–12 min: 41 viral of 292 (14%)
-- 12–20 min: 55 viral of 428 (13%)
-- 20–40 min: 51 viral of 428 (12%)
-- 40–∞ min: 18 viral of 212 (8%)
+- 12–20 min: 58 viral of 440 (13%)
+- 20–40 min: 47 viral of 430 (11%)
+- 40–∞ min: 11 viral of 190 (6%)
 
 ## Publish day / hour (UTC) of viral videos
 
-Days: Sat 43, Sun 26, Wed 26, Mon 24, Fri 22, Tue 18, Thu 15
-Hours UTC: 16:00 (24), 14:00 (20), 17:00 (18), 12:00 (15), 15:00 (12), 13:00 (10)
+Days: Sat 39, Sun 27, Wed 26, Fri 23, Mon 19, Tue 17, Thu 15
+Hours UTC: 16:00 (21), 14:00 (18), 17:00 (18), 12:00 (17), 15:00 (12), 13:00 (8)
 
 ## Thumbnail colours of viral videos (2 dominant)
 
-gray 33, red 27, white 20, orange/brown 17, black 12, green 5, blue 4, yellow 2
+gray 32, red 23, white 21, orange/brown 16, black 12, blue 9, green 6, yellow 1
 
 ## Structure (from public chapters of viral videos)
 
@@ -91,21 +91,21 @@ gray 33, red 27, white 20, orange/brown 17, black 12, green 5, blue 4, yellow 2
 
 ## Fastest right now (views/day, long, < 7 days old)
 
-- 983,239/day · Caleb Hammer — The Most Hated Couple In Financial Audit History
-- 878,518/day · Lucky Chamu — 🔴Robbing BANK and GANGS in GTA 6
-- 771,791/day · Caleb Hammer — He Stormed Off Financial Audit
-- 512,124/day · Andrei Jikh — Your Wealth Is About To Be Extracted
-- 475,409/day · George Gammon — It's Official...A Housing Market Crash Just Started (Here's Why)
-- 392,284/day · ClearValue Tax — US National Debt Is Out of Control and 2027 Will Be Worse
-- 381,848/day · The Economist — Putin's war in Ukraine is wrecking Russia | The Economist
-- 316,072/day · Democracy Now! — Top U.S. & World Headlines — December 16, 2026
-- 303,230/day · Reventure Consulting — IT'S HAPPENING.
-- 294,921/day · CBC News — How much cash should you have in case of a cyberattack? | Hanomansing Live
-- 279,151/day · Minority Mindset — Trump's 2027 Plan Starts On January 1st (Prepare Now)
-- 269,220/day · Democracy Now! — Top U.S. & World Headlines — December 17, 2026
-- 227,514/day · Zac Rios — People Are Drowning in Credit Card Debt & It’s Getting Worse
-- 221,567/day · Casual Finance — America Is Losing the Fight Against Itself
-- 202,382/day · StumpTales — IPL 2027 MINI AUCTION WATCH ALONG | FUN & FRUSTRATION | STUMPTALES | KAUSHIK NC
+- 1,280,696/day · Lucky Chamu — 🔴Robbing BANK and GANGS in GTA 6
+- 659,736/day · Caleb Hammer — The Most Hated Couple In Financial Audit History
+- 623,243/day · Caleb Hammer — He Stormed Off Financial Audit
+- 376,994/day · Andrei Jikh — Your Wealth Is About To Be Extracted
+- 347,749/day · Graham Stephan — This Is What “ALWAYS” Happens Before A Market Crash
+- 330,801/day · The Economist — Putin's war in Ukraine is wrecking Russia | The Economist
+- 330,740/day · Business Insider — The Real Reason IMAX Movies Are So Expensive | Well Spent
+- 293,638/day · Democracy Now! — Top U.S. & World Headlines — December 17, 2026
+- 288,221/day · Zac Rios — These New Construction Homes Are FALLING APART & Builders Just Don't Care
+- 257,976/day · Democracy Now! — "Trump Just Turned Your 401k Into His Donors' Bailout": David Sirota on Private Equity's Dream
+- 254,031/day · George Gammon — It's Official...A Housing Market Crash Just Started (Here's Why)
+- 241,920/day · Democracy Now! — Top U.S. & World Headlines — December 18, 2026
+- 217,964/day · ClearValue Tax — US National Debt Is Out of Control and 2027 Will Be Worse
+- 208,380/day · Democracy Now! — Congress Overwhelmingly Overturns Trump's Epstein Files Veto, 2 Million Pages Yet to Be Released
+- 201,864/day · Minority Mindset — Trump's 2027 Plan Starts On January 1st (Prepare Now)
 
 ## Flops to avoid (≤0.3× channel median, >7 days)
 
@@ -113,19 +113,18 @@ gray 33, red 27, white 20, orange/brown 17, black 12, green 5, blue 4, yellow 2
 - 0.00× · NYS Drama Movie — Black Billionaire in Work Clothes Was Told “Pick Up That $20” — What Happened Friday...
 - 0.01× · Lena Armuth, CFP® — Market Crash at Retirement? Here’s How I Protect Clients
 - 0.01× · NYS Drama Movie — Billionaire Mother Disguised As A Maid—Bride Mocked Her & Stole Sister's Credit | Full Drama
+- 0.04× · Beyond Black & Gold — Rancher Married a Heavyset Woman as a Joke — Until She Saved His Dying Ranch!
 - 0.04× · Adeel Arshad Official — 🦁 Gareeb Sheru Kaise Bana Arabpati Sheru? 😱 | Poor to Rich Sheru Bhai Story | #sheru 
 - 0.04× · Black Tales Cinema — Caregiver Made a Black Mom the Maid in Her Own House — Then a Soldier Knocked on the Front Door
-- 0.05× · Beyond Black & Gold — Rancher Married a Heavyset Woman as a Joke — Until She Saved His Dying Ranch!
-- 0.06× · Tony StrongStyle — GTA 6 - How To Get Tommy Vercetti Outfit - FAST & EASY ROUTE! Vice City PS2 Easter Egg Guide
-- 0.06× · Beyond Black & Gold — Wheelchair Billionaire Lost 5 Caregivers… Then the 6th Exposed His Brother's Secret
-- 0.07× · Beyond Black & Gold — The Wife Fried Fish for 4 Years to Pay His Tuition — Then He Told His Boss She Was Just the Maid
+- 0.05× · Beyond Black & Gold — Wheelchair Billionaire Lost 5 Caregivers… Then the 6th Exposed His Brother's Secret
+- 0.07× · Lena Armuth, CFP® — Social Security: Claim Early Before It Runs Out? The Math Nobody Shows You
+- 0.07× · Lena Armuth, CFP® — We have a $4M Retirement Portfolio. How Much Can We Spend in Retirement?
 
 ## Sponsors seen in niche descriptions
 
 - Business Insider: 15 mentions · Insider Food
 - Vanguard Brokerage Account: 15 mentions · Humphrey Yang
 - AP Archive: 15 mentions · Money & Macro
-- The Real Eisman: 15 mentions · Steve Eisman
 - Propstream: 15 mentions · Money Moves With K
 - Boldin: 15 mentions · Early Retirement Roadmap
 - Boldin. It: 15 mentions · Early Retirement Roadmap
@@ -141,52 +140,53 @@ gray 33, red 27, white 20, orange/brown 17, black 12, green 5, blue 4, yellow 2
 - CTR Check: 4 mentions · Mark Ai Guy
 - Mint Mobile: 3 mentions · Eurodollar University, Minority Mindset
 - NetSuite Next: 3 mentions · Modern MBA
-- StreamYard: 3 mentions · Dion Talk Financial Freedom
+- LazyBooks: 3 mentions · Chris Koerner on The Koerner Office Podcast
 - Viewstats: 2 mentions · MrBeast 2
 - Raycon: 2 mentions · Economics Explained, Spencer Cornelia
 - MenthorQ: 2 mentions · FINAiUS
-- LazyBooks: 2 mentions · Chris Koerner on The Koerner Office Podcast
 - GoldHaven Resources QP: 2 mentions · 2 is 1, The Invisible Hand
+- MAGNO NI: 2 mentions · 2 is 1, The Invisible Hand
+- Runable: 2 mentions · Mark Ai Guy
 
 ## Biggest channels tracked
 
-- MrBeast 2 (US) · 64,100,000 subs · long median 24,821,789 · billionaires|company_story
-- Business Insider (US) · 10,600,000 subs · long median 271,154 · trending_news|investing
-- Mark Tilbury (GB) · 9,580,000 subs · long median 1,405,875 · other|trending_news
-- Scammer Payback (US) · 9,550,000 subs · long median 1,088,921 · trending_news|scams_fraud
-- CNBC-TV18 (US) · 5,350,000 subs · long median 1,540 · trending_news|investing
-- Insider Food (US) · 5,220,000 subs · long median 2,210,281 · trending_news|company_story
-- Graham Stephan (US) · 5,190,000 subs · long median 706,349 · investing|trending_news
-- GaryVee (US) · 4,920,000 subs · long median 60,757 · trending_news
-- CBC News (CA) · 4,800,000 subs · long median 18,906 · other|trending_news
-- Evan Carmichael (US) · 4,700,000 subs · long median 40,471 · other|billionaires
-- The Economist (GB) · 4,290,000 subs · long median 1,515,760 · economy|company_story
-- Caleb Hammer (US) · 4,240,000 subs · long median 1,640,531 · trending_news
-- CNBC (?) · 4,180,000 subs · long median 142,555 · investing|trending_news
-- The Rich Dad Channel (US) · 3,640,000 subs · long median 14,950 · investing|billionaires
-- Democracy Now! (US) · 3,470,000 subs · long median 69,134 · trending_news|other
-- CNBC Television (US) · 3,440,000 subs · long median 587 · economy|investing
-- Andrei Jikh (US) · 3,440,000 subs · long median 967,915 · billionaires
-- ClearValue Tax (US) · 2,910,000 subs · long median 530,633 · investing|trending_news
-- Economics Explained (US) · 2,900,000 subs · long median 667,551 · economy|trending_news
-- School of Hard Knocks (US) · 2,620,000 subs · long median 436,385 · billionaires|other
-- Minority Mindset (US) · 2,550,000 subs · long median 242,088 · investing|company_story
-- Nischa (GB) · 2,290,000 subs · long median 374,275 · investing|other
-- Forbes (?) · 2,220,000 subs · long median 496 · company_story|investing
-- Humphrey Yang (US) · 2,100,000 subs · long median 321,088 · other|trending_news
-- Meet Kevin (US) · 2,070,000 subs · long median 112,605 · investing|other
-- Jordan Welch (US) · 2,030,000 subs · long median 143,145 · other|trending_news
-- CNBC Make It (US) · 2,020,000 subs · long median 518,742 · trending_news|investing
-- Casper Capital (US) · 1,790,000 subs · long median 1,660 · trending_news|personal_finance
-- MasterClass (US) · 1,680,000 subs · long median 5,763 · company_story|other
-- Pleasant Green (US) · 1,590,000 subs · long median 1,032,389 · other|scams_fraud
-- Financial Times (GB) · 1,490,000 subs · long median 135,788 · trending_news|personal_finance
-- NanoBaiter (?) · 1,340,000 subs · long median 2,878,065 · scams_fraud|other
-- BiggerPockets (US) · 1,270,000 subs · long median 19,219 · trending_news|investing
-- The Plain Bagel (CA) · 1,240,000 subs · long median 391,179 · investing|trending_news
-- Business Casual (US) · 1,150,000 subs · long median 556,011 · company_story|other
-- Eli the Computer Guy (US) · 1,150,000 subs · long median 47,350 · other|investing
-- Marko - WhiteBoard Finance (US) · 1,030,000 subs · long median 20,153 · trending_news|investing
-- The Swedish Investor (?) · 1,020,000 subs · long median 66,070 · investing|billionaires
-- Logically Answered (US) · 930,000 subs · long median 153,920 · company_story|trending_news
-- Zero1 by Zerodha (US) · 877,000 subs · long median 240,704 · investing|trending_news
+- MrBeast 2 (US) · 64,100,000 subs · long median 25,057,350 · billionaires|company_story
+- Business Insider (US) · 10,600,000 subs · long median 327,433 · economy|trending_news
+- Mark Tilbury (GB) · 9,580,000 subs · long median 1,417,519 · other|trending_news
+- Scammer Payback (US) · 9,550,000 subs · long median 1,090,974 · trending_news|scams_fraud
+- Insider Food (US) · 5,220,000 subs · long median 2,220,453 · trending_news|company_story
+- Graham Stephan (US) · 5,190,000 subs · long median 661,980 · investing|trending_news
+- CBC News (CA) · 4,800,000 subs · long median 7,859 · trending_news|investing
+- Evan Carmichael (US) · 4,700,000 subs · long median 40,248 · other|billionaires
+- The Economist (GB) · 4,290,000 subs · long median 1,198,154 · economy|company_story
+- Caleb Hammer (US) · 4,250,000 subs · long median 1,899,806 · trending_news
+- CNBC (?) · 4,180,000 subs · long median 150,733 · investing|trending_news
+- The Rich Dad Channel (US) · 3,640,000 subs · long median 15,029 · investing|billionaires
+- Democracy Now! (US) · 3,470,000 subs · long median 52,024 · trending_news|other
+- CNBC Television (US) · 3,440,000 subs · long median 2,541 · investing|trending_news
+- Andrei Jikh (US) · 3,440,000 subs · long median 1,089,512 · billionaires
+- ClearValue Tax (US) · 2,910,000 subs · long median 532,457 · investing|trending_news
+- Economics Explained (US) · 2,900,000 subs · long median 668,056 · economy|trending_news
+- School of Hard Knocks (US) · 2,620,000 subs · long median 446,303 · billionaires|other
+- Minority Mindset (US) · 2,550,000 subs · long median 242,112 · investing|company_story
+- Nischa (GB) · 2,290,000 subs · long median 375,661 · investing|other
+- Humphrey Yang (US) · 2,100,000 subs · long median 279,688 · trending_news|personal_finance
+- Meet Kevin (US) · 2,070,000 subs · long median 110,786 · investing|other
+- Jordan Welch (US) · 2,030,000 subs · long median 144,281 · other|trending_news
+- CNBC Make It (US) · 2,020,000 subs · long median 523,031 · trending_news|investing
+- Casper Capital (US) · 1,790,000 subs · long median 1,688 · trending_news|personal_finance
+- MasterClass (US) · 1,680,000 subs · long median 5,857 · company_story|other
+- Pleasant Green (US) · 1,590,000 subs · long median 1,034,296 · other|scams_fraud
+- Financial Times (GB) · 1,490,000 subs · long median 79,164 · trending_news|investing
+- NanoBaiter (?) · 1,340,000 subs · long median 2,878,878 · scams_fraud|other
+- BiggerPockets (US) · 1,270,000 subs · long median 19,899 · trending_news|investing
+- The Plain Bagel (CA) · 1,240,000 subs · long median 391,194 · investing|trending_news
+- Business Casual (US) · 1,150,000 subs · long median 556,019 · company_story|other
+- Eli the Computer Guy (US) · 1,150,000 subs · long median 46,664 · other|investing
+- Marko - WhiteBoard Finance (US) · 1,030,000 subs · long median 20,160 · trending_news|investing
+- The Swedish Investor (?) · 1,020,000 subs · long median 66,074 · investing|billionaires
+- Logically Answered (US) · 930,000 subs · long median 155,542 · company_story|trending_news
+- Zero1 by Zerodha (US) · 877,000 subs · long median 241,507 · investing|trending_news
+- Modern MBA (US) · 863,000 subs · long median 314,692 · other|billionaires
+- Two Cents (US) · 840,000 subs · long median 164,831 · other|economy
+- FINAiUS (US) · 811,000 subs · long median 489,840 · investing|billionaires
