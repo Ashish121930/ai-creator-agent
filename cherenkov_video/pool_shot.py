@@ -24,7 +24,7 @@ T=HERE+'/tex/'
 def tmat(name,base,scale,tint=(1,1,1)):
     m=bpy.data.materials.new(name); m.use_nodes=True; nt=m.node_tree; bs=nt.nodes['Principled BSDF']
     tc=nt.nodes.new('ShaderNodeTexCoord'); mp=nt.nodes.new('ShaderNodeMapping'); mp.inputs['Scale'].default_value=(scale,scale,scale)
-    nt.links.new(tc.outputs['Object'],mp.inputs['Vector'])
+    gp=nt.nodes.new('ShaderNodeNewGeometry'); nt.links.new(gp.outputs['Position'],mp.inputs['Vector'])
     def img(suffix,cs):
         n=nt.nodes.new('ShaderNodeTexImage'); n.image=bpy.data.images.load(T+base+suffix+'_1k.jpg'); n.image.colorspace_settings.name=cs
         n.projection='BOX'; n.projection_blend=0.2; nt.links.new(mp.outputs['Vector'],n.inputs['Vector']); return n
@@ -35,8 +35,8 @@ def tmat(name,base,scale,tint=(1,1,1)):
     nt.links.new(sp.outputs['Green'],bs.inputs['Roughness']); nt.links.new(sp.outputs['Blue'],bs.inputs['Metallic'])
     nm=nt.nodes.new('ShaderNodeNormalMap'); nt.links.new(nr.outputs['Color'],nm.inputs['Color']); nt.links.new(nm.outputs['Normal'],bs.inputs['Normal'])
     return m
-tile=tmat('tile','square_tiles',1.1,(0.6,0.8,1.0))
-concrete=tmat('conc','plastered_wall_04',0.12,(0.5,0.53,0.58))
+tile=tmat('tile','square_tiles',0.9,(0.6,0.8,1.0))
+concrete=tmat('conc','plastered_wall_04',0.25,(0.5,0.53,0.58))
 steel=mat('steel',(0.75,0.77,0.8),0.22,1)
 P=(9,6.5,7)
 box('floor',(0,0,-0.2),(P[0]+3,P[1]+3,0.4),tile)
@@ -103,10 +103,7 @@ for i in range(-3,4):
 # gantry crane above pool
 beam=mat('beam',(0.8,0.55,0.08),0.4,0.2)
 for sx in (-1,1): box('rail',(sx*(P[0]/2+0.6),0,P[2]+0.15),(0.3,P[1]+3,0.3),steel)
-box('bridge',(0.0,3.4,P[2]+1.0),(P[0]+1.8,0.5,0.5),beam)
-box('bridge2',(0.0,2.6,P[2]+1.0),(P[0]+1.8,0.5,0.5),beam)
-box('trolley',(1.0,0,P[2]+0.2),(1.2,1.4,0.6),mat('trol',(0.12,0.12,0.14),0.5,0.6))
-box('cable',(1.0,0,P[2]-1.3),(0.05,0.05,3.0),steel)
+box('cable',(1.0,0,P[2]+0.4),(0.05,0.05,6.4),steel)
 box('grapple',(1.0,0,P[2]-3.0),(0.5,0.5,0.4),steel)
 # rim railing
 for k in range(-4,5):
@@ -122,7 +119,8 @@ def light(kind,loc,e,col,size=1,rot=None):
 light('AREA',(0,0,2.5),70,(0.15,0.4,1),6)
 light('AREA',(0,-6,8),180,(0.5,0.65,0.9),4,(math.radians(40),0,0))
 light('AREA',(0,0,12),900,(0.55,0.7,1),9)
-light('AREA',(0,-1,P[2]+1.5),400,(1,0.9,0.7),4)
+light('AREA',(0,-9,5),300,(0.6,0.72,1),9,(math.radians(80),0,0))
+light('AREA',(0,6,5),150,(0.5,0.65,1),8,(math.radians(-80),0,0))
 # camera animation
 bpy.ops.object.camera_add(location=(0,-14,13)); cam=bpy.context.object
 bpy.ops.object.empty_add(location=(0,0.5,2.6)); tgt=bpy.context.object
