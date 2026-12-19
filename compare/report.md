@@ -1,117 +1,112 @@
-# 🔍 Competitor deep-dive — 2026-12-17
+# 🔍 Competitor deep-dive — 2026-12-19
 
 ## 🧭 Master playbook (all channels)
-**THE DETECTIVE LEX MASTER PLAYBOOK**
+### 1. The Winning Formula
+High-stakes financial deceit deconstructed as a pulp comic-noir investigation, pairing absurd character eccentricities with kinetic, forensic asset-tracing.
 
-**1. Winning Video Formula**
-**Financial Heist Narratives.** Treat every corporate event as a "Crime Scene." Merge Crayon Capital’s "ELI5" clarity with an immersive, gritty noir atmosphere. Lex doesn’t just narrate; he investigates.
+### 2. 30-Second Hook Template
+* **0:00–0:10 (The Eccentricity):** Reveal the target’s bizarre obsession (e.g., collecting rare turtles).
+* **0:10–0:20 (The Damage):** Cut hard to the crime scene: “...funded entirely by $400M vanished from pensioner accounts.”
+* **0:20–0:30 (The Call):** Lex slams a manila dossier onto a rain-slicked desk: *"I’m Detective Lex. Tonight’s file: The Billion-Dollar Phantom."*
 
-**2. Hook Template (First 30s)**
-*   **0-5s:** The "Body" (The moment of total collapse/scandal).
-*   **5-15s:** The "Suspect" (Contrast a humble origin with the crime).
-*   **15-30s:** The "Indictment" (Lex: "They thought they buried the evidence. They were wrong.")
+### 3. Script Beat Sheet (14–18 Min)
+* **0:00–1:30:** Cold Open & The Setup (The crime, the stakes).
+* **1:30–5:00: Act I (The Con):** Suspect origin, initial grievance, early legal maneuvers.
+* **5:00–9:30: Act II (The Shell Game):** Rapid growth; Lex maps out shell corporations and high-roller excesses.
+* **9:30–13:30: Act III (The Cracks):** Regulators circle, whistleblowers emerge, desperate cover-ups fail.
+* **13:30–16:00: Act IV (The Raid & Fallout):** Arrest, asset liquidation, courtroom verdict.
+* **16:00–17:00: Case Closed:** Lex files the folder away with a biting financial moral.
 
-**3. Script Beat Sheet (14-18 min)**
-*   **0:00-1:30:** The Hook & Case File Opening.
-*   **1:30-5:00:** **The Dossier.** Origin story and the "First Sin" (early red flags).
-*   **5:00-10:00:** **The M.O.** Simple breakdown of the financial mechanics/fraud.
-*   **10:00-15:00:** **The Stakeout.** The peak of greed and the internal whistleblowers.
-*   **15:00-18:00:** **The Verdict.** The fallout, moral interrogation, and viewer "jury" CTA.
+### 4. Title & Thumbnail Rules
+* **Titles:** `[Action Verb] + [Specific Dollar Figure] + [High-Profile Victim/Target]`. Max 55 characters.
+* **Thumbnails:** Comic-noir chiaroscuro; neon-yellow accent on evidence; Detective Lex in foreground; max 3 words (e.g., *"THE PHANTOM BILLIONS"*).
 
-**4. Title + Thumbnail Rules**
-*   **Titles:** [The Crime] + [The Massive Cost]. *Example: "The $60 Billion Lie That Fooled Everyone."*
-*   **Thumbnails:** Lex (lynx) in high-contrast noir lighting, pointing a flashlight at a "Suspect Board" featuring a recognizable CEO or logo.
+### 5. Visuals & Motion Rules
+* **Pacing:** Visual reset every 3 seconds.
+* **Asset Dossiers:** Dark-mode maps showing glowing wire transfers hopping jurisdictions.
+* **Lex Expressions:** Punchy character poses (glowing eyes in shadows, paw-to-facepalms).
+* **Audio:** Typewriter clatter, cash-counter whirs, muted jazz basslines.
 
-**5. Visuals/Motion Rules**
-*   **Evidence Folders:** Use gritty, animated transitions for chapter breaks.
-*   **Parallax Motion:** Give 2D comic panels depth.
-*   **Typewriter Text:** Display "Key Evidence" (numbers/quotes) in a mechanical, rhythmic font.
+### 6. 3 Biggest Mistakes to Avoid
+1. **Spreadsheet Bloat:** Explaining complex derivatives instead of dramatizing raw human greed.
+2. **Mascot Paralysis:** Using Lex as a static PNG rather than an expressive, active investigator.
+3. **OverSimplified Upload Droughts:** Prioritizing perfection over a sustainable 14-day production rhythm.
 
-**6. 3 Mistakes to Avoid**
-1.  **Academic Tone:** Lex is a detective, not a professor. Avoid dry lecturing.
-2.  **Static Visuals:** Never leave a frame still for >3 seconds.
-3.  **Neutrality:** Lex must have a "moral compass" to spark comment section debates.
-
-**7. 8 Video Ideas (US/UK/EU Focus)**
-1.  **The Wirecard Ghost:** How $2 billion vanished from Germany’s tech darling.
-2.  **The Libor Rig:** The secret cabal that "fixed" global interest rates.
-3.  **The Blood Illusion:** Elizabeth Holmes and the $9 billion "vampire" scam.
-4.  **The 1MDB Heist:** How a party boy stole a nation’s treasury.
-5.  **The Crypto King’s Fall:** SBF and the FTX "House of Cards."
-6.  **The Panama Files:** Lex tracks the 1%’s hidden offshore billions.
-7.  **The Retail Revenge:** The GameStop "Short Squeeze" as a populist uprising.
-8.  **The Ponzi Master:** Bernie Madoff’s $65 billion "Magic Trick."
+### 7. 8 Video Ideas (US/UK/EU)
+1. *The Nickel Phantom:* How Fake Warehouse Receipts Fooled Wall Street ($300M)
+2. *The Cum-Ex Files:* The London Trader Who Robbed European Treasuries ($60B)
+3. *Germany’s Wirecard:* The Tech Darling That Blew a $2B Hole
+4. *The Scottish Castle Swindle:* The Fake Aristocrat Preying on UK Banks
+5. *The Red Notice Raider:* The Rogue Trader Who Broke Barings Bank
+6. *The Burgundy Forger:* The Man Who Sold Million-Dollar Sour Grape Juice
+7. *The Danish Dividend Trap:* How One Hedge Fund Plundered Copenhagen
+8. *The Beverly Hills Ponzi:* The Hollywood Actor Selling Phony Netflix Rights
 
 | Channel | Subs | Videos | Median long views | Median length | Upload every | Shorts median |
 |---|---|---|---|---|---|---|
-| Crayon Capital | 344,000 | 38 | 453,222 | 15.5 min | 15 d | 0 (0) |
+| OverSimplified | 9,710,000 | 33 | 40,801,814 | 18.3 min | 77 d | 2,530,154 (1) |
 
-## Crayon Capital (@crayon_capital) · ? · since 2025-03-31
+## OverSimplified (@oversimplified) · US · since 2006-10-28
 **Top videos:**
-- The Wolf of Wall Street Scam Explained Like You're 5 — 4,338,846 views · 16:33 · 9.57x  
-  _chapters: Origins of a Salesman: The Making of Jordan Belfort → Stratton Oakmont: The Empire of Hype → Cracks, Chaos, and the Chase → The Fall and the Myth That Lived_
-- The Great Depression Explained Like You’re 5 — 3,102,888 views · 16:29 · 6.85x  
-  _chapters: Dancing on a Cliff — The Wild Boom of the 1920s → The Day America Fell — Black Tuesday and the Market Collapse → A Nation on Its Knees — Breadlines, Dust Storms, and Despair → Hope in the Rubble — FDR, the New Deal, and America’s Recovery_
-- NVIDIA Explained Like You're 5 — 2,596,471 views · 14:30 · 5.73x  
-  _chapters: Two Years Building the Wrong Chip → The $500M Bet on PhD Students Nobody Wanted → The 2012 Competition That Proved Jensen Right → Blocked at Every Turn, $3 Trillion Valuation Anyway_
-- The 2008 Financial Crisis Explained Like You’re 5 — 2,412,860 views · 13:26 · 5.32x  
-  _chapters: The Housing Hype Machine → The Bubble Inflates – Greed, Leverage, and the Point of No Return → The Collapse – When the Music Stopped → The Rescue – Bailouts, Billions, and a Bucket of Rage_
-- Rockefeller: The First Confirmed Billionaire (And How He Did It) — 1,867,652 views · 20:16 · 4.12x  
-  _chapters: The Trap: Learning Not to Trust → The War: Killing the Competition → The Ghost: How to Own Everything → The Leak: The Empire Shatters_
-- The Rise of Anthropic Explained Like You're 5 — 1,478,743 views · 17:51 · 3.26x
-**🎬 Watched by Gemini: The Wolf of Wall Street Scam Explained Like You're 5**
-Here is the retention analysis for the video:
+- WW2 - OverSimplified (Part 1) — 106,336,361 views · 13:46 · 2.61x
+- The Cold War - OverSimplified (Part 1) — 76,027,986 views · 16:04 · 1.86x
+- The American Civil War - OverSimplified (Part 1) — 73,503,904 views · 29:53 · 1.8x
+- The Napoleonic Wars  - OverSimplified (Part 1) — 70,342,683 views · 29:42 · 1.72x
+- WW2 - OverSimplified (Part 2) — 68,460,278 views · 15:35 · 1.68x
+- The American Revolution  - OverSimplified (Part 1) — 64,766,071 views · 15:08 · 1.59x
+**🎬 Watched by Gemini: WW2 - OverSimplified (Part 1)**
+Here is the retention analysis:
 
-### 1) HOOK (0:00–0:30)
-* **What happens:** Introduces a man who *"lied about $1 stock, made millions,"* served 22 months, and got a Hollywood movie: Jordan Belfort.
-* **Why it works:** It creates immediate intrigue through high financial stakes, moral irony, and instant pop-culture recognition in under 15 seconds.
+### 1) HOOK (First 30s)
+* **What happens:** The creator playfully highlights Winston Churchill’s obscure talents (artist, butterfly enthusiast, alien theorist), stating: *"Clearly, he was a man with an insatiable thirst for knowledge."* 
+* **Why it works:** It uses unexpected trivia, deadpan cartoon humor, and charming animation to disarm the viewer before smoothly transitioning into a sponsored integration, priming audience goodwill before the main historical narrative begins at 1:16.
 
-### 2) BEATS
-* **0:00–0:18:** High-concept teaser hook.
-* **0:18–2:20:** Early hustle (Italian ice, quitting dental school, meat delivery fail).
-* **2:21–4:30:** Wall Street entry, Black Monday, discovering 50% commission penny stocks.
-* **4:30–8:44:** Stratton Oakmont's rise, pump-and-dump schemes, and decadent culture.
-* **8:44–12:54:** The FBI investigation (Gregory Coleman), yacht disaster, wiretaps, and arrest.
-* **12:54–16:22:** Snitching, 22-month sentence, post-jail memoir/movie fame vs. ruined victims.
+### 2) STORY BEATS
+* **01:16** – Rise of Benito Mussolini & Italian Fascism.
+* **03:20** – Germany’s post-WWI humiliation & Hitler’s ascent.
+* **04:29** – Japan’s imperial expansion in East Asia.
+* **05:40** – German rearmament, Appeasement policy & annexation of Czechoslovakia.
+* **07:57** – Nazi-Soviet Pact & invasion of Poland (WWII begins).
+* **08:43** – The Phony War & Allied missteps in Norway; Churchill becomes Prime Minister.
+* **10:31** – Blitzkrieg: Fall of France and the Dunkirk evacuation.
+* **11:43** – The Battle of Britain & the Blitz.
 
 ### 3) VISUALS
-* **Style:** Clean 2D stick-figure animation with expressive character features.
-* **Pacing:** Rapid editing with shot changes every 2–4 seconds.
-* **Text & Motion:** Dynamic speech bubbles, chapter titles, animated graphs, and highlighted key phrases ($100k/month, Pump & Dump).
+* **Style:** Signature OverSimplified 2D character animation, animated battle maps, and archival photos with comedic cutouts.
+* **Pacing & Motion:** Rapid cuts (1–3 seconds), dynamic map transitions, constant punchy character gestures, and bold sound effects.
+* **Text on Screen:** Prominent keywords, dates, satirical speech bubbles, and sound-effect typography keep visual interest high.
 
 ### 4) RE-HOOKS
-* **Chapter Cards:** Distinct title breaks reset viewer focus throughout the story.
-* **Escalating Stakes:** Escalates from door-to-door sales to multi-million-dollar fraud, wild office parties, sinking yachts, and federal raids.
-* **Moral Tension:** Continually poses the question of how he kept escaping consequences.
+* Periodic running gags, comedic subversions ("You and what army?"), snappy rhetorical pacing, and cliffhanger territorial expansions maintain high curiosity.
 
 ### 5) ENDING / CTA
-Ends with a thought-provoking conclusion on why society celebrates charismatic scammers (*"We wanted to be him"*), closing with a clean, animated "Subscribe" end screen.
+* Ends at 13:33 with an immediate title card pointing to **"PART 2 (click here)"** and a subscribe button, capitalizing on unresolved wartime tension.
 
 
-**TOPIC FORMULA**
-High-stakes financial history and "God-tier" moguls. They simplify massive, complex systems (NVIDIA, 2008 Crisis) into digestible human stories.
+**TOPIC FORMULA**  
+Monumental, universally recognized historical clashes or cultural showdowns framed as high-stakes drama.
 
-**TITLE FORMULA**
-[Complex Topic/Person] + "Explained Like You’re 5" or "How [Name] Actually Built [Empire]."
+**TITLE FORMULA**  
+`[Iconic Historical Event] - OverSimplified (Part [X])`
 
-**HOOK PATTERN**
-Contrast a humble, failing start with a massive, often scandalous, result. 
-*Example:* "He lied about a $1 stock and made millions."
+**HOOK PATTERN**  
+Disarms viewers with quirky, unexpected character trivia rather than heavy exposition.  
+*Example:* Churchill had an *"insatiable thirst for knowledge,"* including alien theories, right before war erupts.
 
-**SCRIPT STRUCTURE**
-1. **The Tease:** High-concept irony. 
-2. **The Humble Start:** Early failures. 
-3. **The Pivot:** Discovering the "cheat code." 
-4. **The Peak:** Chaos and greed. 
-5. **The Reckoning:** Investigation or legacy.
+**SCRIPT STRUCTURE**  
+1. Deep-rooted grievance and post-crisis humiliation  
+2. Rise of the ambitious antagonist  
+3. Aggressive expansion and failed appeasement  
+4. The breaking point (war declared)  
+5. Mid-battle climax or part-two cliffhanger  
 
-**RETENTION TRICKS**
-Rapid editing (cuts every 3 seconds), bold text for big numbers, and "Chapter Cards" that act as mini-hooks to reset the viewer’s attention span.
+**RETENTION TRICKS**  
+Recurring comedic catchphrases, two-second visual cuts, snappy sound effects, and animated territory maps showing rapid front-line movement.
 
-**WEAKNESS**
-The stick-figure aesthetic is generic. It lacks atmosphere and emotional depth, making the stories feel like lectures rather than immersive experiences.
+**WEAKNESS**  
+Excessively long production cycles (uploading every 77 days) sacrifice algorithmic momentum and leave audience loyalty vulnerable during long droughts.
 
-**STEAL FOR LEX**
-1. **The "ELI5" Noir:** Have Lex explain complex fraud (like "Pump and Dump") using simple street-detective metaphors.
-2. **Case File Transitions:** Use noir-style "Evidence Folders" as chapter breaks to signal a shift in the investigation.
-3. **Moral Interrogations:** End chapters by having Lex look at the "camera" and question the suspect’s ethics to drive comment section debates.
+**STEAL FOR LEX**  
+1. **Quirky Suspect Intros:** Open fraud files by highlighting a target's bizarre personal obsession before revealing their massive white-collar crime.  
+2. **Asset Flow Maps:** Adapt their animated war maps into dark-mode visual dossiers tracking illicit wire transfers across global borders.  
+3. **Punched Micro-Reactions:** Give Detective Lex recurring comic beats (e.g., facepalming with a paw, choking on milk) whenever suspects offer ridiculous financial alibis.
