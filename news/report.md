@@ -1,144 +1,150 @@
-# 🕵️ News Hunter — 2026-12-18 16:56 UTC
+# 🕵️ News Hunter — 2026-12-19 16:03 UTC
 
-1199 headlines from 642 outlets, grouped into 908 stories. Score = how many outlets carry it + freshness + fit for a Lex case. **Check every fact in the original source before scripting.**
+1113 headlines from 558 outlets, grouped into 855 stories. Score = how many outlets carry it + freshness + fit for a Lex case. **Check every fact in the original source before scripting.**
 
-## 1. Billionaire Loses Optimum in $17.9B Bankruptcy
-**Score 60.9** · type: company_story · 14 outlets · newest 2.0h ago
-- **Hook:** A billionaire telecom tycoon just lost control of Optimum after wiping out billions in debt.
-- **Why viewers care:** Customer bills stay the same for now, but heavy debt loads can eventually trigger service changes or layoffs.
-- **Format:** long 12-18 min · evergreen: False
-- **Verify first:** Chapter 11 filing details for Optimum Communications; Exact debt wiped out ($17.9 billion reported); Patrick Drahi's equity loss details
-  - [Optimum Bankruptcy: What Chapter 11 Means for Your Internet Bill, OPTU Stock and Drahi](https://news.google.com/rss/articles/CBMiigFBVV95cUxQbWlaMVdZS3V4TnY0N2hic21GTGxVOTkxZUFJZmxPa2lVbklIYUVlcDVXNnVpVDYzSzktaXpfajFqd0RjLTdGR0I3VHBBRkhNeV82RnQ1amkwbjluX1pxZlJCNG9fLWRmMGRkN2NQV2ZJOVZTWnlWNXM1UG9TR1ZjVWFzRGJwRDVOakE?oc=5) — FinanceFeeds
-  - [Optimum files for Chapter 11 bankruptcy in effort to cut $18bn debt](https://news.google.com/rss/articles/CBMirwFBVV95cUxQRk1ZVzFyQkZGd3R6WE12bXB0LXdVemM1TER4UFV0YjNFUlVVbG1YODZxMThUWTNzMTB4UTRNcFhjZlJuOXFPbzVpWGpWQlZYZVZPamhldFI5Ti05NTFZTlJUSWxMMjZsbzJFVFhqOUM5VnNIQTQ0TTl3ck1TdnFpcUJTUDZJaUlGMk1tZWhtdHZ5SUdQblBReGhraVU0U1o0Q25rZ2RMM3ZZTTlEZzV3?oc=5) — Data Center Dynamics
-  - [Optimum Bankruptcy: What Happens to OPTU Stock and Its Shareholders?](https://news.google.com/rss/articles/CBMimgFBVV95cUxPeHNhcHVRc3R2bVFjeEF6UGZDRjVDUXlxM1FxQ1hhWXpoSzc3a1dkRVBrdk9JYWw5ekItcDR5M29fRERmMlA0MTR3bmttWFFrMGV1WlpDbkdIdEdQUjNTRG1jMWFPQ1hGM1ROclFNNFEtSThDQmMwTFBUcGFoV0xpS3F6VXVCMS1xZmE5QTNBbml5bVl4MjEtbFdR?oc=5) — Coinpaper
-  - [Drahi’s Optimum files for Chapter 11 bankruptcy protection (OPTU)](https://news.google.com/rss/articles/CBMimwFBVV95cUxPWXlkMXRzRkhEYXFkS2xSdUdBVHhTVmNqQjROS2VNc2pQa1R4azVMYWFScktjVjRtbEZMeld2Q28xbXNNWXVjMURQQ2Y5dUNIVWpoQTRfOE1NYXZsaHAxSDdFN3VFcDdHM0lPeG1RT1ZrSDJjTnMzdmFaQTM3bkdCQnhuMFpzbkktT3JFc0NnOHVNTDM0LVVsODZmSQ?oc=5) — Seeking Alpha
+## 1. The UK Supreme Court's £8M CEO Clawback
+**Score 42.7** · type: company_story · 5 outlets · newest 0.4h ago
+- **Hook:** A court just ordered an insurance CEO to repay eight million pounds, and the paper trail is wild.
+- **Why viewers care:** It reveals how corporate executives are held personally liable when companies collapse under mismanaged consumer funds.
+- **Format:** short · evergreen: False
+- **Verify first:** Identity of the former insurance CEO ordered to pay £8.2 million; Exact court judgment and charges behind the £8.2 million order; Status of Getty's bankruptcy court hearing on December 16
+- ⚠️ **Care:** Ensure no libel regarding ongoing legal proceedings or misrepresentation of statutory limitations.
+  - [Company Cannot Shift Registered Office During Pending Appeal Against IBC Resolution Plan: Supreme Court](https://news.google.com/rss/articles/CBMi7AFBVV95cUxPNTA1cmhsVnNyUXNnbXJReVBsVk1jRl9pN2l6aEpZQ0FyTkplaUFJUUR3ajgzNE1yOWxTZV9GSzVpUXNoczZvZzMyRWZoLTQ3UXBIR1V5bUlralItWmV3MjFyTkhvQUVaVFMwQTFCdUludmZHMnN1ZHVBQThLNDBhZjJhTDQtYVp1MlcwTHFHa2V3VEh0QWg4d2poZE1BaEptTmQyTnRGdjRWX2l2NTFhMEVaaHo3NVZBUGE4R284UE02MUVFcGgtcXB3ckRjTFJWdWxwLThPUGU4Y1JzeENORmpZZWRHdHhmSVh3bw?oc=5) — Court Book
+  - [Supreme Court Upholds State's Authority to Regulate Electricity Tariffs Under Essential Articles Act — Validity of Increased Rates Affirmed.](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBfc3dIbGl3VkE0Tkw1Ym5rRUpvNmEwdEh3UThtTHg2Wmd4NjhGTnBUZnlQN09rVlN0dzNHX3E0U0wxcGJnUXFTZmZBWWR2VEFfZFZvQnd3?oc=5) — Lawtext
+  - [Democrats Unveil Opening Agenda for New Congress: Plan to Repeal Trump Tariffs and End Military Action Against Iran](https://news.google.com/rss/articles/CBMidkFVX3lxTFA2ZEZnQnNXNWppRjZrclBoYVVOSmRURms2SXpGVFRqUjB3M1pjZHowYkVNcDlSd0o0MF9DQmZVblZOcUxyMncwUnF4OTVlRWNDbnQwdEJJM01JQjktNndhMHQtVDdpcnJaVHpRWUctQWM2SmRYcHc?oc=5) — BigGo Finance
+  - [NATIONAL COMPANY LAW APPELLATE TRIBUNAL Dismisses Appeal Due to Limitation Issues. Appeal dismissed as it was filed beyond the statutory limitation period without a timely condonation application. The absence of a condonation application within t](https://news.google.com/rss/articles/CBMiZkFVX3lxTFBjdFdCVmhUN3cwSFdwdC1sMndCTDJkZkplODVfSURUVE4tN0JSWTVwN1lOaHlIMmswVG5ZQlUwVThMVjFlaUVqUHVOX3lKZm1jRzk2ak0xUGxtX19NSFRyN1FKLVlWUQ?oc=5) — Lawtext
 
-## 2. Inside Anthropic's $18.7 Billion Wall Street Test
-**Score 52.4** · type: company_story · 7 outlets · newest 1.5h ago
-- **Hook:** Index funds are forced to buy billions in Anthropic stock, but a massive rally isn't guaranteed.
-- **Why viewers care:** Tech index inclusion affects retirement portfolios and index funds tracking the Nasdaq-100.
-- **Format:** long 12-18 min · evergreen: False
-- **Verify first:** JPMorgan's $18.7 billion demand estimate; Anthropic's post-IPO private placement amount ($26B); Nasdaq-100 inclusion timing
-- ⚠️ **Care:** Avoid investment advice or predicting specific stock movements.
-  - [Anthropic Joins Nasdaq 100 One Month After IPO; JPMorgan Sees approximately $18.7 Billion in Buying Demand](https://news.google.com/rss/articles/CBMidkFVX3lxTE9CVDUybkdMZXRvaW1ndTRWSWk1eG5fNG5MTEV2MlE2UFQ3LXR4dUt6NVVrRXh2WmtYMWRBOEJkNS1wS2taellOWVp1MlNDdnRaU0dueWd6QmNyeEYycDV4RFJTQkVZVzM2SmxGVVo3b1BEa3NzcGc?oc=5) — BigGo Finance
-  - [$18.7 Billion Buying Wave? Anthropic Faces Its First Big Nasdaq-100 Test After 68%-Post IPO Surge](https://news.google.com/rss/articles/CBMi1AFBVV95cUxOSF8zd0U3b0JxZjhyT3R5U3I5b3NNak90VER2UjhxbG5MNHBHZVJEMU8wa1pNN0NGT0hxRS03d2dURDloWnhHWi1QMWlTMldvaG95TUxYUlQwdzQtc25INHZTUW0xRVp4NXpEXzQ5M2xYVTg4eUxqeW11ZFR4dk0yTXZIY25pUmhjV2FlRy0xUjRYY3FiWFdqTTBnQ196Wk8ybDdHRklIUEZjaTIxdWlVbXdSaC0xblM2bUZBWUgtbnN3OURzaEE3QkduN3JkS09jSlB1Z9IB3AFBVV95cUxON1MwUVIwbnNFZy14cHFHdTA5UU0wUmVSY0tOaHNpbGs3REtnaEFnOVl6UTNSWXhaaXM4dnEzZUw0N3lrOWNYQ2IxdHZUUnZPSlNoeGFzZndfanF5SFU4NThYdVZ1NDlWRjNWdDZ4STh6V1F2M0hQMFQ2Z2U3OTFYZWxfbUFBQ2xpaExsY1M2TTdSbjl0c0xHN1dEYkNfNGtTc0NGNDRWQ0tZVkROdGJ4Yy03dGRvRGpyOFFyQkM0NDJkcWpzTXp5NjhCZDVNZEQwRlI0Y2JueEE4cHZH?oc=5) — NDTV Profit
-  - [Buying EDV For Income? One Drop Cost Two Years](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQd0R0TjM0M0RGNkR0U2lkTkZabUNNQmxheTNMNWdKanpteGg5RzJfNkgxWjJ3d0hMYzlvX0dwUHBKb20tZndsS1A2Tm5udldIQ2pZVk5uTmZvX0NsQVl1NTVLZnV1OVFlWmJWVDNLQ0czWGlGSGU2NXpWLXZqWTFLQlRiblFTdUFvVFVmYzRvQ3lyU0VEYU1EU1kzaHktRXdRVldFUjBuYU8yUEE?oc=5) — Trefis
-  - [Nasdaq Inclusion Won’t Spark an Anthropic Rally. Here’s Why.](https://news.google.com/rss/articles/CBMinwFBVV95cUxOOGs4UGF0NG1FM1JzZjhJd3d6cV9DVkNOZjl3Z004aGRvM2pmemZ6SXFQcVdGMTNTdklTQ1c0VVdIb0lVZFpEVDFwRFBvYm5wdVhGdDBzQmJhVE9PclNtVmpVX3pIYWoza2l1ZEF3akFJeXB2UDE0aFBwcUtDRmtoUzROX3lmMnBhRzJZU05PVjBFblNacE1lU1VfaEd6enM?oc=5) — Barron's
-
-## 3. Housing Markets Drop in Canada and Dubai
-**Score 39.8** · type: prices · 6 outlets · newest 0.4h ago
-- **Hook:** Home prices are dipping in major global markets, but affordability remains out of reach for many.
-- **Why viewers care:** Falling prices and mortgage trends dictate whether buying a home is becoming cheaper or staying out of reach.
+## 2. The 2026 Credit Card Debt Trap
+**Score 38.8** · type: family_money · 9 outlets · newest 5.8h ago
+- **Hook:** Credit card balances hit record highs, but tapping home equity to pay them off carries a hidden catch.
+- **Why viewers care:** Trading unsecured credit card debt for home equity puts your family home at risk of foreclosure.
 - **Format:** both · evergreen: True
-- **Verify first:** Fitch report on Canadian housing affordability; Dubai 6.8% YoY real estate price drop; Redfin's latest home price and mortgage payment statistics
-  - [St. Johns Home Sales Fall 15% as Prices Slip Since Summer](https://news.google.com/rss/articles/CBMidkFVX3lxTE5hekswSGl5M09zNU5qV1JKbTJXNV82Wm10dm9FUk03OHpLeUdVQjRwdFprQkJGeW9od0NSOVhzVnRNSE8zYlJ1Qm9EU3gwTjQ4OFVGeVRqSnFxOTB1S3JOZHJ0Y1BrbDdEb01vZjRmMzV2NXI5UGc?oc=5) — St. Johns Citizen
-  - [Rising Inventory Fails to Lift Home Sales in November](https://news.google.com/rss/articles/CBMinwFBVV95cUxNbjRPX0dSTHpQQklnRzg2aF81dFgzZFduOFZCSWFlaVhGRlB6NVI4Wm9rVC1IUzZXRjJ3QkxiTWhDQ0dPUVJvUE5nWDdoQkhiVW1nNFdEVmVJdE9pRG16TkM0akZ4WmlWU1lvUmM0bnBhV2o5RHk2QVJYMTlKSFpzQmVwSDJIMTBYaTk3OFZaLXh1Q0FoZ3VxV3Z1R3FzUlE?oc=5) — Builder Magazine
-  - [NAR Housing Market Forecast for 2027: Flat Home Sales and Prices Expected](https://news.google.com/rss/articles/CBMipgFBVV95cUxQeHZLZ0dCNm1Ga2FEa05ET3pjc3NCZjBZcFNaSmEtTEtScS13eTZCWXdBMXlDZGtFLVVZOXlvQS03TUxRUzUxTWhiQUh1ZDF3RUt5Z21fbUtyQjdLXzQ0dmluaVd6LUFXc2QxdVhIYUNsQ1RkbU5QNjk5Y0tjUnJUWThEUnFDak8zX3FEaV82M190MVBpelhiUHl3UDRrV2taX0lvVUpn?oc=5) — Norada Real Estate Investments
-  - [Dubai Real Estate: Prices Fall by 6.8% Year-on-Year, New Housing Boom Raises Concerns](https://news.google.com/rss/articles/CBMi2gFBVV95cUxPZDBnNndGc25HalpkU1RGX05oc3lzeUFKQlNqVFdKQzVFV3RqZGxzbGN1c3JIRE1CMV9GNWIwQjIwdXAyQ1lINDNmdG95Rlk1c3NtYmd5U0dmaU5SdXdzQ1dUMzNpT3dSVHBmcy1ESXVhVWNxSnRKbzJsdmpHWXM1QWw2N3NtU3JGYXJLbWhNcFRWdWZPWGN6U2I2QkJCdjZRaFNTQWJ6QVVodS1EWWNRYzJVQ3czRVJKLWRPSEZSNnZhTmZvbHBzZ2ZRYzNSbk92bU5FYWpQM0FpQQ?oc=5) — Idéal Investisseur
+- **Verify first:** Total outstanding US credit card debt figures for late 2026; Current average credit card interest rates versus HELOC rates; Central Bank threshold changes referenced in international markets
+- ⚠️ **Care:** Must avoid giving specific financial or debt relief advice; present strictly as educational analysis.
+  - [Credit Card Debt in Canada: Interest Costs, Minimum Payments and a Smarter Repayment Plan](https://news.google.com/rss/articles/CBMi0gFBVV95cUxQbVlNWWdFZlplSVMzTUJPcU9wZnZVRzNfMnNZemhITFRhT1J3U0ZRVUFOWkd0Y21JV21pWnJ6YU5VcFluLVZuV2ZVUzRId2ZZbS1zclZWcGo0WkFBc2RYT1V6QWZpY0JxaFZLUFJSMGRvQ3N3bEx6UmdBaDg3cEZmWDZBWE1NZ1ZORUdPZnZtZWNqNlNERGdxUW1UT0FQLThySDU1SEs4cEJsT21tMllfaWNzQjJpS3hheDR2Z0VnVmdxWXBwRzdXUmcwcFVKWkc2VUE?oc=5) — kalkine.co.uk
+  - [Ask Consumer Ed for Dec. 19, 2026 Roman Record - Credit Card Balance Transfer Offers](https://news.google.com/rss/articles/CBMi9AFBVV95cUxQQ2tNMlpJTTh0bUVFdnlFbG01MnhqRHB5ZkpnSkp0aUFQTjI5TGF2eUVPME85aHRaR3NXbzBaOWJPcUI3Z3NvQjhxNlhYVTZiQ2FEclBuX0o2eWRiS0dhOUdwMVpTam9pZlMyOWpsZDJ0ZzlFT1lFY3FKVExLVWxRa0pMYW9SUEcwMUFlWl80NFRuNl9tX0gtOFVRZTBGaUZsR3NpZ0RtbXA3N25PQ0ZsTHN2UXpyaWlHeXdnRndyUmtvbVk3cGFuZjdjQmxsR3Jsd0U5TmRyZ0diOGd5SFoybkhFbEJ6NHJCRVZQb3dNNEdFYmFN?oc=5) — The Rome News-Tribune
+  - [10 Popular Strategies People Are Using to Get Out of Credit Card Debt in 2026](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBheGd3WW5BbUlMb0hqaThOazdIa1FRNzM0cTBDMjRLQWh2UnVWQThMVTNDUGh3UjMxeUhBcXg1My16T0Y5WFlZY2UtendvRGtiZVVQRGJ4TV9CVVZJeDcwS2lkQUJtaUk?oc=5) — New York Post
+  - [Survivor Benefit Plan 2027: Costs, Payout and Rule Changes](https://news.google.com/rss/articles/CBMiogFBVV95cUxNY0xETF9Ta0xHZFNpNHlQWkpGT1lvM1dKVThfbDl6V1lOWEk5MkxSRXh4RlV0NE5fR1RhQ04yV05wa0tJVktSUFVvcS1sVEdXeF9DVUNrR2JfSVRKczZfX3RobmUzcl9jbUJ4MXNaekNXQlpNbU5VeXZZZ1c3VTA4dnhkNFNMcnZZQWxYOGtVd00wZHljOGo1SkJJa3F3anhrUWc?oc=5) — Military.com
 
-## 4. Block Hit With Nearly $1 Billion AML Fine
-**Score 39.5** · type: billionaire · 7 outlets · newest 3.3h ago
-- **Hook:** Jack Dorsey's payments company just agreed to pay nearly a billion dollars over compliance failures.
-- **Why viewers care:** Compliance crackdowns on payment apps can lead to tighter transaction limits and account freezes for everyday users.
+## 3. Who Really Pays Your Parents' Debt?
+**Score 37.1** · type: billionaire · 5 outlets · newest 16.0h ago
+- **Hook:** If your parents pass away owing thousands on credit cards, debt collectors will call you—don't pay.
+- **Why viewers care:** Debt collectors often pressure surviving children into paying debts that legally belong exclusively to the estate.
+- **Format:** long 12-18 min · evergreen: True
+- **Verify first:** Legal guidelines from FTC on consumer rights regarding deceased relatives' debt; Rules governing estate probate insolvency versus family liability in the US and UK; Context of the Ramsey Show case involving seven-year undisclosed credit card debt
+- ⚠️ **Care:** Sensitive topic dealing with death and bereavement; avoid giving definitive legal advice.
+  - [“We came very close to divorce”: After a Bankruptcy, He Found His Wife’s Secret Credit Cards and Collectors Calling 5 Times a Day. Should He Pay?](https://news.google.com/rss/articles/CBMitwFBVV95cUxOWVVUc2lWY0huOUQ5SklISjJtdElubExOZlR4WmJiWlhwTmoxWHZBVXJUREdVbjJ6UWNtbXFZT2FDSTUtM0c5S0hFOTVEdmZwRnp1LThHVDV3aGRSUWdOS1d4OExIVVlab05IRVVIeHI3OGwwaUJaWS1ZNEVCaVdlQnF4bWpuS3hBNjVQdklBSEJwUXlPMHhoWTBVbmpMTEpYSVY5Z056MnViOHJQNHBjZVltMHBKOUE?oc=5) — Newswav
+  - [A Boise Husband Learned His Wife Hid Credit Card Debt for 7 Years. The Ramsey Show Told the Couple Not to File for Bankruptcy](https://news.google.com/rss/articles/CBMimAJBVV95cUxOZlAxeUgyajhXbkc4QlRPVThXRjQtR0JLY1RJbUxMYU1aS3BRbktvalN4VzE1OEVVY0Jfc3VYMlBZR2dSMXQyS01ZaUNaTVNBYnhSanNIX0dJSHNMZV9jaG1XX21UVW9GRU5mekpJOWxnYzh2MkZ6bHktcU5PaEF2Q2l5aEF0Z2Jvd2hIcnNocUhnbV9kcjRNaE9OZlM0OUJlVFk1MW5UX2FaU1VIRExjMlU5VFNnVkRmQldSMThvZ0tjcVBpOWVMTFR3XzQtLV9LaFBpOVRPTWNfWDNXOUJnVVdpSUFTQ2pnOEIyMmFIX1J3VFN2bEE3VkdNa1FNNDJwZlBobnhwTUZQS2MycmQxNklvSHdhV240?oc=5) — NewsBreak: Local News & Alerts
+  - [Dave Ramsey Says Health Problems, Not Credit Cards, Are the Top Cause of Bankruptcy](https://news.google.com/rss/articles/CBMizAFBVV95cUxQVGw3bGNrMS1CNDdLT0o0U0lScTM4ckFoLXowQWJNRjBUX2dqb3J5cEdadUZEa2FaR1NlS0lSUW51Z1ZFamJkV0tLNnB4MmRUdW9Ib0wyVmF0TW5CTXBreEtaV1FRZk94REVaMFc2VFpLMkVzTERxclp2OGpyQWVfSzFLODdRODM5QlJwSzdOT05xNXYwWkZmOXpOZUNoMlFJNkFqaHVmVFVBazQ4VUZJaTdYRU9uMm1zYk9nT0Z3Y1Y0MEM0UVE1MlJqbjA?oc=5) — 24/7 Wall St.
+  - [Mom Will Die Owing $38,000 on Her Credit Cards. Her Estate Will Owe It, Her Children Won’t, and Collectors Who Call Them Will Be Counting on Them Not Knowing](https://news.google.com/rss/articles/CBMickFVX3lxTE1aX1NTVE9FbkdwNF9NUklnakdCaFR2cmgyNV9jbDJBOWFwX1FCY0I1QVZiY2lOeDRCUEdpUXVPUm1qYTd3OTBVMl93T2k3SmpqZXlYWU0tUWpKSDA3WlNYOWQ4cThXYUVJWFRCTTliWEhHdw?oc=5) — AOL.com
+
+## 4. The $1,000 Government Retirement Match
+**Score 35.1** · type: family_money · 4 outlets · newest 2.3h ago
+- **Hook:** The government is rolling out a thousand-dollar match for retirement savers, but millions are missing it.
+- **Why viewers care:** Qualifying families could leave up to $1,000 in free retirement matching funds on the table each year.
 - **Format:** both · evergreen: False
-- **Verify first:** Exact settlement amount in Block AML penalties; Regulators involved in the settlement; Specific compliance violations alleged
-  - [Block Fined Nearly $1 Billion In Money Laundering Case](https://news.google.com/rss/articles/CBMiswFBVV95cUxPc1R0N0lFWG5vQzRnQ2xqYW9XLWZVSW4xWkhQSDA4RTlvQ0hGS29NRjl5ckkxZU9zc0xNS2V3WTJIMTZUUTgwYWR5MGdzMTgxNm5VNHU1dWhFUVloUW5kQmN1d0dQQVRHUlhyT1Z5WUZQbEw3eU0yMWl0M3dXcy1ySnRTMXpzd21GQ0NWVE94QlNaVFIwS1RnOUtSdDFSb3BWWnVxZmxvbFNHMkhGR0ZDTUhjNA?oc=5) — TradingView
-  - [Gen X Thinks It Needs Nearly $1 Million to Retire but Expects to Save Under $600,000. What to Do?](https://news.google.com/rss/articles/CBMitgFBVV95cUxPamY5Nzk5cW9IMG1QMGhBT2hOWWdVVkpkeVZSOU1uQlRmVGh0Y1Nld2VQWTZvR3FaaWJJNG9lSHhaWFNiZVNia0FMTTBEZE9KWHd3bHFCcjkzdlNod2hwaThZU0J1STNjZEZVSkI5X3ZvLS12WW9VcEl3QTJaalphWnRhR2p2M1JycTZ2ZnR6RFp6U3hIdjFENVlzQUFKVm9fb0JZQVA5ekZhVjBQRmo3eHBVYjRHdw?oc=5) — Money Talks News
-  - [Block Agrees to Nearly 1 Billion Dollar AML Settlement](https://news.google.com/rss/articles/CBMif0FVX3lxTE1MVGJ1dHN1MmJpNWVYY3RpT1p3aU9VaGRHdm96bGMxRGViY0hZVVkwTDdMNVFDQk5kbnZTQk1hb3pLZzZ0VkFTT2VZdDM5LXpjNW5OaEQtWWpZVVVOUDJyNG13UHkzemgtMDM1cFdBR09POWV1c0NsbnpLQW1ad1E?oc=5) — BeritaJejaring.co.id
-  - [Block Faces Nearly $1 Billion in Money Laundering Penalties](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1hSnRRbVRCN0VZVkVxOENZbGQzMWpIMGNqb2YzS01VRlhIOGw3a21ndlUydHVyQjdra1R6eGg3aEtTUEZyZzhpYno1QjhmX2pRTXBHMFdzcVZBY1JZVGp3NXdYcFk4OVE?oc=5) — Peradaban.id
+- **Verify first:** SECURE 2.0 Act Saver's Match implementation timeline and eligibility rules; Income phaseout thresholds for the $1,000 federal retirement match; Details of the former credit union CEO husband legal fight referenced
+- ⚠️ **Care:** Clarify that tax and match rules depend on income brackets and local jurisdiction.
+  - [US Retirement Savings Are Not Diversified](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZUdaZHYyaFRINmRPazdVVDFYY0hPSkdnR3Bsc205V1BDUTJEc3BqU0dUNlVtaVhsRWVwd1lULUVBd0RBeF9KYWVQV3NXYWVxeTQxVFgxVFV2VXk4TDZRVDRMbjNEdlFvVE1FX3o5a2dSZWZ0eERSUTZpbC1xVDMwVDlhY0J4MzhDb1lxVDV4OEtCc0ZuOVliM0FtemFBRGh1QVhwVVZsaWliUQ?oc=5) — Apollo Global Management
+  - [Now Working At TJ Maxx, Driving For Doordash, Husband Of Former CU CEO Fights To Free Retirement Savings](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPVDlTQVNKN1BRYmFTOUhfQ3VVU3BoekZUUTNpSktIVlpNcThTY2ZFQktzZDVrMldMeFIxUThlaGp4OFQ1WFV0cHpZbzNtbGJ0VXB4bmlnQm1pay1BNmtyOVhqUVB6U0Jtdk1nSXlGdExzRmtFMkFFSDhWNS03UEFEbDNQWjR4OGF2OTdsRFhIaTVtRW5pZ0lzam9ERlVNSDV4eVVuTFg4Wlctd0dsS2JxSXNhcjN0aDBqeG1fSFpnRVRUMm5sa0lRbVV3QXZLNDRmZEs0SWV3?oc=5) — CU Today
+  - [The Government Will Soon Match Retirement Savings by Up To $1K a Year — Are You Eligible?](https://news.google.com/rss/articles/CBMijAFBVV95cUxQTEZibzh3TlRNbVlhV3BsQmVMd0RwRDlUS1pBbGI1WkpCcG10UEhqSUhMbk8tTGdWajI5NEFESVRMRTY1VGVJSWpha0Vpd3RIbWxHTnY1U1dZVjJHYkFkeW9OWFJaZUoydVliR1U1VjRUV0FWVFNfT3FtekdlaUU3RkFaTHdGY3kteVpuMw?oc=5) — AOL.com
+  - [3 Retirement Savings Moves You Should Prioritize in January](https://news.google.com/rss/articles/CBMikgFBVV95cUxNSHFNVTNYS1JEYWExMFpKWmdPOWJQbWhubW5aZUtNd2YxMFRaeVRGZkkxZEMxcnUybDQ2MmNraGV6SlVIWnFab0ZjMWFTMTdyZmliWXVHcGRFcEc2MG5FTWVuTURjeEZ4VkdnenQzT0tyLTcwM1p6NHFMU1kwdHdhcUVYQnF6YV9KWmV0VzlDWk8zQQ?oc=5) — Nasdaq
 
-## 5. Hong Kong Court Step-In: 3AC Crypto Debt Hunt
-**Score 37.7** · type: company_story · 6 outlets · newest 1.4h ago
-- **Hook:** Liquidators hunting down funds from fallen crypto hedge fund 3AC just got court approval in Hong Kong.
-- **Why viewers care:** Unwinding failed crypto firms determines how much money creditors and retail investors recover.
-- **Format:** skip · evergreen: False
-- **Verify first:** Hong Kong court ruling on 3AC liquidators; Involvement of crypto trading desk; Status of recovery efforts
-- ⚠️ **Care:** Mixed headlines in prompt; stick strictly to verifiable financial/legal rulings and ignore celebrity gossip.
-  - [Hong Kong Court Sanctions Powerlong’s Second Scheme](https://news.google.com/rss/articles/CBMi0AFBVV95cUxOYmpfQ0xfTjZkcUVlZ2k1ZGM4eGxYbFBEU3RSbFByZ2RXQUFzUERnMlR3TzRfSlhYWGxmUlM2X1dQb05QdmV5MFNJVVNrMDN6ckN1cGlFM1dvME52NmJlcUhjUjRseWdLNUc0YzlwOTFJd210d1FYZkRPOVpXZmJmT2pSc3owczlyQXgyQTRQSnhhb0NQYzU3TnlBMUpPOEpSLVNtTWxYc3RqNFBwSWRxejMtWm8yRVk0YUFyYnQ1U1JKc3BILVBYZEFtN00tWkg2?oc=5) — Legal 500
-  - [Hong Kong Court Grants Recognition And Assistance To Cayman Liquidators Of 3AC-Linked Cryptocurrency Trading Desk](https://news.google.com/rss/articles/CBMipAJBVV95cUxPRkpuVWlPd0Y5eHNXZWU5NV9NV2JfQmVxMkZ6RC1HVEJ3UU1od1ZPQW1PX2wzYWItYXRNV2lhcUJLYk16SU9PcVk5S1BKMTJxSGZPbXJjSllWU3pJckZhaHZta0lpUWo1eEtTcThBZVgwUjBJMlZDd3I3SzNubUJDbkRMd3dHVjFwMFdSTHlPcExsVll0TE5hb0hMd3hjb1RwbjhWeW96cFhIVkVEemc4R0NxeFRpMWVUVW9sV0s2emFoNl9JUGhBT1VHNkRVbm1qZWx2YXVydVRVdk5qTTNka0R6TUl1Q0R0alMwV1JjZmhZNDFCSmRELU0zUVpCSDhPcllTYWd3bzhONGk3b3lkMG1ObFllU1p0U3BHMm5KVTdyZXVt?oc=5) — Legal 500
-  - [IShowSpeed stunned to learn Mario Ho’s billionaire family background during Hong Kong helicopter trip](https://news.google.com/rss/articles/CBMi8gFBVV95cUxObjdRR3lxVU1hZk9nNTJ4cm1jbDlrU3hodm1keDZsQkVHZXMtWExGak80QjB0Wm1DWHJtTkFJRGtQR09MWFlzQjA2RG40bWlMWkxyYnZiSnU2N2dRR1EyYVFiSmxESTdHV3h0QmVDUjVVUkpKQWdDRkJWdzJTTmNUd3hUTmptYXJaeEJpSjViOHFlX0RWZ0s1WU4ydnZCTmlyUThnWWZTbUNEY3VNYjFuQk9jZ2xlbHktVS1nckZHemp2TnM2bTFKZ1o2ZTRkQjIwVGdCQUJITzRIWlYxN2F1XzA5dTZfRHlHVWgweW5xeXBJUQ?oc=5) — The Standard (HK)
-  - [Rayson jumps 44% in Hong Kong debut after $128 million IPO](https://news.google.com/rss/articles/CBMirAFBVV95cUxNLXoyalpMcTVjYWdJVDZQc1NTU0ZGUEV0Tklwd2Q0S2xnVDROLWE3Qmh6V0J1VXl2WEg4b0ZRY21CTUh6ZS1nQkZwX1F6S3FoeEdsY2UzVHVfbTZKdUhPLWFUQWJuMUI3SWtiRGZUYVVQSFFvc0MwUEs0elpkdkp5YWlxalY2WkVEQ1hBU0R0Z0tSaEZ0SjVYQm9OR3JFVG1OYk5QMmZMaHlBUXRE?oc=5) — Reuters
+## 5. Google’s $1 Billion Student AI Settlement
+**Score 33.7** · type: billionaire · 7 outlets · newest 5.6h ago
+- **Hook:** Google just agreed to pay a record billion dollars after pushing AI into classrooms without consent.
+- **Why viewers care:** Parents and schools can now legally block AI data tracking and Gemini tools on student accounts.
+- **Format:** both · evergreen: False
+- **Verify first:** Official FTC press release confirming the $1 billion settlement amount; Specific COPPA or privacy violations alleged in the FTC action; Required changes Google must make to Gemini and student accounts
+- ⚠️ **Care:** Accurately state whether this is an agreed settlement without admission of wrongdoing.
+  - [Google’s $1 billion settlement over AI in schools | Explained](https://news.google.com/rss/articles/CBMikAFBVV95cUxOaGF2OHhJN25qejZkMkpXYkkzdWF2Znp3RGRQTnZtaWpGRldWWDdSNEo0cGZpRmZiVHlSUEx5ZEdsTEJnWkNWdGJkMXVJUXZULXpwS0hITHRDY0pFZzRtNl9oQUJQY2t6Zl9FLURVck1CNVRFemZORXl0Sml3OEhSUjJGZFR5MS1MelJQTmJ0T23SAZ4BQVVfeXFMT1psZ0Q1US1lV1d3bnJWWXh0MnhsOFZUczMwZHRmRFc5U2luTnJSbzBmWW9WemxhRDEydkFjZXo5b3Q4MXVXODBMSzM0azYyUjU1T0h2SE9OMkVSRnhNOEstN0RrckVhQV9YTm5oZVNFVUJBS0xvVzdYMHVxZ3AyUTBONWZQck9sYXgwY19nYmtqX09Ha3g0T2ZwRU5IZlE?oc=5) — EdexLive
+  - [Google to pay record $1 billion over children's privacy violations; parents and schools can disable Gemin](https://news.google.com/rss/articles/CBMi2gJBVV95cUxPZkdFYS1ieEw3YmhzbXA1ak10Rkl6TG84YV9rcnpGRXZVb3dqT1NBWEhkcXBNa3VYT3hGVGlockFYOVdiZnV5SE5HT2taZE9sek5KaHl0VDVUTEl5OHRwdlJmWml3R2UySUVLdFY3dGhwZ3pNXy1vcWFpMF9SZ2oyQktmaE1TQjVNWjJOQS1tQWZzRUwtdE1tY2N6dEdYT2hHQWZzVTU4R1c1WnY1MXJkcDN0LS1ROEczaHNSeVVyZ0JycEs3bkFtOGNmNDZLaWJub2VSMXNWOGpoQU1lWnFsakR6YnFEUmRqWGo4d19NX3pMN0IwMFJDY0hXNUNhTlRKcG93Nm10bk4zdkNUdHhfS3lwajhtbTBDLUpqU2VqRmxFaWwwQWtPMDVFczE5RW1kaWQyanI1Vmo0MFRKN3pFdTNLQ0doRDJmUmpGTHYwcWc2LXlOdUFVelVR0gHfAkFVX3lxTFBoQk4wdFliYXktMGlPV1VzOEFDZzJrb3B5WllPZ1Z0UW1FM2JReUlFQXVMOFJTbFdWNFVoTkgzZ0tPakhsSFp2SmpHV3J6YlVKbDluamFyWDNKclpVRWx0bWp2VXEyTmhIVlhvVVpNclVrSWRsS25mU01IY3ZwdnNTc1NoM1N5ODdrX2wxaV9nUk9IWmpYUXk1Q2pNWlpaUW11V0oxNXdlek1FcXFON1NtNDIzcTFLTHBXTFdGcXZ5RDJoYnhJZzJ0aGZ6Z1hsdElXVXNsal81STl5aFJEQks4QjJNLXlRV05nV3ktT1FNVGhlQW5IU245MjlQeXZ0MGpWUmdBOHBQQUcxVVBOSUJIZGdoRmtUR213a2pFYlVycmxjWXk4NHQzZUtkLThiWTZQd3FPN1RzTUFCY2hVNnk4bTFOekdxUHhuWUdNbThZYXVGaFJMMUNRdU90WEs1RQ?oc=5) — The Times of India
+  - [Google agrees to pay $1 billion after allegedly failing to turn off its AI in schools](https://news.google.com/rss/articles/CBMibEFVX3lxTE5Ib3lCTEtxMS00Ym1nalFiLUUzeHJkdXlMSmk4eThTS0VBeXNZTEV5MWp5amw4NzRyU1ljWTAtS0t6c3FQeWJqOW5OWUFxLXVaRjNtcFBTMHV1SDVWTEJpR1BVZnR3NEVCdnNKRg?oc=5) — Blaze Media
+  - [Google will turn off AI features for schools, pay $1 billion in FTC settlement](https://news.google.com/rss/articles/CBMicEFVX3lxTFBjZldfeHh6Wk51R0JLcmEyOThXVnpoLUp1RDN6cXhfQXdzLTRzMVgxUi1XS0tlVEtfcFpZcUx1RlpMSmdWUlcxT0U0czBSdjA2TXBXNC1GdzNtTUVHNnhkT2ROdEtKYWwxQ2VrMEFscHQ?oc=5) — Mashable
 
-## 6. Mortgage Rates Slip to 7.15% After Bond Rally
-**Score 36.6** · type: markets · 7 outlets · newest 2.9h ago
-- **Hook:** Mortgage rates hit a one-month low as nervous investors flee into Treasury bonds.
-- **Why viewers care:** Slight drops in mortgage rates can trim hundreds off monthly homebuyer payments.
+## 6. Why 7% Mortgages Aren't Leaving
+**Score 33.5** · type: markets · 3 outlets · newest 2.5h ago
+- **Hook:** Mortgage rates just bounced back over seven percent, and a booming stock market is partly to blame.
+- **Why viewers care:** High mortgage rates keep monthly home payments elevated, pricing everyday buyers out of homeownership.
 - **Format:** short · evergreen: False
-- **Verify first:** Freddie Mac's weekly mortgage rate report; 7.15% rate figure accuracy; Treasury yield movements driving the drop
-  - [NAR Mortgage Rates Forecast for 2027: Rates Expected to Average 6.8%](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPMTZjaFNYaDFmMXduNUNXT19keGFGNDl0cGdfSUkzaFIxVFdFLWtGQUxKaERncnh1N0QzQVZzWl93cXBJaUV5ZnhMcUNKMWxSSi1sQ0JqTjJ2bVl3QWQxTXpyX29ON2czOG45a3dQRG00OHF2cUZ1Wm9ZTTJ6TktEaUlvYm9Ya3J3R2J6RHdOQWNSTkZFWmJRY3lfaU5FcXJIY2c1QTFPSk1LUQ?oc=5) — Norada Real Estate Investments
-  - [Mortgage Rates Today: 18 December 2026](https://news.google.com/rss/articles/CBMia0FVX3lxTE9RNjQ3M0x3M1JqQ1BhbVFVRFlhWXpMMHhvVnBjWmdNY1RtdkhJeTBXSlpUOTUydnI2ZU5XMnd1d0RaM3FRX2lGaDV6NkxoX2FvMUtDUnFpRkhWNXFvUTkwSENQZnhxYUU2azFn?oc=5) — Forbes
-  - [US Housing Market Remains Sensitive to Mortgage Rates and Affordability](https://news.google.com/rss/articles/CBMisgFBVV95cUxNQXhfNUNUV2hPUXU3NXNzV2ZQT3Q5MDBLR3Q3ZnVqVEtMdlpXQ080YjQ5MEJaM1JZUlNlTERrNGZaUEVtNC1mWGJNdTIzNFVUQWhodWE0WGpMVkNhdWZieTZZTmlSVnprdC1HWV9aTkpCbWNJTnAtbHdTYXpkYTNGUjkyUlZHX1g2WFJUV19JaTIzeHZVVGo0end4S2I2Y0ZRc0Uya0F4b3VzTnpKU2tiZDFR?oc=5) — kalkine.co.uk
-  - [Mortgage Rates Drop to Lowest Level in More Than a Month](https://news.google.com/rss/articles/CBMijAFBVV95cUxPaHYxMEs4T0h6ODZ4dVBHaElzRkFtTEo2SHc0ZGxZa0pwT2kyMkJSNHlTNlZQTktHUHRyYXlIbWdURTMtQkxFTDhYUnhrNmdWMWtDUkJUQWFoeVVNTlZETmRHZlZjRFNLb0d2dmx4dG1KaWdoblVEZHVGM2RMR1FaaUxEelYyYVhLUmVMdQ?oc=5) — RISMedia
+- **Verify first:** Current average 30-year fixed mortgage rates from Freddie Mac or Mortgage News Daily; Correlation between recent 10-year Treasury yield spikes and mortgage rates; Recent economic growth and inflation figures for late 2026
+- ⚠️ **Care:** Avoid giving housing market timing or purchase advice.
+  - [Today’s Mortgage Rates, December 19: Purchase Rates Continue to Climb](https://news.google.com/rss/articles/CBMijAFBVV95cUxOWWdNckJYZWJENVNBQjdROXZyNk4wc3ZvbWtLcXJwSzVJazhobzFuRnBLcFp0YVRFNnVFb0F0NG5yUVdSeDY2LWhGZjV3V1Z4bVQzaUFMcGtZN2d0ci10RlNuQjVxbGdocHBTOEF2MGpQWDFFaXhsb29HNTNNallyU3VHZjl1ZGN3aVlJNw?oc=5) — Norada Real Estate Investments
+  - [Mortgage Rates Today, December 19, 2026: 30-Year Refinance Rate Eases After Friday's Rise](https://news.google.com/rss/articles/CBMijwFBVV95cUxPNU14a29HNE93YmZaQkx3ajllYV9qQjhGeFhSLUlJVW12b05SX1JDbklycldCX2taWlF1ejh5cF93WlpGSzNFSVJkVmhkM1dobzBKdmhMYmwtOEdQcjNjUFhlM3JiRzh2UFBhZlMwdTUyaVFZMkNQTFNUbjRkYk9DSUxjOTZaOG1kOXNLVk9raw?oc=5) — Norada Real Estate Investments
+  - [US Economy 2027 — Growth Continues Despite High Inflation and Mortgage Rates](https://news.google.com/rss/articles/CBMieEFVX3lxTFAzd0syNTlCVXBuY25WSzFFZ19rekxLRDZDZ2taV0prbzR4V3EzSWFJbFJ6Q1MxM2ViQjBlOUVES2gzTy1uUTVQMkcxV0lSU1JxNjJxUFdSTE1UVkFKRXZuWTRlSmhyN1pVNXpiN29pVmVSM1pFakUtcw?oc=5) — The Korea Daily
+  - [Mortgage Rates Back Near 7.375% and a Stock Market Rally with Legs Could Make It Worse](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNamNxeEpoc09aMjJ0TDd2T1kxamZEYldpNUhJU3VBM1NkU1pXSWNXSWliYzNaX1o1WFEtY2lpMUFiQndJUHg2NElDVmxwYy1YdGk5Ym8zUmY4dXdVSDgzNWFDa2M4dUtjSlFENWhYTUR6UnhLZ3A3aElBMnRndEhFdWd6Qk5fM3N1VlJTQjJnNkd1MGx2TzJqMG1WZXpnaVFxNUdmNEhsS2VKYzZQcERkR1NZM3FQVlFJSHN0RUFEVmpfdw?oc=5) — The Truth About Mortgage
 
-## 7. Fed Signals Extended Rate Hikes: What It Means
-**Score 36.2** · type: markets · 9 outlets · newest 0.7h ago
-- **Hook:** Federal Reserve officials are signaling high interest rates could stay much longer than markets expected.
-- **Why viewers care:** Higher interest rates mean elevated borrowing costs for credit cards, auto loans, and mortgages.
+## 7. Is the AI Boom Keeping Rates High?
+**Score 33.0** · type: markets · 6 outlets · newest 0.5h ago
+- **Hook:** A top Federal Reserve chief warns that massive tech spending on AI is fueling inflation.
+- **Why viewers care:** Persistent inflation pushed by corporate tech spending keeps your loans, cards, and mortgages expensive.
 - **Format:** long 12-18 min · evergreen: False
-- **Verify first:** Fed officials' public statements on rate hikes; Context behind Kevin Warsh comments; Current Fed funds rate target
-- ⚠️ **Care:** Verify exact quotes and official Fed member roles to avoid misrepresenting central bank consensus.
-  - [Trump Handpicked Kevin Warsh to Run the Fed. 2 Interest Rate Hikes Later, He’s Already Having Second Thoughts.](https://news.google.com/rss/articles/CBMi5AFBVV95cUxONXk1eXJPSFJpZHNkNkZpMk4xLWpHZkM1d2tfc3FvVEppWHlzR0Ewal9QWlFRMm5hSnNmMjFrazlSLTZscklFZWZJLXZ5c0pPOGtfdXByeTZLdEtCLXNiTzJBaHdjMndKcGx1WUthZHNLRENURTdpX0t2TG9ERDdSUTBIdzI0d0hhaWUzS0hERW5ZUjVmUXZsZnYwTnNZalo5SlpfQ0l0bmpSX01Ea2w0TEFYdWFUVkZjcEQ4Wl9SS0hVREZnWUZIMGV0Nm1ybXVlT1dQNkdOajdaNnBRWEJ5TUZxOE4?oc=5) — 24/7 Wall St.
-  - [Gold Slides Toward Two-Week Low as Traders Brace for More Fed Rate Hikes](https://news.google.com/rss/articles/CBMirgFBVV95cUxOR3BUZjMxeHdPTzU0OHFCaTB0cjFwX2J5c1UzbmFPTnFLUV9xOWpNeXd4MmNsdmtIdW53XzNIcUhycHB1UDRYUXN0ZG9RU25PTVNrbGttRDhKNk5GUkJLUzBwN1g1SXlxZXZHTndpZWtoRmlhbEZDUkNibDNseWlaWGdhbURKaUlqbkROOGZ4UkhqWFFjRkY2WW9MOGtSRGFqZW1Ma0RKaThlWkpBeHc?oc=5) — CoinCodex
-  - [Gold Slips For A Second Week As Rate Hike Bets Build](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOY0NhNkljMWprbjhxRXh1dnRhQXViVFB2LUlNQi0xOVY1QWdPNGdrSWFOY04tTEdtcnhTa2lWOVdha2RiZ3g0VlFkR2tHUXpjRHE2X1R0bWk5VXctTHMyNTZrTlkwc2tLOU5VN3lOUF9tV1hSazhJYWJCWlF2VGNta1NNWE9vRU14?oc=5) — Finimize
-  - [Gold Prices Head for Second Weekly Decline as Expectations of Further Federal Reserve Rate Increases Strengthen](https://news.google.com/rss/articles/CBMiogFBVV95cUxNdXdPVWFSS0NqUkZPWm9lLTJEZENnTXU0SlNzcU91OE42NVZwRmxuZ0NYVUdBeXhlWUF4UVNsZkdDOS1vVUp4aFdPWG5Nd0Q5YnpNb3lKLUo3d0pFb0Z4RndIQmVDUElZNlRudjVkblY1LU5UUkQwM1RyRFZPOTU4czFNQ2V2QklvWHJmaUNDblNMbjRLbmI4Y0RMMEV3T3QzWHc?oc=5) — Yahoo Finance
+- **Verify first:** Transcript and date of NY Fed President John Williams' speech on AI and rates; Estimated capital expenditure figures of big tech on AI data centers in 2026; Federal Reserve's official baseline benchmark interest rate targets
+- ⚠️ **Care:** Ensure monetary policy quotes are attributed accurately without distorting central bank projections.
+  - [Williams Sees AI Demand Supporting Higher Interest Rates](https://news.google.com/rss/articles/CBMihAFBVV95cUxPc21xdUNseGhBZjAzMTQ2YmpnN0ZxdGhQbFd1UjNidDZDcnp2X1FkN1A5UEdjcWZlZk5LWFBxaDI1aGlwQzZBcWtaNkhIZkUzTUhjd1dXZU5rcFdYWE5Uekg1YnZBZDljOURFbXZ4RmgwME1LTW1haEkzdU5yajFkYmpQRGc?oc=5) — Oz Arab Media
+  - [Will the ECB Raise Interest Rates Again in 2027?](https://news.google.com/rss/articles/CBMijgFBVV95cUxNLUdaVmtPdk1XeWpKTjg5UmNUV2xETHFYRWNrUHI4bU9nYzRXalYwczBsalFPZzRqUzlOemV2ak9udUYzWjVIemg5bHUtdGJ0c0M2RnhPR0o4aUFTWXhudVpLSXVmQXVMSmZORFU2MnhhLWw3QUh0SjFBdEM3NzlJenlnQ1ctTDZ4X0ZqTEVR?oc=5) — Morningstar
+  - [Fed President John Williams Signals Higher Rates as AI Spending Fuels Inflation](https://news.google.com/rss/articles/CBMiekFVX3lxTE5EdTNBSEZjOUU5VkEtN0sxV3V6eFJrQUhtWFkxaF9vZmkwS1F6SERGYWJwaGVUX3loU20tbF80TVNOTk9BcC1xRW9CcEtBbDMySV9IYjE4dFg3aU1vUmlMaU1EREttYk1UaGRWT2tTQnJNd182R3VKSVln?oc=5) — FF News
+  - [NY Fed's Williams: AI Spending Lifts Prices and Likely Means Higher Rates](https://news.google.com/rss/articles/CBMikAFBVV95cUxNUTdTVTRfaWpPNVFsNERZN3l0OU1ac0RZSDBQWGptOUJvWjBUbndiXzduQkRtNlNIbzFBcFA0RW5qYnRuUVRYUHEyZ0IyMzh6VTRpUU1FVW84aFdvajdGNFZYTV9LS3J6a2dIeXR1T3o2Sk1zM1hIcHozekNaWHhWQnUtQjdsd2MwLW1BOFpXNlg?oc=5) — Briefs Finance
 
-## 8. The Real Money Behind Nvidia CEO's $1 Salary
-**Score 34.5** · type: company_story · 6 outlets · newest 1.7h ago
-- **Hook:** Nvidia's CEO takes a headline one-dollar salary, but the real executive money story is far more complex.
-- **Why viewers care:** Executive compensation models show how elite wealth dodges traditional payroll taxes.
-- **Format:** both · evergreen: True
-- **Verify first:** Jensen Huang's baseline salary details; Social Security payroll tax cap rules; Reuters investigation on Nvidia export controls
-- ⚠️ **Care:** Avoid sensationalizing political comments mentioned in headlines.
-  - [Jensen Huang’s $1 Salary Means About 6 Cents For Social Security — But He Already Maxed Out The Payroll T](https://news.google.com/rss/articles/CBMigwJBVV95cUxQYkRKQVNzcnJYNlJjei00cUFBU20zdDRvdFlnZzNrNU53ZVljeUpkTE03QWtGMmJKX05ZLVZtZXd5bnBSbUJrYTdybzh5YmdGLVlyMFBFOUxqblBJRld2VzA5MDdYYVNUMTg1Nk9DZGtoYVhURGNhYVQtR2ZMVjBCb1E2SlY3eE5UaXliZWNtTkEycURHMFlySkJIRUU5cnZCVHJyQTMtekkwSXNvWVNUVHZCMmRpeWNUMm1UaUloQkU3bndRUVZGQTJLRTBhY3NjNkxXb1dONVJwVjFoaVZfN0xwT09ac2ZrSlUwTUc4QnQtTkQ0M0pGb25CeE5GTXdXZnBZ?oc=5) — Benzinga
-  - [Investigations deepen around Nvidia and Jensen Huang](https://news.google.com/rss/articles/CBMiogFBVV95cUxOU2llVFEzTzBjQ2VGVjBFbTFScmR1NjVfbFY1MHc3eHFEc3NMWHIySnZZVEUtb2xKc0p5UmRoYkFSbWpuVldIMHNRVFJhc2tlaHUzVDNfZ3p6MkprcDZ4MTI5V2JrTDhXSG9Ja211enlHd201SmFxemZvbHF5ZTVMNHpYTmlRVDZMQmR1dG1fWGhXWnFqU1NLcy11WENrV3haVWc?oc=5) — The Verge
-  - [At AI speed, Nvidia’s Jensen Huang finds exoneration](https://news.google.com/rss/articles/CBMiXkFVX3lxTFB2Y0s1UmN2WHBPVEYxUUNscWpLRXhoQ0RoMGFXUE1MOHFCUUxTT3AyNGtkTkRLZldZdFl2cW9kSDVzNWJKNlJhenFFLVl0a2UzelVmRzMydWJvSDFSaVE?oc=5) — 朝日新聞
-  - [John Fetterman Calls Jensen Huang a 'Very Horny Guy' Amid Nvidia Controversy](https://news.google.com/rss/articles/CBMilAFBVV95cUxPTWRXcG45RlFHVkVLUlcyeXlYb1RQTDdTbGZwb0pZMmxQY3k5ODNsRi1udzhpVVliQm1WWkpWSWJDQ0Fra2I3a0RnVkxESG1waWFuWW02T1dUOGlGR1hTS1FfU2wtellNZGFsSVA0bWFpaXVaTTBIb2s1b0hROWk5YjdsLWlNQk5jUFRibG9VODVrRmJw?oc=5) — RadarOnline
-
-## 9. Harley-Davidson's LiveWire Files Chapter 11
-**Score 34.3** · type: company_story · 5 outlets · newest 1.7h ago
-- **Hook:** Harley-Davidson's EV spin-off LiveWire just filed for bankruptcy protection amid low consumer demand.
-- **Why viewers care:** Corporate bankruptcies reveal which consumer trends are failing and put warranties or resale values at risk.
+## 8. The Fed Rate Battle and Gold Surges
+**Score 33.0** · type: markets · 6 outlets · newest 1.1h ago
+- **Hook:** A surprise Fed move and an Atlanta voting shakeup are rattling markets from Wall Street to gold.
+- **Why viewers care:** Unpredictable central bank moves sway savings account yields, loan rates, and precious metal values.
 - **Format:** short · evergreen: False
-- **Verify first:** Harley-Davidson LiveWire Chapter 11 filing; Optimum Chapter 11 filing details; Impact on existing EV vehicle owners and support
-  - [A 13-Year-Old North Carolina Construction Company Files for Chapter 7 Bankruptcy](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPa3ZoSVRadlJZeVZfcjFEeWV0Q0x1SXlkMnFLQllZU1hmVy0xMXNUdnFSYWJxeXQxM2ZvWVBYQ0ZONmozVU9YWUVkbFkyd1J1MW9OWnBfbmZkYmpUS2J6VkxPOTY3Wms4VWdBVDZha29Ya1ZpN05XcGxQSi1Ba3dmTmF6U0N5dUE2VHBSa19WYTBVMl9zaTZwMFRVVHpqdnlnTGh1ZWl0blFoR0k4RC1KU0FEZ2FuYUth?oc=5) — Whatnow
-  - [OG CS Company Files for Bankruptcy After Leaving the Scene](https://news.google.com/rss/articles/CBMimgFBVV95cUxPU2VMRmZyS0JsclR3TmNIc1hsR0NDM0s1V1EwdEEwQmhVOVQ4dzVnRi1XSUxpU3hkcG1Zb2N0ZXdKMXJNcmREMHAzTjl1bi10RTlWRmIwTGtKR1pHVDVEeERIbGJwcG9WWnlFS09ONTRYcmgxUTFEbkROdnprQnFDVVN4bmx4SjdHeGl4bmtFaGFMcFptNVB5Njln?oc=5) — Skin.Club Community
-  - [Optimum Files for Chapter 11, Wiping Out $17.9 Billion of Debt and Drahi's Control](https://news.google.com/rss/articles/CBMidkFVX3lxTFBkcVRGVm5NajBDTHI0VkpFa1RySVhtcTFoMEF0RndSRXQ2blFjWTVxbXV4M3JoTWQtbVpGU0dpSHhab2xYNHk1Nlo5YmRjQzJtdm9VVkhCcTZlSThuazJaSlp5bVJKalVraUtIWk4wOVowRURmTGc?oc=5) — BigGo Finance
-  - [Harley-Davidson’s LiveWire Files for US Chapter 11 Bankruptcy](https://news.google.com/rss/articles/CBMirgFBVV95cUxNR1ZyczJLemdNaVV2M0RYN0t4RVhQNGs0ajhRMF95ZUlqMGhncExqNGNUWlVtTk1teDdSejlvcHNlODVpMTBacmhuOEFPS1M0QWVFSmI3eXZEVGVCcHdvSHhIMEF6VkdBY19JRVJIM3Vud2RsS0tYZmppbUNrbm9DOFJycXpWQ29ITlROclV5bnFkbmlpNHhrdjZ2bkpEbTlvMmJkV25zNmY5RU53Wmc?oc=5) — autoX
+- **Verify first:** Reasoning behind Atlanta Fed potentially losing its FOMC voting rotation seat; Outcome and vote split of the latest FOMC interest rate decision; Spot gold price movements following recent US jobs data
+- ⚠️ **Care:** Disentangle local Indian gold price dynamics from global Fed decisions without sensationalizing.
+  - [Federal Reserve lifts key interest rate, signals more hikes to come](https://news.google.com/rss/articles/CBMi8AFBVV95cUxOcVdObXZ6Q3poTzVka3l6VU1tNm05X2ttQXNtTjQtVDJtLWlJRVc3dERrdDVvUTlhM0lOWkJPYjlrZjNWUFBjTk1jbTBFV2kwNUM4RlRVb2VXeE9MRmtCUVBZYnI0c25QMVhIUlREb1ItUVZIeXZvMW96ZWhRWDlTU0ZNa001R1ZPWkFpbmw1aEYzZVBxZWhVLUtjRHV2X0tENG5CMm1oV1pJV1dqWlhScFRlakRnZHY1Tjh0eklvdUVKeHV6d185ODZDdVFJeEt2b2UwQWU1aHhCWURwdnJ0UHVVNjctS09TT0RhaHpRUEk?oc=5) — Eagle-Tribune
+  - [How US Federal Reserve Interest Rate Decisions Affect Gold Prices in Tamil Nadu](https://news.google.com/rss/articles/CBMiekFVX3lxTE9OSGIxWG5ZaThicnJrTGVfVWNJdFpEWUdlVHY1Y29RX2djcFV5dG1aUlB2NUtWYUdoWm5PNXY1UDVvbVN6VHdybTdyTGh3ME5JNG5YSmdiMGhqU0xYNEJsV2hCU3UxVUpUU2I3WmZZNVJ5b3JDMHNDaFdR?oc=5) — LiveChennai
+  - [Federal Reserve raises interest rates in unanimous decision](https://news.google.com/rss/articles/CBMipgFBVV95cUxOOVZCRUZtaHhJR1hGVGFYaFQ2UmtYNUtPY1hvVUVHZU1wUXdtRU9MZlVQNjh3X0xScVlQdlJpR0l1Q2RuendIWjZhSXdCM1VGTUFLdDd4VGZzU0k2VUhQd3hvTUtSbTNUbDZmSWoxZlFhZ29sZG5kbWw0RFkzTVRZNUtIV2hRbXV3cmdJcXhaWU8yUm5WZnJyMTZ1NFZlMkJsdlVkeTB3?oc=5) — Daily Mail
+  - [The stronger the "Santa Claus rally" in U.S. stocks, the more likely the Federal Reserve is to raise rates in January? Goldman Sachs warns: four major pillars supporting the market surge will withdraw simultaneously in early January.](https://news.google.com/rss/articles/CBMimgFBVV95cUxPMHpYaGZ2YzhwcUpRVlRmV0w4VjZTcnZ6SHZ0WVpnd1lPbE50aTdXZlNSeGNzYnI2WXlWME1XMVVpWllIbEJyMVZIcU9sM2JuYkhNV1k1OHIwT2RnNnJ6NGg1ME9zbmpQSzhlLWdzLUt2aEo2M0xVa044NzFMRzh4X3JDSWlyQmVYT1RqZS0tbUtYV1pLWGl2eGRB?oc=5) — 富途牛牛
 
-## 10. Fed's Williams Warns Demand Drives Higher Rates
-**Score 34.2** · type: markets · 8 outlets · newest 1.1h ago
-- **Hook:** New York Fed President John Williams warns demand-driven inflation requires tighter monetary policy.
-- **Why viewers care:** Tighter policy keeps borrowing costs high for consumers trying to finance homes and cars.
+## 9. Warren Buffett's $160B Inheritance Secret
+**Score 31.4** · type: billionaire · 7 outlets · newest 0.4h ago
+- **Hook:** Warren Buffett rewrote his will with a strict condition on how his fortune can be spent.
+- **Why viewers care:** Buffett’s estate planning highlights the core principles everyday families need to protect generational wealth.
+- **Format:** long 12-18 min · evergreen: True
+- **Verify first:** Public terms of Warren Buffett's will and family charitable foundation guidelines; Verification of the reported $100M bequest to his wife and its specific conditions; Accuracy of the phrase 'the late Warren Buffett' in headlines against real-time living status
+- ⚠️ **Care:** Verify Warren Buffett's status; never declare a living public figure deceased based on aggregator misprints.
+  - [If a Stock Market Crash Is Coming, This Is What the Late Warren Buffett Would Do Right Now](https://news.google.com/rss/articles/CBMitgFBVV95cUxQck1CV2NWVklsZ0xzVUx0NlVMX1QyVVRMdVZ4ajN5VWZ5TGZXaEZPUDhqQWF3X1M0cG9tZ3FhcHB1ZEZlNFVZZ3MzdUxkcXNoVGFjdUhJM1dTb29SQ01iOXJGUXI0LXVCaGV3RzFZTVF3akwyRmpjaU53cHJQVzdWSkdkWUF2bEJKeDRMVEJ1UU02aHBDNXU3WlNyWktKZUJ4OXpYYWFlT1B5eHE0ZHNmNk5ZNkZQZw?oc=5) — The Motley Fool
+  - [Weekend Reading – Warren Buffett Estate and Inheritances](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNUzdyYVg5LXlwelFxV180U01nSk9jU0FsVXV6TGFaN1RjemVOUmVfRk55YkpscDVNZWl1Z1JjcURwN19MU041ZEJSd3hvbkN4OXZJbHlHWHEyTkZYLWtUbnF6VVZxMk9PYkRmRVBUTkQtV1pFN0VFUERHM0lYWmQ4SVgyeUNiTm1UQ01v?oc=5) — My Own Advisor
+  - [From Warren Buffett’s $160 billion to Mark Zuckerberg’s 99% pledge: The rich parents rewriting inheritance](https://news.google.com/rss/articles/CBMikAFBVV95cUxNeGZubTM2Mjd2UF9DUjRWOEVyMm1saWVPNlZLTVBjU0tmX2QyWmIwR093TGJISThPaE85c0V0S3FRLWxfbW54N3VkRGw3cVpBbDBFdjh6Ti1JSW90dW1HSUxMNDV2MV9HQ1o3MHNhSE5DcC10ZjFXNzlqY1AwdWE5SVFkQktJeDV6RFA4NWpxa1E?oc=5) — Fortune
+  - [The one move Warren Buffett believed could turn a crash into a fortune](https://news.google.com/rss/articles/CBMioAFBVV95cUxNemNXczRPUXdjdnZuYVdIbk9qM2JkNk90dV9yMWRNZmEtUWpReGxjcXE1cUQtdVJjdmpfUWN1Nk0xUmdhbFhxVzJEWGtkVkxyNXk3TERadGZzdjZBamtMN1BmWm5Pek5iVE1GTmFuQ2xSTnBISUxtSTIzQ1huS3YwOVBkSzdaUHlnQnBHWmdsZzZTX3otX1l0OWxuUHF2cmZp?oc=5) — Daily Mail
+
+## 10. Inside the $1B School AI Lawsuit
+**Score 31.0** · type: billionaire · 5 outlets · newest 1.8h ago
+- **Hook:** After a historic billion-dollar FTC penalty, parents are filing private lawsuits against Google.
+- **Why viewers care:** It opens the door for parents to challenge how tech companies scrape their children's classroom data.
 - **Format:** short · evergreen: False
-- **Verify first:** John Williams CNBC interview transcript; Specific economic metrics cited for demand inflation; Fed meeting schedule and rate expectations
-  - [Fed's Williams: Higher rates implied by current outlook](https://news.google.com/rss/articles/CBMivAFBVV95cUxOY3NTTE41azNwcmViRF9KZkhrNFY3OHJBM0I0T09xc05aV091VUJ4NlQyelU5Ti1vYUplaTl1SGstSHZkM21qUk1iTk1kbGVOQXZfRnFVWDVlZ3RhTkJrci1kQmRQQ1MzQ21qbHJsWkl6QkVnNjZiQk5md0RKSzlJVm5oWGdSblZtdDFvdDBBQmtvZjhqNTJnUUFNMlNEamp1VjlvSkZuMGV5VDdYUmdmZ2FLeng3cl9wMkNSTQ?oc=5) — www.tmgm.com
-  - [Fed's Williams: Current outlook points to higher rates](https://news.google.com/rss/articles/CBMivwFBVV95cUxQSHJ4WllBWjdNdTZfOXA5VUYtc1kyeHZQWWJhdEwyOUtVREZNaXl3Y1hqeUFBVTBZQVVQX281QnktdUpDUDNETklQMkFXRGtmVlR3QVN0X0RoY1Y5ZERWd0pseUQ2dmp4aEhqSWZDOXhqbF80WngtWXFNWk4xc3Q2NDBGRlU1NlVOc3U0UnFFU0dWUzZTODhxYUhmM1I4T3ZQSGxpT1hUZUxKMDA3MDdnR2U2RE1JekFKUkhZT04zWQ?oc=5) — www.tmgm.com
-  - [Fed's Williams says demand-driven inflation calls for tighter monetary policy - CNBC](https://news.google.com/rss/articles/CBMiygFBVV95cUxPMUVwSFRCbFF1T3dtZlliZG5IbFVQODl5YkIyOHQzV3pmbVFDb0IyUVBzTVlCeVRPZks4VXh1QmpLeV9TOW5MV1ZXZ2ZPOGhPbnVOaXZWQ09SWTZQaVpjQk12b0pCd3h4NzU3bmNnaGVSTllNQ3dqQmxXRGVtWVNzbEc4dEN0TEZHd1VaMXhLWHpYLTBiZzRJejdac1pYd2EtaDlXNmpKb19aTWd3Q2l5d3lTd0I2bl9USmprSXVQMzR1cFNHcnNPTi1R?oc=5) — Reuters
-  - [Fed's Williams: Current outlook does imply higher rates](https://news.google.com/rss/articles/CBMinAFBVV95cUxOZlg1OUFRLU1Xd2lLUnY4UDZJQXBVMGVSX0VnVEFpamtxRUdHVzBvb1h1LWxQdjIzanhzdG5Vd1dtYk1QY0hSWlhjVFZuOEpSdU96WVlNSXBsN04xbEd4Q1ZTSXNVdUg5Zng5dGxKN0cyeDVUS3Z5UFRweW9yU3lBMmpZZnBxZDJaZThIMGJoN2hNSnphSFFWOTFCWlY?oc=5) — FXStreet
+- **Verify first:** Details of the Minnesota parent lawsuit filed following the FTC settlement; Distinction between federal regulatory fines and ongoing private civil litigation; Google's official public statement regarding the school search and Gemini controls
+- ⚠️ **Care:** Maintain neutral coverage of ongoing civil litigation without declaring liability beforehand.
+  - [Tech Giant Backs Down, Will Let Schools Shut Off AI In Search Under $1 Billion Settlement](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNcmZuMTl1cTVDWllOdEJoZE1fUHRIbFlvUmJsS3BpV3BaWHc0eUtMVXY0LVhWRnFlSjJteFlNeGhHMVZWRUhqR19rbUFYNGpVY3p3cUtXdC1GQW9tQk0wVjc2SzJ5Y0Fjb3d5aTVrR0dwdmEzYnBDYWNkZkc4Mjd6LTNXbWE5eXFNb1Z0ZGRwNTJ3TmcxY2RlVmtSWVc0WXc4Q1A5ZVg2Yk93a2lSb0hWV1J6VTYwV0JvdFg4QVhhTGN1MU9wd1JqR0NOOXFyS0NKcnpB?oc=5) — The Daily Caller
+  - [Google’s $1 Billion AI Settlement Exposes Bigger Fight Over Student Safety](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPRnRGZkhVdXpiNzNNRmlSd1Y5YzZodFdDOU1GZHQ5dTVySEdXYW5FWVNGTE1zX19LWDFGQUhJWFUtWUszblZ6X2NwMl9QUzRFX1BuQm8xeE1oVFdoWHZFbHNIRHEtU1lTRnJ3aC1qV0hEbURMV2REbmFMMFdMTXhHUXN3S1dEeWMxczdXWjdkVWNUUWVlM0pocjYyWXBwVXpyMF9SQ1otZjBSZw?oc=5) — Newsweek
+  - [Google Agrees to $1 Billion FTC Settlement Over AI Features for Children](https://news.google.com/rss/articles/CBMilwFBVV95cUxNMl9mSUUxYXBfQ2JOY3pPS3BsS2JXU3VkcThuM1BveEJoWDl2bF9pUEpUX0dHR2l5dTYtLTR1V2dKVlh2c2I1X2tHR3ZKQ3BucFU5cFBDRl9pR1hfY1hweC1mYlBlTm1jckJWUVNmQWhkZlk5cWdsckhYV2U1QklPN3pBaW80dmJvM2JjOXgwd3VSSENCVDdz0gGcAUFVX3lxTFBnT2p3LThXUzlvZjlMNXNsOHZ3M2s0aVZQeTJlYmpZTTgwMjFiR0VZQ1kwWlNkVUkwRHVnXzVpUTMyT0xyWUxNV1BCYjUtNVZwTWMwQlh4Nl8zZEVPNi1UZV9xSHdFMklCazR3d3BMdDktcEhtMXlrVkNab3VFT0xNbUhoTDRUZmZYLTFWUGd1ZkVYV3VsaExUNms1YQ?oc=5) — Dhaka Tribune
+  - [Google Lets Schools Turn Off AI in Search After FTC Deal](https://news.google.com/rss/articles/CBMigwFBVV95cUxOQUIxdUpaemZqQlZJRFdhbjBnWTd2YUcxaEFyakprZ0k1NzF4S2JzYU5Oa0xmRXhjOFVka29vZ0VLd1VFbmwyMFM1RExSc1pIR2VldkFyX0FWOXMtSS0ta1IyTEZId0dETVA0QkRmLUgzMWh5cDRLakxPVUtiXzhMTklIYw?oc=5) — St. Louis Riverfront Times
 
-## 11. Wall Street Weighs Odds of Another Fed Rate Hike
-**Score 33.0** · type: markets · 7 outlets · newest 0.7h ago
-- **Hook:** Prediction markets put high odds on another rate hike despite political pressure on the central bank.
-- **Why viewers care:** Shifting Fed decisions dictate whether your high-yield savings accounts pay more or your debts get pricier.
-- **Format:** long 12-18 min · evergreen: False
-- **Verify first:** Polymarket January rate hike odds; Berkshire Hathaway cash position impact; Fed rate hike history referenced
-- ⚠️ **Care:** Maintain strict political neutrality when reporting on Fed and executive branch tension.
-  - [The Fed Just Defied President Trump With Its 2nd Rate Hike of 2026. History Says This Is What Comes Next for Stocks.](https://news.google.com/rss/articles/CBMi7gFBVV95cUxPd0hGQmM0OWtLelpFX0FUNEFRVml6alYzdzNEb3RFRXNCR2x0N1lheGpLTHFqbmt5X2ZybmtWTlhIbmpZZ1U0LXdoRVN5QWQ3WEJJdXRkX212YjBkanBNUUE0UTJGb1JITXQ1Q3hrNVRkbi04U1FTaHBQanhXMzB3bDh0eFEwdjRkVFJZUzNvN25tU241OE5fTnM5amZZeHpza2Q5a3g1WjBGeTh6SWxnX1VjS0loeVFWd010UzVEc2JNU2wwVWVOMW9SaVd5VjFrWWVZTXZyOTIzNHdkZll2aHl4OXpJWFRSUzRrSXh3?oc=5) — The Motley Fool
-  - [Gold News: Fed Rate Hike Outlook and Strong Dollar Pressure Gold Prices](https://news.google.com/rss/articles/CBMivgFBVV95cUxQWXNxelViS002T0FRczg2NWV4cXFQVF9qcjl0cVVFUTcwVFZreWJuc1lad0M1UzRWOURwYkRBM1dzQTJOdW96c1IwbVdQVmtuS0hIRllwZnFiZ20talpBNExnbTVzSVkxajZkY0o3MTJGVGYwMGZycDNKYTZhM1B3MWFvSjZMdERUYmQ2MHJUdE1Tb2QySEhPMWxHUGZOZE82X3dsYnhNd1EzaUFhOGlDNkJLeEZuMXJwMGVqcDV3?oc=5) — FXEmpire
-  - [Berkshire (BRK.B) Could Be 2027’s Biggest Rate Hike Winner](https://news.google.com/rss/articles/CBMi2wFBVV95cUxOa0hVSlRPZGxkZFllc3gybzdxTGVVVGRENlA2eG5MdnN0dVhUa2oxb2t1dTJmSHE5dllJU2JaY1ZvN3FMRGZBeTNxYmY0SmFzVTdxejhWUm9kLUhnZGZvR2ZJQWhKYWVCUkI1NTNLcGlrdXc2ZzczRTB0QmxsSmtZelRfWHpQVG9mRGIwNGEtdkRSOE13aFBpajRma3l3cy1lM3N6QWJPQ2ZULTZqWThOalJqV0J3WmV6WGlPcW1IWU9EY2xFUnBVQjdwbThOVHdZbVQwckY1d0VxZ0k?oc=5) — The Globe and Mail
-  - [Stock Market Investors Just Got Bad News About President Trump's Economy Ahead of 2027](https://news.google.com/rss/articles/CBMi-AFBVV95cUxOanljcHZ2UTNnWVNBQ0dWamlDMXZzd0JCcDFURFZqWVNNb0djblk3bGs3WG9GcnJGWi1LdXZnakNNTUtyd3pqMWsyUF9walcxVEczY2p1ckZnOTBjdU84aGxZMkZTT0tpazVzZGtaamRKX1VITDIyWmZodEg4cHhYY1FPX29tSTRYNVNwRno5YUxoMW9WeDhUU2dUTC1yX3lpZi13YnpwSGJOdm80Z0NGc2xGYm1Mb3hFa2ctR2gwRVluR1pBQmNWU0tOUWpTLWRmenFUMmlPLTE5UzV5d0hPa3plTlZMVGlrLWRBeURaaU9EZmI4ZEN3aA?oc=5) — The Globe and Mail
+## 11. The 2027 Borrowing Rate Squeeze
+**Score 30.1** · type: markets · 3 outlets · newest 1.4h ago
+- **Hook:** Thinking about a home equity line next year? The Fed's latest path might cost you thousands.
+- **Why viewers care:** Variable HELOC rates directly adjust with Fed rate moves, causing monthly payments to spike abruptly.
+- **Format:** short · evergreen: False
+- **Verify first:** Average national HELOC and home equity loan benchmark rates in late 2026; Federal Reserve dot plot or rate projections leading into 2027; Current gold prices per sovereign in Chennai to evaluate headline claims
+- ⚠️ **Care:** Do not provide personal borrowing advice or loan suitability recommendations.
+  - [HELOC Rates Forecast 2027: What the Fed’s Path Means for Borrowers](https://news.google.com/rss/articles/CBMilgFBVV95cUxQaFRQbkRmanZhZ0t4S1d1S3l1TFJqbnFKN3AyRGFYcFl0ZzJRX2gzbE9CTndBdG1aQ1RVbVM1ZjM1TW51c05HTy1wQ19vUkxnWHBuVjZfOEpqekhNOTRUR01CTHRmT2ZNUXJVVnRyN0JJNklFZ3NjSElWMDZ2Y2hReWp5OHh6Y2MybFRoN2lKV3RaOXQ3bHc?oc=5) — Norada Real Estate Investments
+  - [Gold Price Forecast: Will 22-Carat Gold Fall to â‚¹90,000 Per Sovereign? US Interest Rates and China's Buying Strategy Under Focus,Gold Rate Today Chennai, Gold Price Forecast 2026, 22 Carat Gold Rate, Gold Price Fall, Gold Rate Prediction, Gold Price 9](https://news.google.com/rss/articles/CBMicEFVX3lxTE95a05XV3o1ZVZHaFZ3REZJaUZySXl2WGhVUVFyVC1TcmVwSzI5LXQ2Tm5kY05JSHl0QlRDTnd5WWZrOHhCUFZLUWoxVDVKNVVtaXBscHFBX0czdXQ1OGo0YlhLUjItRVF3NC1FX0Y4N04?oc=5) — LiveChennai
+  - [Home Equity Loan and Heloc Rates Friday, Dec. 18, 2026](https://news.google.com/rss/articles/CBMiowFBVV95cUxOM3IzYUV0YjBtTlhGcEVtZVJUenloV01zeGFCNmR5dnZTd1ZjSHVlU25Jd3RRWXJKRzZfeHFlZDBrT1FWOThKM2FNdTF1dHNmb0VYamFiaG1HUllFZmJmanZ4UG5fbWNnYUlWSmVscDlPX2J2VHBXenJmUVR4dG1HdmtjUWJITzRpNHczaDJXbFNEc2hXbGVfTVBON0ZTVWl0RjVV?oc=5) — JournalArta
+  - [US Fed Raises Interest Rates: What It Means for Gold Prices and Global Markets](https://news.google.com/rss/articles/CBMie0FVX3lxTE14M1dLWlpEYV8zMEF1ZlRNaTVtbW5oOEFERUZvMmxUbXBHbkZKZnRxV3B5MzZjQVRqRVBBX1RFMkpWWGlPRjdqUjhqS3pnR3F1OU5URHc3ZUxsTVJZT01uRGRDdzR3NnJYWHJIbEVma3BXRHBnLUxnVURQcw?oc=5) — LiveChennai
 
-## 12. SpaceX Faces IPO Risks as Russia Targets Starlink
-**Score 29.5** · type: billionaire · 4 outlets · newest 2.9h ago
-- **Hook:** As SpaceX prepares Starship for key tests, European sanctions target Russia's competing satellite program.
-- **Why viewers care:** Geopolitical satellite tech races influence commercial launch costs and global internet infrastructure.
+## 12. Inside Diagonal Therapeutics' $100M IPO
+**Score 29.3** · type: company_story · 6 outlets · newest 0.5h ago
+- **Hook:** A clinical-stage biotech just filed a hundred-million-dollar Nasdaq IPO to treat rare vascular diseases.
+- **Why viewers care:** It signals whether risky early-stage biotech investments and public health IPOs are recovering.
 - **Format:** skip · evergreen: False
-- **Verify first:** EU sanction extensions on Russian satellite communications; SpaceX Starship Florida arrival details; SpaceX IPO market chatter context
-- ⚠️ **Care:** Ignore non-financial family news; keep focus purely on commercial launch and sanction details.
-  - [Elon Musk's mother has defended the billionaire from a mean social media user](https://news.google.com/rss/articles/CBMinAFBVV95cUxQMWxvcVlsUDVMQVZJWnV6RjI0bHc0WkYxdVloeXhOejRFcHdLV0NCbjhRRGE2ZDZRSm01ZVFqSk9ERlRVZXJDa2dvRzFPNzB5NnJpclVGSFJ2eTRzbXUtcUxabDNuSkdhdnRSN3lGelZDMElYcWN2cGRkc0hFcXV6aHJMNldnT0dpRHZDQXlXUDNJSW5RZnJoSzNyWks?oc=5) — Yahoo
-  - [Elon Musk's mother explains why she sleeps in his garage and defends billionaire from 'mean' X post](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQeENVQkpLYVM3Tll4M0JZU29OSTU4Mnh1bWRQblVFaUFDTGU3d1U0OUMydzdEYnBpVW11SW92U0UzVWNrTWp3STlIZDVwOEZQbE9FdEpDU0UzWDZkN2FNWmlWSkg5dG5UamJSczVqaFlWQWVJWDRPNUIteTdmLW5YaWNiLWVsbjdOUVpxMlFRdnI1b2tmbVQ0bTJ6VHNpVDdJWXAxWHl6R0k4MU5sNWpfYzRNRkZfY0ZvQ0hSWG5aa2s?oc=5) — Female First
-  - [Europe Has Extended Sanctions On Moscow Until 2029. Russia's Answer To Elon Musk's Starlink Is Now A Target.](https://news.google.com/rss/articles/CBMijAFBVV95cUxPMmVNQWdwZU4wQ2dTRnFXaHZmb2JrLUdjUEhCc3M4MG9TNVZMeFJ5a0RCWloxRmZ3X2U5TmpSRFpkNWx0YklJUHNIb0lRZ1V0ZEJQc1F0c21sWXJOQ2RKcy1lVElnTWNxdmpzMGd2SVNQay1Qa25PaktYWlpZdHpHQXdkallNNWM5QVBGXw?oc=5) — International Business Times
-  - [SpaceX Stock Faces Top IPO Risk As Elon Musk's First Florida Starship Booster Arrives](https://news.google.com/rss/articles/CBMickFVX3lxTE5zc1BUUFpPTXpybFdSTDl6czhhc0VCb1lJQm9HVkR6Tk95YUMtb2lXeHNBYVFfem5qNENxLVpOQWVMdG1oeDMtQW55NG1PY2VhNG1pMlpqeTlGQ0g2ZE9CTVo0T3dLdjFqZlVkWEV5SWIwQQ?oc=5) — BeInCrypto
+- **Verify first:** Diagonal Therapeutics Form S-1 registration statement filed with the SEC; Proposed Nasdaq ticker symbol DIAG and target raise amount of $100 million; Lead pipeline drug candidates and clinical trial phase completion data
+- ⚠️ **Care:** Niche biotech IPO with minimal direct relevance to household finances; high risk of market promotional framing.
+  - [IPO Databook: Diagonal Therapeutics (DIAG US) - Dec 2026](https://news.google.com/rss/articles/CBMiugFBVV95cUxNZksxRFdldTlTM1BTUVdacWJESUlhemJ4SjlzZ1FqdXVWRC1wd29YQ2tYMFRYeEh0Z2lQNEtvQ3NHclFiOGROdFdUazdZVUZOX295OWd5UFVDdkNObFN4WktGWjU1SFFvV3JGczJ5YlpoU0J5ZU5ic0tKZmNBRE9OeUJhZTRoZUsxWmNMN2s2eFpiQUU4RTVUUHpiNjRLMUl5bGR4V2pES0ZOUDlJb2FTVmw5ZzY3SkxnVVE?oc=5) — Smartkarma
+  - [IPO Databook: ELT Design Holdings (US) - Dec 2026](https://news.google.com/rss/articles/CBMisAFBVV95cUxPX2FaYlozWlByYWt4elRYMjBWYlQySi1xUFRPV1liWFVNclgwU0NIZC1FYVVXTmktcnl6UWljSG1UOWlZeU16cFB1OVhGX1IwQm9nRlJMbC1TX3V2VWEzOFpxS1ZyRlIzS0dVZk5PMTJFSVBFbG4zaWR0OTBoMnEzLVVlYUhXcENfVXI0MTc5SDhsaFpDMjY5d2tSdEd4M0phRzh2OTVnM3FlZzlpUk82Rw?oc=5) — Smartkarma
+  - [Diagonal Therapeutics Files for IPO](https://news.google.com/rss/articles/CBMinwFBVV95cUxQcjNhbXhhWldHN0xZcWZRNWxLMkRZSWVkQkx4UlR4RnJmd1AzQkQwcnFkN0dHN2hobDJjZjVKWHJNSkd0LWVoTWxKWWdCQjVlWkRRM1BQaFZKZnNUaDNrTHdkc3BkUmVOT0pNTXJ5U0ZWVHZmWkRtTTRQX051Q2dEN1loQVhFMldQQS1xellTUXk1V1RDZGpEQzk2UGpvSWM?oc=5) — TradingView
+  - [Diagonal Therapeutics files for US IPO, adding to wave of biotech listings](https://news.google.com/rss/articles/CBMitwFBVV95cUxPNHRSdUh1MGFTTUtBY2w1OWlWUnVyYm9kLUR3dm5vNW1JekprUFZ4bE1CUzF6RUJjVHY4RlM4QmQ5MUx5aURtMXM1cnVHTHJlSllrYXh4TlBwUTRSaEltQ0hiVlhzSEJhMjIyNXhVUW0ySm9UUnplcG5NcW5hQWV1NGlXOTR6VkZoNjZ1YWdRTjVOelF4Y1lwVEZMMEZEQkF4NlplY0tKX29uOVhjRW5XWHFRamcyblk?oc=5) — Reuters
 
 ## Google Trends US right now
-nice vs toulouse (200+), fy 2026 ndaa draft registration (500+), nvidia share price outlook 2031 (500+), katie holmes (200+), iphone settlement (1000+), dave bautista (200+), shaq (200+), tormenta (2000+), kasımpaşa vs fenerbahçe (1000+), daniel radcliffe (500+)
+tennessee football schedule (500+), knoxville tn weather (200+), landman season 3 cast changes (2000+), xbox game pass games (200+), pittsburgh steelers big money deal (200+), virat kohli (1000+), al qadsiah vs al-ahli (1000+), galatasaray - alanyaspor (500+), ro khanna (200+), kirk ferentz (1000+)
