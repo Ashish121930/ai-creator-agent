@@ -1,0 +1,22 @@
+name: Archive Fetch (public-domain photos)
+on:
+  workflow_dispatch:
+    inputs:
+      cats: { description: "Commons categories, | separated", default: "" }
+      q: { description: "Commons searches, | separated", default: "" }
+      loc: { description: "Library of Congress searches, | separated", default: "" }
+      per: { default: "8" }
+permissions: { contents: read }
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with: { persist-credentials: false }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install -q requests
+      - run: python -u -m lex_tools.archive_fetch --cats "${{ inputs.cats }}" --q "${{ inputs.q }}" --loc "${{ inputs.loc }}" --per "${{ inputs.per }}" --out archive
+      - uses: actions/upload-artifact@v4
+        with: { name: archive, path: archive/, retention-days: 3 }
