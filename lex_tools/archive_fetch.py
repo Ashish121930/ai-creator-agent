@@ -47,10 +47,14 @@ if __name__ == "__main__":
     ap.add_argument("--out", default="archive"); ap.add_argument("--per", type=int, default=8); a = ap.parse_args()
     os.makedirs(a.out, exist_ok=True); items = []
     titles = []
-    for c in [x for x in a.cats.split("|") if x.strip()]: titles += commons_titles_cat(c.strip(), 60); time.sleep(1)
-    for q in [x for x in a.q.split("|") if x.strip()]: titles += commons_titles_q(q.strip(), a.per); time.sleep(1)
+    try:
+        for c in [x for x in a.cats.split("|") if x.strip()]: titles += commons_titles_cat(c.strip(), 60); time.sleep(2)
+        for q in [x for x in a.q.split("|") if x.strip()]: titles += commons_titles_q(q.strip(), a.per); time.sleep(2)
+    except Exception as e: print("commons search fail", e)
     titles = list(dict.fromkeys(titles))
-    for it in commons_info(titles):
+    try: info = commons_info(titles)
+    except Exception as e: print("commons fail", e); info = []
+    for it in info:
         if OK.search(it["license"] or ""): items.append(it)
         else: print("skip license:", it["license"], it["title"])
     for q in [x for x in a.loc.split("|") if x.strip()]:
