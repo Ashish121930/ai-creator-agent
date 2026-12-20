@@ -1,0 +1,21 @@
+name: New-Channel Outliers
+on:
+  workflow_dispatch:
+    inputs:
+      days: { default: "120" }
+      nq: { default: "38" }
+permissions: { contents: read }
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install -q requests
+      - env: { YOUTUBE_API_KEY: "${{ secrets.YOUTUBE_API_KEY }}" }
+        run: python -m lex_tools.new_outliers --out newout --days ${{ inputs.days }} --nq ${{ inputs.nq }}
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: newout, path: newout/ }
