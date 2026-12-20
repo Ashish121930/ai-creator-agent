@@ -1,0 +1,48 @@
+name: B3D Render (bpy 5.3 + shapely, parallel)
+on:
+  workflow_dispatch:
+    inputs:
+      script: { description: "blender/<file>.py", default: "blender/coupler3d.py" }
+      total: { description: "total frames", default: "216" }
+      samples: { default: "20" }
+      res: { default: "1920x1080" }
+      parts: { description: "parallel jobs (max 20)", default: "18" }
+permissions: { contents: read }
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs: { parts: "${{ steps.p.outputs.parts }}" }
+    steps:
+      - id: p
+        run: echo "parts=$(python3 -c "print(list(range(int('${{ inputs.parts }}'))))")" >> $GITHUB_OUTPUT
+  render:
+    needs: plan
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    strategy: { fail-fast: false, matrix: { part: "${{ fromJSON(needs.plan.outputs.parts) }}" } }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.13" }
+      - run: sudo apt-get -qq update && sudo apt-get -qq install -y libxi6 libxxf86vm1 libxfixes3 libxrender1 libgl1 libegl1 libxkbcommon0 libsm6 libx11-6 libxext6 >/dev/null
+      - run: pip install -q bpy==5.3.1 shapely 2>&1 | tail -2
+      - name: Render part
+        run: |
+          N=${{ inputs.total }}; K=${{ inputs.parts }}; P=${{ matrix.part }}; per=$(( (N + K - 1) / K )); s=$(( P * per + 1 )); e=$(( s + per - 1 )); [ $e -gt $N ] && e=$N
+          mkdir -p out; [ $s -le $N ] && python ${{ inputs.script }} -- $s $e $PWD/out ${{ inputs.samples }} ${{ inputs.res }} 2>&1 | grep -E "rendered|Error|Traceback|line" | tail -20; ls out | head
+      - uses: actions/upload-artifact@v4
+        with: { name: "part-${{ matrix.part }}", path: out/ }
+  assemble:
+    needs: render
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/download-artifact@v4
+        with: { path: parts, pattern: "part-*", merge-multiple: true }
+      - run: |
+          sudo apt-get -qq install -y ffmpeg >/dev/null
+          ffmpeg -y -loglevel error -framerate 24 -i parts/f_%04d.png -c:v libx264 -preset slow -crf 16 -pix_fmt yuv420p render.mp4 && ls -la render.mp4
+          mkdir -p lab && cp parts/labels_*.json lab/ 2>/dev/null || true
+      - uses: actions/upload-artifact@v4
+        with: { name: video, path: "render.mp4" }
+      - uses: actions/upload-artifact@v4
+        with: { name: labels, path: lab/ }
