@@ -1,114 +1,108 @@
 # 🔍 Competitor deep-dive — 2026-12-21
 
 ## 🧭 Master playbook (all channels)
-**1) The Winning Formula: The Noir Hypothetical**
-Merge TOI’s "What If" agency with a gritty detective procedural. Frame every financial crime as a personal choice: *“What if you found $100M in a deleted account?”* Use Lex (the Lynx) to bridge the gap between the viewer’s curiosity and the criminal’s downfall.
+**THE DETECTIVE LEX MASTER PLAYBOOK**
 
-**2) Hook Template (0:00–0:30)**
-*   **Visual:** Close-up of a smoking gun or a digital bank balance ticking up.
-*   **Lex:** “Case File #402. You’re broke, then suddenly, you’re the richest ghost in London.”
-*   **Question:** “What if you had 24 hours to spend a stolen billion?”
+**1. THE WINNING FORMULA**
+**"The Corporate Autopsy."** Treat every business failure or market shift as a crime scene. Lex doesn’t just narrate; he audits "financial corpses" to find the "smoking gun" (the specific strategic error).
 
-**3) Script Beat Sheet (14–18 min)**
-*   **0:00–1:30:** The Hook/The Moral Choice.
-*   **1:30–4:00:** The Origin (The "Gift" or the Breach).
-*   **4:00–8:00:** The High Life (Mundane utility vs. extreme luxury).
-*   **8:00–12:00:** The Paranoia (The investigation begins; Lex points out the "sloppy" mistakes).
-*   **12:00–16:00:** The Noose Tightens (The chase/legal escalation).
-*   **16:00–18:00:** The Verdict (The final irony/Lex’s closing thought).
+**2. HOOK TEMPLATE (0-30s)**
+**The "Body on the Pavement" Hook:** Establish a brand’s peak dominance, then pivot to the sudden "death." 
+*Example:* **"They owned the market, then they pulled the trigger on themselves."**
 
-**4) Title + Thumbnail Rules**
-*   **Titles:** Use "The [Amount] [Noun]" or "What If" questions. *Example: The $500,000,000 Hard Drive.*
-*   **Thumbnails:** High-contrast Noir (Yellow/Black or Blue/Magenta). Show Lex’s paw holding a piece of evidence (a gold bar, a bloody ledger).
+**3. BEAT SHEET (14-18 MIN)**
+*   **0:00-2:00: The Crime Scene.** The mystery/downfall.
+*   **2:00-5:00: The File.** Origin story and "Golden Era" rise.
+*   **5:00-9:00: The Motive.** Market shifts and hidden "brand poison."
+*   **9:00-13:00: The Smoking Gun.** The specific bad decision/betrayal.
+*   **13:00-16:00: The Interrogation.** Analyzing what-if scenarios and rival "combatants."
+*   **16:00-18:00: The Verdict.** The final legacy and Lex’s closing thoughts.
 
-**5) Visuals/Motion Rules**
-*   **Comic-Noir:** 2.5D parallax on comic panels.
-*   **Stat Overlays:** Constant "Heat Level" or "Money Spent" counters in a retro-detective font.
-*   **Pacing:** Cut every 3 seconds; use smoke/rain overlays for depth.
+**4. TITLE & THUMBNAIL RULES**
+*   **Titles:** [Violent Verb] + [Famous Brand] + [Mystery]. (e.g., *How Wall Street Executed Toys R Us*).
+*   **Thumbnails:** Comic-noir style. Lex holding a "Confidential" file featuring the brand logo; high-contrast yellow/black/red.
 
-**6) 3 Biggest Mistakes**
-1.  **Generic Art:** Avoiding the "content farm" 3D look; stick to stylized noir.
-2.  **Passive Narrator:** Lex must judge the criminal, not just report facts.
-3.  **Slow Escalation:** Don't wait 10 minutes for the "downside." Introduce risk early.
+**5. VISUALS/MOTION RULES**
+*   **The Lex Lens:** 3-second cuts. Use "Evidence Board" motion graphics (connecting photos with red string).
+*   **Atmosphere:** Gritty textures, rain-slicked cityscapes, and blueprints.
 
-**7) 8 Video Ideas**
-1.  The Janitor who Shorted the Housing Market.
-2.  What If You Owned Every Bitcoin in a Dead Man’s Wallet?
-3.  The $10 Billion Ghost CEO of Frankfurt.
-4.  The Man Who Sold the Eiffel Tower (Twice).
-5.  What If Your Credit Card Had No Limit for One Hour?
-6.  The Secret Life of the World’s Richest Art Thief.
-7.  The Lottery Winner Who Sued the Devil.
-8.  The $80M Casino Heist Conducted via Smart Thermostat.
+**6. 3 BIGGEST MISTAKES**
+1.  **Wiki-Reading:** Don't just list facts; interpret them as "clues."
+2.  **Character Erasure:** Never let Lex sound like a generic AI; maintain the cynical, noir detective persona.
+3.  **Visual Stagnation:** Avoid long, static AI loops; keep the "camera" moving.
+
+**7. 8 VIDEO IDEAS (US/UK/EU focus)**
+1.  **The Private Equity Heist:** How "vulture" funds dismantled Toys R Us.
+2.  **The Nokia Suicide:** The CEO who burned his own "platform."
+3.  **The Ghost Mall Mystery:** Why the American Dream is rotting in the suburbs.
+4.  **The $20 Big Mac:** Investigating the "murder" of affordable fast food.
+5.  **The Silicon Valley Bank Job:** A 48-hour digital bank run.
+6.  **Who Killed the British High Street?** The Amazon "assassination" plot.
+7.  **The Dieselgate Scandal:** How VW’s "clean" engine was a lie.
+8.  **The WeWork Mirage:** Auditing the $47 billion "cult" that vanished.
 
 | Channel | Subs | Videos | Median long views | Median length | Upload every | Shorts median |
 |---|---|---|---|---|---|---|
-| TOI | 188,000 | 31 | 672,229 | 15.3 min | 1.0 d | 0 (0) |
+| HinExp | 124,000 | 91 | 118,945 | 18.1 min | 2.0 d | 5,006 (4) |
 
-## TOI (@toi-histoire) · FR · since 2026-11-06
+## HinExp (@hinexpofficial) · IN · since 2026-04-20
 **Top videos:**
-- Et Si Tu pouvais choisir ta VITESSE chaque Matin ? — 18,485,434 views · 15:45 · 27.5x
-- Et si ta GRAND MÈRE t'entraînait en secret depuis 10 ANS… sans que TU le Saches... — 8,950,850 views · 19:59 · 13.32x
-- Et Si Tu Pouvais Comprendre Toutes les Langues ? — 8,765,031 views · 15:17 · 13.04x
-- Et si TU Pouvais Respirer sous l'Eau pour Toujours ? — 5,172,912 views · 14:29 · 7.7x
-- Et Si Tu Changeais de Corps avec un Père Violent ? — 4,938,273 views · 17:08 · 7.35x
-- Et Si Tu pouvais choisir la HAUTEUR de tes SAUTS ? — 4,683,766 views · 16:43 · 6.97x
-**🎬 Watched by Gemini: Et Si Tu pouvais choisir ta VITESSE chaque Matin ?**
-This French animation explores a boy’s life after acquiring a watch that controls his physical speed.
+- Why Toyota Killed Its Own Best-Selling Car | The QUALIS Story | Business Case Study — 5,103,490 views · 17:57 · 42.91x
+- The Economics of Owning a Bus Business | Business Case Study — 2,170,918 views · 17:48 · 18.25x
+- How Hero Honda Split | Fall of a Legendary Partnership | Business Case Study — 1,875,553 views · 19:11 · 15.77x
+- कुछ दुकानों पर हमेशा भीड़ क्यों रहती है? | 7 Business Psychology Tricks — 1,480,144 views · 12:32 · 12.44x
+- How Mahindra Took Toyota's Market With Just ₹550 Crore | Business Case Study — 1,348,229 views · 22:38 · 11.33x
+- How BIG BAZAAR Died ?  किशोर बियानी और Big Bazaar की पूरी कहानी | Business Case Study — 1,274,297 views · 57:02 · 10.71x
+**🎬 Watched by Gemini: Why Toyota Killed Its Own Best-Selling Car | The QUALIS Story | Busine**
+This video analyzes the strategic "murder" of the Toyota Qualis, a legendary vehicle in the Indian market.
 
-**HOOK (0:00-0:30)**
-The video opens with a race, asking: **"What if you could choose your speed every morning?"** This works by instantly presenting a relatable "superpower" fantasy. The immediate payoff—winning a 400m race in seconds—establishes the premise without delay.
+**HOOK**
+The video introduces the Qualis as a vehicle **"taxi drivers called it a money-making machine,"** highlighting its massive success in 2004 before revealing its sudden discontinuation. This works by creating a "success-failure" paradox: why would a company kill its most profitable product at its peak?
 
 **BEATS**
-*   **0:00:** Race intro and speed demonstration.
-*   **0:47:** Origin story: sister buys the watch at a flea market.
-*   **1:15:** Testing speed at home (brushing teeth, dog).
-*   **2:09:** First speeding ticket while buying milk.
-*   **3:03:** Delivering a portfolio to a moving train in Lyon.
-*   **4:21:** Dodgeball revenge and 400m championship invite.
-*   **5:11:** High-speed ping pong match.
-*   **6:44:** Fetching authentic pizza from Naples.
-*   **7:59:** Saving a school concert by playing every instrument.
-*   **9:40:** Global photo tour for his sister’s gift.
-*   **10:37:** The 400m Final; winning but withdrawing.
-*   **11:40:** Birthday party; the lonely reality of extreme speed.
-*   **13:58:** Grandpa finds the watch; the cycle repeats.
+*   **0:00-1:23:** The mystery of the Qualis’s sudden discontinuation.
+*   **1:23-3:18:** Toyota’s 1980s failure and the lesson learned from the Tata 407.
+*   **3:18-7:20:** The return of Toyota and the Qualis’s dominance over the Tata Sumo.
+*   **7:20-9:54:** The "Taxi Trap": How success damaged Toyota’s premium brand image.
+*   **9:54-13:30:** The global IMV Project and the transition to the Innova.
+*   **13:30-16:00:** A cautionary tale: Toyota’s strategy vs. GM’s Tavera failure.
+*   **16:00-17:58:** The enduring legacy of the Qualis.
 
 **VISUALS**
-The style is a clean, 3D-rendered "flat" look with expressive, minimalist characters. Shot lengths are short (1-3 seconds) to maintain energy. Motion blurs and "frozen" backgrounds emphasize the protagonist’s velocity. Text on screen (watch speeds, locations) provides quick context.
+The video uses a consistent AI-stylized animation. Shots are short (2-4 seconds), maintaining high visual energy through constant panning and zooming. Text is used sparingly for dates and model names to provide context without cluttering the frame.
 
 **RE-HOOKS**
-The video maintains retention by escalating the speed (from 500 to 20,000 km/h) and shifting the stakes from personal gain to helping family. Humor, like the recurring police officers, provides rhythmic relief.
+The narrator maintains engagement by framing business decisions as a "murder mystery." He uses competitive rivalries (Toyota vs. Tata) and "what-if" scenarios (the Taxi Trap) to keep the audience curious about the corporate strategy behind the scenes.
 
-**ENDING**
-The story concludes with the protagonist choosing family over speed, only for his grandpa to find the watch and get caught speeding at 20,000 km/h.
+**ENDING/CTA**
+The video concludes by showing the Qualis’s "soul" living on in the Innova. It ends with a question: "Should the Qualis return in a new avatar?" prompting viewers to comment.
 
 
 **TOPIC FORMULA**
-TOI wins with "What If" hypothetical fantasies centered on personal agency (speed, height, language). They take one rule-breaking concept and explore its logical, often extreme, consequences in everyday life.
+HinExp focuses on "Corporate Autopsies" (why a giant died) and "Hidden Economics" (the math behind unglamorous businesses like buses or gas stations). They win by explaining counter-intuitive decisions.
 
 **TITLE FORMULA**
-"What If [You] Could [Superpower/Action]?" or "In This [Place], [Forbidden Action] is [Consequence]."
+[Shocking Action] + [Famous Brand] + [Specific Event]. Example: *Why Toyota Killed Its Own Best-Selling Car.*
 
 **HOOK PATTERN**
-They drop the viewer into a peak "payoff" moment immediately. The narrator asks a direct question while showing the protagonist succeeding. 
-*Example: "What if you could choose your speed every morning?"*
+The "Golden Era" pivot. It establishes a period of extreme success before introducing a sudden, unexplained downfall. 
+*Example:* **"Taxi drivers called it a money-making machine,"** yet it was suddenly discontinued.
 
 **SCRIPT STRUCTURE**
-1. **The Peak:** Power in action.
-2. **The Origin:** How the protagonist got the "gift."
-3. **Mundane Utility:** Using the power for chores/daily life.
-4. **The Escalation:** Using it for gain, fame, or revenge.
-5. **The Downside:** The emotional or social cost of the power.
-6. **The Twist:** A final irony or the cycle repeating with someone else.
+1. **The Paradox:** Present the mystery.
+2. **The Origin:** Context and early failures.
+3. **The Rise:** How they achieved dominance.
+4. **The Trap:** The hidden problem or "brand poison."
+5. **The Pivot:** The strategic move to solve it.
+6. **The Verdict:** Final legacy and lessons.
 
 **RETENTION TRICKS**
-Ultra-fast pacing (1–3 second shots), motion blur to simulate energy, and constant on-screen text (stats, speeds, or locations) to keep the eye moving.
+Fast-paced visual energy with 2-4 second cuts. They frame business rivals as "combatants" in a war and use "what-if" scenarios to keep the audience questioning the outcome.
 
 **WEAKNESS**
-The generic 3D "flat" aesthetic feels like a content farm; it lacks atmospheric depth and "soulful" character design.
+The AI-stylized visuals are functional but feel repetitive and "soulless" over long durations. The narration lacks a distinct character voice.
 
 **STEAL FOR LEX**
-1. **The "What If" Frame:** Open case files with a hypothetical: *"What if you found $100M in a deleted account?"*
-2. **Stat Overlays:** Use noir-style text to track "Money Stolen" or "Days Until Caught" in the corner of the screen.
-3. **Escalation Beats:** Ensure the script moves from "The Heist" to "The High Life" to "The Paranoia" to maintain emotional momentum.
+1. **The Brand Suicide Angle:** Use Lex to investigate why a company "murdered" its own profitable product.
+2. **Audit the Books:** Present "The Economics of [X]" as Lex auditing a suspect’s financial records.
+3. **Turf Wars:** Frame market competition as a noir-style struggle for territory between corporate kingpins.
