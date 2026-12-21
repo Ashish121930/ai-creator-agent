@@ -8,10 +8,7 @@ from diffusers import ZImagePipeline
 JOBS = json.loads(base64.b64decode("__JOBS_B64__"))
 BUDGET = float("__BUDGET_MIN__") * 60
 pipe = ZImagePipeline.from_pretrained("Tongyi-MAI/Z-Image-Turbo", torch_dtype=torch.bfloat16)
-try:
-    pipe.enable_model_cpu_offload()
-except Exception:
-    pipe.enable_sequential_cpu_offload()
+pipe.enable_sequential_cpu_offload()
 pipe.vae.enable_tiling()
 print("GPU:", torch.cuda.get_device_name(0), "ready in", round(time.time() - t0), "s", flush=True)
 done = []
