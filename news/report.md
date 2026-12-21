@@ -1,147 +1,138 @@
-# 🕵️ News Hunter — 2026-12-20 16:24 UTC
+# 🕵️ News Hunter — 2026-12-21 20:27 UTC
 
-907 headlines from 427 outlets, grouped into 710 stories. Score = how many outlets carry it + freshness + fit for a Lex case. **Check every fact in the original source before scripting.**
+1108 headlines from 557 outlets, grouped into 843 stories. Score = how many outlets carry it + freshness + fit for a Lex case. **Check every fact in the original source before scripting.**
 
-## 1. The 10% Interest Cap: Can Lawmakers Slash Debt?
-**Score 46.9** · type: family_money · 9 outlets · newest 0.4h ago · 🔥 also a Google trend
-- **Hook:** Lawmakers want a ten percent cap on credit cards, but banks are already fighting back.
-- **Why viewers care:** A national interest rate cap could dramatically reduce monthly payments on revolving debt or restrict access to credit cards.
+## 1. Inside the 2027 Real Estate Market Reset
+**Score 41.4** · type: billionaire · 6 outlets · newest 2.3h ago
+- **Hook:** Mortgage rates are locked above 7%, but data center REITs are quietly booming. Follow the money.
+- **Why viewers care:** Higher borrowing costs directly impact your ability to buy a home or secure a mortgage.
+- **Format:** long 12-18 min · evergreen: False
+- **Verify first:** Check current 2027 average US mortgage rates in primary banking data; Verify data center REIT performance metrics mentioned in financial filings; Confirm Leelanau housing market average price trends from local real estate board data
+  - [Is Real Estate a Good Investment in 2027 With Mortgage Rates Above 7%](https://news.google.com/rss/articles/CBMitgFBVV95cUxNejVXVEN4cXNtdHZUeEUtN2xBM005N1NiQXJaM3lVazFocHFJMHZydjlyc3B4cVVTSFNiOGl3NlhkTmMyeXlfTmZmMkdsMHNtSnpTMEp6WVU0NzFXYzNfX2l1SzhIUjJ1dmY1cEJUbnUxOGZURTJoeU5YYm5uYThQUUpzUTVneWs5Vmd5azRyOGFSV0lTM1FMaWo5UWpVYUJORjdpT1hLUTlPUkZIbzgxQk0ycExRZw?oc=5) — Norada Real Estate Investments
+  - [The 2026 NYC Real Estate Market: What I Got Right And What I Didn’t See Coming](https://news.google.com/rss/articles/CBMixwFBVV95cUxQNFVOY2p3Q0JyU0ROZ1ZNOWNKY0MyMF9zdnBzZGJxdVJrUlB2MWFZQ1lwNWJQYTFUc2FKX3BjRV9jYUUyR2ROSktVQXNjc01RMUJyUTZsd0I4dUxMVW9XcF9fSUdpa005U3pZWXIwa0FIVDRSUHdaMk5FdFR0UDhCazNzVWxlZmFfb1kzZUdkdWJEdVZfeEpuSTd0NlBNLTZRM1hsQmItUE9oZmptX2N0QndKblptWHprZXVXb0Q2a1YwUVF1V1lJ?oc=5) — Forbes
+  - [Florida Trend Real Estate](https://news.google.com/rss/articles/CBMigwFBVV95cUxPWlBTSmV4QVd1b1MtMlJCbDhYeU9TSEFXRlJyQ3ppV1ZhcWtSeXN2aU1IbE9xcDRWQXFnOWVnNTRwdVRkY0NZejJIcWFvdnpTWFJZamVDb3dpS0d5eHZXUy05Mmh6dndDc2U3Wl9ETm03MG5BUThmemNNMHlUbFlzMTBQUQ?oc=5) — Florida Trend
+  - [Leelanau Towns Trounce Other Nearby Real Estate Markets in Average Home Prices](https://news.google.com/rss/articles/CBMitgFBVV95cUxNVEU1X3YxRWMwYmdnLXFOQWJ4b0NmcU51QU5JYzlQVFZCS1U2TWlNOHF5UVpOM3I4RVVsR2tSaXRIMFJla0s0dGdfUHlVc0pXeHBkenFSa01xbzBwMEIzQTdkWS1sTTVsVlVqdm14ZWZmbklsU2pJdHdacXpuUk1rczBQeTJqejdYd21tM1BOYWxDWERBQjlCSG5JY04wRG03bERWV0ZIR1NYVDRDU05rUHl5dmNSZw?oc=5) — Leelanau Ticker
+
+## 2. Why the Fed Might Hike Rates Again
+**Score 41.3** · type: prices · 8 outlets · newest 2.7h ago
+- **Hook:** Core PCE inflation just printed at 3.4%, and the Fed might not be done yet.
+- **Why viewers care:** Persistent inflation keeps your everyday expenses high and borrowing costs painful.
+- **Format:** short · evergreen: False
+- **Verify first:** Verify Bureau of Economic Analysis core PCE inflation figures for November; Check Federal Reserve rate hike probability projections; Confirm 401(k) average balance benchmarks for age 55 from official retirement reports
+  - [PCE Inflation Report: Prices May Have Stopped Rising in November. The Fed Might Hike Anyway](https://news.google.com/rss/articles/CBMizgFBVV95cUxONngzUWprZFVjSVBXWG1aS2NUN0Y1OTMzSnNDSkx1dWdnUmNsVk5qeEc4SHFnREJBbnFYLXZheWRLNTNIVUdScXNVSDRfY2pHck9LMFdNbzNYMGZLSWJDSGlDWk53Zm5UejJ6UmViQk5NMHpPd1NjSVRsbzBSdzlybkE0M0MzRFpGZ21QTk9SSnlwOUtwYXROeTZPeU02UHpOYU1HU0RVc2JLYlVRSzVvZF9ZbmFuMl9LcU0zMTkxSXZCUURrT3Z3Sk1MSnZQQQ?oc=5) — 24/7 Wall St.
+  - [Core PCE Inflation Stays Sticky and Keeps Fed Rate Hikes in Play](https://news.google.com/rss/articles/CBMipgFBVV95cUxOeGxWNTNwXzJXaFpla0pyUFRKMnpXVms4bE1pUXFNQzBOdW8tM2tZdjJkOFdBTFI0aDNMQ19veTluaWRIOW5aajRadllvOW0yaDFiWkx1VmRhMVUtaGdKTWVwY21FT3FfSTZUYWp5bExpMkV6bTZmRGhiMHl4MGtPdkxVdW5vR2xxWEhSYXVTUmdBeTJ2MzVGTnlDUTZrYVAwb1ZjaGlR?oc=5) — www.stonex.com
+  - [A Fed Official Estimates Core PCE Inflation Rose to 3.4% in November](https://news.google.com/rss/articles/CBMie0FVX3lxTE5CWGljYWFyTFN4Y1JMdnFnR2hWblptaFNCMk5mY1NLVE1OR2pyX3gyLTl6YkNkaGJqcnFCeWx4UXljTHdRNFk3SDh1aEswQmV6NFZlQUdWNnRWXzB0SWluQ3R5OUVqYzQ5TW9vMXNrbVhTUUozbTM2bkI1Zw?oc=5) — StockTitan
+  - [Pennsylvania Home Prices Hold Steady, Sales Drop in November](https://news.google.com/rss/articles/CBMinwFBVV95cUxOY21RMzhBcFpwWUhfVm1zX2NkdGZRWlJmZ000eVhOR1dLdmt2UkVQczhPYVNoc1JOZG1QSHFBUVh2TTZmLVhxREczUDlQZ2hRSUthOHhmYXJuSDRMdGhBaE9jQzYwRGpRVDFxMGRxZ25fQjEwYlRoWHM5eW9Va3lwbjQ3MzhxRHVGYkJ0MmpJa2pWYURDV2NDUGtfZXhVemM?oc=5) — Yahoo Finance
+
+## 3. The $300B Social Security Target
+**Score 38.0** · type: family_money · 3 outlets · newest 1.5h ago
+- **Hook:** Databricks hits $236 billion while experts argue wealthy seniors should lose benefits.
+- **Why viewers care:** Changes to Social Security eligibility rules could directly impact your future retirement safety net.
+- **Format:** long 12-18 min · evergreen: True
+- **Verify first:** Verify Databricks valuation figures from corporate financial disclosures; Check Scott Galloway's specific proposal details regarding Social Security savings; Review UK pension scam warning signs issued by regulatory bodies
+  - [Databricks Is Now Worth $236 Billion. Should You Buy Palantir or Snowflake Before Its IPO?](https://news.google.com/rss/articles/CBMiywFBVV95cUxNNnVSY0xVTl9KNG5yZUhXUGZhRVotQlhkRmlFbmFlRzl3STY5bm43YXlzRXNfU183blZvNGFYblJWY0VRVDEyRW1ZR0NrYWpkNURVbUpmQU5qdmV4RldwdFpiNXhnamRUdXFsOXN5SEZEVEs5ZUh2bjdRRE9JRl9zVGppRGlMQnJMRzNkb1FWaG1lU09YOFhXNThkNHcyQzhtRGtvOFVVMTdYQ3Z4RDNJMVVPUjZoUFZNOWdGZVg0MmRrQ2NlbWtCZ2hnWQ?oc=5) — 24/7 Wall St.
+  - [UK Pension Scams in 2026: Warning Signs Retirees Should Recognise Before Transferring Savings](https://news.google.com/rss/articles/CBMi3AFBVV95cUxNazZoQ2tkN01LTzBlcGZTUko0dEo2ZkZjV195RFdVUzUxaGgzQXViYnB4RTJnY0t6ZEdpazRHQ2UwaHVoNkdnX3JWSGk0eU9lay0xTDM1bU5wc3AzMWRUb2l0d1VlU09hM1JmZGhJdjNnYWFnZGEyeVhaLVFHUktra2Nham9uVEZEMWVneDBGMEVDUkc0UWVCQlRWWE5VeXZzQTB3SEZtQWxoZWhwUm8tTVZtZG9HWUZzXy1pVEJNUGVXUGtEbkZNazR1QnBqZXVnU1lqNlFXMHNSdV9w?oc=5) — kalkine.co.uk
+  - [Should Wealthy Seniors Lose Some Social Security? Scott Galloway Says It Could Save Up to $300 Billion](https://news.google.com/rss/articles/CBMiowFBVV95cUxNWFVmTkJVbXFMU0Y1NFBWM1ZJNWc2S0lSWlphZU9NMnJ3RkFoeXBKVHRPTVIwemxUd3ZWT3AzNU5HcDVNT2pPZlphMm5UT1lWbS1qYlI1UGdLdm1WLVM0RnVibGRvamJBNGVaNXJDNklobVRiZ3VFeWx0a1JsaWVkVlhfM2tlbHpXU0tXYldlWlFfNjdHb1EzRGx0ZWNnSXlXT0E4?oc=5) — Yahoo Finance
+
+## 4. The Fight Over a 10% Credit Card Cap
+**Score 37.5** · type: family_money · 7 outlets · newest 1.4h ago
+- **Hook:** Bernie Sanders wants a 10% cap on your credit card interest, but Wall Street is pushing back.
+- **Why viewers care:** Interest rate caps could completely change how much your revolving debt costs every month.
+- **Format:** long 12-18 min · evergreen: False
+- **Verify first:** Review the text of the proposed bipartisan credit card interest rate cap bill; Check JPMorgan Chase public commentary or regulatory filings regarding the cap; Verify standard credit card penalty and interest rate averages
+  - [Florida Man Says A $264 Credit Card Debt Cost Him A $313K Home Loan. Now He Faces A Possible $3,000 Penalty](https://news.google.com/rss/articles/CBMixgFBVV95cUxNSElMcGw4clpxaDh2MjZGQ21EYlREN2NqcGJDZTJOWGttMHZEQ3pSeGhYSXJaRTVsaVN1ZzE0M2lZQU9IVVpKbS1udmROdW9xX2xSZk4wdDRIUllxRzVyMjBHazRyT1NVdkdUWERta2RIWmdfVTdpYXhSS2pFMllMYWtUX2FabS1FNm1iTm1xYlAyWXZxRks0NlRhN3E4M1Z3UEItZHZWQkJpSE9QTkFmUzM2TEU0ejhDbTBvdUFPX1F3Q1d1NkE?oc=5) — Tampa Free Press
+  - [Bernie Sanders Is Using Switzerland to Sell His Credit Card Rate Cap. There's Just One Problem.](https://news.google.com/rss/articles/CBMi5wFBVV95cUxNNGVicE4xbFdIaEhuWTVkRHIxZTJWeE8zeGRpSGFmRWZTNnIxS1VlNFN0ZDU3bm03OWxZWU1GbEZ6QUVQS0d2cmtYUEwyV3cycjkwa1I5TjBBMjQwM0hENS1nVjVTeDZ6dmNLSm5xa3JTUFc0dXE5N2VIRXgwTk5KUGdZZktzdmJnVVVSVERjM2tuWnpaOUduU2x0TUNDR0N5OTg0XzI2anQ0bmNXV3N6ME05UmFCQ1BBRG5UUE1MM0d2Y1A2bW1WOWVBV3FxSW9GdlY4bmFKUWFIazJ3NERHZDRzaExEaGM?oc=5) — Townhall
+  - [6 Credit Card Mistakes That Can Make Christmas More Expensive](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOc1VmZTJkYVdWTU9ZampOMGgtLURBRjY0SFBfcFZxdE1LRG5GamlrdGxmRmZ3Slkzbjg3S3JpcGxMRFlWZ1BtYzdRUDJoU2t2Z3pEbEpSVkRmX1hPTml1aDZUbTZ6cUZyTGJyellqZUlPaFAxaVRUUzJJQnRHd3NyY1pWY3BVamNwUWRNRF8wZ0l1VnhiNHlTcEQ2eGROZXVKQ2xlVnFfTkprblk?oc=5) — Big News Network.com
+  - [Carrying $5,000 in Credit Card Debt? Here's the Cheapest Way to Pay It Off](https://news.google.com/rss/articles/CBMivAFBVV95cUxNR3laV2RnUnE3SjlET040dzdMWnpBQVJTSUNEb2YxbUhUR296SUh1Y082U1NVMTE3bzVoSFdMUFJZdVVjM1V0U0xZejBXQWZ6V2pfVEQ5eTUtZ015ZXlsT3E2RjQxNncySEN3c2lzcjBHUGRfS0pOek5oN3hJWktIbHNfSVJtMkoyQmQ3R0RhbXpvNWlOTDljanUwVDVUOHJleTZrWXhQejF3R05iTDQ1QngyUU9wSXpkS3d3Ng?oc=5) — The Motley Fool
+
+## 5. Elizabeth Warren's New Retirement Warning
+**Score 36.4** · type: family_money · 4 outlets · newest 1.8h ago
+- **Hook:** Elizabeth Warren is targeting Wall Street oversight and insurance costs to protect your savings.
+- **Why viewers care:** New regulations on retirement accounts and insurance could alter your long-term nest egg.
 - **Format:** both · evergreen: False
-- **Verify first:** Status and exact text of Bernie Sanders' proposed 10% credit card interest cap bill; Current average US credit card interest rates across major issuers; Average household credit card debt levels entering 2026
-- ⚠️ **Care:** Do not give personal debt consolidation advice or promote specific commercial balance-transfer cards.
-  - [Sanders Renews Push for 10% Federal Credit Card Rate Cap as Banks Warn of Credit Contraction](https://news.google.com/rss/articles/CBMiYkFVX3lxTE5ULXprdnRHRFNQV3hiWXBZZjRPVGp2WG5ILTdnNWhCS0o4bmZtenpMVXJjTDNveW9Dd25SR2dITmxrNFdaNEN3V3IzU1BwWWoxUm9hT2xfc3RGMTBaYjFUTzJR?oc=5) — 재경일보
-  - [Bernie Sanders Pushes 10% Credit Card Interest Rate Cap - JPMorgan Chase (NYSE:JPM)](https://news.google.com/rss/articles/CBMirgFBVV95cUxOazRyVFRmOWpWclN0eTVrWFNYM2JtcEJCcTNjYXdLSlJvLWdyNmxCMFM5UkU1OGExUngta011bVpqZi1mVUlVcmdFWldqdkJkRTN2U1laS19PZ3RKa2c3UGc3aVlodXIyZTFGUXprVnJKeWdZVndERF9OcmtSYTRObXEtR0pJSEt1aGNvZ0NtUWJSVVRNcExfNnhOR2NCWS1nWlNueUxaUHJuTzhubUE?oc=5) — Benzinga
-  - [Rate Hikes Push Big Bank Stocks Into Bear Market as Capital Rule Easing Fails to Reverse Decline](https://news.google.com/rss/articles/CBMizAFBVV95cUxQaTQ3TkJDZDdmN3dnaTZiTTNQM2VpVEdxNm4tU2h0MHA5dzFrRVJCYVFjRkFxQ3pFbWdyMVFfRndnbGV1bC1mUGpJT3VKYld1VDZ5MjYxdXJyOXFCaWlMTU5yZmJpUG1VbmthVU94bEJqWUJfTGpBQ05OWEZ0cDRJbHZoZFZuMzhiUjA5eVA4RmpPS1lIYUpQS2x2UnJnTy1WUUlCTmtYcFFZQU1fdnBoVFpJR1FfQ0JmUUxpRGVDUk90TmlLLUlxVUhNSGQ?oc=5) — TradingKey
-  - [Federal Reserve Reform Act Would Open Regional Fed Banks to FOIA](https://news.google.com/rss/articles/CBMijgFBVV95cUxPVEd0X0tmVjNNXzBPQ0w1R2ZUTEwyZ2JNSEFjTXB4dDNJLTgwQ3hqa3NHbFZZZnFVSWpkSmZIazBiVUVta3NscUN2b1RGNU1jdG40QXFDZHFBZnpMU3lYSVY0c2liWTdMMExtM1QzZkUxSUpFSS1SMGE4bDF1TFIyS1M0ZUJnT2RkNVgzTUlB?oc=5) — CoinGabbar
+- **Verify first:** Verify Elizabeth Warren's proposed legislative changes for Social Security calculation; Check Anthropic market valuation and financial tracking data; Confirm Citrini research report claims regarding AI scenarios and interest rates
+  - [Elizabeth Warren targets insurance costs and Wall Street oversight in 2027](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNM0RiclUyQ3V0S2ZLRXBCa1ZleGpVN19HR3hhTjVkX0dqak1PTWNacnQyOFVBdnBHN1Y0RmhmeW9SaGl5am9yUUNvWVFXZ0ROQTJsZDJlVXoycVFnX2ZHdHdIajNEM1JhaU1HS1ZCVF9vTjBJUjJQYS1vMTdhMmI2ZnJ4cGJTWlBoRXBSeDBrWWNRVHAwQTRXQUp6aUpTQ1BUY1ZOOGs5ZGo4UQ?oc=5) — Beinsure
+  - [Citrini Spooked Wall Street With Its AI Doomsday Scenario. Now It’s Betting on Zero Rates](https://news.google.com/rss/articles/CBMi4AFBVV95cUxORFIzQ2h5dGNKSnpJSEVySWF3aXp0eEZRTHlldHhtUHBfdEsyZHc3UkQ1T0FfT3RlV2hSUFUzUXBQeVlIX1V1U1g4OUNocjB4RlV1Ymdybmh2SjRaaGQwcjVPLVkwc181cGozd3NlT2J1WWQ3MFdVTmJWOUMxWlloblZ2NHpnQy1SNTdCallCYmtJWWFTbjZFTEIyYzFBU2VIbkFRU29xaGV1cUhUUDZQdVVEbk9VdTIzQnA4VkdxOE9wb0pvNWJoUmNnZ2txM2R0OHcwTnNOb0xvT2xvcV8tbA?oc=5) — TradingView
+  - [Elizabeth Warren Wants To Change How Your Social Security Raise Is Calculated](https://news.google.com/rss/articles/CBMiekFVX3lxTFB1Q19PZFUyZ2k0YTdHVmhHQWRiX1R6dDlRRUJKdjhJWmo3WEdxR09ieFpYRGdfNjdLOGJZbi1jOXZNcExZdjJEXzNmUEJrZWN2bmRpU19aWmx4M2d5NDZpTjRrOF9DcFZkREJjUFgwX0RLQ1F2ME51QUNB?oc=5) — FinanceBuzz
+  - [Elizabeth Warren Warns a New Financial Risk Could Wipe Out Retirement Savings](https://news.google.com/rss/articles/CBMidEFVX3lxTFBGNDZ4a09GUlBTQjRJdkdCcEtzNm5sd3BhSGFVNGJteTlleFhDVVRpY1JVLTBVSGhqUGh5STVkempiVzNGZ3JINFY0cTB2eWxfeFgzSnhDNHRhWWdaN0RxdTgwSHRiTXRFRHEzYkVjZUh6eDQt?oc=5) — FinanceBuzz
 
-## 2. Anthropic's Giant IPO: Wall Street's AI Reckoning
-**Score 39.8** · type: company_story · 6 outlets · newest 3.4h ago
-- **Hook:** Anthropic is preparing a record-shattering IPO, testing whether Wall Street's massive AI hype holds up.
-- **Why viewers care:** Mega-IPOs pull billions from retail retirement funds and set the valuation benchmark for tech-heavy index funds.
-- **Format:** long 12-18 min · evergreen: False
-- **Verify first:** Official SEC S-1 filing status for Anthropic's public offering; Anthropic's projected valuation and revenue metrics cited by underwriters; Historical largest IPO rankings to verify the 'biggest IPO of all time' claim
-- ⚠️ **Care:** Avoid speculative stock price targets; do not provide investment recommendations.
-  - [Running shoes are booming. Wall Street isn't sold](https://www.cnbc.com/2026/12/20/running-shoe-sales-on-deckers-stock.html) — CNBC Top
-  - [Warsh Prioritizes Price Stability Over Wall Street Interests](https://news.google.com/rss/articles/CBMibkFVX3lxTFBvV1lqNU95azhYOFl1LXlMNURoTUc3QmQwUVhqTVZySlIwN2NkZkd5aUFDbVp4OTRia25sYjBqeFU1N2VfNXJkZ3Q4dUNIMEF3QVpjZExsSnlQMkhHRGlURmV1OGllNVlreEZkaHBR?oc=5) — Demokratis.co.id
-  - [Bloomberg: Wall Street wants OpenAI to keep the IPO party going](https://news.google.com/rss/articles/CBMiREFVX3lxTE1HRURMSFFxbWZoNTNSckpTMjlmalFyb2xKVEJjU3h5WDN2dEdVQ2NNNVVPZ3lJc19oclFndWNzdUZwVGZz?oc=5) — Digg
-  - [Wall Street eyes US inflation data, hopes for a year-end Santa rally](https://news.google.com/rss/articles/CBMizAFBVV95cUxQN0I5czMtaUNwalpUcVhNa0JINjFOWDEwU20xWWl2cnBZa1ljdlM1WVBHOERUeGpmRWlJOWRsY1daWF9XaVljU0NpWHZMek1PSWVQWmVZeGZEZE5XcU5aR0dHWjU4NUdzMHc2TTVJXzVuUHlneWtJQzdFQVNTbFUybWR1OWgyS0lRWlRMMU9pcW5fNWo2NkItWFJnUVBQN1NnMnh2SUhPOGR5bVZCRHhVcXR1SkdTUDF2NWRmN3psTENCNmpvM3lXWnRRYXbSAdIBQVVfeXFMUE1oRVNlb29pa0YtcmNIS3pNZFdJUlRBNUNFeDl2bjZVRDZSY3c5MGdXZWhFUWl0U0ItTkVCVk1RajZTX3R5MEhoSmNEM1ItYlUyNmxhVXRzaVMxVGVCZ3p5NDRsTW4tdUNXVGxyb2w3V1lGelgzYk80N2JleFM3RkprZzRIeVFoVHh0WWFxRVVOTERSWG0zVElKMU1od1d1M1V3UFV5ZHU3N2NHNExqNlF4Mk5YUENWMEtmMVgxQlBrLWtFSFh0clBHUGlpM0h5dW5R?oc=5) — Business Standard
-
-## 3. Secure 3.0: How Congress May Alter 401(k) Rules
-**Score 36.1** · type: family_money · 9 outlets · newest 1.4h ago
-- **Hook:** Congress is debating Secure 3.0, and your retirement account rules could change again.
-- **Why viewers care:** Changes to mandatory contribution schemes or catch-up limits directly alter how much paycheck money goes into your 401(k).
+## 6. Warren Buffett's Final Wealth Playbook
+**Score 35.8** · type: billionaire · 5 outlets · newest 2.8h ago
+- **Hook:** Warren Buffett left money for his family and staff, keeping his decades-old Omaha home.
+- **Why viewers care:** Learning how legendary investors structure their wealth helps protect your own family's finances.
 - **Format:** long 12-18 min · evergreen: True
-- **Verify first:** Official legislative status of the Secure 3.0 proposal in Congress; Key proposed statutory changes regarding mandatory enrollment or catch-up limits; Historical implementation timeline of Secure 2.0 provisions
-- ⚠️ **Care:** Must clarify that proposals are legislative drafts and not finalized tax or retirement law.
-  - [Here's the Average Retirement Savings of 70-Year-Old Americans (How Do You Compare?)](https://news.google.com/rss/articles/CBMic0FVX3lxTE9kSDJSNWRtVldJcUpmb202MHBwNk9mWjdNQ1RPVUE0Q0loMTl4dVdYTHp0cURyeDkxWlJkM213bEN0emNjdE5XdlB5OGN3MFZPeUJBbnBzLTJrOFI4MFJuUWxDSzVudFdlLWVhTE1nbm45T0k?oc=5) — FinanceBuzz
-  - [IRS Introduces Saver Match for Retirement Savings in 2027](https://news.google.com/rss/articles/CBMia0FVX3lxTFA4Mm1Edi1Odkw1WlpiVFlMWno3THVsdG91TEZTNlFoVUlEVVdMYzlDbnpZenhlUXN1MUZLeUhjOXNlQnVJZlZkOEptNTl4M0Q0SjFNZUFWQzQwQUNuZGZ6QkhHcHF4WHJfMkpz?oc=5) — Demokratis.co.id
-  - [Now Working At TJ Maxx, Driving For Doordash, Husband Of Former JAFCU CEO Fights To Free Retirement Savings](https://news.google.com/rss/articles/CBMi2gFBVV95cUxPZlI4NTQwTGptZkNOY0NwcmY5SGZEM2QtWTFwSFNDZVRvWDFaRDhHZVlRQlo2OUhzTjJxSU1helN1YTUxVlJUMkhmbFVGc3VGUmhDcldWaVhReGd0dDJic3NCWmhPVms5OTdxZDBERmxNRkNnQXEtOWYzRkoyZF8tczVmY1lBRExPNXZ6TVFpQ0l1S3lRcm0zeldQMWtPLURLQVl1TTdDaHgyQUlSeWg3OUZMVTR5Q1JBVk5Jb1J3ZDV4QzVVaUN0YlhVNHBLQ09INXVJTTJVVm9hZw?oc=5) — CU Today
-  - [Forced to Take Early Retirement, and Taking a Hit to Their Savings](https://news.google.com/rss/articles/CBMigAFBVV95cUxQRlpPV2l2WndtQm5icnJWcUxhdXM1TE80RTg4Q0pDbW9aUzdXOS1PbjBrX1dQM3U0dUJTREFJOWpaWm5KaGtqUVdBQWE1WHk4UzVhVVgyTkplRDliZWZXNDdWUl96UlVBcjE5Zk40eS1BYk9yN0RaLXFyUF9IZUtWRw?oc=5) — The New York Times
+- **Verify first:** Verify details of Warren Buffett's employee gifts and estate structuring; Confirm purchase price and history of Buffett's Omaha home from public records; Check Mark Cuban's published retirement guidelines
+  - [Warren Buffett Says Your Retirement Isn’t Safe From a Market Crash Until You’ve Done These 6 Things](https://news.google.com/rss/articles/CBMieEFVX3lxTE5vTnllekZGUFk4TDlFX1J4UmJ4cjhoWWIyWG9qLWhuYlIzblVkLUszejIyVWFVX2RqdTVZN0FCdFVrQV9sTnQ0OWxjUU1MMmNZUnAwUE5HRTFSVnVhMmFCMkF4ZXhRczZEUzVRMk5xbWpYYzQtcmQ0cw?oc=5) — FinanceBuzz
+  - [In 1958, Warren Buffett Paid $31,500 for a House in Omaha. Decades Later, the Billionaire Still Called It Home](https://news.google.com/rss/articles/CBMi5gFBVV95cUxNM0RlbmlMX2dRdjNaTnhhdmZIcVJRYWc4dnJHYWZadjdybmxnNVVndTF3M2U4QWtWQW94Qk5HazNobXNBM1E3MHMxYjV2REJZTnFWajZYT1poTGI0YlZCM2JhWkJlcFE0eGd0OGZ4TmpBbkhxNVp3aG5wNUhaeUxzdE5RZHliUW5jMXV2djdUZV82al83YlJ0Nkx4bGJOVVV3ZFJuZFcxVGdoeXJwbFF1cFZDdWgtRmtiNzRwNGdhY0Y2VDg5Y1ltUG93Nmt0VUx4VzNFX2JqV0ZpaVdkSmlqNXVYZ04zUQ?oc=5) — graziamagazine.com
+  - [Mark Cuban Says Your Retirement Isn't Safe From a Market Crash Until You've Done These 4 Things](https://news.google.com/rss/articles/CBMicEFVX3lxTE4tZGRMeWwwMjU1OHBrUWFSWEcxRTU4ZHU4eGg1YUxjdGt4c1ZYcDJFZGJ5Vm9mdXdvUEtvX3VVVlhSeThodTF1MVdtZUFjNUNZMnpZc25OSWsxOE9hRWVPM0VtVUhnX2RFTnlCa095dko?oc=5) — FinanceBuzz
+  - [Billionaire Warren Buffett leaves money for his family and all the longtime employees at his HQ](https://news.google.com/rss/articles/CBMiywFBVV95cUxQOVV6bzlVZ1VQYUhoWGp6cDJhMW9aVnczSC13NnJwNlVoUy10ZTRiWnIyY0F2YUFrQTQzeW1YWlNsVF9XNjI4SkdfU1h2dnBrMEJSR3M0QURWeHZibDg4cC1CTk1aQkdpUjkwMTdRdkZTVGx6dHMyRDFGaUxlMlRqbnZrRHFtanVRaHdnekE2UW1rZU9qb2Q3bkx2eUF0X0RGcGVpbF9TbkxncC01VnJIRU8tSE9kZElueW9TZFhBUXpjU1VoU0pDeURibw?oc=5) — Chronicle Telegram
 
-## 4. Musk's Empire: Starship Launch Meets Legal Battles
-**Score 34.3** · type: billionaire · 3 outlets · newest 3.0h ago
-- **Hook:** Elon Musk's wealth is climbing again, but legal settlements and launch delays threaten SpaceX's valuation.
-- **Why viewers care:** Billionaire net worth shifts often sway public markets and funds where everyday retirement money is parked.
-- **Format:** short · evergreen: False
-- **Verify first:** Terms and filing status of xAI's settlement with Ashley St. Clair; Current Bloomberg/Forbes net worth tracking figures for Elon Musk; Regulatory timeline and status of SpaceX Starship orbital launches from Florida
-- ⚠️ **Care:** Ensure coverage of ongoing litigation relies strictly on public court dockets.
-  - [World's richest man Elon Musk's xAI moves to settle Ashley St. Clair's Grok lawsuit](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPZllZX3lNMVppaHBDandhY0RLY1YtWWM4SkNjV1hyam1aY2JCWnpybGRiclVtTXdEV2x6SjRjclJlZ0tkcGpoRjkybDNpMWJPdGxja3JtcUU3Y0dKeEZEd1hrYnBNUFplZldLRVNCbjFpTHRDbXVSZHFjZzZlbWI2TDZ0YU1NTGI2VktyMUU5Rkl2SFYzb1ZXNHNEMlduSThCVHdEMlRGRXRUdXZQenc4YzQtbU94bzRJWDFLUEk5T28?oc=5) — Billionaires.Africa
-  - [5 richest billionaires in the world hold more than 2,040 billion USD, Elon Musk's assets increase sharply](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPdXBZN1VmbVV3WUR3SWxxUkZNV2hBX0FrTFhYN2N2QXczN2w5VzJMX1llZ3lfLTNVcTEtdXZzemhuc1B3N3Rrb1hLZ0k3MVRneURzWXQ5TWpVTmRvekVGc3lZaFBTa0RsQzFrYWhqaUJaWTVVRUVLOWgzWkVRVDRTSWcxYnZTQTBZRGZaVlE3UXBYcXQ3M0hDY0JQcUlmbGtUSGkwVzVKdThyc09HYWtXV3B6NFEtUnNwbG1XSlBmUEhldXBIM1hNQU9aeUFrY2s1UmYtaWF3?oc=5) — Laodong.vn
-  - [SpaceX Stock Faces Top IPO Risk As Elon Musk's First Florida Starship Booster Arrives](https://news.google.com/rss/articles/CBMickFVX3lxTE5zc1BUUFpPTXpybFdSTDl6czhhc0VCb1lJQm9HVkR6Tk95YUMtb2lXeHNBYVFfem5qNENxLVpOQWVMdG1oeDMtQW55NG1PY2VhNG1pMlpqeTlGQ0g2ZE9CTVo0T3dLdjFqZlVkWEV5SWIwQQ?oc=5) — BeInCrypto
-
-## 5. Warren Buffett's Legacy: The Playbook for Market Drops
-**Score 31.5** · type: billionaire · 5 outlets · newest 3.0h ago
-- **Hook:** Warren Buffett spent a lifetime buying market panics—here is what his estate plan leaves behind.
-- **Why viewers care:** Buffett's core strategy explains how regular families can protect long-term savings when panic selling hits index funds.
+## 7. The $1.1B Crypto Inheritance Battle
+**Score 35.3** · type: billionaire · 6 outlets · newest 10.4h ago
+- **Hook:** A 32-year-old crypto founder died without a will, sparking a massive family court fight.
+- **Why viewers care:** Without a clear estate plan or will, your assets can get trapped in costly legal battles.
 - **Format:** long 12-18 min · evergreen: True
-- **Verify first:** Verification of report regarding Warren Buffett's death and public Berkshire Hathaway statements; Documented details of Warren Buffett's will, estate plan, and employee gift taxation; Historical performance data of Berkshire Hathaway following the 1987, 2000, and 2009 crashes
-- ⚠️ **Care:** Exercise strict sensitivity and verify any death reporting through Berkshire Hathaway official press releases; avoid tragedy exploitation.
-  - [Warren Buffett Said Buyers Should "Much Prefer Sinking Prices." Berkshire Hathaway Stock Rose More Than 70% in the Year After Its 1987, 2000, and 2009 Bottoms.](https://news.google.com/rss/articles/CBMinAFBVV95cUxNTHoyZWsxbm5KWEt0U1VKNGhLbFNpMmR0UnBNVDZwYXZjWEZfVWtudlp3c2dIUFlXTW8xbHVjRzlaTlc2ZDAzclpEZkhRNG5PSkpGZFhWZEM5bU9NNlMyOWowbTVoLUNNdmVZZkFaVGpMNy1NXzRsbFJaTnhybXpTMDhSbFFBcEJadGJhaWJ6Ylg1LXBpQUt0V3pzcVQ?oc=5) — Yahoo Finance
-  - [Warren Buffett, legendary investor and philanthropist, dies at 96 - ABC News](https://news.google.com/rss/articles/CBMipAFBVV95cUxQUFdHc3NaN0tBSUF6dUFwVnd6bkdZSU5nZlVCR3R5UHhVQU5KWHdEczhQRFBhTGl5c3ZIOGpxVW1KVHFlVFBuM2lqcHI2X0xpeDYxM3NjbG5SV0hLWUxqNjBJaXEwa1d5elVHVlF1dE5HY0M3U0xZREMtdGFWTExhd2lZNUFobEgyZlhBNzBTak9wVlhSMUZJRGJUTV9tM21IbWtWU9IBqgFBVV95cUxNRXB1VUpkNE5mcUU0WHVta2h0T2Z4bVltWEZuN2JuMGRkSzRtTUVCZjFYbmZRcXpTdXhiRzJzVTlXV2xId0cyUm5OZS1GT3FzaXZudk1TYlBycjBfUDFGcjNveVpSZlFMMGpYM2tWWlFtMjFieE5ad203dnBDdW5RNTl1bVphMUlIRk5RTzhfWVhUWlhTSmFpdkoyU3B4Q2dYbEh4NmQzSGdlUQ?oc=5) — Breaking News, Latest News and Videos
-  - [If the Stock Market Crashes, Warren Buffett Said This Is the Smartest Move Investors Can Make](https://news.google.com/rss/articles/CBMiogFBVV95cUxPYUFTdEloeHoyZE1oTUJ4VUpfaUh3ME5zZUxfZ1lLREJ4M1MxaF9YSFFoS0lPaUdHZGdJYUI1bkkyLWFMXzRXb0s1VncwVEh1TVZLQklPdWRMOWJnSmpjaWNHcWpGV1RiRHZMeUF3cEZIc29yQ3ZicDltT0ZKeWJ3RDRibVFvOFBGdGhUamhqVi1tbEQ2WTlzYUlVc2tUaHFTVVE?oc=5) — Yahoo Finance
-  - [What Warren Buffett can teach us about inheritance tax – seven tips for UK families](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQZ2l6bUpoOWVTc0lwTXZPUUtUZVdiRDJVWmFtdFNHWTJRbmYxSW9YUVZFelRURmxaT3A3al9kNUNvS3h2UWlfb1BrRl9lMEdLN3o5Vy1zOEQxdlhUN1VaVWZuRmlWcEZXVkZYUUlCUDlMcV9YX2NSZW5BTU8xd0tJNFJWWWRkd040dEVYWVRTQ2hORTh1Uk9uV3JNQmVZOW1uMURZZW9STk8xdw?oc=5) — IFA Magazine
+- **Verify first:** Verify court documents regarding Nate Allman's estate and Ondo Founder details; Check legal reports on the KRW 1.47 trillion estate dispute; Confirm court rulings regarding the mother's appointment as CEO
+- ⚠️ **Care:** Do not sensationalize the sudden death; focus strictly on the estate and probate legal mechanics.
+  - [32-Year-Old Crypto Billionaire Dies Suddenly... Family, Associates Fight Over KRW 1.47 Trillion Estate Left Without a Will](https://news.google.com/rss/articles/CBMiZEFVX3lxTE41b3VkQld0NGJZMTY5ajM1Rk43TU1scFFVaVo5dUQ3Tk85UUZMc05uTUZiZjdoR1hlNE8tMDdWd0JDaFlBalp1UVdLRHNKalhuYl9JSEVxSnFzOUpiV3lINmFUajI?oc=5) — 아시아경제
+  - [Who Gets the Family Home? How To Have the Estate Planning Talk Over Holiday Dinner Without Drama](https://news.google.com/rss/articles/CBMikwFBVV95cUxOeXp5cl9sXzhTb0hDVXpiMllRNjJnZ1NKeEdvRlZEcG1Ud2dQU0xFYkZXTHZIRU5uc0ZZMXlCRm9BMzhRWjVubnBsaW9ETXNQdXVsLXM2NlE0aEwyY1NfRTZoU2t2UE44OUo1RzlIemRoMEJpR1RmNHM4UUY5eVN4MFUzb0hjMTIxZ0NMb04zTHlnVjQ?oc=5) — Realtor.com
+  - [Crypto Billionaire Nate Allman Dies Suddenly: Who Was He And What Happens To His Fortune?](https://news.google.com/rss/articles/CBMizAFBVV95cUxQUVF4MGNfM241blgzUEt5S1RlSkJNYmNCVURqLVpUVE5qaE80N3NXSHFYeXo5SmdkU2sxMHplaGhsd2hYRFYzSWFyRGpQc3cwRlNtUnVkQlVKd2dNdmVtMGFBZWF4SDBZb1k0ZEZjSWV5X3UtNDBOOTFacmtSSHllamMxeXl3MUhwc0VYTmVIVmsyRG52bU1oVmF4Smx0dlhBUHc2cTN5Nl9LUkI4ZklGdmxLOW8ycUcxdkdMUlk1SHBMaC0wRTV5UGxtY2nSAdQBQVVfeXFMTWhXeUVRc25wcGtScUlUU3MycnRVOXg2MWs5MHN0al93dm9ZdjhzZVdheEdERURMZ3gybV9jY3F2ZHFwTzdyUkllRW1zNWJhemhhTUpMQVhLN0RKdUlYUW5YWW5Xczk5NG9VSlhnanVuS2RzbUZXWE83Uk0yYmJJTk9QSHFKc09kWnpkYlNhdTJpYkJiYWpCS1g4TU9DV1ZiM1REdUpkSVRyellmMk9mdEktTjd4anZqZDdUSEtoNWliNnoweDhtSFkydTQtMzNaY1FaN3o?oc=5) — NDTV Profit
+  - [After 32-Year-Old Founder's Death, a $1.1 Billion Inheritance Fight Erupts—Court Upholds Mother's Appointment as CEO](https://news.google.com/rss/articles/CBMidkFVX3lxTE5iUFhSb0pyLUQ0RmFHMXFkSlVNMnMzeGlnb0NzSGZqY1loRlRMQkhTQ1c0RGxTOWdTdFFYN3B4RUpzZVhCbkNsb3RabFVLSEF1VjR3SjVuZHZjTkpxNTZlbFpreF9CTUt1UERhTV9FNDl3eldyRUE?oc=5) — BigGo Finance
 
-## 6. South Korea's Unified Debt Registry: Fixing Bankruptcy
-**Score 31.2** · type: company_story · 3 outlets · newest 7.3h ago
-- **Hook:** South Korea just created a single five-thousand won document to track down every debt you owe.
-- **Why viewers care:** Streamlined insolvency filings show how foreign legal systems are cutting predatory legal fees for overwhelmed debtors.
-- **Format:** skip · evergreen: False
-- **Verify first:** South Korea Financial Services Commission announcement on Financial MyData debt certificates; Exact participating count of 257 financial institutions under the program; Official 5,000 KRW unified fee structure and implementation date
-- ⚠️ **Care:** Low relevance for core US/UK/European personal finance audiences; hyper-localized regulatory process.
-  - [Simplifying Individual Rehabilitation and Bankruptcy Document Preparation via Financial MyData, Service Launches Tomorrow](https://news.google.com/rss/articles/CBMiYkFVX3lxTE9sOUhkZ251UkUtenNrVGY4SDEyXzJha3F6Q2w5RXV6RjloT2x4OG80MzlqVFZ0T3BDV1VfcDRMN2FfM3A4SkFhYURfTnBZQ3dvRVNVMnczdDFoRXNzTkRsNjBR?oc=5) — 재경일보
-  - [South Korea Launches Integrated Debt Certificate Covering 257 Financial Institutions, Unifies Fee at 5,000 Won](https://news.google.com/rss/articles/CBMidkFVX3lxTE9pZWNtZlRvXzZMbnNoS0lPNE1VQlVEc2FJQUR5U1Qwa2wxOHpuNFljNjZzQ25xYVAzWnQzTVQ2TXc4Z1FlS3NuX0ozR2lYdHAybUhMTnBVQkFrcHpfNUlXa0duZVlKd05iSnVsQzlubER1MXlIWUE?oc=5) — BigGo Finance
-  - [Integrated Debt Certificates for Rehabilitation and Bankruptcy Cost 5,000 Won](https://news.google.com/rss/articles/CBMijgFBVV95cUxQWlNEWGNaMGZ0V0F0X3BOcWhnaHU0TFpBalB0YVVpNlZoMGtvekQ5RVBHLXh1eDFlUVAtcnpvUnVvWllzX1ZjbldGTzdWU29sU1JobVI3R19YQWUzaXdYWmJvYkdYZ2ozblZZcXg4QWJFLVVtamthQ3hfYUF2RXVURFRGOFpJSVJaSHE4T3BR?oc=5) — 조선일보
-
-## 7. Cato Networks Targets $9 Billion: The Cloud Security Bet
-**Score 31.1** · type: company_story · 5 outlets · newest 3.6h ago
-- **Hook:** A cloud security startup is aiming for a nine-billion-dollar valuation, testing enterprise software appetite.
-- **Why viewers care:** Private tech valuations signal whether enterprise IT budgets and the tech job market are recovering.
-- **Format:** skip · evergreen: False
-- **Verify first:** Cato Networks' reported revenue run-rate and funding history; Statements from underwriters or company leadership regarding a 2027 IPO window; Previous funding round valuation figures for Cato Networks
-- ⚠️ **Care:** Unconfirmed future projection years away; thin public documentation.
-  - [Cato Networks reportedly targets up to $9 billion valuation in 2027 IPO](https://news.google.com/rss/articles/CBMilgFBVV95cUxPUVpzMjREbEt1QjFrSFhHNWlkZF9KZTR3cjRYYlFtaC1rX1R0bVdaRUNnRDlFZnY4NUhDQk1tWno5Y2x1OGtsN3pIRmFJWDdBVVhIX3puVU53UGMzTlNjSXd1YjZGdWl2Vm1POHVIVVUxR3RmaFFXMl9pSEl5RTNSY19GUkRpQ3o3N0NWWndzdXBrbXFOZnc?oc=5) — MLQ.ai
-  - [Cato Networks targets up to $9 billion valuation in 2027 IPO](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9mRk1MSXhmUC0xeFgyZ2lPNWFQamlETlBSRndnaHFUNDctOUxlbU9NLUxiWWRLV3l0RXBVeTBScUlYTjFyb0JaOUxBazZrVVRtQ1BHRWhqVmZ1M1FReDk3eWoyN19YUFk?oc=5) — CTech
-  - [Cybersecurity firm Cato Networks targets IPO in 2027](https://news.google.com/rss/articles/CBMiP0FVX3lxTFBRbzVNOTNMWlJSd2JSWVVJRWtTMndSX0NNTUNSUkJiNFdmb0ZlRUUwNHFyc0djckF5MmFsX1R3aw?oc=5) — jawlah.co
-  - [Cybersecurity startup Cato Networks is aiming for a 2027 IPO - Business Insider](https://news.google.com/rss/articles/CBMi4AFBVV95cUxNM01ISVNUS280YWwzejNfUGwtR0U1Z0F1M2VJeWI2WUR1Q2hXb09PdC1sNGIwUFFDWnpucVM1N3MwVEk1dVRWVGJSb2FDTC1KY0VBUU1NWkdsZFo0Sm5wSnhDeWRsbnBDa1g2TW9NNXcwV3NzZ1ptQ2NvRXBLdzdTZk5naVRldE9fT0VfRk5tRDZMNi1jYXE4eUZPMlVpeDdWU2drd0tXN1o2TjRQaTB2YjV2WVJtQjNvMV9scmc0UTNYNW9nX0FkeE1IRS1kSHNkNGRaRWJvS3c2THRBZ3QyMw?oc=5) — TradingView
-
-## 8. Social Security 2027: COLA Hikes vs. Inheritance Tax
-**Score 29.0** · type: billionaire · 3 outlets · newest 5.4h ago
-- **Hook:** Retirees face a potential Social Security boost alongside rumors of expanding inheritance taxes.
-- **Why viewers care:** Cost-of-living adjustments determine whether fixed-income households can keep up with compounding grocery and utility bills.
+## 8. Inside Anthropic's Nasdaq-100 Entry
+**Score 34.5** · type: markets · 4 outlets · newest 2.3h ago
+- **Hook:** Anthropic joins the Nasdaq-100, but index fund investors might not see the pop they expected.
+- **Why viewers care:** If you own index funds, major stock additions directly affect your retirement portfolio performance.
 - **Format:** short · evergreen: False
-- **Verify first:** Social Security Administration actuaries' preliminary 2027 COLA forecasts; Treasury or parliamentary proposals regarding estate and inheritance tax adjustments; Inflation indices (CPI-W) driving upcoming benefit recalculations
-- ⚠️ **Care:** Clearly separate statutory cost-of-living formulas from speculative tax rumors.
-  - [A Bigger Social Security Raise Is Coming in 2027 - Here's What to Do Now](https://news.google.com/rss/articles/CBMiakFVX3lxTE5HbXBjTEJJMUl2ZEJyWTdjRjNNS2h5LXAtNnd5cHpOUFVSc3Q4X2tYbHNoWlFnMkRnZ1g1aFJzQUN2SmVJODNwMUZLeWVWci1qT0ZFbHI3Z2ZVcDlaczFOYTl1QUVxYlF2ZEE?oc=5) — FinanceBuzz
-  - [Budget 2027: Is An Inheritance Tax Coming? Here's What's Real And What's Rumour](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOVWJxNk13M0lBN19KOTJMaWpGcFdLd05kRjJtNkF6enB5QnUxcWtwTm52aVpIYTZlbEo2bFcweFpGMjJBek9ad25wQ1BHaS1sc1hmRzF0VEo3NVJSaDRmN2ZQUDFMYWRGcmtNYnBYclF5QUhmaExnWm5yMUxnQUVReGJmb05iazZIZ24wS3VoaUZSSUQyUTJMbWNiTlhVM2FvOXI2YW5XTEd4dEtyS1BEOGZtX0hVMmtKYzdj0gHDAUFVX3lxTE1VdV9jT1J3QklvSjJ1RVRKcGtpZTVId0VBV3hyZzd3NndZdFd5WGRaYVphbnFtTkNWS3ZyTGdTdTJPZldDd0gyN1haaVhGM29SVVFyMFpwZzc5TTNDazlTTUdpVzRncDR2M3J4MlNpN1lxdmVEaGRveGtCVTYwN1l3WDJuLXpJOWZqNTNRejdqZzlNYzhMdEJfU05FaEprMlpCcm1oYWtGbkREY3JzOFM1TXdjYlBRRnUtcWVhTDVLbU9Qdw?oc=5) — NDTV Profit
-  - [If a Stock Market Crash Is Coming, This Is What the Late Warren Buffett Would Do Right Now](https://news.google.com/rss/articles/CBMigwJBVV95cUxPTTVKY2lNb0hBWE5GSjF4cTlEXzk2Nk9nN01KYmw0SjRkWFM1U1VGR0I5NGZwRmVrdVFpSWJiSG5NUUFZMFV0cTc4d21jVmFrZUt4dzJqcWFTSHh5UkNQSFRvNmlRSFNyNUVxOTBZYno5Wm1JNVZnQXZvQ2xTZXA1SmJ3TlJFQ0h3ckpIN1VlbjliWVpfRkptdjk5WlRBcFBId2RtaGNaOVlHSWowNGlzRzNqUXVteS1kaGxlalllTk93cEY0ZGltUDltaVA2MklCb1lZSHliR2lnUFpkOWpKV25zaFlud00xU3NqbzZGck0wOFlnTGxfMlBxMzJ4XzZWOVRZ?oc=5) — The Globe and Mail
+- **Verify first:** Check Nasdaq official announcements regarding Anthropic's index inclusion; Verify Anthropic's IPO price and subsequent trading performance metrics; Confirm CME futures listing details for the stock
+  - [Anthropic Joins the Nasdaq-100 a Month After Its Record IPO](https://news.google.com/rss/articles/CBMijwFBVV95cUxNTjhyUjVFLU1tSVFQOHQ4YWFWTnhpTDVpVTB4UFVvbHNZdm5WNEFpRzktaURQclJmd1N6WFNseWY4ZG52RVlIVEROVElvNzlBajdKNjJyRklUWWhXWnhUWjBfWUY1Y3RMMGRLTENWOHMtR1BXb0JINUpOOGh6ZWk5MDEzMFNNbGFYWVVjOEtLRQ?oc=5) — Arageek
+  - [Anthropic’s stock heads for worst day since IPO as Nasdaq-100 inclusion fails to provide a lift](https://news.google.com/rss/articles/CBMi0wFBVV95cUxObGhZdk10M1FvRGF6aHpmcHVqdTZLajZyN09SZjJtZk54dFZDV1puX0JMNk5ZWHNPR0hRdm9IU2g3Wmh3SEU2bkhJbXVyeWtQUFBuUjJrVEFrYmhjTFFfU1gyUnRyNWNCRF9LZzMyYmFPaTVNRnlTTUh2bTVWdWdpbGlEODJRWF9BeW8zVmJ6YUJEYnVpS25yVW4wR25VZExSY2Q5WEV4VXJUejczUEtJdC02dkR1NUtRODdrblhqSVVEUFEtWnIzeVA2NU1Ga0xINWZn?oc=5) — MarketWatch
+  - [Anthropic Is 87% Above Its IPO Price as CME Opens Futures and Nasdaq-100 Entry Begins](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNVC14VTBIN2daT01PWnVZTzNFM0FtQVBib29BMU1YMjh2ckdTd29ock9rWlNpYktuMVdJLUpPZkdhWFZ3MUdaMFlDM3MwbWRGRE9ldDZFVGFDTEZPSlZtZi1Cd3pzZk8wY2lmT3ZJYlZob2FOZG1NRTQxM2dqam9rRWJDQ3pRQ3ppQ2xIQVZ1bzdTdjR4QndNMzJHQUJyTXF0T0lCYmJKbm1jNDA?oc=5) — PrimeXBT
+  - [Anthropic is joining the Nasdaq-100. What it means for index fund investors](https://www.cnbc.com/2026/12/21/anthropic-nasdaq-100-index-funds.html) — CNBC Top
 
-## 9. The Indian IPO Wave: Small Cap Listings Surge
-**Score 28.8** · type: company_story · 6 outlets · newest 5.5h ago
-- **Hook:** Dozens of small-cap companies are rushing to list this week in India's surging equity markets.
-- **Why viewers care:** Global retail capital flows into emerging market IPOs reveal speculative risk appetite worldwide.
-- **Format:** skip · evergreen: False
-- **Verify first:** BSE and NSE exchange schedules for Sagar Defence and Krishna Buildspace IPOs; Total capital raised across the listed micro-cap issues; Retail subscription oversubscription rates for the designated week
-- ⚠️ **Care:** Niche regional listing data with very low utility for Western retail investors.
-  - [Upcoming IPOs this week: 3 new issues to open, 6 set to list — key details - CNBC TV18](https://news.google.com/rss/articles/CBMitAFBVV95cUxNcVcwUkNGZFpNQzkyQW9QaXNtZ2I4V0o5UFdTdkFtWWFzdUdCTFFQNUdFZGE5QURFSnV4WVVYemUzb245b3dwZTNJMmNrdGcyOFAyMVdLOTVaLTlTTHJySWh1UzNlUGZqbzZSajRZdHBsRGRxX2lLUHlrSlFoVXlSUWUzQzhNZnp3ZU1PMXVCckVMOUE2NEJjVWo5YkY0cnR4WFAyUi01ZXdOWU5aTk0tWGdwVjI?oc=5) — LinkedIn
-  - [News by CNBC TV18 on TradingView, 2026-12-20 — cnbctv:0da0d8e15094b:0](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE04QS1fcFg5UG5lMVB4Q1MtLUl1T0tGYmNsUGR2eTlvTGdsYlJKb3lvV1JKY1ZSSWNMN2dYTzdJWDJCOG9MM0ljNU5Kdk04YzBvRWR4S2QzNjNkUXlFUjlkZjJkN3lGTmc?oc=5) — TradingView
-  - [Upcoming & Recent IPO's - IPOs Calendar](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOY0stUFU4a1JfSXZsMGJZcHhteVdfMm12WDdIS2hJT29yelY5aktVYkw3YkxCLUk0S2xOazlIdV9UeGM2anFlaU5qaTVBaGhCWUZELTZVLUQxekRkTGk0RW92bnA2QUxlMnpjYVB3ZXFISkNZUmRwblNJMl9EM0tyZm9MQ0ZkZHVMa0dN?oc=5) — Yahoo Finance
-  - [Upcoming IPOs this week Dec 21-25: Sagar Defence, Krishna Buildspace, Supreet, 3 more | Price band, issue size, key date](https://news.google.com/rss/articles/CBMi_AFBVV95cUxNa1ZMQWFSaDdSTTJSWkhzZjlJTmZSWEpWaGtaSU5QbllPLXhUNXpiNDBZa3Fsa2JINjRadWNrN3pnb0tndzJLYkF5SHB2YmpRaG1Ma3NVVzBaNl92c1d1TjFIUUMyTEpVOFBpR2dYVEEyN3U2LU9Ock5SQ3R0Wm9aSE82NGU1MTVCV3dYbU5ySno2RWdzM0hpRkJaQmlPM3cxU3ppYmZId0RoVk93SGluWWppeFNwbWdjNHBmUjF1MzV5RnhsbWk4eXEtWWlGVmc5SDBkY3JVeUg4ZzBZUjZucXByNXhvbWVtb3hSRDg2UERROFNfSkdIaHowTnrSAYICQVVfeXFMUEJTTHJyd1Y4NXVCSlMyNllCZWRTRXladnVmUkFOMmNleGRwcVVkQVRwRFg0Z2I1X2JxLVN2NnM4amRGbFRNUjRLdkcxM2JkLXF4NDZFZG5xYnlJd1VlUDJEZkhVVGZvQ1N1NWV4VGxnSnlKTDRLQUQwX0NSS1U5X2E1S1ZxbHhaTzl3aDFOVkZyRGtiZXZFamVQenJHeFJzNTR2VHlFUC1iWlR4RzVpMFBfYnh4ZFM0dHRBazRJYXZSVnRXa2RhQW9KWjNycEd2Y1VzXzhJTTQydG56bG1oajdfVE9mQVQyN09Mam5JWnFPd2hfZVFCRnQ3TmlIRGViaTdR?oc=5) — Livemint
-
-## 10. The Girardi Embezzlement Settlement: Follow the Millions
-**Score 28.4** · type: scam · 5 outlets · newest 0.2h ago
-- **Hook:** A six-year divorce battle ends after a massive legal embezzlement scheme destroyed a storied law firm.
-- **Why viewers care:** The collapse exposed how legal escrow accounts can be exploited, leaving victim families without settlement funds.
-- **Format:** both · evergreen: True
-- **Verify first:** Public terms of the divorce settlement between Erika Jayne and Tom Girardi; Status of the Girardi Keese bankruptcy trustee clawback claims; Sentencing and restitution orders in Tom Girardi's federal fraud conviction
-- ⚠️ **Care:** Comply with court reporting guidelines; maintain neutrality regarding unproven tort liabilities.
-  - [Erika Jayne Settles Divorce From Tom Girardi](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5hQ2dqWGNxR3A4R1ZKT1ZORVRIM0p1SVNfdXhqLVl2SEpnQ2x1MXdWTnJqV0FTeHRMdThPSlFLNW1tY1R0c0w2ckVBWkxQS3daXzFwdTFvMXpXMVI2ZHMyNWJsX0Y?oc=5) — cwibc.co.id
-  - [Erika Jayne reaches divorce agreement with Tom Girardi 6 years after filing to end marriage](https://news.google.com/rss/articles/CBMiowFBVV95cUxQT2NtaTVFc0wxS0VOS1J2blEzLWNzenRTYzVPQU1aRi01bGExLThEcVNyOTZyNnNNSjdXb3lJeVRGczNzWDhNdW1aSjQ5NXI3R2dQUWctSGhlNGFSSG00TVA1Z2h1bmVGMTZpSXVBT1ZjWFd5M2pUSk1oSDdLV29QMjdsRHZuWU12M1JIdnpMMHd6RGNoQ0p4bWx4cGRVaG5adGdn?oc=5) — Page Six
-  - ['RHOBH' Star Erika Jayne Settles 6-Year Divorce Battle With Tom Girardi Following His Bankruptcy](https://news.google.com/rss/articles/CBMi2gFBVV95cUxOWnNSXzVLQ1NhbGVibmhFd0MyLUNFeG1lVlBzS2VXc3NMckx2VlREdkdxWEJCV0xjUXliUFlCNHFST3picmtMZXdWT3R3dExReTJXdUNmVW05R1AyODZ5R1pRN3A5NWl3MXR5dlBNX3ZnRV9KclVPckdSWVQ2QXNJYTJLem5MLWhPbU1oelNaSXlWY0xzbWtyN25sd0FwMHFtR0pBcUh0UUdYbTVWOGNocHlvelBBVXZzV0NFZ3ItNkhvWDJUT1p0ektEd1Z4R3dWSEpUUnhpRjZYUdIB3wFBVV95cUxQU2ctc0FfaFU1ZWQ1c2l4LXprUy1yeldzNldmYUtIQ3RtNEU1eEV1VFQ0LTFqZzJCdHVvNmhDYk44OWpvM0RUTmdldmhTT0NlOEVWaEgxQ3NtYy0xRkNHMnJQUzVwTGFGbkc5dGlnVmZPWUJHQjEweWlqVWdQdzdUbzU1NmVQbkJ5OFg0Q2xZZGZxUDJJQ080YlpXT2s4TGlFOWtlejJJTC05RG8tNmpmTl9jYVdHeGpTZTNvdmZyR1RBY25zV3RxU1RMNTRuc3JUWkdkb3BqSENJWnQ2UXo0?oc=5) — BollywoodShaadis
-  - [Erika Jayne Settles Divorce From Tom Girardi After Six Years and a Fraud Conviction](https://news.google.com/rss/articles/CBMigwFBVV95cUxNX01aRWRUM2thekhKbm5ERFlVZGR5ZDJNNkhudDF1NEotT3dtSXQ3dEZzUEUzdjVUM1BQTjVzc0RBUHctTDBoX3g3MUdjb25zaXR4NENVOXdaUWg3M245bVNBMmpnYndiR2xrNVlSNEdGNkZZbVFETWF1bzJhcWYzSWp2NA?oc=5) — The Eastern Herald
-
-## 11. Wealth Volatility: How Musk Lost His Trillion Status
-**Score 27.5** · type: billionaire · 5 outlets · newest 3.9h ago
-- **Hook:** Elon Musk dropped below a trillion dollars, reminding investors how volatile paper wealth really is.
-- **Why viewers care:** When multi-billionaires gain or lose hundreds of billions on paper, broad index funds move with them.
+## 9. The PS5 Tariff Refund Court Fight
+**Score 34.3** · type: prices · 8 outlets · newest 0.5h ago
+- **Hook:** A federal judge just tossed out a massive tariff refund suit for PlayStation 5 buyers.
+- **Why viewers care:** Legal precedents on import tariffs determine whether everyday consumers can recover pass-through costs.
 - **Format:** short · evergreen: False
-- **Verify first:** Public market valuation changes in Tesla stock influencing Musk's net worth calculation; Reported net worth totals for Musk versus Bezos, Zuckerberg, Page, and Huang; Mark Cuban's public comments and wallet holdings regarding Bitcoin dropping below $50k
-- ⚠️ **Care:** Clarify that net worth valuations rely heavily on illiquid equity and paper asset estimates.
-  - [Elon Musk Loses Trillionaire Status but Still Outranks Four Tech Billionaires Combined](https://news.google.com/rss/articles/CBMibEFVX3lxTE5uSWZDWVRteWZ4aUVINk1EUjU2VTc2RTJZWThuR1dqV1dUSEllTEZ4SzR1MHZORHNJNGxwQjlKSUJyUzJhX2RWdU9DYzBtYmdUQlRmcDI0SkwwSnNETjZ2YVFpOVYyeVdkVWVwRw?oc=5) — International Business Times
-  - [Why Tech Billionaires Shouldn't Want Immortality](https://news.google.com/rss/articles/CBMitwFBVV95cUxQSjNKN1RKcW50YWpPMEJCSUJtZUdSVjgxbnBnRGxTWFBoVV8wRzdfeGNXWmZoYWNONVQ5RXFzOWZGY1ozX1dPci1xT1J6THluak5uYW8zZ2RUdlduckFzakJDWEFIVEpDWVMzblRZVE0zN3AyS2NTby1lVUh6VEdoUG5Hd1hDQTVfZUVMVnVxM1M5VElmdzZsQ1ZDa3hHSmVyRDBUYnIydjVtNm9mbHlST3l2cDJIMU0?oc=5) — Quillette
-  - [Elon Musk Loses Trillionaire Status But Still Worth More Than Bezos, Zuckerberg, Page And Huang Combined](https://news.google.com/rss/articles/CBMijAFBVV95cUxPWUViYzVGVFR3eV9feFlxdmJMc1FBWlpDd0hiMVpBbTVFM3ZISWJIcE9zSWJDNWtmX1p5bksybzZnX0tuOVRDZEFRZVFpX3VEdVVVcDFUWGNvRHBrQlc3bjdfNXljbFVSdHp4MEJJLXhXdC14d2ZZRWlEcW9kY01tcjhwZVMtU0NOOGxWbA?oc=5) — International Business Times Australia
-  - [‘Just in Case I’m Wrong’: Billionaire Mark Cuban Calls Crypto ‘the Most Disappointing’ Tech but Still Owns Millions as Bitcoin Crashed Below $50,000](https://news.google.com/rss/articles/CBMikwJBVV95cUxPZjBFS05XVDMzaHFfQzZ2Ykt4Q05JclVEMDJoVTZ3Z3BXMm1rRk1YeTlrVTNzd012ZnBoMk80dlIyeHFZVnhOSkJ2blJ0Z0hJdmFBU2hpczZqY0dhSUcyLVFTakxfMFRlN0E3ZVMwYWpjWkc1Uktjek9vWkFCNnRCZmJZZ2IxSDY5anNqSmtsMTJjNTNkTThzMy1BUUJSNmtDRWYyMWRCNkZ5NTZlQklDbXd4WWlJY2h4b3F5NUl2OHNpbGFmUW5MVmcwUjZQVDNjWENxcXBIMXMyMVcxZldQSzlwc2k2LU9sSVdMNTd3ZWVZT0kzb3hSX2tndmdJU0ZTTFduR1dKNGtnSmlSbkJtemo5UQ?oc=5) — Barchart.com
+- **Verify first:** Verify federal court ruling details on the Sony PS5 tariff refund lawsuit; Check Costco shopper price adjustment reports related to tariff refunds; Confirm the total claimed windfall amount in court filings
+  - [Federal Judge Tosses PS5 Tariff Refund Suit, Saying Buyers Paid Voluntarily](https://news.google.com/rss/articles/CBMidkFVX3lxTE9jblowV3FNNDN5dnhRazA2aXNhU3JSXzc5V1ItUFBnd25OalpRRmFuODlONlNvUnBwX0NYMzhoV19fcWdhNUNFYXh5TDVMMjB0dTlsS2RrX1dYbC1OcjdmNVdxM2xXcl8yQ1RGUEUtMUU4WEdoTXc?oc=5) — BigGo Finance
+  - [PS5 Buyers Lose First Round in Fight Over Sony’s $508 Million Tariff Windfall](https://news.google.com/rss/articles/CBMilwFBVV95cUxPY01uY0x4NzF4MHBJZmJnbmxLUEQ1TzZ3VlNpSkRsR3d1Skl0aENMVTZuXzRXSUpOd3JTeTloWTZVUlplR210WXRTYkxxNjZTeVBEMnpnRVVMcmdIbG1xSEllWHBab0Zkem1OakJ6ZmQ2SWE3blNVelNjZEE3T3ZHQmljYVdlYVJmOU0xWDdzT1BYSDVSeEk4?oc=5) — Yahoo Finance
+  - [Costco Shoppers Already Seeing Price Drops After Tariff Refund, Including in Rochester](https://news.google.com/rss/articles/CBMieEFVX3lxTE1mdXhmSjdHS1lDNVIybnVmTjh5blhVbi1pZnQ3VEJ0UTF3eUxCZ1RfOVJsSUMtV3h6N29URWdJdHRaYmc4eDNCN1VuY09kdUlsR01wcW1ROHg5OHJwZDlHMUlydHRuQ1lxeHlsLUlQRWc2WVJHZFRTOA?oc=5) — KDHL Radio
+  - [Judge Sides with Sony on PS5 Tariff Refunds, Tosses Case in the Trash](https://news.google.com/rss/articles/CBMirAFBVV95cUxQVXhGZUQtM2tsMGc0NzNwcmVfbEJxS1FLREE2NUlGWGM1ajhpWlBDN1I2MTFJRDFxS0NMYmRvak5Da1NCc0pPX1ROS2wyYVpVaThJYzhDMk1LRldOOWktX1JpWE1KcGVza1FIaUhGb2F3RDBKZVBraE5Hbk5Va0pwbXlVUld0b0hzUXlQMVBONkxHWWduSXhSUmxSY2tZUkhlQW9PLUFFem52TUlN?oc=5) — Push Square
 
-## 12. Fed Hikes Rates Again: The High Inflation Fight Resumes
-**Score 27.4** · type: markets · 6 outlets · newest 3.9h ago
-- **Hook:** The Federal Reserve just raised interest rates again, signaling that stubborn inflation has returned.
-- **Why viewers care:** A rate hike immediately pushes up mortgage costs, auto loans, and variable credit card APRs for every household.
+## 10. The 2027 Housing Market Reality Check
+**Score 33.8** · type: prices · 5 outlets · newest 3.1h ago
+- **Hook:** 2027 housing forecasts point to flat prices and costly repairs, giving buyers new leverage.
+- **Why viewers care:** Timing your next home purchase depends heavily on whether regional prices are flattening out.
+- **Format:** both · evergreen: False
+- **Verify first:** Verify 2027 housing market forecast reports for Tampa Bay and national averages; Check local real estate data regarding SpaceX wealth impacts on South Bay home prices; Confirm mortgage rate trend projections for the upcoming quarters
+  - [Tampa Bay Housing Market 2027: Prices, Sales Forecast](https://news.google.com/rss/articles/CBMioAFBVV95cUxQbE1QZjJ3Q2lPcENTRDB3MEhvd0xtZDY4LVNrV2FjX0lFSXRXZklJSVhQaWM5NjJFbklLRUFhbzRYYTI4MmJaZ09XanBSeGZqV3JEZnlxNU1EbzBxYlhSSWt1aWkxeHZLNV8taFdlNTNSNDZScGM4VlowUkp3dldOcEFnQU01TW1jeGNXMmsyUkZGVklHeW42cWtOX3E2UDRh?oc=5) — Hoodline
+  - [Housing Market Forecast for 2027 Gives Buyers Their Best Leverage Since 2014](https://news.google.com/rss/articles/CBMioAFBVV95cUxObUVNcG4xR2JrdjkxbkhicEhDSFFnR0d1QmRUZ0FRZXE5a05EMTFUeXQ4dUlTUkNvQnlaV1czdlVTTWR2YXJ1SHFiRlF2Vi1JRU0taDVvVEdoclV0LUpkZG5aSHU3OFc4U2RfbC1GYlIwOTBLRkY3a19hZ0twMTFsclJLUUtoS1l4YXktZjdoSkFjRmp3cnJwbkI1TDBOcTky?oc=5) — Norada Real Estate Investments
+  - [SpaceX Wealth Bids Up South Bay Home Prices as LA County Cools](https://news.google.com/rss/articles/CBMiowFBVV95cUxPb2hlV2g3c3NKOHRHYVBJa1VhdkRNb2QtZEZNZFJaZHJGNUFubjVLTHQ4MUdCOFYtdnVRVzhRaGQwWG1LWWtFbTdheHBWeWlRZkZXRlVNRENCS09BRzZHYWJ5TTJEbkVTeDdra0lhejN2V3J4UURxa0R4R19WaWFyR0JrU3hYSjdTcTFLR291ZGg2SWIxZ1YyemZ1X05ORkhCU2hr?oc=5) — citybiz
+  - [Housing Week Ahead: Spotlight on Steamboat Springs, New-Home Sales, and Mortgage Rates](https://news.google.com/rss/articles/CBMihAFBVV95cUxOX2V0MXRpRFBMZUE1TlEtT1FGV2E0bXBMbjlvVVEyMFNDbWdkUHhnV2NRRnZwem9YN3VyYkVyV2VhODFyWGdZNmxUZFRYdXF2Yi1qdnR2cEFMSlBhWFpxOEVDSnllMmdDZFFMNllkdTZhQm5MNUZ3SWlMTk8za1piUnRXZVI?oc=5) — Realtor.com
+
+## 11. Global Debt Crises and Pension Hubs
+**Score 32.6** · type: family_money · 1 outlets · newest 10.5h ago
+- **Hook:** From South Korea's bond defaults to Vietnam's massive debts, global credit markets are shifting.
+- **Why viewers care:** International credit crunches can ripple through global markets and affect broader economic stability.
 - **Format:** long 12-18 min · evergreen: False
-- **Verify first:** Federal Open Market Committee official statement on the target federal funds rate change; Federal Reserve dot plot expectations signaling further hikes; Latest Consumer Price Index figures cited by the central bank as the catalyst
-- ⚠️ **Care:** Do not frame central bank policy through partisan bias; stick to official FOMC transcripts.
-  - [Federal Reserve raises interest rates, citing persistent inflation](https://news.google.com/rss/articles/CBMilgFBVV95cUxOd0xQaGtXYzhOMElNSjB5YU1kSjA4ak5hcmhhdEZuNzlqWDBmNTdtYXQ5TDZYal9WVXhBSkN4WlAtR0FvY3dFbHU4bDZma1dhZDMyWFlpQ2JMRFREQ1k2NlZTMUotZlRiMU1SWENsMFhqc1k3SE1DTFhneWp2NUJXaDR3aElxd2JJODhVNThTQnhCYmpoa1E?oc=5) — Mahomet Daily
-  - [Federal Reserve raises interest rates for the 1st time since 2023 - ABC News](https://news.google.com/rss/articles/CBMipgFBVV95cUxOYktxZlJxRVNrdUZFRWViQjVMLUh3OGJwNGhrVFpJY2E5QTAyajNfcnFSb09rZUVkSnVMUHd4WkpsYktvZGczX05nRzVhSTdKNWtfU2hWb09IYnNQQ01tTlMwMV95YzJkbWVDMklwZ19XMC1RNmVsckpGS3FpNUpiRlUxZkVtNXk5NE5YRnpBSTI4eEhVOWxaUlBzZDlxb3p1ZVBFeHFR0gGrAUFVX3lxTFBrZzU3UXhjRlBBblFYNzJZZ3dINVFwMnpIOFQwRlJ1NmRTa3JNUGlkamJyS08wRjM5UlFuMkRJcHAtUEQxYjF3b2Yyc2E2V1hOOEhQRHRPckpidllEOHpLRG9VUTFxSUwyaE95SzNNZ0pkemQwQkNBYkZPbTBpN0ZMYTBWU25nT3FrUVNNal9Eb0lCNnJwZTVFUVVhM0dDRlMzQ1pQTF8xRTV6bw?oc=5) — Breaking News, Latest News and Videos
-  - [Federal Reserve raises rates again, with 2 more hikes expected in 2027 - ABC News](https://news.google.com/rss/articles/CBMitAFBVV95cUxOemRqUWpIMHhHVjNBVVJ0QVViRm5qWEJKWnBCWDZGNWdNRGhHVnQ2Snp2T2hpS3ZTLWoyVS03eUNjZGM2YnV6V05lcm1icm5RZ1ZnT2hBUXVkU0tDZ1VYTVYxekFzV1N1LXZ3MU5GZnBwbU5pdnVqcVhUVXUxS1ZucjlxVFpkLXpJSzktei1Ha1pZUF9PN0prc19IOWJGVmt4QnJuU1NlY0NyOXNtQWZCSlVnNTjSAboBQVVfeXFMTmlqX2NPWnU3TlNWOUU0MlkzR2FmUzZ4eGo2VDFJSXljSnRvTFhlSnJQUUl4aVdEdjM1NEtyclVFa1dCZS1YTXFGcTNpWDZnYmFjRl9wc3Y5bU1fejNPcGpIZGhudDhTY3RGRlBEdU1ZcWRYeWh3Q2toUUNCQ0ZrM2FLRjJWcFl0a0FOUUJyN1hWM2pTcGFNUEQ5b0hXLXNFcHNUdF9LZHFuTnNqYk5NOGJoTWpmY050Tlln?oc=5) — Breaking News, Latest News and Videos
-  - [US Federal Reserve Vice Chairman Randal Quarles Discusses The SOFR Reference Rate](https://news.google.com/rss/articles/CBMi6AFBVV95cUxPc0NyVXpaamVFRU9WWTFkMUJIX0xHZng1bmlRRXBuclVjR2ZtTTZabmo5Q295N0hGX21ha2phdkgwNE5wVEswZTlFSlNmRjlPcFBtY0pua3REZFdiXzljVkJtWjE5WEtiVmxQRXBweWF2Qi14MlcxRWUtNjRWY1V0b0d2MFEwLTNjb0FWdWxzbW9wdFBmc3R4UjFPdGtkR053bzFELW1KZHZTbDllSDM1Rm9YWml3VTNBTUlFQmtCTWlGZEVENHphVnVqdEZsdU1wQzhYWHNmS2d2NWlGWEJLQng0bVphbllu?oc=5) — Legal 500
+- **Verify first:** Verify Daedong Gear bond default and bankruptcy filing details in South Korean financial news; Check Pomina steel debt and negative equity figures in Vietnam regulatory filings; Confirm details of South Korea's Daejeon inclusive finance hub initiatives
+  - [South Korea's Daedong Bankruptcy Filing Sparks Fallout: Daedong Gear Unable to Repay ₩28 Billion in Bonds](https://news.google.com/rss/articles/CBMidkFVX3lxTE5GMVlFdUg2aHRGLVNUUVZBdnJFc2FQTm5ieTRSV0FBd2dxNjFua3UzYl8yQ0lCb2t6eTVYWDItWWlyTWhnYkFjUEZ4bHRmWUtlQ0MxblllWUVxMWFuT0ZrMjc1QmpKbDF3aV9qd1dKTFNoalU0bkE?oc=5) — BigGo Finance
+  - [South Korea's Korea Investment & Securities Launches "Personal Pension MP Lab" Discretionary Investment Service for Pension Savings Accounts, With Zero Fees](https://news.google.com/rss/articles/CBMidkFVX3lxTE1xazBZVTVvWGZ0MWlqbWxhLV92Q1MxczNqWUxEU3UxNDFWUzZWXzdfNjdqZmpSZ2JieDZsb2xCMnUxSnBPMjZHU1RGc3dfbEV6aFZLdUZ5NXlWQjJydk9WVURtYWhRSEpFc1R0NHJkeWx0RWF1VGc?oc=5) — BigGo Finance
+  - [South Korea's Daedong Halts Cafeteria Service, Cuts Working Hours Amid Cash Crunch After Bankruptcy Filing](https://news.google.com/rss/articles/CBMidkFVX3lxTFA1Yzk0OTdFdmI1QjR5Q1lEVmMzVjQzTUMzaWwtWmxvejROTk5IaWJPRFhyckZFVFlzYXdybWVSdG9aQUllSFMwamJYM2JQVFVUS3dha3lVSVdYVkpmVzR5S2FLZlhSeHNjM29pUkt4V3lPYTM3QWc?oc=5) — BigGo Finance
+  - [South Korea Opens Inclusive Finance Hub in Daejeon, Offering ₩10 Billion in Annual Loans and 10% Youth Savings Rate](https://news.google.com/rss/articles/CBMidkFVX3lxTE1Fc3MwU3FfbUVCRTlzU3VQWkZlRjA4cDFWMFFMRFJGWkpZWU0yVFVFakd0NGtBN0VxN05jMlpvcjNGZXRyWW0tSkxzcjhDRHFFcDMzZDR6aUMxX2xaNGxzWHZZdkt5SkxuMVZrMmZjSlZHQWdya2c?oc=5) — BigGo Finance
+
+## 12. Why Bank Stocks Just Crashed 10%
+**Score 31.8** · type: prices · 3 outlets · newest 8.0h ago
+- **Hook:** Indian bank stocks crashed after new central bank gold loan rules triggered a massive sell-off.
+- **Why viewers care:** Sudden regulatory changes in the banking sector can quickly impact lending rules and market stability.
+- **Format:** short · evergreen: False
+- **Verify first:** Verify Reserve Bank of India (RBI) gold loan regulatory updates; Check stock price drop percentages for City Union Bank, Bank of Maharashtra, and Karnataka Bank; Confirm LG Electronics India share price movements relative to copper price indices
+  - [City Union Bank Shares Crash 10% As RBI Tightens Gold Loan Rules, Triggering Biggest Fall In Over Three Years](https://news.google.com/rss/articles/CBMi3gFBVV95cUxPREREa3AzZngwbTR4RHNnS1lRUU5wQmRYZVZCajU5U3JpemRrUXphV2VsZEg4bkduSWRib2hSd2tuMUx6QzY1RDBxM1lIZ2UwUWYzMTlJYk1pRUVrdlUwWVFPbHFhZEVQaFRjZllJMERpYTBkeVE5UXQ5el9VWnRmem9HMXpRWDZrVk4zQlZzRGRraWNrbWRaYjFkcDZJUkVTOTlTWVg3dUdyMDdSWE5TdVZWMWtBWmRwb01CanR6TEE0d040ZUxUQTZuQlhlb1pRSEVhTTYzd09sWUlWakE?oc=5) — Kotak Neo
+  - [LG Electronics India Share Price Falls Nearly 8% as Copper Prices Rise; Biggest Intraday Fall Since Listing](https://news.google.com/rss/articles/CBMi5gFBVV95cUxPQkVySHZUSWZTWGZua3RHWTVCZVM5UFFFZmxEMU9FS05sNDUxU2o5QlpadDFQTmRIcGdnNjBUNFY0TzZSdHI1S0JURUFGMFR1SUtNRDE4cUh4cXpLNE8yVGFVbUxMbVp1dzBpVDRSMVppT2tNNkVZYnB5V3VTNk1WZnZoYWtUbDRRMjdXcHdWZkVCazdxZHpuMkN3SEpzX3ZsSE5VRktRTEZsWEFzbk1iQWxnbXZYUG05YVJtOV85d1RvWVU3LTZEd1NDd1lYY1NBd3Y1WkxvN2ktNDdmTHJyNEpVSE9qQQ?oc=5) — Kotak Neo
+  - [Banking sector stocks crash today, December 21: City Union Bank, Bank of Maharashtra and Karnataka Bank lead the losses](https://news.google.com/rss/articles/CBMiiAJBVV95cUxOQTN2T1VBNE9XUHFwc3diaUgzdE1EUEp5N1VQTlVBUkgwREExUHhkYU1SbTlLM3BfQTFJb0ZlVHJmYnFFUjBxMVZ3d3llQ1VOSndoSjdFM2RWVndadHAxbXJVbkRMRER5dFdndEExWThROVEtblBxR2tPNk15U1dpenN2NnRDOGpSeS1Xa0tlX1o4UmlXUUl3MGRsa3k2OXRWUHJVWS1BYmwwbWpMaExEVnlIOEktbTh4NWZoRnY1eUFCVnRQZTFfR0wyWTZSczhQYUtfb1FvSGpNNkQ4QnIxWjNFSW9MQmJYbmd6NUlOZlNfX0xUYjFhaVNtNHk1MTE3eFlNd01TZ0o?oc=5) — Business Upturn
+  - [Weekly Recap: ICICI Bank raises $60 million in debt and raises $3.55 billion via RBI window](https://news.google.com/rss/articles/CBMi5AFBVV95cUxNTjM3Um5MbE9kVkRESmpNdmRsdFlzNW02OVNuWWd3blg5eHFCZlZ5c3Z4WmJVeVVFVUVUVTk3eVg5V0tsTEhkZzMxX1BNS0ZWel9mZjNHUjhVeVlkOUVKejdTdlB2QlhreTg2UjViNldJVkZraW1LZUVYRnhPWk96bVVPc3BJN2lrVFltYTZNNWpKVkV4UnVvQmlDNnZha0JTUlBCeVNQLUgzckpJUGJSTnpqeXlzRThZVUdCbHJRUmdHWlRjWUpwSWpuclUtUTAxVl9Xcy1aRXlXeGpxWUdVNUJqWEg?oc=5) — TradingView
 
 ## Google Trends US right now
-what happened to bucky irving (5000+), robbery (200+), atletico madrid (1000+), commanders nick bosa trade rumors (200+), darren waller (200+), tim scott (200+), brandon aiyuk (1000+), bernie sanders (500+), iron man return secret wars (1000+), paris fc vs sochaux (500+)
+country music (1000+), alysson (500+), mls draft (500+), drew allar (500+), bryce underwood (2000+), famalicão vs porto (1000+), spcx (2000+), spacex stock price (1000+), gj kinne (500+), trump accounts.gov (200+)
