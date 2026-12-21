@@ -1,0 +1,20 @@
+name: Chan Info
+on:
+  workflow_dispatch:
+    inputs:
+      ids: { description: "comma-separated channel IDs", required: true }
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.11" }
+      - run: pip install -q requests
+      - env:
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python -m lex_tools.chan_info --ids "${{ inputs.ids }}" --out chaninfo
+      - uses: actions/upload-artifact@v4
+        with: { name: chaninfo, path: chaninfo/ }
