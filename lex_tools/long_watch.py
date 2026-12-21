@@ -71,6 +71,7 @@ def main():
              "timestamp); C) Workflows worth copying, step by step; D) Growth/monetization/policy rules with timestamps; "
              "E) Claims that are unverified or risky; F) Exactly what to adopt for our channel, ranked by impact; "
              "G) What to ignore. Be specific, no fluff.\n\nMETA:\n" + meta + "\n\nNOTES:\n" + notes[:900000])
+        if q0: q = q0 + "\n\nMETA:\n" + meta + "\n\nNOTES:\n" + notes[:900000]
         open(os.path.join(a.out, "report.md"), "w").write(meta + "\n\n" + (ai.ask(q, temperature=0.2) or "synthesis failed") + "\n\n# Segment notes\n\n" + notes)
         return
     it = yt("videos", part="snippet,contentDetails,statistics", id=a.video)["items"][0]
