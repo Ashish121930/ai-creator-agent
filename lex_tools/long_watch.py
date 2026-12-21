@@ -12,7 +12,7 @@ def dur(s):
     m = re.match(r"P(?:(\d+)D)?T?(?:(\d+)H)?(?:(\d+)M)?(?:(\d+)S)?", s or "")
     return sum(int(x or 0) * k for x, k in zip(m.groups(), (86400, 3600, 60, 1))) if m else 0
 
-SEG_PROMPT = ("You are analysing a segment ({a}-{b}) of a long tutorial/course video for a faceless YouTube creator who makes "
+SEG_PROMPT = os.environ.get("LW_SEG") or ("You are analysing a segment ({a}-{b}) of a long tutorial/course video for a faceless YouTube creator who makes "
               "US personal-finance explainer videos with AI (scripts, AI voice, AI images/video, motion graphics, editing). "
               "In English, max 450 words, as bullets with timestamps (h:mm:ss): 1) TOPICS covered; 2) every TOOL / app / website / "
               "model / library named (name, free or paid, what it is used for, exact settings or prompts shown); 3) step-by-step "
@@ -63,7 +63,7 @@ def main():
         parts = sorted(f for f in os.listdir(a.out) if f.startswith("seg_"))
         notes = "\n\n".join(open(os.path.join(a.out, f)).read() for f in parts)
         meta = open(os.path.join(a.out, "meta.md")).read() if os.path.exists(os.path.join(a.out, "meta.md")) else ""
-        q = ("Below are segment notes from one very long video. Write a deep, well-organised English report for a faceless US "
+        q = (os.environ.get("LW_SYN","") or "Below are segment notes from one very long video. Write a deep, well-organised English report for a faceless US "
              "personal-finance YouTube creator who works only from a phone, with Claude as his agent (Claude writes scripts, makes "
              "voice, research, renders video in GitHub Actions; he makes images/clips in Google Flow and ChatGPT). Sections: "
              "A) What the video teaches (overview, chapters with timestamps); B) Complete TOOLS table (name, free/paid, use, "
