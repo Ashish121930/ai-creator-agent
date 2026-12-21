@@ -63,7 +63,8 @@ def main():
         parts = sorted(f for f in os.listdir(a.out) if f.startswith("seg_"))
         notes = "\n\n".join(open(os.path.join(a.out, f)).read() for f in parts)
         meta = open(os.path.join(a.out, "meta.md")).read() if os.path.exists(os.path.join(a.out, "meta.md")) else ""
-        q = (os.environ.get("LW_SYN","") or "Below are segment notes from one very long video. Write a deep, well-organised English report for a faceless US "
+        q0 = os.environ.get("LW_SYN","")
+        q = ("Below are segment notes from one very long video. Write a deep, well-organised English report for a faceless US "
              "personal-finance YouTube creator who works only from a phone, with Claude as his agent (Claude writes scripts, makes "
              "voice, research, renders video in GitHub Actions; he makes images/clips in Google Flow and ChatGPT). Sections: "
              "A) What the video teaches (overview, chapters with timestamps); B) Complete TOOLS table (name, free/paid, use, "
