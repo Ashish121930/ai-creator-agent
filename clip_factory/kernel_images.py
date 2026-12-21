@@ -30,7 +30,7 @@ for j in jobs:
 '''
 open("worker.py", "w").write(WORKER)
 import torch
-ng = max(1, torch.cuda.device_count()); print("GPUs:", ng, flush=True)
+ng = 1  # model offload keeps a full model copy in RAM; two workers overflow Kaggle RAM; print("GPUs:", ng, flush=True)
 parts = [JOBS[i::ng] for i in range(ng)]
 procs = []
 for g in range(ng):
