@@ -1,0 +1,32 @@
+[
+ {
+  "name": "styleA_story",
+  "prompt": "spring 1952 rural Pennsylvania, inside a dark green 1940s sedan, a young father in a brown jacket swerves hard, a big boulder on the road ahead through the windshield, his wife in a yellow cardigan and their seven-year-old daughter with braids lurch forward, both parents throw an arm out to stop the girl from hitting the metal dashboard, blossoming trees outside, dramatic motion, cinematic 2D digital illustration, graphic-novel documentary style, painterly textures, clean confident line art, warm amber highlights against deep teal shadows, dramatic rim lighting, premium editorial illustration, 16:9 film still, no text, no letters, no watermark",
+  "seed": 21
+ },
+ {
+  "name": "styleA_cutaway",
+  "prompt": "cutaway view of a modern car steering wheel hub opened like a technical illustration, showing a neatly folded white nylon airbag, a small round metal inflator canister packed with glowing orange propellant tablets and a tiny igniter, dark navy background, cinematic 2D digital illustration, graphic-novel documentary style, painterly textures, clean confident line art, warm amber highlights against deep teal shadows, dramatic rim lighting, premium editorial illustration, 16:9 film still, no text, no letters, no watermark",
+  "seed": 21
+ },
+ {
+  "name": "styleB_story",
+  "prompt": "spring 1952 rural Pennsylvania, inside a dark green 1940s sedan, a young father in a brown jacket swerves hard, a big boulder on the road ahead through the windshield, his wife in a yellow cardigan and their seven-year-old daughter with braids lurch forward, both parents throw an arm out to stop the girl from hitting the metal dashboard, blossoming trees outside, dramatic motion, premium flat 2D vector illustration, modern science explainer animation style, soft gradients, subtle grain, crisp clean shapes, limited rich color palette, gentle rim light, glowing accents, instantly readable, polished motion-graphics design, no text, no letters, no watermark",
+  "seed": 21
+ },
+ {
+  "name": "styleB_cutaway",
+  "prompt": "cutaway view of a modern car steering wheel hub opened like a technical illustration, showing a neatly folded white nylon airbag, a small round metal inflator canister packed with glowing orange propellant tablets and a tiny igniter, dark navy background, premium flat 2D vector illustration, modern science explainer animation style, soft gradients, subtle grain, crisp clean shapes, limited rich color palette, gentle rim light, glowing accents, instantly readable, polished motion-graphics design, no text, no letters, no watermark",
+  "seed": 21
+ },
+ {
+  "name": "styleC_story",
+  "prompt": "spring 1952 rural Pennsylvania, inside a dark green 1940s sedan, a young father in a brown jacket swerves hard, a big boulder on the road ahead through the windshield, his wife in a yellow cardigan and their seven-year-old daughter with braids lurch forward, both parents throw an arm out to stop the girl from hitting the metal dashboard, blossoming trees outside, dramatic motion, hand-painted 2D animated feature film still, soft gouache and watercolor textures, visible brush strokes, cozy cinematic lighting, emotional storybook mood, highly detailed, no text, no letters, no watermark",
+  "seed": 21
+ },
+ {
+  "name": "styleC_cutaway",
+  "prompt": "cutaway view of a modern car steering wheel hub opened like a technical illustration, showing a neatly folded white nylon airbag, a small round metal inflator canister packed with glowing orange propellant tablets and a tiny igniter, dark navy background, hand-painted 2D animated feature film still, soft gouache and watercolor textures, visible brush strokes, cozy cinematic lighting, emotional storybook mood, highly detailed, no text, no letters, no watermark",
+  "seed": 21
+ }
+]
