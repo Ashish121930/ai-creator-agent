@@ -1,14 +1,12 @@
-name: Topic Check (US demand, regular viewing, sponsors)
+name: Topic Check
 on:
   workflow_dispatch:
-  schedule:
-    - cron: "31 8 * * *"
-permissions:
-  contents: write
+    inputs:
+      topics: { description: "comma-separated topics separated by |", required: true }
 jobs:
-  check:
+  run:
     runs-on: ubuntu-latest
-    timeout-minutes: 40
+    timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -16,11 +14,7 @@ jobs:
       - run: pip install -q requests
       - env:
           YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
-        run: python -m lex_tools.topic_check --out topic_check
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python -m lex_tools.topic_check --topics "${{ inputs.topics }}" --out topiccheck
       - uses: actions/upload-artifact@v4
-        if: always()
-        with: { name: topic_check, path: topic_check/ }
-      - run: |
-          git config user.name "lex-bot"; git config user.email "lex-bot@users.noreply.github.com"
-          mkdir -p reports && cp topic_check/report.md "reports/topic_check_$(date +%F).md" 2>/dev/null
-          git add reports lex_tools/topic_snapshots && git commit -m "Topic Check report" && git pull --rebase --autostash -q && git push -q || true
+        with: { name: topiccheck, path: topiccheck/ }
