@@ -1,0 +1,23 @@
+name: What-If Census (English second-person hypotheticals)
+on:
+  workflow_dispatch:
+    inputs:
+      days: { description: "Look back days", required: false, default: "120" }
+permissions:
+  contents: read
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install -q requests pillow youtube-transcript-api
+      - env:
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python -u -m lex_tools.whatif_census --out whatif --days ${{ inputs.days }}
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: whatif, path: whatif/ }
