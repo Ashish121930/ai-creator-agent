@@ -1,0 +1,28 @@
+name: film-render
+on:
+  workflow_dispatch:
+    inputs:
+      width: {default: '1920'}
+      samples: {default: '32'}
+      shots: {default: 's1,s3,s4a,s4b,s8a,s8b,s10a,s10b/s2/s5a/s5b/s6/s7a,s7b/s9'}
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    strategy:
+      fail-fast: false
+      matrix: {part: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19]}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.13'}
+      - run: pip install -q bpy==5.3.1 numpy opencv-python-headless && sudo apt-get update -qq && sudo apt-get install -y -qq libegl1 libgl1 libxi6 libxxf86vm1 libxfixes3 libxrender1 libxkbcommon0 libsm6 >/dev/null
+      - env: {W: '${{ inputs.width }}', SPP: '${{ inputs.samples }}', SHOTS: '${{ inputs.shots }}', P: '${{ matrix.part }}'}
+        run: |
+          cd blender/beforeac
+          IFS=/ read -ra G <<< "$SHOTS"
+          for g in "${G[@]}"; do j=""; for s in ${g//,/ }; do j="$j;$s:$P%20"; done
+            python film.py --jobs "${j:1}" --w "$W" --spp "$SPP" --out ../../out | grep -E "frame|Error|line"; done
+          ls ../../out | wc -l
+      - uses: actions/upload-artifact@v4
+        with: {name: 'f${{ matrix.part }}', path: out, compression-level: 0}
