@@ -70,7 +70,7 @@ if SET=='city':
     moon=light('SUN',(0,0,50),(0,0,0),1.1,(.66,.78,1),.035); moon.rotation_euler=(math.radians(52),0,math.radians(158))
     # family climbing out onto roof 7
     y7,z7=PH[7]; FAM=[]
-    for n,x,dy,ph,sp in(('man',-15.2,.05,0,1),('wom',-16.3,-.35,4,1),('girl',-14.0,.25,7,1.5),('boy',-17.0,.30,2,1.5)): FAM.append(([person(f'W_{n}{q}',x,y7+3.8+dy,z7,pi/2,1) for q in range(12)],x,ph,sp))
+    for n,x,dy,ph,sp in(('man',-15.2,.05,0,1),('wom',-16.25,-.10,4,1),('girl',-14.15,-.12,7,1.5),('boy',-17.1,.10,2,1.5)): FAM.append(([person(f'W_{n}{q}',x,y7+3.8+dy,z7,pi/2,1) for q in range(12)],x,ph,sp))
     famL=light('POINT',(-15,y7+2.0,z7+1.9),(0,0,0),30,(1,.52,.2),.12); famL.name='famL'
     # roof edge
     y9,z9=PH[9]; bx,by=-8.17,y9+3.8
@@ -79,13 +79,13 @@ if SET=='city':
     eb=put(amesh('B_edge2','bl2',True),(bx,by,z9),0,(.52,.47,.40)); e2.append(eb); eV=[np.load(f'{HERE}/assets/B_edge{k}.npz')['v'] for k in(0,1,2)]
     lt(bx-1.15,by+.5,z9,17); edgeL=LAMPS[-1]
     kid2=sleeper(bx-2.0,by-.2,z9,.05,.7,who='kid1',bm='bl1')
-    stL=light('AREA',(0,by+4,7),(0,by+4,0),420,(1,.58,.28),6); feL=light('AREA',(1.5,PH[7][0]-3,14.5),(-7.5,PH[7][0]+4,11),200,(1,.72,.48),2.5)
+    stL=light('AREA',(0,by+4,7),(0,by+4,0),230,(1,.62,.34),6); feL=light('AREA',(1.5,PH[7][0]-3,14.5),(-7.5,PH[7][0]+4,11),200,(1,.72,.48),2.5)
     fL1=light('AREA',(-13.3,hy+2.5,hz+1.5),(-12.1,hy+4.4,hz+.2),4.5,(1,.60,.32),.5)
     rr=random.Random(3); OFF=[rr.uniform(.45,3.7) for _ in LANTL]
     flames=[o for o in bpy.data.objects if o.name.startswith('flame')]
     # individual flame markers for the lights-out shot
     fm=bpy.data.meshes.new('fm'); 
-    flush(); ball('flame',(0,0,0),.15,(1,1,1),u=8,v=6); mk=flush()[0]; mk.hide_render=True; MK=[]
+    flush(); ball('flame',(0,0,0),.24,(1,1,1),u=8,v=6); mk=flush()[0]; mk.hide_render=True; MK=[]
     for (L_,a) in LANTL: o=bpy.data.objects.new('mk',mk.data); o.location=(a[0],a[1],a[2]+.2); S.collection.objects.link(o); MK.append(o)
     KEY=[(0,(-11.75,hy+2.72,hz+1.22),(-12.12,hy+4.22,hz+.26)),(.45,(-11.2,hy-4.2,hz+3.6),(-11.5,hy+5,hz+.0)),(1,(-8.6,hy-19,hz+14.5),(-6.2,PH[14][0],hz-6.0))]
     def cam1(t,u):
@@ -111,12 +111,12 @@ if SET=='city':
         WINe.inputs[1].default_value=1.25
         for m,(L_,a),of in zip(MK,LANTL,OFF):
             m.hide_render= sh!='s3'
-            if sh=='s3': k=1-ease((t-of)/.22); L_[0].energy*=6.5*k; m.scale=(max(k,.001),)*3; m.hide_render=k<.02
+            if sh=='s3': k=1-ease((t-of)/.22); L_[0].energy*=8*k; m.scale=(max(k,.001),)*3; m.hide_render=k<.02
         for f in flames: f.hide_render=sh=='s3'
         if sh=='s3': WINe.inputs[1].default_value=1.25*(1-.75*ease(t/4.2))
         if sh=='s10b': 
             k=min(2,.4+t*.75); a=int(min(k,1.999)); fr=k-a; V=eV[a]*(1-fr)+eV[a+1]*fr; eb.data.vertices.foreach_set('co',V.astype(np.float32).ravel()); eb.data.update()
-        S.view_settings.exposure=1.65+(.30*ease((u-.4)/.6) if sh=='s1' else .35 if sh in('s4a','s4b','s8b') else -.10 if sh=='s3' else 0)
+        S.view_settings.exposure=1.65+(.30*ease((u-.4)/.6) if sh=='s1' else .35 if sh in('s4a','s4b','s8b') else .42 if sh=='s3' else 0)
 if SET=='tene':
     EXPO=1.15; rw,fh,dp=3.9,2.85,4.0; nf=4; WALL=[(.33,.24,.15),(.24,.28,.22),(.36,.26,.20),(.30,.29,.24),(.38,.20,.14)]
     X0=-1.5*rw
@@ -406,10 +406,10 @@ if SET=='park':
         for k in range(4): box('wood',(s*2.6,y,.42+(0 if k<3 else .0)),(.12,1.6,.03),WD) if 0 else box('wood',(s*(2.45+k*.11),y,.44),(.085,1.7,.03),(.16,.10,.06))
         for k in range(3): box('wood',(s*(2.86+k*.02),y,.58+k*.12),(.03,1.7,.085),(.16,.10,.06))
         for q in(-.7,.7): box('iron',(s*2.62,y+q,.22),(.45,.05,.44),GI)
-    cop=person('U_cop',-1.6,-1.0,.035,.12); P1=[person('U_manb',-.95,-3.15,.035,pi-.32),person('U_womb',-1.95,-3.25,.035,pi-.62),person('U_girl',-1.42,-2.75,.035,pi-.55),person('U_boy',-.35,-3.55,.035,pi-.15)]
+    cop=person('U_cop',-1.6,-1.0,.035,.12); P1=[person('U_manb',-.95,-3.15,.035,pi-.32),person('U_womb',-1.74,-3.35,.035,pi-.62),person('U_girl',-1.42,-2.75,.035,pi-.55),person('U_boy',-.35,-3.55,.035,pi-.15)]
     flush(); [text(a,(-3.75,-.16,z),sz,'iron',col=(.05,.03,.02)) for a,z,sz in(('NO SLEEPING',1.74,.155),('IN THE PARK',1.50,.155))]
     sky((.050,.066,.105),(.014,.022,.048),1.3); m_=light('SUN',(9,14,20),(0,0,0),1.0,(.62,.75,1),.03); fill=light('AREA',(-4.5,-6.5,3.0),(-.5,-1,1.2),45,(1,.62,.34),1.6); fill2=light('AREA',(1.8,1.6,2.3),(-1.0,-3.0,1.2),38,(1,.60,.30),.9)
-    CAM=dict(s7a=lambda t,u:view(mix3((-4.6,-7.6,1.75),(-3.7,-6.9,1.6),u),mix3((-.45,-.8,1.55),(-.35,-.8,1.5),u),30,.9,None,t),s7b=lambda t,u:view(mix3((.22,1.15,1.46),(-.045,.42,1.40),ease(u/.8)),mix3((-1.0,-3.0,1.12),(-1.08,-3.0,1.12),u),40,.62,mix3((4.35,0,0),(3.62,0,0),ease(u/.8)).x,t))
+    CAM=dict(s7a=lambda t,u:view(mix3((-4.6,-7.6,1.75),(-3.7,-6.9,1.6),u),mix3((-.45,-.8,1.55),(-.35,-.8,1.5),u),30,.9,None,t),s7b=lambda t,u:view(mix3((-.030,.62,1.44),(-.050,.38,1.39),ease(u)),mix3((-1.0,-3.0,1.12),(-1.08,-3.0,1.12),u),40,.62,mix3((3.82,0,0),(3.58,0,0),ease(u)).x,t))
     def anim(sh,t,u):
         a=1.25*(1-ease(t/2.0)) if sh=='s7a' else 0; GL.rotation_euler=(0,0,a); GR.rotation_euler=(0,0,-a); fill.hide_render=sh!='s7a'; fill2.hide_render=sh!='s7b'
         for k,o in enumerate(P1): o.rotation_euler[1]=.012*math.sin(t*1.3+k*2); o.rotation_euler[2]=[pi-.32,pi-.62,pi-.55,pi-.15][k]+.05*math.sin(t*.8+k)+ (.0 if sh=='s7a' else [.25,.45,.4,.05][k])

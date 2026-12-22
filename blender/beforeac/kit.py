@@ -196,11 +196,11 @@ def building(x0,x1,y0,w,fl,front,detail,rooflife):
         occ.append((x,y,r)); return True
     sgn=front
     cx=bx+sgn*R.uniform(1.2,2.2); cy=y0+R.choice([1.3,w-1.3]); chimney(cx,cy,z,col); occ.append((cx,cy,1.0))
-    cx=fx-sgn*(9.5 if abs(y0-(-22+6*7.6))<.1 and front>0 else R.uniform(5,8)); cy=y0+R.choice([.95,w-.95]); chimney(cx,cy,z,col); occ.append((cx,cy,.95))
+    cx=fx-sgn*(9.5 if abs(y0-(-22+6*7.6))<.1 and front>0 else R.uniform(5,8)); cy=y0+R.choice([.95,w-.95]); cy=y0+w-.95 if st_ else cy; chimney(cx,cy,z,col); occ.append((cx,cy,.95))
     bxx=xc-sgn*R.uniform(1.5,3); byy=y0+R.choice([2.0,w-2.0]); bulkhead(bxx,byy,z,col); occ.append((bxx,byy,1.45))
     if np_: occ.append((fx-1.3,y0+3.8,2.3))
     if st_:
-        for q in range(15): occ.append((x0+3+q*1.0,y0+3.8,.55))
+        for q in range(15): occ.append((x0+3+q*1.0,y0+3.8,.85))
     if st_: pass
     elif R.random()<.42: tx,ty=bx+sgn*4.4,y0+w/2; tank(tx,ty,z,R.uniform(.85,1.1)); occ.append((tx,ty,1.7))
     elif R.random()<.6: tx,ty=bx+sgn*5,y0+w/2; skylight(tx,ty,z); occ.append((tx,ty,1.2))
