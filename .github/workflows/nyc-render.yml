@@ -1,0 +1,34 @@
+name: NYC 1896 Render
+on:
+  workflow_dispatch:
+    inputs:
+      total: { default: "216" }
+      samples: { default: "48" }
+permissions: { contents: read }
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    strategy: { fail-fast: false, matrix: { part: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19] } }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.13" }
+      - run: sudo apt-get -qq update && sudo apt-get -qq install -y libxi6 libxxf86vm1 libxfixes3 libxrender1 libgl1 libegl1 libxkbcommon0 libsm6 libx11-6 libxext6 >/dev/null
+      - run: pip install -q bpy==5.3.1 2>&1 | tail -2
+      - run: |
+          N=${{ inputs.total }}; F=$(python3 -c "print(','.join(str(i) for i in range(${{ matrix.part }}+1,$N+1,20)))")
+          python blender/nyc1896.py --frames $F --w 1920 --spp ${{ inputs.samples }} --out out 2>&1 | grep -E "^frame|Error"
+      - uses: actions/upload-artifact@v4
+        with: { name: "part-${{ matrix.part }}", path: out/ }
+  assemble:
+    needs: render
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/download-artifact@v4
+        with: { path: parts, pattern: "part-*", merge-multiple: true }
+      - run: |
+          sudo apt-get -qq install -y ffmpeg >/dev/null; ls parts | wc -l
+          ffmpeg -y -loglevel error -framerate 24 -i parts/f%04d.png -c:v libx264 -preset slow -crf 8 -pix_fmt yuv444p raw.mp4
+      - uses: actions/upload-artifact@v4
+        with: { name: video, path: raw.mp4 }
