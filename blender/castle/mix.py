@@ -18,7 +18,7 @@ def howl(seed,f0,f1):
     for i in range(0,N-B_,B_//2): c=k[i]; y[i:i+B_]+=irfft(rfft(x[i:i+B_]*w)*np.exp(-((fr-c)/(c*.16))**2))
     return y
 hw=howl(1,320,620)*.5+howl(2,520,1050)*.30; base=bp(no(),90,700)*.55
-EW=env((0,.10),(8.7,.12),(9.2,.30),(17.9,.30),(18.1,1.),(24.4,1.),(24.7,.22),(30.9,.22),(31,1.05),(41.3,1.05),(45,.75),(47,.35),(51.2,.45),(51.35,.50),(54,.62),(57.38,.75),(57.44,.10),(58.22,.12),(58.27,1.7),(59.3,1.7),(61,1.2))
+EW=env((0,.10),(8.7,.12),(9.2,.30),(17.9,.30),(18.1,1.),(24.4,1.),(24.7,.22),(30.9,.22),(31,1.05),(41.3,1.05),(45,.75),(47,.35),(51.2,.45),(51.35,.50),(54,.62),(57.38,.75),(57.44,.10),(58.22,.12),(58.27,1.5),(58.5,.9),(59.15,1.1),(59.45,4.6),(60.3,4.6),(61,3.5))
 for ch,s in((0,0),(1,1500)): L[:,ch]+=np.roll((hw*sw(.13,ch)+base*sw(.09,1+ch)),s)*EW*.9
 # fire
 def fire(a,b,g,e=None):
@@ -62,8 +62,8 @@ for k,f in enumerate((2093,2637,3136,4186)): n=int(1.2*SR);q=np.arange(n)/SR; ad
 n=int(.8*SR); add(FX,bp(no(n),1800,6000)*np.hanning(n),53.7,.05)
 for a,d,f in((54.45,1.2,390),(55.7,.55,520),(57.02,.38,610)): n=int(d*SR);q=np.arange(n)/SR; ph=np.cumsum(f+70*np.sin(q*3.1+a)+22*np.sin(q*21))/SR; add(FX,bp(np.sign(np.sin(2*np.pi*ph))*(.35+.65*np.sin(2*np.pi*14*q)**2),500,2800)*np.hanning(n),a,.030)
 S1=51.3+6.12; S2=51.3+6.95
-add(FX,nb(.35,50,2600,.001),S1,1.7); thud(S1,.85,62,6); add(FX,nb(.10,900,6000,.001),S1+.05,.35); 
-add(FX,nb(.45,60,3000,.001),S2,1.5); thud(S2,.6,70,7); add(FX,nb(2.2,250,3800,.05),S2,.75); add(FX,nb(.25,100,1600,.001),S2+.22,.55,-.5); add(FX,nb(.25,100,1600,.001),S2+.27,.55,.5)
+add(FX,nb(.35,50,2600,.001),S1,4.2); thud(S1,1.6,62,6); add(FX,nb(.10,900,6000,.001),S1+.05,.35); 
+add(FX,nb(.45,60,3000,.001),S2,2.3); thud(S2,1.1,70,7); add(FX,nb(.9,250,3800,.02),S2,.8); add(FX,nb(2.6,250,3000,.35),59.1,1.0); add(FX,nb(.25,100,1600,.001),S2+.22,.55,-.5); add(FX,nb(.25,100,1600,.001),S2+.27,.55,.5)
 # music: low strings, a slow clock, a held breath
 f0=lambda m:440*2**((m-69)/12)
 def pad(ms,a,b,g,br=2.2):
@@ -90,6 +90,9 @@ M=wet(M,.5); FX=wet(FX,.20)
 raw=subprocess.run('ffmpeg -v error -i voice.mp3 -af highpass=f=70,acompressor=threshold=-20dB:ratio=2.5:attack=8:release=120 -f f32le -ar 48000 -ac 1 -'.split(' '),capture_output=True).stdout
 v=np.frombuffer(raw,np.float32).astype(float); V=np.zeros(N); i=int(.8*SR); V[i:i+len(v)]=v[:N-i]; V/=np.sqrt((V[np.abs(V)>.02]**2).mean())
 e=np.clip(lp(np.abs(V),3.)/.5,0,1); M/=np.sqrt((M**2).mean()); L/=np.sqrt((L**2).mean())
-mix=V[:,None]*.16+M*.027*(1-.40*e)[:,None]+L*.024*(1-.35*e)[:,None]+FX*.125*(1-.25*e)[:,None]
+mix=V[:,None]*.16+M*.027*(1-.40*e)[:,None]+L*.024*(1-.35*e)[:,None]+FX*.26*(1-.25*e)[:,None]
 mix*=(np.clip(t/.25,0,1)*np.clip((61-t)/.9,0,1))[:,None]; pk=np.abs(mix); th=.62; mix=np.sign(mix)*np.where(pk>th,th+(1-th)*np.tanh((pk-th)/(1-th)),pk); mix/=np.abs(mix).max()*1.05; wavfile.write('mix.wav',SR,(mix*32767).astype(np.int16))
-g=lambda B:20*np.log10(np.sqrt((B**2).mean())+1e-9); print('voice',g(V[:,None]*.16),'music',g(M*.027),'amb',g(L*.024),'fx',g(FX*.125))
+g=lambda B:20*np.log10(np.sqrt((B**2).mean())+1e-9); print('voice',g(V[:,None]*.16),'music',g(M*.027),'amb',g(L*.024),'fx',g(FX*.26))
+B_=[('hook',.8,8.6),('river',20.3,24.1),('doors',41.5,44.6),('slam',57.3,57.7),('snow',58.5,59.3)]; m_=M*.027*(1-.4*e)[:,None]+L*.024*(1-.35*e)[:,None]+FX*.26*(1-.25*e)[:,None]
+sb=lambda x:sosfilt(butter(2,[400,4000],'bandpass',fs=SR,output='sos'),x.mean(1))
+for n_,a,b in B_: s_=slice(int(a*SR),int(b*SR)); print(n_,'voice-over-rest in the speech band: %.1f dB'%(20*np.log10(np.sqrt((sb(V[:,None]*np.ones(2)*.16)[s_]**2).mean()/(sb(m_)[s_]**2).mean()))))
