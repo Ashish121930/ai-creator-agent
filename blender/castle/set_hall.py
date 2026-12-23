@@ -113,7 +113,7 @@ def s1a(t,f):
 def s1b(t,f):
     air(t+3.2); F.frame(f); ash(.0+.10*ease(t/2.9)); sparks(t+3); men(t+3.25); tom(t+3.25); u=t/2.95; view(mix3((-1.75,-1.05,.62),(-1.45,-1.30,.70),u),(.12,1.2,1.12),30,2.4,2.9,t,.008)
 def s2(t,f):
-    air(t+6.2); u=t/2.7; F.frame(150+t*24*1.0,max(.0,1-ease((t-.7)/1.5))); a=ease((t+.05)/2.45)*.97+.03; ash(.10+.90*a); sparks(t+6,1.5*(1-u*.6)); men(t+6.2); tom(t+6.2); ee.inputs[1].default_value=9*(1-.80*ease(t/2.4)); EMB.data.energy=26*(1-.75*ease((t-.6)/1.9)); view(mix3((.78,-1.72,.78),(.60,-1.42,.72),u),(-.02,.12,.32),34,2.2,1.75,t,.005)
+    air(t+6.2); u=t/2.7; F.frame(150+t*24*1.0,max(.0,1-ease((t-1.0)/1.6))); a=min(1,(t+.02)/2.55)**1.1; ash(.12+.88*a); sparks(t+6,1.5*(1-u*.6)); men(t+6.2); tom(t+6.2); ee.inputs[1].default_value=9*(1-.80*ease(t/2.4)); EMB.data.energy=26*(1-.75*ease((t-.6)/1.9)); view(mix3((.78,-1.72,.78),(.60,-1.42,.72),u),(-.02,.12,.32),34,2.2,1.75,t,.005)
 def embers(t,e=7.): ash(1.); F.o.hide_render=True; [setattr(l.data,'energy',0) for l in F.l]; ee.inputs[1].default_value=4; EMB.data.energy=e*(1+.10*math.sin(t*5.1)+.07*math.sin(t*8.7+1)); sparks(t,0)
 def s3(t,f):
     men(t,False); FILL.data.energy=150; air(t+9); embers(t,34*(1-.55*ease(t/3.8))); yaw=key(t,(0,-.05),(1.5,-.05),(2.6,.10),(4.6,.13)); pit=key(t,(0,.10),(1.5,.10),(2.7,-.20),(4.6,-.24)); tom(t,yaw=yaw,pit=pit,gz=(0,key(t,(0,.12),(1.4,.12),(2.2,-.10)))); h=Vector(TOM.a.Pw[TOM.a.I['Head']])*0+Vector((TX,TY,0))+Vector((fw[0]*.11,fw[1]*.11,.815)); c=h+Vector((fw[0]*.80+.10,fw[1]*.80-.66,.05)); v_=t/4.6; view(c.lerp(h,.10*v_),h+Vector((.05,.12,-.03)),46,5.,(h-c).length*(1-.10*v_)-.02,t,.003)

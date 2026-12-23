@@ -51,7 +51,7 @@ def s11(t,f):
     if t>=5.95: ang=key(t,(5.95,1.30),(6.10,1.36),(TD,0.)) if t<TD else (.05*math.exp(-(t-TD)*9)*abs(math.sin((t-TD)*30)) if t<TB else 2.0*(1-math.exp(-(t-TB)*9.))*(1+.10*math.exp(-(t-TB)*3)*math.sin((t-TB)*16)))
     for s,o in zip((-1,1),LV): a=ang*(1+.03*s*math.sin(t*1.3)); o.rotation_euler=(0,0,s*a)
     ins=ease((t-3.3)/1.0)*.10 if t<TD else (0 if t<TB else 1.); n=len(INS.p); 
-    INS.update(t if t<TB else t*1.0+(t-TB)*.6); keep=np.arange(n)<n*ins; X=np.empty(n*12,np.float32); INS.me.vertices.foreach_get('co',X); X=X.reshape(n,4,3); X[~keep]=X[~keep][:,:1]
+    INS.update(t if t<TB else t*1.0+(t-TB)*.6); keep=np.arange(n)<n*ins; X=np.empty(n*15,np.float32); INS.me.vertices.foreach_get('co',X); X=X.reshape(n,5,3); X[~keep]=X[~keep][:,:1]
     if t>=TB: front=-3.6*(t-TB)*1.35+.5; m=X[:,0,1]<front; X[m]=X[m][:,:1]
     INS.me.vertices.foreach_set('co',X.ravel()); INS.me.update()
     w=max(0,1-(t-TB)/.16) if t>TB else 1.; dr=.0+.3*max(0,min(1,(t-2.9)))*math.sin(t*5)*(t<TD); fl_=(1+.12*math.sin(t*11)+.08*math.sin(t*17))*w; CL_.data.energy=5*fl_; FLM.scale=(1,1,max(.01,(1+.15*math.sin(t*13))*w)); FLM.rotation_euler=(.35*dr+(.9*(1-w)),.2*dr,0); show(FLM,w>.02)

@@ -75,7 +75,7 @@ box('flag',(0,-1,Z1_+.06),(2*IX,2*IY,.08),(.17,.155,.14));
 for x in(-6.2,6.2):
     for y in(-3.4,0,3.4): cyl('stone',(x,y,Z1_),(x,y,Z2_-.5),.34,(.20,.185,.165),seg=18); cyl('stone',(x,y,Z2_-1.5),(x,y,Z2_-.5),.36,(.21,.195,.175),r2=.95,seg=18)
 def hh(): hearth()
-flush(); HG=group(hh); HG.location=(0,-2.6,Z1_+.10); HG.scale=(1.5,)*3; ee.inputs[1].default_value=9; F=Fire((0,-2.6,Z1_+.10),2.0,e=420,k=44,name='KF')
+flush(); HG=group(hh); HG.location=(0,-2.6,Z1_+.10); HG.scale=(1.5,)*3; ee.inputs[1].default_value=9; F=Fire((0,-2.6,Z1_+.10),2.0,e=210,k=44,name='KF')
 _s0=straw
 def straw(*a,**k): pass
 SPK_=[(-3.0,-4.2,1.35),(-4.6,-2.9,1.5),(-3.4,-1.2,1.0),(-1.5,.3,.25),(.6,.5,-.1),(2.6,-.4,-.7),(3.4,-2.2,-1.4),(3.0,-4.0,-1.6),(5.0,-3.2,-1.4),(-7.6,-3.6,1.4),(7.8,-1.6,-1.5),(-7.4,-1.0,1.5)]
@@ -95,7 +95,7 @@ F2=Fire((IX-.85,1.4,Zt),1.25,e=150,name='KG')
 # ---- light and weather
 light('SUN',(-60,-55,60),(0,0,0),1.7,(.50,.67,1),.025); sky((.021,.033,.062),(.006,.010,.022),1.); RIM=light('AREA',(46,30,34),(0,0,14),9000,(.45,.6,1),18)
 COLD=[light('AREA',(0,-KD_+3.2,z),(0,4,z-2.4),0,(.42,.70,1),4.) for z in(5.0,14.2,20.4)]; [setattr(o.data,'size',5) for o in COLD]
-SN1=Snow(26000,(-46,-62,0),(46,30,44),(3.4,1.4,-2.7),r=(.014,.034)); SN2=Snow(1500,(-16,-60,0),(16,-34,24),(3.4,1.4,-2.7),r=(.004,.009),seed=5)
+SN1=Snow(26000,(-46,-62,0),(46,30,44),(3.4,1.4,-2.7),r=(.014,.034),near=5.); SN2=Snow(1500,(-16,-60,0),(16,-34,24),(3.4,1.4,-2.7),r=(.004,.009),seed=5,near=2.5)
 def nmist(loc,sc,name):
     bpy.ops.mesh.primitive_cube_add(size=1,location=loc); o=bpy.context.object; o.scale=sc; m,nt=mat(name); n=nt.nodes;l=nt.links; tc=n.new('ShaderNodeTexCoord'); mp=n.new('ShaderNodeMapping'); l.new(tc.outputs['Object'],mp.inputs[0]); mp.inputs['Scale'].default_value=(sc[0]/6,sc[1]/6,sc[2]/3); z=n.new('ShaderNodeTexNoise'); z.inputs['Scale'].default_value=1.; z.inputs['Detail'].default_value=5; z.inputs['Distortion'].default_value=1.; l.new(mp.outputs[0],z.inputs[0]); a=n.new('ShaderNodeMapRange'); a.inputs[1].default_value=.42; a.inputs[2].default_value=.75; l.new(z.outputs[0],a.inputs[0]); sp=n.new('ShaderNodeSeparateXYZ'); l.new(tc.outputs['Object'],sp.inputs[0]); g=n.new('ShaderNodeMapRange'); g.interpolation_type='SMOOTHSTEP'; g.inputs[1].default_value=.48; g.inputs[2].default_value=-.45; l.new(sp.outputs[2],g.inputs[0]); mu=n.new('ShaderNodeMath'); mu.operation='MULTIPLY'; l.new(a.outputs[0],mu.inputs[0]); l.new(g.outputs[0],mu.inputs[1]); ab=n.new('ShaderNodeMath'); ab.operation='ABSOLUTE'; l.new(sp.outputs[1],ab.inputs[0]); g2=n.new('ShaderNodeMapRange'); g2.interpolation_type='SMOOTHSTEP'; g2.inputs[1].default_value=.5; g2.inputs[2].default_value=.15; l.new(ab.outputs[0],g2.inputs[0]); m3=n.new('ShaderNodeMath'); m3.operation='MULTIPLY'; l.new(mu.outputs[0],m3.inputs[0]); l.new(g2.outputs[0],m3.inputs[1]); m2=n.new('ShaderNodeMath'); m2.operation='MULTIPLY'; l.new(m3.outputs[0],m2.inputs[0]); m2.inputs[1].default_value=0; pv=n.new('ShaderNodeVolumePrincipled'); pv.inputs['Color'].default_value=(.85,.94,1,1); l.new(m2.outputs[0],pv.inputs['Density']); ou=n.new('ShaderNodeOutputMaterial'); l.new(pv.outputs[0],ou.inputs['Volume']); o.data.materials.append(m); return o,m2.inputs[1],mp.inputs['Location']
 FOGS=nmist((0,-KD_-4.5,2.6),(26,13,5.6),'spill')
@@ -109,5 +109,5 @@ def s8(t,f): keep(t,0); u=t/4.95; view(mix3((-30,-74,6.5),(-23,-60,7.5),u),mix3(
 def s9a(t,f): keep(t+5,0); u=ease(t/5.3*.92+.04); view(mix3((27,-46,2.6),(4.5,-50.5,9.0),u),mix3((0,0,13.6),(0,0,12.0),u),20,11,46,t,.05)
 def s9b(t,f): op=key(t,(.35,0),(2.35,1.)); keep(t+10.3,op); u=ease(t/3.75); view(mix3((4.5,-50.5,9.0),(0,-46,12.2),u),mix3((0,0,12.0),(0,0,11.6),u),20,11,42,t,.05)
 def s10(t,f):
-    ht=key(t,(.9,-.4),(3.6,2.6),(6.3,3.6)); hs=key(t,(.6,0),(2.2,.34),(4.3,.32),(6.3,.03)); keep(t+14.,1.,ht,hs,key(t,(0,.7),(1.2,1.25),(4.2,1.2),(6.3,.75)),key(t,(0,1.),(1.5,.25),(4.6,.25),(6.3,.8))); u=ease((t-.1)/3.3); w=ease((t-3.3)/3.0); a=mix3((0,-46,12.2),(0,-25.0,10.9),u); b=mix3((0,0,11.6),(0,0,10.6),u); view(a.lerp(Vector((5.6,-20.5,10.8)),w),b.lerp(Vector((8.4,-4,10.7)),w),key(t,(0,20.),(3.3,23.),(6.3,29.)),11,None,t,.03)
+    ht=key(t,(.9,-.4),(3.6,2.6),(6.3,3.6)); hs=key(t,(.6,0),(2.2,.10),(4.0,.095),(6.3,.01)); keep(t+14.,1.,ht,hs,key(t,(0,.7),(1.2,1.25),(4.2,1.2),(6.3,.75)),key(t,(0,1.),(1.5,.25),(4.6,.25),(6.3,.8))); u=ease((t-.1)/3.3); w=ease((t-3.3)/3.0); a=mix3((0,-46,12.2),(0,-25.0,10.9),u); b=mix3((0,0,11.6),(0,0,10.6),u); view(a.lerp(Vector((5.6,-20.5,10.8)),w),b.lerp(Vector((8.4,-4,10.7)),w),key(t,(0,20.),(3.3,23.),(6.3,29.)),11,None,t,.03)
 for q in('s8','s9a','s9b','s10'): ANIM[q]=globals()[q]
