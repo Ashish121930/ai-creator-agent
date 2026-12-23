@@ -1,0 +1,17 @@
+name: Channel Dump
+on: { workflow_dispatch: { inputs: { handles: { required: true } } } }
+permissions: { contents: read }
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with: { persist-credentials: false }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install -q requests
+      - env: { YOUTUBE_API_KEY: "${{ secrets.YOUTUBE_API_KEY }}", IDS: "${{ inputs.handles }}" }
+        run: python -m lex_tools.chan_dump --handles "$IDS" --out dump
+      - uses: actions/upload-artifact@v4
+        with: { name: dump, path: dump/ }
