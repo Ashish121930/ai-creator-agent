@@ -26,7 +26,7 @@ static void sub(int z0,int z1,void*p){ if(z0<1)z0=1;if(z1>NZ-1)z1=NZ-1; float k=
 void fsrc(const float*s){memcpy(S,s,sizeof S);}
 void fstep(float dt,float burn,float cool,float eps,float buo,int it,const float*wind){
  for(int i=0;i<N;i++) if(S[i]>0){float s=S[i]; if(s>Y[i])Y[i]=s; if(s>T[i])T[i]=s>1?1:s;}
- vort(1,NZ-1,0); F f={dt,eps,buo}; par(force,0,NZ,&f); for(int i=0;i<N;i++){U[0][i]+=dt*wind[0]*T[i];U[1][i]+=dt*wind[1]*T[i];}
+ vort(1,NZ-1,0); F f={dt,eps,buo}; par(force,0,NZ,&f); for(int i=0;i<N;i++){U[0][i]+=dt*wind[0]*T[i];U[1][i]+=dt*wind[1]*T[i]; float m=sqrtf(U[0][i]*U[0][i]+U[1][i]*U[1][i]+U[2][i]*U[2][i]+1e-9f); float g=m>1.6f?(1.6f+1.4f*(1-expf(-(m-1.6f)/1.4f)))/m:1; g*=.9985f; U[0][i]*=g;U[1][i]*=g;U[2][i]*=g;}
  par(dvg,0,NZ,&dt); for(int k=0;k<it;k++)for(col=0;col<2;col++)par(gs,0,NZ,0); par(sub,0,NZ,0);
  for(int y=0;y<NY;y++)for(int x=0;x<NX;x++) for(int c=0;c<3;c++) U[c][I(x,y,0)]=0;
  memcpy(U0,U,sizeof U); memcpy(Y0,Y,sizeof Y); memcpy(T0,T,sizeof T); A a;

@@ -1,6 +1,6 @@
 """Real hair strands for a cast member, grown in head rest space."""
 import numpy as np; from scipy.spatial import cKDTree
-HR='/home/claude/nyc/hum/'
+import os; HR=next(p for p in(os.path.dirname(os.path.abspath(__file__))+'/../beforeac/hum/','/home/claude/nyc/hum/') if os.path.exists(p))
 def nrm(a): return a/(np.linalg.norm(a,axis=-1,keepdims=True)+1e-12)
 def surface(d,n=400000,seed=1):
     v=d['body/v'].astype(float); cnt=d['body/n']; f=d['body/f']; st=np.r_[0,np.cumsum(cnt)[:-1]]; T=[]
@@ -41,3 +41,8 @@ def brows(name,n=300,seed=5,seg=5):
         # find the face surface in front of each (x,z)
         m=P[:,1]<e[1]+.03; t2=cKDTree(P[m][:,[0,2]]); i=t2.query(np.c_[sg*xx,zz])[1]; p=P[m][i]; no=M[m][i]; up=np.clip(1-u*2.2,0,1)*.9-.18*u; dr=nrm(np.c_[sg*np.ones(n),0*u,up]+r.normal(0,.14,(n,3))); dr-=no*(dr*no).sum(1,keepdims=True); dr=nrm(dr+no*.22); L=(.0095-.002*u)*k*r.uniform(.7,1.15,n); s=np.linspace(0,1,seg+1)[None,:,None]; O.append(p[:,None]-no[:,None]*.0003+dr[:,None]*L[:,None,None]*s-no[:,None]*(.0011*k)*s**2)
     return np.concatenate(O).astype(np.float32)
+def beard(name,n=9000,seed=9,seg=7,LEN=.034):
+    d=np.load(HR+name+'.npz'); k=float(d['k']); P,M=surface(d); tr=cKDTree(P); ey=(d['eye_l'][:3]+d['eye_r'][:3])/2; mo=d['mouth'].astype(float); r=np.random.default_rng(seed); x,y,z=((P-mo)/k).T
+    jaw=(z<.012+np.abs(x)*.75)&(z>-.075)&(y<.105)&(np.abs(x)>.004-0*x)&~((np.abs(x)<.026)&(z>-.008)&(z<.009)); mous=(z>.006)&(z<.017-.10*np.abs(x))&(np.abs(x)<.034)&(y<.03); ok=(jaw|mous)&(z<.05); W=np.where(mous,1.,np.clip((.012+np.abs(x)*.75-z)/.030,0,1)*np.clip((.105-y)/.02,0,1)**.5)*ok+1e-12; idx=r.choice(len(P),n,p=W/W.sum()); p=P[idx]; nn=M[idx]; dr=nrm(np.c_[np.sign(p[:,0])*.25*(p[:,2]>mo[2]),-.15+0*p[:,0],-1+0*p[:,0]]+nn*.5+r.normal(0,.16,(n,3))); L=LEN*k*r.uniform(.55,1.15,n)*np.where(z[idx]>.004,.45,1); X=np.zeros((n,seg+1,3)); X[:,0]=p-nn*.0006; q=p.copy(); st=L/seg
+    for s in range(1,seg+1): dr=nrm(dr+np.array([0,0,-.14])+r.normal(0,.09,(n,3))); q=q+dr*st[:,None]; g,i=tr.query(q); h=((q-P[i])*M[i]).sum(1); q+=M[i]*np.maximum(.0015*k*s/seg-h,0)[:,None]; X[:,s]=q
+    return X.astype(np.float32)
