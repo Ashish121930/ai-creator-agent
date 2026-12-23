@@ -1,0 +1,17 @@
+name: Audience Ask
+on: { workflow_dispatch: { inputs: { ids: { required: true } } } }
+permissions: { contents: read }
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with: { persist-credentials: false }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install -q requests
+      - env: { YOUTUBE_API_KEY: "${{ secrets.YOUTUBE_API_KEY }}", IDS: "${{ inputs.ids }}" }
+        run: python -m lex_tools.audience_ask --ids "$IDS" --out ask
+      - uses: actions/upload-artifact@v4
+        with: { name: ask, path: ask/ }
