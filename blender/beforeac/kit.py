@@ -3,7 +3,7 @@ import bpy, math, random, os, sys, numpy as np
 from mathutils import Vector, Matrix, Euler
 FPS=24; HERE=os.path.dirname(os.path.abspath(__file__))
 bpy.ops.wm.read_factory_settings(use_empty=True); S=bpy.context.scene; R=random.Random(1896)
-FOG=eval(os.environ.get('FOG','[0.027,0.034,0.056]')); FOGD=eval(os.environ.get('FOGD','[26,300,.72]')); NOPAR=[]; STRIP=[]
+FOG=eval(os.environ.get('FOG','[0.027,0.034,0.056]')); FOGD=eval(os.environ.get('FOGD','[26,300,.72]')); NOPAR=[]; STRIP=[]; BR1=[]
 # ---------- materials
 def mat(name): 
     m=bpy.data.materials.new(name); m.use_nodes=True; nt=m.node_tree; nt.nodes.clear(); return m,nt
@@ -128,7 +128,7 @@ def fire_escape(x,y0,w,H,fl,sg):
             a=Vector((x+sg*.75,yA+.5,z)); b=Vector((x+sg*.75,yB-1.1,z+fh))
             for dx in(-.28,.28): cyl('iron',a+Vector((dx,0,0)),b+Vector((dx,0,0)),.028,IR,seg=5)
             for i in range(1,11): box('iron',a.lerp(b,i/11),(.56,.17,.022),IR)
-        if R.random()<.8: sleeper(x+sg*.60,R.uniform(yA+1.2,yB-1.2),z+.03,R.choice([0,math.pi]),R.choice([1,1,.66]))
+        if R.random()<.95: sleeper(x+sg*.60,R.uniform(yA+1.2,yB-1.2),z+.03,R.choice([0,math.pi]),R.choice([1,1,.66]))
 CL=[(.50,.44,.34),(.42,.40,.38),(.20,.26,.36),(.36,.14,.11),(.30,.32,.24),(.52,.47,.40),(.40,.30,.20),(.24,.20,.26)]
 SK=[(.62,.36,.24),(.55,.31,.20),(.66,.42,.30)]; HR=[(.03,.018,.012),(.09,.045,.02),(.16,.09,.04),(.05,.03,.02),(.22,.20,.18)]
 # ---------- sculpted people and cloth (instanced)
@@ -213,7 +213,7 @@ def building(x0,x1,y0,w,fl,front,detail,rooflife):
     if hero:
         occ[:]=[o for o in occ]; occ.append((-11.4,y0+3.6,3.3))
         R2=R.getstate(); R.seed(77)
-        sleeper(-12.75,y0+3.75,z,.06,1,who='wom1',blk=0,bm='bl1'); sleeper(-11.72,y0+3.62,z,-.03,.7,who='kid1',blk=0,bm='bl0',bc=(.50,.40,.24)); sleeper(-10.70,y0+3.85,z,-.07,1,who='man0',blk=1,bm='bl2',bc=(.30,.36,.46)); sleeper(-13.85,y0+3.4,z,.12,.7,who='kid0',blk=1,bm='bl3',bc=(.46,.24,.17))
+        BR1.clear(); sleeper(-12.75,y0+3.75,z,.06,1,who='wom0',blk=0,bm='bl1',sub=1,breathe=BR1); sleeper(-11.72,y0+3.62,z,-.03,.7,who='kid1',blk=0,bm='bl0',bc=(.50,.40,.24),sub=1,breathe=BR1); sleeper(-10.70,y0+3.85,z,-.07,1,who='man0',blk=1,bm='bl2',bc=(.30,.36,.46),sub=1,breathe=BR1); sleeper(-13.85,y0+3.4,z,.12,.7,who='kid0',blk=1,bm='bl3',bc=(.46,.24,.17),sub=1,breathe=BR1)
         R.setstate(R2)
     if rooflife:
         for k in range(int(75*rooflife)):

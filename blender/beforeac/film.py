@@ -8,10 +8,27 @@ if SET=='town': os.environ['FOG']='[.62,.56,.46]'; os.environ['FOGD']='[14,170,.
 if SET in('tene','hall','paper'): os.environ['FOGD']='[200,900,0]'
 if SET=='park': os.environ['FOGD']='[9,70,.72]'; os.environ['FOG']='[.030,.040,.060]'
 if SET=='pier': os.environ['FOGD']='[14,260,.80]'
-from kit import *
+from moves import *
 import kit
 EXPO=1.65; SETUP={}; CAM={}
 pi=math.pi
+def tower(x,y,q,zb=0):
+    """Brooklyn Bridge style tower: three granite piers joined by two pointed arches"""
+    c=(.25,.215,.18); W_=26*q; H_=84*q; pw=5.6*q; op=(W_-3*pw)/2; z0=zb
+    for k in(-1,0,1):
+        px=x+k*(pw+op); box('stone',(px,y,z0+H_*.5),(pw,9*q,H_),c); box('stone',(px,y,z0+H_*.5),(pw*.55,10.4*q,H_*.96),tuple(v*.93 for v in c))
+        for h in(.33,.62): box('stone',(px,y,z0+H_*h),(pw*1.12,10.8*q,1.1*q),c)
+    ys=z0+H_*.60; top=z0+H_*.955
+    for s_ in(-1,1):
+        cx=x+s_*(pw+op)/2; n=26
+        for k in range(n):
+            a=(k+.5)/n; zz=ys+(H_*.27)*a; hw=op/2*math.sqrt(max(0,1-(a**1.0*1.0)**2))*(1-.12*a); w=op/2-hw
+            for d in(-1,1): box('stone',(cx+d*(op/2-w/2),y,zz),(w+.05,8.6*q,H_*.27/n+.05),c)
+        box('stone',(cx,y,(ys+H_*.27+top)/2),(op+.1,8.6*q,top-ys-H_*.27+.1),c)
+    box('stone',(x,y,z0+H_*.965),(W_+1.6*q,10.6*q,2.2*q),(.27,.235,.195)); box('stone',(x,y,z0+H_*.99),(W_+3*q,11.6*q,1.4*q),(.29,.25,.21)); box('stone',(x,y,z0+30*q),(W_,9.6*q,2.6*q),c)
+def stays(x,y,q,zb,zd):
+    for s_ in(-1,1):
+        for k in range(1,9): cyl('iron',(x,y,zb+80*q),(x+s_*k*6.2*q,y,zd),.07*q,IR,seg=4)
 if SET=='city':
     NOPAR.append(-22+9*W); STRIP.append(-22+7*W)
     PH={}
@@ -35,15 +52,14 @@ if SET=='city':
     def steeple(x,y,h,s): box('stone',(x,y,h*.3),(6*s,6*s,h*.6),(.2,.18,.16)); cyl('stone',(x,y,h*.6),(x,y,h),3.6*s,(.12,.13,.13),r2=.05,seg=8,smooth=False)
     steeple(-46,185,38,.62); steeple(84,215,42,.65)
     # Brooklyn Bridge far off
-    def btower(x,y):
-        for dx in(-9,0,9): box('stone',(x+dx,y,42),(4.2,9,84),(.24,.21,.18))
-        box('stone',(x,y,80),(24,10,9),(.24,.21,.18)); box('stone',(x,y,30),(24,9.4,3),(.24,.21,.18)); box('stone',(x,y,86),(26,11,2.4),(.27,.24,.2))
+    btower=lambda x,y:tower(x,y,1.)
     for bx in(-60,95): btower(bx,372)
     for z0 in(-1,1):
         for k in range(40):
             a=k/40;b=(k+1)/40; f=lambda t:(-60+155*t,372+z0*4,84-50*(1-(2*t-1)**2)); cyl('iron',f(a),f(b),.32,IR,seg=5)
             if k%2: q=f(a); cyl('iron',q,(q[0],q[1],31),.08,IR,seg=4)
-    box('iron',(17,372,30),(420,9,1.6),(.05,.05,.05))
+    for bx in(-60,95): stays(bx,368,1.,0,31)
+    box('iron',(17,372,30),(420,9,1.6),(.05,.05,.05)); [cyl('iron',(-180+k*7,367.4,31+(k%2)*3.2),(-173+k*7,367.4,31+((k+1)%2)*3.2),.14,IR,seg=4) for k in range(56)]; box('iron',(17,367.4,34.2),(400,.3,.3),IR); [ball('globe',(-150+k*16,367,36.5),.5,(1,1,1),u=8,v=6) for k in range(21)]
     # street
     box('ground',(0,150,-.1),(700,700,.2),(.030,.029,.032))
     for sd in(-1,1): box('stone',(sd*6.0,60,.10),(3.0,230,.2),(.20,.19,.18))
@@ -58,10 +74,8 @@ if SET=='city':
     LANTL=[]
     def lt(*a): lantern(*a); LANTL.append((LAMPS[-1],a))
     lt(-12.24,hy+4.86,hz,8)
-    fan=person('S_fan',-9.6,hy+2.7,hz,-1.15); arm=put(amesh('S_arm','fig'),Vector((-9.6,hy+2.7,hz))+Matrix.Rotation(-1.15,3,'Z')@Vector((.21,.08,.59)))
-    flush(); hd=Vector((-.10,-.44,.14))
-    for k in range(11): a=-.95+k*1.9/10; box('cloth',hd+Vector((-.02+.15*math.sin(a),0,.09+.14*math.cos(a))),(.055,.006,.20),(.62,.52,.34),rot=Matrix.Rotation(a,3,'Y'))
-    for o in flush(): o.parent=arm
+    FAN=Actor('fan',1); mkfan(FAN); box('wood',(-9.6,hy+2.75,hz+.21),(.46,.36,.42),(.26,.17,.10),-1.15); fanL=[]
+    flush()
     for (x,y,z) in LANT:
         if abs(y-hy-3.8)<4 and x<0: continue
         near=x<0 and x>-30; lt(x,y,z,26 if near else 34)
@@ -70,11 +84,11 @@ if SET=='city':
     moon=light('SUN',(0,0,50),(0,0,0),1.1,(.66,.78,1),.035); moon.rotation_euler=(math.radians(52),0,math.radians(158))
     # family climbing out onto roof 7
     y7,z7=PH[7]; FAM=[]
-    for n,x,dy,ph,sp in(('man',-15.2,.05,0,1),('wom',-16.25,-.10,4,1),('girl',-14.15,-.12,7,1.5),('boy',-17.1,.10,2,1.5)): FAM.append(([person(f'W_{n}{q}',x,y7+3.8+dy,z7,pi/2,1) for q in range(12)],x,ph,sp))
+    WK=[(Actor('father',1),'07_04',-15.25,.05,.15,1.06,'bundle',(.10,.02),2),(Actor('mother',1),'16_15',-16.45,-.22,.35,.93,'quilt',(-.35,.12),5),(Actor('girl',1),'07_01',-14.05,-.30,.4,1.02,None,(.35,-.10),7),(Actor('boy',1),'35_01',-17.45,-.55,.5,1.14,None,(-.2,-.18),9)]; ROLL=spiral(); QU=quilt()
     famL=light('POINT',(-15,y7+2.0,z7+1.9),(0,0,0),30,(1,.52,.2),.12); famL.name='famL'
     # roof edge
     y9,z9=PH[9]; bx,by=-8.17,y9+3.8
-    e1=sleeper(bx,by,z9,0,1,who='man1',blk=0,bm='bl2',bc=(.52,.47,.40)); n0=len(bpy.data.objects)
+    BR10=[]; e1=sleeper(bx,by,z9,0,1,who='man1',blk=0,bm='bl2',bc=(.52,.47,.40),sub=1,breathe=BR10); n0=len(bpy.data.objects)
     e2=[put(grid('mattress','tick',_mt if '_mt' in globals() else kit._mt,28,44,(.62,.57,.48)),(bx,by,z9)),put(grid('pillow','pil',kit._pl,22,16,(.66,.62,.54)),(bx+.10,by+.68,z9+.125),.25)]
     eb=put(amesh('B_edge2','bl2',True),(bx,by,z9),0,(.52,.47,.40)); e2.append(eb); eV=[np.load(f'{HERE}/assets/B_edge{k}.npz')['v'] for k in(0,1,2)]
     lt(bx-1.15,by+.5,z9,17); edgeL=LAMPS[-1]
@@ -103,11 +117,16 @@ if SET=='city':
         for o in e1: o.hide_render= sh not in('s10a','s1','s3')
         for o in e2: o.hide_render= sh!='s10b'
         feL.hide_render= sh!='s8b'; famL.hide_render= sh!='s8a'; fL1.hide_render= sh!='s1'; moon.data.energy=.42 if sh=='s3' else 1.1; stL.hide_render= sh!='s10b'
-        for fs,x,ph,sp in FAM:
-            k=int(t*FPS/27*12*sp+ph)%12
-            for q,o in enumerate(fs): o.hide_render= not(sh=='s8a' and q==k); o.location.x=x+1.1*t
+        w8=sh=='s8a'
+        for (a,c_,x,dy,t0_,sp,ca,lk,sd) in WK:
+            a.show(w8)
+            if w8: warm(a,lambda q:walk(a,c_,q,x,y7+3.8+dy,z7,pi/2,t0_,sp,ca,(lk[0]+.12*math.sin(q*1.1+sd),lk[1]),sd),t)
+        show(ROLL,w8); QU.hide_render=not w8
+        if w8: place(ROLL,WK[0][0].bund,.1); place(QU,WK[1][0].bund,.12)
+        f1=sh=='s1'; FAN.show(f1); show(FAN.fan,f1)
+        if f1: sit(FAN,t,-9.6,hy+2.7,hz,-1.15,.42,3,True,(.35+.25*math.sin(t*.5),.10)); breath(BR1,t)
+        if sh=='s10a': breath(BR10,t,.3)
         famL.location.x=-13.6+1.1*t
-        arm.rotation_euler=(.22*math.sin(t*5.2),0,-1.15+.20*math.sin(t*5.2+.4))
         WINe.inputs[1].default_value=1.25
         for m,(L_,a),of in zip(MK,LANTL,OFF):
             m.hide_render= sh!='s3'
@@ -127,7 +146,7 @@ if SET=='tene':
     box('brick',(0,dp+.2,nf*fh/2+.3),(3*rw+1.0,.4,nf*fh+1.3),BR[1])
     for s in(-1,0,1):
         pass
-    lampsT=[]
+    lampsT=[]; ACT=[]
     def table(x,y,z,w=1.0,d=.65):
         box('wood',(x,y,z+.74),(w,d,.05),(.26,.15,.08))
         for a in(-1,1):
@@ -170,11 +189,11 @@ if SET=='tene':
             k=(f*3+r)%4
             if hero:
                 bed(x0+.75,2.35,z,'wom0',blk=0,bm='bl1'); stove(x0+3.25,3.35,z); table(x0+2.0,2.75,z,.8,.6); klamp(x0+1.85,2.75,z+.765,30)
-                person('S_fan',x0+2.55,1.25,z,-.35); person('U_girl',x0+1.55,1.55,z,.5)
-            elif k==0: bed(x0+.8,2.3,z,'man0'); table(x0+2.5,2.9,z); klamp(x0+2.5,2.9,z+.765); chair(x0+2.9,2.0,z,2.7); person('U_womb',x0+2.2,1.6,z,.4)
-            elif k==1: stove(x0+.8,3.35,z); table(x0+2.6,2.5,z,1.2); klamp(x0+2.6,2.5,z+.765); person('S_fan',x0+1.5,1.4,z,.5); chair(x0+3.4,1.8,z,-2)
+                chair(x0+2.55,1.30,z,-.35); ACT.append((Actor('fan',1),'sit',x0+2.55,1.27,z,-.35)); ACT.append((Actor('girl',1),'stand',x0+1.55,1.55,z,.5))
+            elif k==0: bed(x0+.8,2.3,z,'man0'); table(x0+2.5,2.9,z); klamp(x0+2.5,2.9,z+.765); chair(x0+2.9,2.0,z,2.7); ACT.append((Actor('mother',1),'stand',x0+2.2,1.6,z,.4))
+            elif k==1: stove(x0+.8,3.35,z); table(x0+2.6,2.5,z,1.2); klamp(x0+2.6,2.5,z+.765); chair(x0+1.5,1.45,z,.5); ACT.append((Actor('father' if f%2 else 'fan',0),'sit',x0+1.5,1.42,z,.5)); chair(x0+3.4,1.8,z,-2)
             elif k==2: bed(x0+3.0,2.3,z,'wom1'); sleeper(x0+1.3,2.0,z,.1,.7); table(x0+.7,3.3,z,.7,.5); klamp(x0+.7,3.3,z+.765)
-            else: sleeper(x0+.8,2.2,z,0,1); sleeper(x0+1.85,2.2,z,.05,.7); person('S_fan',x0+3.0,1.8,z,-.5); klamp(x0+3.2,3.4,z,34); box('wood',(x0+3.2,3.4,z-.0),(.4,.4,.02),WD)
+            else: sleeper(x0+.8,2.2,z,0,1); sleeper(x0+1.85,2.2,z,.05,.7); chair(x0+3.0,1.85,z,-.5); ACT.append((Actor('father',0),'sit',x0+3.0,1.82,z,-.5)); klamp(x0+3.2,3.4,z,34); box('wood',(x0+3.2,3.4,z-.0),(.4,.4,.02),WD)
             if not hero and R.random()<.8: qx=xc+R.uniform(1.0,1.5); box('wood',(qx,dp-.055,z+1.75),(.42,.03,.52),(.20,.12,.05)); box('paper',(qx,dp-.075,z+1.75),(.32,.01,.42),jit((.42,.36,.24),.3))
     zr=nf*fh; 
     for x,rz,sc in((-4.6,0,1),(-3.5,.05,.7),(-1.6,-.05,1),(-.5,.05,1),(.55,0,.7),(2.6,.1,1),(3.7,0,1),(4.7,0,.7)): sleeper(x,1.75+R.uniform(-.2,.2),zr+.01,rz,sc)
@@ -192,6 +211,10 @@ if SET=='tene':
         a=ease(t/2.9); b=ease((t-2.5)/3.3); c=mix3((-1.5,-8.8,zr+2.6),(.2,-6.6,2*fh+1.75),a); g=mix3((-.3,2,zr-.1),(.1,3.2,2*fh+1.25),a); c=c.lerp(Vector((tx-.10,dp-1.22,tz+.04)),b); g=g.lerp(Vector((tx,dp,tz+.05)),b); view(c,g,32+10*b,1.6-1.1*b,None,t)
     CAM=dict(s2=cam2)
     def anim(sh,t,u):
+        for i,(a,m_,x,y,z,rz) in enumerate(ACT):
+            if m_=='sit' and not hasattr(a,'fan'): mkfan(a)
+            if m_=='sit': sit(a,t,x,y,z,rz,.47,i,True,(.2*math.sin(t*.6+i),.12))
+            else: warm(a,lambda q:stand(a,q,x,y,z,rz,i+20,'down',(.25*math.sin(q*.5+i),.12),(0,.05)),t,3)
         F=88+(120-88)*ease((t-2.6)/3.55)+.35*math.sin(t*9)*(t>6.1)*0; col_.scale=(1,1,dz(F)-(tz-.29)); heat.data.energy=60+200*ease(t/4)*(1-ease((t-3.4)/1.6)); GWe.inputs[1].default_value=14*(1+.15*math.sin(t*6))
 if SET=='town':
     EXPO=.25; AW=[]
@@ -245,10 +268,11 @@ if SET=='town':
         bt('leaf').add(V,F,(.10,.17,.045))
     tree(-6.9,-4.2,7.2,1.1); tree(7.6,-4.2,7.6,1.15); tree(15.5,-4.2,6.8,1); 
     for x in(.6,): cyl('iron',(x,-4.5,.1),(x,-4.5,3.4),.055,IR); cyl('iron',(x,-4.5,.1),(x,-4.5,.7),.14,IR,r2=.08); cyl('glass',(x,-4.5,3.5),(x,-4.5,3.95),.12,(.5,.45,.35),r2=.19,seg=6,smooth=False); cyl('iron',(x,-4.5,3.95),(x,-4.5,4.2),.25,IR,r2=.03,seg=6,smooth=False)
-    person('U_womb',-4.6,-3.0,.11,.35); person('U_girl',-3.95,-2.85,.11,-.1)
+    LA,GI_=Actor('mother',1),Actor('girl',1)
     flush(); sky((.95,.74,.50),(.28,.42,.62),.75); light('SUN',(-14,-16,13),(0,0,4),5.2,(1,.80,.55),.02)
     CAM=dict(s5a=lambda t,u:view(mix3((-5.2,-16.5,2.3),(-3.4,-13.6,2.5),ease(u)*.5+.5*u),mix3((1.0,0,4.15),(1.1,0,4.1),u),28,1.6,None,t))
     def anim(sh,t,u):
+        warm(LA,lambda q:walk(LA,'16_15',q,-5.3,-2.95,.11,pi/2,.25,.95,None,(-.45,.0),4,worry=-.4),t); warm(GI_,lambda q:walk(GI_,'07_01',q,-4.30,-3.45,.11,pi/2,.3,.98,None,(-.7,-.12),6,worry=-.4),t)
         for (me,x,z,w,y,nx,ny,ph,p2) in AW: setawn(ease((t-.35-ph-.05*(x+4))/1.1),me,x,z,w,y,nx,ny,p2,t)
 if SET=='hall':
     EXPO=.65; yb=3.4; H=3.9; wp=(.40,.44,.34)
@@ -406,14 +430,19 @@ if SET=='park':
         for k in range(4): box('wood',(s*2.6,y,.42+(0 if k<3 else .0)),(.12,1.6,.03),WD) if 0 else box('wood',(s*(2.45+k*.11),y,.44),(.085,1.7,.03),(.16,.10,.06))
         for k in range(3): box('wood',(s*(2.86+k*.02),y,.58+k*.12),(.03,1.7,.085),(.16,.10,.06))
         for q in(-.7,.7): box('iron',(s*2.62,y+q,.22),(.45,.05,.44),GI)
-    cop=person('U_cop',-1.6,-1.0,.035,.12); P1=[person('U_manb',-.95,-3.15,.035,pi-.32),person('U_womb',-1.74,-3.35,.035,pi-.62),person('U_girl',-1.42,-2.75,.035,pi-.55),person('U_boy',-.35,-3.55,.035,pi-.15)]
+    NB_=group(lambda:[cyl('iron',(x,.02,.2),(x,.02,2.6),.017,GI,seg=12) for x in(.120,-.385)]+[box('iron',(0,.02,1.13),(1.2,.05,.05),GI)]); COP=Actor('cop',1); HEL=helmet(COP); FAMP=[(Actor('father',2),-.95,-3.15,pi-.32,'bundle',(.05,.03),1),(Actor('mother',2),-2.12,-3.30,pi-.62,'quilt',(.1,.05),2),(Actor('girl',2),-1.50,-2.70,pi-.55,'down',(.15,-.12),3),(Actor('boy',2),-.35,-3.45,pi-.15,'down',(-.2,-.10),4)]; ROLL=spiral(); QU=quilt()
     flush(); [text(a,(-3.75,-.16,z),sz,'iron',col=(.05,.03,.02)) for a,z,sz in(('NO SLEEPING',1.74,.155),('IN THE PARK',1.50,.155))]
     sky((.050,.066,.105),(.014,.022,.048),1.3); m_=light('SUN',(9,14,20),(0,0,0),1.0,(.62,.75,1),.03); fill=light('AREA',(-4.5,-6.5,3.0),(-.5,-1,1.2),45,(1,.62,.34),1.6); fill2=light('AREA',(1.8,1.6,2.3),(-1.0,-3.0,1.2),38,(1,.60,.30),.9)
     CAM=dict(s7a=lambda t,u:view(mix3((-4.6,-7.6,1.75),(-3.7,-6.9,1.6),u),mix3((-.45,-.8,1.55),(-.35,-.8,1.5),u),30,.9,None,t),s7b=lambda t,u:view(mix3((-.030,.62,1.44),(-.050,.38,1.39),ease(u)),mix3((-1.0,-3.0,1.12),(-1.08,-3.0,1.12),u),40,.62,mix3((3.82,0,0),(3.58,0,0),ease(u)).x,t))
     def anim(sh,t,u):
-        a=1.25*(1-ease(t/2.0)) if sh=='s7a' else 0; GL.rotation_euler=(0,0,a); GR.rotation_euler=(0,0,-a); fill.hide_render=sh!='s7a'; fill2.hide_render=sh!='s7b'
-        for k,o in enumerate(P1): o.rotation_euler[1]=.012*math.sin(t*1.3+k*2); o.rotation_euler[2]=[pi-.32,pi-.62,pi-.55,pi-.15][k]+.05*math.sin(t*.8+k)+ (.0 if sh=='s7a' else [.25,.45,.4,.05][k])
-        cop.rotation_euler=(0,.01*math.sin(t*1.5),.12-.10*math.sin(t*.9))
+        ga=1.25*(1-ease(t/2.0)) if sh=='s7a' else 0; GL.rotation_euler=(0,0,ga); GR.rotation_euler=(0,0,-ga); show(GL,sh=='s7a'); show(GR,sh=='s7a'); show(NB_,sh=='s7b'); fill.hide_render=sh!='s7a'; fill2.hide_render=sh!='s7b'
+        b_=sh=='s7b'; T_=t+(2.5 if b_ else 0)
+        for k,(a,x,y,rz,ar,lk,sd) in enumerate(FAMP):
+            tr=[.25,.42,.4,.05][k] if b_ else 0
+            yw=lk[0]+(.16*math.sin(T_*.9+k*1.7) if k!=2 else -.45*ease((T_-3.6)/.7)+.45*ease((T_-5.4)/.7)); pt=lk[1]+(.05*math.sin(T_*.7+k) if k!=0 else .20*ease((T_-4.6)/1.2))
+            warm(a,lambda q:stand(a,q,x,y,.035,rz+tr,sd,ar,(yw,pt),(.12*math.sin(T_*1.3+k),0),1.2,.55 if b_ else .4,mor={'open':.10*ease((T_-4.8)/.5) if k==0 else 0}),T_,2)
+        place(ROLL,FAMP[0][0].bund,.1); place(QU,FAMP[1][0].bund,.12)
+        stand(COP,t if not b_ else 5+t,-1.6,-1.0,.035,.12,11,'halt' if not b_ else 'back',(.10*math.sin(t*.8),.02),(0,0),.6,0,mor={'squint':.4}); on_bone(COP,HEL,'Head')
 if SET=='pier':
     EXPO=1.75
     m,nt=mat('water'); n=nt.nodes;l=nt.links; b=n.new('ShaderNodeBsdfPrincipled'); b.inputs['Base Color'].default_value=(.006,.012,.018,1); b.inputs['Roughness'].default_value=.10; geo=n.new('ShaderNodeNewGeometry'); h=[]; WT=[]
@@ -446,8 +475,7 @@ if SET=='pier':
                 for z in(.62,.95): cyl('iron',(x+a*1.7*s,y+q*11*s-1,1.5*s),(x,y+q*11*s,h*s*z),.018,IR,seg=4)
     ship(-9.5,26,1.0); ship(11,40,1.15); ship(-12,62,1.1)
     for bx_ in(-34,60):
-        for dx_ in(-9,0,9): box('stone',(bx_+dx_*.8,190,26),(3.6,8,60),(.24,.21,.18))
-        box('stone',(bx_,190,55),(20,9,7),(.24,.21,.18)); box('stone',(bx_,190,60),(22,10,2),(.27,.24,.2)); box('stone',(bx_,190,19),(20,8.6,2.4),(.24,.21,.18))
+        tower(bx_,190,.72,-2); stays(bx_,186,.72,-2,21)
     for z0 in(-1,1):
         for k in range(44):
             f=lambda q:(-34+94*q,190+z0*4,58-34*(1-(2*q-1)**2)); cyl('iron',f(k/44),f((k+1)/44),.25,IR,seg=5)
@@ -458,17 +486,15 @@ if SET=='pier':
     for k in range(90):
         x=R.uniform(-170,170); h_=R.uniform(8,17); box('brick',(x,232+R.uniform(0,20),h_/2-2),(R.uniform(8,14),10,h_),jit(BR[2],.3))
         for q in range(2): box('win',(x+R.uniform(-4,4),226.5,R.uniform(2,h_-4)),(.9,.1,1.4),(1,1,1))
-    FAM=[]
-    for n_,x,y,ph,sp in(('man',-.35,3.6,0,1),('wom',.45,3.1,4,1),('girl',-.95,2.9,7,1.5),('boy',.05,2.4,2,1.5)): FAM.append(([person(f'W_{n_}{q}',x,y,0,pi) for q in range(12)],y,ph,sp))
+    WK=[(Actor('father',1),'07_04',-.40,3.5,.2,1.03,'bundle',(.10,.02),2),(Actor('mother',1),'16_15',.50,3.1,.4,.92,'quilt',(-.2,.1),5),(Actor('girl',1),'07_01',-1.02,2.85,.45,1.0,None,(-.5,-.05),7),(Actor('boy',1),'35_01',.02,2.35,.6,1.12,None,(.5,.05),9)]; ROLL=spiral(); QU=quilt()
     flush(); sky((.060,.080,.125),(.014,.022,.048),1.25); light('SUN',(-26,120,46),(0,0,0),1.5,(.68,.80,1),.03)
     ball('globe',(-52,330,92),6.5,(.4,.4,.4),u=30,v=18); mo_,_e=emis('moon',(.80,.88,1),6); M['moon']=mo_; ball('moon',(-46,300,78),4.2,(1,1,1),u=36,v=20); flush()
     CAM=dict(s9=lambda t,u:view(mix3((1.35,-2.9,2.35),(1.05,-1.1,2.15),u),mix3((-.25,8,.95),(-.3,10,1.0),u),28,1.3,6.5,t))
     def anim(sh,t,u):
         for q in WT: q.inputs['W'].default_value=t*.42
-        for fs,y,ph,sp in FAM:
-            k=int(t*FPS/27*12*sp+ph)%12
-            for q,o in enumerate(fs): o.hide_render=q!=k; o.location.y=y+1.1*t
-r=S.render; r.engine='CYCLES'; c=S.cycles; c.device='CPU'; c.samples=A.spp; c.use_adaptive_sampling=True; c.adaptive_threshold=.03; c.use_denoising=True; c.denoiser='OPENIMAGEDENOISE'; c.max_bounces=5 if SET in('hall','tene') else 4; c.diffuse_bounces=3 if SET in('hall','tene') else 2; c.glossy_bounces=2; c.transmission_bounces=1; c.sample_clamp_indirect=3; c.caustics_reflective=False; c.use_light_tree=True; r.use_persistent_data=True
+        for (a,c_,x,y,t0_,sp,ca,lk,sd) in WK: warm(a,lambda q:walk(a,c_,q,x,y,0,pi,t0_,sp,ca,(lk[0]+.12*math.sin(q*1.1+sd),lk[1]),sd),t)
+        place(ROLL,WK[0][0].bund,.1); place(QU,WK[1][0].bund,.12)
+r=S.render; r.engine='CYCLES'; c=S.cycles; c.device='CPU'; c.samples=A.spp; c.use_adaptive_sampling=True; c.adaptive_threshold=.03; c.use_denoising=True; c.denoiser='OPENIMAGEDENOISE'; c.transparent_max_bounces=20; c.max_bounces=5 if SET in('hall','tene') else 4; c.diffuse_bounces=3 if SET in('hall','tene') else 2; c.glossy_bounces=2; c.transmission_bounces=1; c.sample_clamp_indirect=3; c.caustics_reflective=False; c.use_light_tree=True; r.use_persistent_data=True
 r.resolution_x=A.w; r.resolution_y=A.w*9//16; r.image_settings.file_format='PNG'; r.image_settings.color_mode='RGB'; S.view_settings.view_transform='AgX'; S.view_settings.look='AgX - Medium High Contrast'; S.view_settings.exposure=EXPO
 if A.threads: r.threads_mode='FIXED'; r.threads=A.threads
 os.makedirs(A.out,exist_ok=True)
