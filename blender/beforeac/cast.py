@@ -63,6 +63,10 @@ def skin(n,out,red=.0,stub=0,tone=(1,1,1),h=None,under=None,lid=.45):
         nk=h.H['Neck'][2]; lim=nk+(.030*k if under[0]=='F' else -.075*k)+.0*x; q=ss(lim-z,-.0015*k,.0015*k)*(np.abs(x)<.13*k)*(z>h.H['LowerBack'][2]); uc=np.array(under[1]); rib=1+.10*np.sin(x*2*np.pi/(.005*k)); edge=np.exp(-((lim-.006*k-z)/(.003*k))**2)*.18; c=c*(1-q[...,None])+(uc[None,None]*(rib-edge)[...,None])*q[...,None]
         if under[0]=='F':
             for i in range(6): c[(np.hypot(x,z-(lim-.02*k-i*.028*k))<.0052*k)&(y<h.H['Neck'][1])]=np.array((.75,.70,.60))*.75
+    hr=[n for n,p in h.P.items() if len(p)>5 and p[5]=='hair']
+    if hr: # scalp under the hair takes the hair colour, so parted strands never show bare skin
+        from scipy.spatial import cKDTree
+        p=h.P[hr[0]]; hv=p[0][np.unique(np.concatenate([np.array(f) for f in p[1]]))]; q=(m>0)&(z>h.k_eye[2]+.012*k); d=np.full((S,S),9.,np.float32); d[q]=cKDTree(hv).query(o[q])[0]; w=(1-ss(d,.010*k,.017*k))*np.maximum(ss(y,h.k_eye[1]+.045*k,h.k_eye[1]+.075*k),ss(z,h.k_eye[2]+.075*k,h.k_eye[2]+.095*k)); hc=np.array((.030,.019,.013))*np.array(h.ht); c=c*(1-w[...,None])+np.minimum(hc,.4)*w[...,None]
     c*=(1+.05*noise(S,500,2)+.05*noise(S,120,3))[...,None]; save(out+'_skin',lin(c))
 def tube_strands(roots,dirs,nrm,ln,seg,w,seed,curlz=0,grav=(0,0,-1)):
     r=np.random.default_rng(seed); V=[];F=[];U=[]
@@ -98,7 +102,7 @@ def morphs(h,shp,which=('blink','worry','squint','open')):
 def make(name,shp,clothes,hair,skin_,seed=0,brows='eyebrow001',lashes='eyelashes01',expr={},curlf=.40,suitk={},suitkey=None,stub=0,red=.5,tone=(1,1,1),mous=None,bun=False,knick=False,barefoot=False,dress=None,eye='brown',hairtint=(1,1,1),keep=None,mats={}):
     h=Cast(shp,clothes,hair,brows,lashes,expr,curlf,skin_); h.expr=expr; h.k=float(h.H['Head'][2]-h.floor)/1.50; v=h.Vb; k=h.k
     lip=[i for i in range(NB) if W0[i,BI['Head']]>.5]; 
-    ey=(h.P['eye_l'][0]+h.P['eye_r'][0])/2; h.mouth=ey+np.array([0,-.02*k,-.066*k]); h.k_eye=ey
+    ey=(h.P['eye_l'][0]+h.P['eye_r'][0])/2; h.mouth=ey+np.array([0,-.02*k,-.066*k]); h.k_eye=ey; h.ht=hairtint
     bv=BVH('/home/claude/ext/bvh/07_01.bvh'); h.tpose(bv); mt=dict(mats)
     skin(skin_,name,red=red,stub=stub,tone=tone,h=h,lid=1. if (shp['gender']<.5 or shp['age']<.3) else .45,under=(('F' if shp['gender']<.5 else 'M'),suitk.get('shirt',(.6,.57,.5)) if shp['gender']<.5 else (.55,.52,.46)) if suitkey else None); mt['body']=name+'_skin'
     for c in clothes:

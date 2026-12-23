@@ -430,15 +430,24 @@ if SET=='park':
         for k in range(4): box('wood',(s*2.6,y,.42+(0 if k<3 else .0)),(.12,1.6,.03),WD) if 0 else box('wood',(s*(2.45+k*.11),y,.44),(.085,1.7,.03),(.16,.10,.06))
         for k in range(3): box('wood',(s*(2.86+k*.02),y,.58+k*.12),(.03,1.7,.085),(.16,.10,.06))
         for q in(-.7,.7): box('iron',(s*2.62,y+q,.22),(.45,.05,.44),GI)
-    NB_=group(lambda:[cyl('iron',(x,.02,.2),(x,.02,2.6),.017,GI,seg=12) for x in(.120,-.385)]+[box('iron',(0,.02,1.13),(1.2,.05,.05),GI)]); COP=Actor('cop',1); HEL=helmet(COP); FAMP=[(Actor('father',2),-.95,-3.15,pi-.32,'bundle',(.05,.03),1),(Actor('mother',2),-2.12,-3.30,pi-.62,'quilt',(.1,.05),2),(Actor('girl',2),-1.50,-2.70,pi-.55,'down',(.15,-.12),3),(Actor('boy',2),-.35,-3.45,pi-.15,'down',(-.2,-.10),4)]; ROLL=spiral(); QU=quilt()
+    # the street behind the family, and a tree line that closes the park
+    rq=random.Random(44)
+    for k in range(9):
+        w_=rq.uniform(6.5,8.5); x_=-34+k*8.2; h_=rq.uniform(11,15); cb=jit(BR[k%3],.15); box('brick',(x_,-24,h_/2),(8.1,8,h_),cb); box('stone',(x_,-19.8,h_-.1),(8.2,.9,.5),(.20,.18,.15)); box('stone',(x_,-19.9,3.6),(8.1,.3,.25),(.22,.20,.17))
+        for fl_ in range(int(h_//3.3)):
+            for c_ in range(4):
+                xx,zz=x_-3+c_*2,2.0+fl_*3.25; box('stone',(xx,-19.95,zz-1.05),(1.35,.3,.16),(.24,.22,.18)); box('stone',(xx,-19.95,zz+1.05),(1.4,.24,.24),(.24,.22,.18)); box('win' if rq.random()<.38 else 'glass',(xx,-19.97,zz),(1.02,.06,1.9),(.02,.025,.035)); box('wood',(xx,-19.93,zz),(1.05,.05,.07),(.16,.15,.12)); box('wood',(xx,-19.93,zz),(.06,.05,1.9),(.16,.15,.12))
+    box('stone',(0,-17.8,.05),(120,3.4,.16),(.16,.15,.14)); [lamp(x_,-16.4) for x_ in(-9,-1.8,5.5)]
+    for k in range(26): x_=-40+k*3.2; leafball(x_,38+rq.uniform(-3,3),rq.uniform(2.2,4.2),rq.uniform(2.6,3.6),240,rq); ball('leaf',(x_,40,2.4),rq.uniform(2.6,3.6),(.030,.050,.022),u=16,v=10)
+    NB_=group(lambda:[cyl('iron',(x,.02,.2),(x,.02,2.6),.017,GI,seg=12) for x in(.120,-.385)]+[box('iron',(0,.02,1.13),(1.2,.05,.05),GI)]); COP=Actor('cop',1); HEL=helmet(COP); FAMP=[(Actor('father',2),-.95,-3.15,pi-.32,'bundle',(.05,.03),1),(Actor('mother',2),-2.12,-3.30,pi-.62,'quilt',(.1,.05),2),(Actor('girl',2),-1.50,-2.70,pi-.55,'down',(.15,-.12),3),(Actor('boy',2),-.12,-3.35,pi-.15,'down',(-.2,-.10),4)]; ROLL=spiral(); QU=quilt()
     flush(); [text(a,(-3.75,-.16,z),sz,'iron',col=(.05,.03,.02)) for a,z,sz in(('NO SLEEPING',1.74,.155),('IN THE PARK',1.50,.155))]
     sky((.050,.066,.105),(.014,.022,.048),1.3); m_=light('SUN',(9,14,20),(0,0,0),1.0,(.62,.75,1),.03); fill=light('AREA',(-4.5,-6.5,3.0),(-.5,-1,1.2),45,(1,.62,.34),1.6); fill2=light('AREA',(1.8,1.6,2.3),(-1.0,-3.0,1.2),38,(1,.60,.30),.9)
-    CAM=dict(s7a=lambda t,u:view(mix3((-4.6,-7.6,1.75),(-3.7,-6.9,1.6),u),mix3((-.45,-.8,1.55),(-.35,-.8,1.5),u),30,.9,None,t),s7b=lambda t,u:view(mix3((-.030,.62,1.44),(-.050,.38,1.39),ease(u)),mix3((-1.0,-3.0,1.12),(-1.08,-3.0,1.12),u),40,.62,mix3((3.82,0,0),(3.58,0,0),ease(u)).x,t))
+    CAM=dict(s7a=lambda t,u:view(mix3((-4.6,-7.6,1.75),(-3.7,-6.9,1.6),u),mix3((-.45,-.8,1.55),(-.35,-.8,1.5),u),30,.9,None,t),s7b=lambda t,u:view((-.12-.86*ease((u-.22)/.78),.30-.62*ease(u),1.42-.04*u),mix3((-1.08,-3.0,1.14),(-1.20,-3.1,1.22),ease(u)),42,1.5,mix3((3.50,0,0),(2.92,0,0),ease(u)).x,t,.006))
     def anim(sh,t,u):
         ga=1.25*(1-ease(t/2.0)) if sh=='s7a' else 0; GL.rotation_euler=(0,0,ga); GR.rotation_euler=(0,0,-ga); show(GL,sh=='s7a'); show(GR,sh=='s7a'); show(NB_,sh=='s7b'); fill.hide_render=sh!='s7a'; fill2.hide_render=sh!='s7b'
-        b_=sh=='s7b'; T_=t+(2.5 if b_ else 0)
+        S.view_settings.exposure=1.55 if sh=='s7a' else 1.30; WINe.inputs[1].default_value=.75; b_=sh=='s7b'; T_=t+(2.5 if b_ else 0)
         for k,(a,x,y,rz,ar,lk,sd) in enumerate(FAMP):
-            tr=[.25,.42,.4,.05][k] if b_ else 0
+            tr=[.12,.62,.30,-.30][k] if b_ else 0
             yw=lk[0]+(.16*math.sin(T_*.9+k*1.7) if k!=2 else -.45*ease((T_-3.6)/.7)+.45*ease((T_-5.4)/.7)); pt=lk[1]+(.05*math.sin(T_*.7+k) if k!=0 else .20*ease((T_-4.6)/1.2))
             warm(a,lambda q:stand(a,q,x,y,.035,rz+tr,sd,ar,(yw,pt),(.12*math.sin(T_*1.3+k),0),1.2,.55 if b_ else .4,mor={'open':.10*ease((T_-4.8)/.5) if k==0 else 0}),T_,2)
         place(ROLL,FAMP[0][0].bund,.1); place(QU,FAMP[1][0].bund,.12)
