@@ -18,7 +18,7 @@ def howl(seed,f0,f1):
     for i in range(0,N-B_,B_//2): c=k[i]; y[i:i+B_]+=irfft(rfft(x[i:i+B_]*w)*np.exp(-((fr-c)/(c*.16))**2))
     return y
 hw=howl(1,320,620)*.5+howl(2,520,1050)*.30; base=bp(no(),90,700)*.55
-EW=env((0,.10),(8.7,.12),(9.2,.30),(17.9,.30),(18.1,1.),(24.4,1.),(24.7,.22),(30.9,.22),(31,1.05),(41.3,1.05),(45,.75),(47,.35),(51.2,.45),(51.35,.50),(54,.62),(57.62,.75),(57.68,.10),(58.42,.12),(58.46,2.3),(59.3,1.6),(61,1.1))
+EW=env((0,.10),(8.7,.12),(9.2,.30),(17.9,.30),(18.1,1.),(24.4,1.),(24.7,.22),(30.9,.22),(31,1.05),(41.3,1.05),(45,.75),(47,.35),(51.2,.45),(51.35,.50),(54,.62),(57.38,.75),(57.44,.10),(58.22,.12),(58.27,1.7),(59.3,1.7),(61,1.2))
 for ch,s in((0,0),(1,1500)): L[:,ch]+=np.roll((hw*sw(.13,ch)+base*sw(.09,1+ch)),s)*EW*.9
 # fire
 def fire(a,b,g,e=None):
@@ -60,10 +60,10 @@ n=int(3.0*SR);q=np.arange(n)/SR; add(FX,sum(np.sin(2*np.pi*f*q*(1+.02*q))/k for 
 # window: glass slides away, hinges, SLAM, and the storm breaks in
 for k,f in enumerate((2093,2637,3136,4186)): n=int(1.2*SR);q=np.arange(n)/SR; add(FX,np.sin(2*np.pi*f*q)*np.exp(-q*4.5)*np.minimum(q/.003,1),53.75+k*.085,.022,.2*k-.3)
 n=int(.8*SR); add(FX,bp(no(n),1800,6000)*np.hanning(n),53.7,.05)
-for a,d,f in((54.45,1.2,390),(55.7,.55,520),(57.25,.38,610)): n=int(d*SR);q=np.arange(n)/SR; ph=np.cumsum(f+70*np.sin(q*3.1+a)+22*np.sin(q*21))/SR; add(FX,bp(np.sign(np.sin(2*np.pi*ph))*(.35+.65*np.sin(2*np.pi*14*q)**2),500,2800)*np.hanning(n),a,.030)
-S1=51.3+6.36; S2=51.3+7.14
+for a,d,f in((54.45,1.2,390),(55.7,.55,520),(57.02,.38,610)): n=int(d*SR);q=np.arange(n)/SR; ph=np.cumsum(f+70*np.sin(q*3.1+a)+22*np.sin(q*21))/SR; add(FX,bp(np.sign(np.sin(2*np.pi*ph))*(.35+.65*np.sin(2*np.pi*14*q)**2),500,2800)*np.hanning(n),a,.030)
+S1=51.3+6.12; S2=51.3+6.95
 add(FX,nb(.35,50,2600,.001),S1,1.7); thud(S1,.85,62,6); add(FX,nb(.10,900,6000,.001),S1+.05,.35); 
-add(FX,nb(.45,60,3000,.001),S2,1.5); thud(S2,.6,70,7); add(FX,nb(2.2,250,3800,.05),S2,1.0); add(FX,nb(.25,100,1600,.001),S2+.22,.55,-.5); add(FX,nb(.25,100,1600,.001),S2+.27,.55,.5)
+add(FX,nb(.45,60,3000,.001),S2,1.5); thud(S2,.6,70,7); add(FX,nb(2.2,250,3800,.05),S2,.75); add(FX,nb(.25,100,1600,.001),S2+.22,.55,-.5); add(FX,nb(.25,100,1600,.001),S2+.27,.55,.5)
 # music: low strings, a slow clock, a held breath
 f0=lambda m:440*2**((m-69)/12)
 def pad(ms,a,b,g,br=2.2):

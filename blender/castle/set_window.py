@@ -44,11 +44,11 @@ flush()
 OUTS=Snow(9000,(-9,1.7,-3),(9,30,9),(1.6,-1.1,-2.2),r=(.006,.014)); INS=Snow(9500,(-1.7,-4.2,.1),(1.7,.7,2.9),(.35,-3.2,-.55),r=(.0026,.0068),seed=6,shutter=.35); INP=INS.p.copy()
 light('SUN',(18,30,32),(0,0,0),2.0,(.50,.67,1),.03); MOON=light('SPOT',(3.4,9.5,9.),(0,.4,1.55),5200,(.40,.60,1),.25,'m'); MOON.data.spot_size=.42; MOON.data.spot_blend=.5; IF_=light('AREA',(1.8,-3.4,2.8),(0,0,1.7),16,(.40,.55,1),1.6); sky((.021,.033,.060),(.010,.016,.032),1.)
 HZ=haze((0,-1.0,1.9),(6.6,4.6,4.2),.006,.032); 
-TD,TB=6.36,7.14
+TD,TB=6.12,6.95
 def s11(t,f):
     HZ.default_value=(-.1*t,.25*max(0,t-TB),-.12*t); OUTS.update(t); up=ease((t-2.45)/.75); PANE.location=(0,0,2.2*up); show(PANE,up<1)
-    ang=key(t,(0,1.92),(3.1,1.92),(4.3,1.25),(5.2,1.18),(5.95,1.30))
-    if t>=5.95: ang=key(t,(5.95,1.30),(6.10,1.36),(TD,0.)) if t<TD else (.05*math.exp(-(t-TD)*9)*abs(math.sin((t-TD)*30)) if t<TB else 2.0*(1-math.exp(-(t-TB)*9.))*(1+.10*math.exp(-(t-TB)*3)*math.sin((t-TB)*16)))
+    ang=key(t,(0,1.92),(3.1,1.92),(4.3,1.25),(5.2,1.18),(5.7,1.30))
+    if t>=5.7: ang=key(t,(5.7,1.30),(5.86,1.36),(TD,0.)) if t<TD else (.05*math.exp(-(t-TD)*9)*abs(math.sin((t-TD)*30)) if t<TB else 2.0*(1-math.exp(-(t-TB)*9.))*(1+.10*math.exp(-(t-TB)*3)*math.sin((t-TB)*16)))
     for s,o in zip((-1,1),LV): a=ang*(1+.03*s*math.sin(t*1.3)); o.rotation_euler=(0,0,s*a)
     ins=ease((t-3.3)/1.0)*.10 if t<TD else (0 if t<TB else 1.); n=len(INS.p); 
     INS.update(t if t<TB else t*1.0+(t-TB)*.6); keep=np.arange(n)<n*ins; X=np.empty(n*15,np.float32); INS.me.vertices.foreach_get('co',X); X=X.reshape(n,5,3); X[~keep]=X[~keep][:,:1]
