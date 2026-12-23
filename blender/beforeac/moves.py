@@ -16,6 +16,11 @@ def look(G,yaw,pit=0,roll=0):
 def twist(G,r,bs): 
     for b in bs: G[b]=r@G[b]
 UP=('LowerBack','Spine','Spine1','Neck','Neck1','Head','LeftShoulder','RightShoulder','LeftArm','RightArm','LeftForeArm','RightForeArm','LeftHand','RightHand','LeftFingerBase','RightFingerBase','LeftHandFinger1','RightHandFinger1','LThumb','RThumb')
+def cradle(a,G,r,rz,dz=0):
+    """a folded quilt lying across both forearms, hands under its front edge"""
+    yw=Rz(rz); k=a.k; P=a.fk(G,r); ch=P[a.I['Spine1']]; cen=ch+yw@np.array([0,-.275*k,-.135*k+dz])
+    for s,sg in(('L',1),('R',-1)): a.ik(G,r,s+'A',cen+yw@np.array([sg*.115*k,-.085*k,-.105*k]),yw@np.array([sg*.55,.55,-.8])); a.hand(G,s,rv(yw@np.array([1.,0,0]),-.42)@G[('Left' if s=='L' else 'Right')+'ForeArm'])
+    return cen
 def walk(a,cn,t,x,y,z,heading,t0=.3,speed=1.,carry=None,lk=(0,0),seed=0,gaze=(0,0),worry=.3,maxd=None):
     c=clip(cn); G,p=a.walk(c,t0+t*speed,heading); _,q=a.walk(c,t0,heading); q=q*np.array([1,1,0]); r=np.array([p[0]-q[0],p[1]-q[1],0.]); 
     if carry=='bundle':
@@ -25,8 +30,7 @@ def walk(a,cn,t,x,y,z,heading,t0=.3,speed=1.,carry=None,lk=(0,0),seed=0,gaze=(0,
         for s,sg in(('L',1),('R',-1)): a.ik(G,r,s+'A',cen+yw@np.array([sg*.235*k,.030*k,-.132*k]),yw@np.array([sg*.75,.45,-.7])); a.hand(G,s,G[('Left' if s=='L' else 'Right')+'ForeArm']@np.eye(3))
         a.bund=(cen,heading)
     elif carry=='quilt':
-        yw=Rz(heading); r[2]-=a.ground(G,r); P=a.fk(G,r); ch=P[a.I['Spine1']]; k=a.k; cen=ch+yw@np.array([.0,-.215*k,-.075*k])
-        for s,sg in(('L',1),('R',-1)): a.ik(G,r,s+'A',cen+yw@np.array([-sg*.07*k,-.085*k,(-.06 if sg>0 else .03)*k]),yw@np.array([sg*.9,.2,-.6])); a.hand(G,s)
+        r[2]-=a.ground(G,r); cen=cradle(a,G,r,heading)
         a.bund=(cen,heading)
     else:
         r[2]-=a.ground(G,r)
@@ -60,8 +64,7 @@ def stand(a,t,x,y,z,rz,seed=0,arms='down',lk=(0,0),gaze=(0,0),sway=1.,worry=.5,l
         for s,sg in(('L',1),('R',-1)): a.ik(G,root,s+'A',cen+np.array([sg*.235*k,.030*k,-.132*k]),(sg*.75,.45,-.7)); a.hand(G,s)
         a.bund=(cen,0)
     elif arms=='quilt':
-        ch=P[a.I['Spine1']]; cen=ch+np.array([0,-.215*k,-.075*k+.004*br*k])
-        for s,sg in(('L',1),('R',-1)): a.ik(G,root,s+'A',cen+np.array([-sg*.07*k,-.085*k,(-.06 if sg>0 else .03)*k]),(sg*.9,.2,-.6)); a.hand(G,s)
+        cen=cradle(a,G,root,0,.004*br*k)
         a.bund=(cen,0)
     elif arms=='back':
         for s,sg in(('L',1),('R',-1)): a.ik(G,root,s+'A',(sg*.045*k,.175*k,P[0][2]+.02*k+(.03*k if sg>0 else 0)),(sg*1,.25,-.1)); a.hand(G,s)
@@ -110,7 +113,7 @@ def quilt():
     """folded quilt held against the chest"""
     V=[];F=[];U=[]
     for l in range(5):
-        def fn(u,v,l=l): x=math.copysign(abs(u)**.8,u);y=math.copysign(abs(v)**.8,v); e=max(0,(1-abs(x)**8)*(1-abs(y)**8))**.4; return (x*(.205-.004*l),-.052+l*.026+.016*e*(1 if l==4 else .9),y*(.150-.003*l)+.004*math.sin(9*x+l))
+        def fn(u,v,l=l): x=math.copysign(abs(u)**.8,u);y=math.copysign(abs(v)**.8,v); e=max(0,(1-abs(x)**8)*(1-abs(y)**8))**.3*(1+.10*math.sin(7*x+2*l)*math.sin(5*y+l)); return (x*(.200-.003*l)+.004*math.sin(6*y+3*l),-.052+l*.026+.0185*e,y*(.150-.003*l)+.004*math.sin(9*x+l))
         b=len(V); nu,nv=22,18
         for sg in(1,-1):
             c=len(V)

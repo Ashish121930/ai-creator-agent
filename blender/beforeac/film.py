@@ -122,7 +122,7 @@ if SET=='city':
             a.show(w8)
             if w8: warm(a,lambda q:walk(a,c_,q,x,y7+3.8+dy,z7,pi/2,t0_,sp,ca,(lk[0]+.12*math.sin(q*1.1+sd),lk[1]),sd),t)
         show(ROLL,w8); QU.hide_render=not w8
-        if w8: place(ROLL,WK[0][0].bund,.1); place(QU,WK[1][0].bund,.12)
+        if w8: place(ROLL,WK[0][0].bund,.1); place(QU,WK[1][0].bund,-pi/2+.10)
         f1=sh=='s1'; FAN.show(f1); show(FAN.fan,f1)
         if f1: sit(FAN,t,-9.6,hy+2.7,hz,-1.15,.42,3,True,(.35+.25*math.sin(t*.5),.10)); breath(BR1,t)
         if sh=='s10a': breath(BR10,t,.3)
@@ -450,7 +450,7 @@ if SET=='park':
             tr=[.12,.62,.30,-.30][k] if b_ else 0
             yw=lk[0]+(.16*math.sin(T_*.9+k*1.7) if k!=2 else -.45*ease((T_-3.6)/.7)+.45*ease((T_-5.4)/.7)); pt=lk[1]+(.05*math.sin(T_*.7+k) if k!=0 else .20*ease((T_-4.6)/1.2))
             warm(a,lambda q:stand(a,q,x,y,.035,rz+tr,sd,ar,(yw,pt),(.12*math.sin(T_*1.3+k),0),1.2,.55 if b_ else .4,mor={'open':.10*ease((T_-4.8)/.5) if k==0 else 0}),T_,2)
-        place(ROLL,FAMP[0][0].bund,.1); place(QU,FAMP[1][0].bund,.12)
+        place(ROLL,FAMP[0][0].bund,.1); place(QU,FAMP[1][0].bund,-pi/2+.10)
         stand(COP,t if not b_ else 5+t,-1.6,-1.0,.035,.12,11,'halt' if not b_ else 'back',(.10*math.sin(t*.8),.02),(0,0),.6,0,mor={'squint':.4}); on_bone(COP,HEL,'Head')
 if SET=='pier':
     EXPO=1.75
@@ -502,7 +502,7 @@ if SET=='pier':
     def anim(sh,t,u):
         for q in WT: q.inputs['W'].default_value=t*.42
         for (a,c_,x,y,t0_,sp,ca,lk,sd) in WK: warm(a,lambda q:walk(a,c_,q,x,y,0,pi,t0_,sp,ca,(lk[0]+.12*math.sin(q*1.1+sd),lk[1]),sd),t)
-        place(ROLL,WK[0][0].bund,.1); place(QU,WK[1][0].bund,.12)
+        place(ROLL,WK[0][0].bund,.1); place(QU,WK[1][0].bund,-pi/2+.10)
 r=S.render; r.engine='CYCLES'; c=S.cycles; c.device='CPU'; c.samples=A.spp; c.use_adaptive_sampling=True; c.adaptive_threshold=.03; c.use_denoising=True; c.denoiser='OPENIMAGEDENOISE'; c.transparent_max_bounces=20; c.max_bounces=5 if SET in('hall','tene') else 4; c.diffuse_bounces=3 if SET in('hall','tene') else 2; c.glossy_bounces=2; c.transmission_bounces=1; c.sample_clamp_indirect=3; c.caustics_reflective=False; c.use_light_tree=True; r.use_persistent_data=True
 r.resolution_x=A.w; r.resolution_y=A.w*9//16; r.image_settings.file_format='PNG'; r.image_settings.color_mode='RGB'; S.view_settings.view_transform='AgX'; S.view_settings.look='AgX - Medium High Contrast'; S.view_settings.exposure=EXPO
 if A.threads: r.threads_mode='FIXED'; r.threads=A.threads

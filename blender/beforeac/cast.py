@@ -123,10 +123,10 @@ def make(name,shp,clothes,hair,skin_,seed=0,brows='eyebrow001',lashes='eyelashes
             p=h.P['body']; g=[i for i,f in enumerate(p[1]) if h.Vb[f,2].mean()>h.H['Hips'][2]]; h.P['body']=(p[0],[p[1][i] for i in g],[p[2][i] for i in g],*p[3:])
     hw=np.zeros((1,len(ORDER)),np.float32); hw[0,BI['Head']]=1
     if mous:
-        r=np.random.default_rng(seed); n=2600; bvv=h.Vb; hdv=np.array([i for i in range(NB) if W0[i,BI['Head']]>.8 and bvv[i,1]<h.mouth[1]+.03*k and abs(bvv[i,2]-h.mouth[2])<.05*k and BG_body[i]]); X=[];D=[];Nn=[]
+        r=np.random.default_rng(seed); n=3000; bvv=h.Vb; hdv=np.array([i for i in range(NB) if W0[i,BI['Head']]>.8 and bvv[i,1]<h.mouth[1]+.03*k and abs(bvv[i,2]-h.mouth[2])<.05*k and BG_body[i]]); X=[];D=[];Nn=[]
         for _ in range(n):
-            s=r.choice([-1,1]); u=r.random()**.8; x=s*(.0012+.0235*u)*k; z=h.mouth[2]+(.0128-.0050*u+r.uniform(-.0040,.0030))*k; d=np.hypot(bvv[hdv,0]-x,bvv[hdv,2]-z); j=hdv[np.argsort(d)[:4]]; ww=1/(np.sort(d)[:4]+1e-4); y=(bvv[j,1]*ww).sum()/ww.sum(); X.append((x,y+.0004,z)); D.append((s*(.42+.55*u),-.42+.40*u,-.78+.25*u)); Nn.append((0,-1,0))
-        V,F=tube_strands(X,[np.array(q)/np.linalg.norm(q) for q in D],Nn,.0145*k*mous,5,.00036*k,seed,curlz=.25); h.P['mous']=(V,F,[[0]*4]*len(F),np.zeros((1,2),np.float32),np.repeat(hw,len(V),0),'hairstrand')
+            s=r.choice([-1,1]); u=r.random()**.9; x=s*.0225*u*k; z=h.mouth[2]+(.0122-.0052*u+r.uniform(-.0034,.0030)*(1-.45*u))*k; d=np.hypot(bvv[hdv,0]-x,bvv[hdv,2]-z); j=hdv[np.argsort(d)[:4]]; ww=1/(np.sort(d)[:4]+1e-4); y=(bvv[j,1]*ww).sum()/ww.sum(); X.append((x,y+.0004,z)); D.append((s*(.06+.95*u**.7)+r.normal(0,.10),-.34+.36*u,-.90+.42*u)); Nn.append((0,-1,0))
+        V,F=tube_strands(X,[np.array(q)/np.linalg.norm(q) for q in D],Nn,.0122*k*mous,5,.00036*k,seed,curlz=.25); h.P['mous']=(V,F,[[0]*4]*len(F),np.zeros((1,2),np.float32),np.repeat(hw,len(V),0),'hairstrand')
     if bun:
         r=np.random.default_rng(3); hd=h.H['Head']; cen=np.array([0,ey[1]+.150*k,ey[2]+.050*k]) if bun==1 else np.array([0,ey[1]+.17*k,ey[2]+.10*k]); V=[];F=[];FT=[];T=[]
         for q in range(1): # coiled rope of hair, seen as a wound knot
