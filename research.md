@@ -1,105 +1,114 @@
-# 🔎 YouTube Research — Tue, Dec 22 2026
-_English money videos from the last 48 hours · 53 videos analysed · ~210 quota units_
+# 🔎 YouTube Research — Wed, Dec 23 2026
+_English money videos from the last 48 hours · 61 videos analysed · ~198 quota units_
 
 ## What's winning right now
-* **Audits, Disasters, and Drama:** Caleb Hammer’s "Financial Audit’s Biggest Crashout" is absolutely dominating with over 76k views per hour, proving that raw, high-stakes financial meltdowns or dramatic case studies drive massive click-through rates.
-* **Blue-Collar & Everyday Income Breakdowns:** High-performing gaps like "How Much Money Truck Drivers Make" and Amazon warehouse workers show strong viewer demand for transparent, grassroots income realities rather than abstract macroeconomic theory.
-* **High-Concept Visual Explainers:** Short-form and mid-form videos using unique visual hooks (like ancient Rome, Panama canals, or narrative-driven money loss) are successfully converting curiosity into high velocity.
+
+* **"Financial Sleight of Hand" Case Studies:** The largest outliers exploit mechanical paradoxes where money appears out of nowhere or gets manipulated behind the scenes (e.g., *Alex in Moneyland* with an astonishing **307.0 outlier** covering runaway printing, and *Money Decoded* at a **3.39 outlier** detailing how an empire was bought using its own balance sheet).
+* **Micro-Pricing vs. Massive Profits:** Videos dissecting extreme cost contrasts are driving consistent velocity (e.g., *Until It Prints* pulling **1,085 VPH** on how a $20 airline ticket generates billions, and *Capitalonomics* breaking down the frozen Costco hot dog price).
+* **Forensic Explanations ("Explained" & Audits):** The tag "explained" appears across 23 tracked videos, while "Financial Audit" terms command massive volume (**30,000–55,000+ avg VPH**). Audiences want to see ledgers audited and deceptive financial puzzles solved without being lectured.
 
 ---
 
 ## 5 video ideas for Lex
 
-### 1. **Case Title:** The Secret Cost of Your Cheap Clothes
-* **Why it will work:** Capitalizes on the massive search demand for *"why is everything so expensive"* and *"how to save money,"* pairing it with high-velocity investigative pacing.
-* **Competitors missed:** Most channels lecture viewers about fast fashion ethics. Lex will follow the actual paper trail of a $5 t-shirt to expose how hidden logistical fees and micro-debt trap the consumer.
-* **Hook line:** *"You think that $5 shirt was a steal? Let’s follow the money trail before it steals from you."*
-* **Thumbnail text:** Where Did It Go?
+### 1. The Glazer Playbook
+* **Case title:** How to Buy an Empire with Its Own Money
+* **Why it will work:** Capitalizes on the outlier pull of *Money Decoded's* leveraged buyout breakdown (**3.39 outlier**) and the search curiosity around corporate debt mechanisms.
+* **The angle competitors missed:** Most sports finance videos focus on fan anger and club debt totals. Lex treats a Leveraged Buyout (LBO) as a classic locked-room mystery: forensically tracing the exact paper trail of how Wall Street bankers legally used the victim's own cash reserves as collateral for the crowbar.
+* **Hook line:** "Someone just bought a billion-dollar sports empire... and left the bill in the team's own locker room. Let’s follow the paper trail."
+* **Thumbnail text:** THE SELF-PAID HEIST
 
-### 2. **Case Title:** How Billionaires Hide Cash in Plain Sight
-* **Why it will work:** Taps directly into the high-intent search query *"how do billionaires avoid paying taxes,"* leveraging the intrigue around ultra-wealth management.
-* **Competitors missed:** Competitors usually rely on dry tax code explanations or rage-bait. Lex will treat it like a detective noir mystery, mapping out legal asset shells like a true crime board.
-* **Hook line:** *"They own yachts, mansions, and sports teams—yet technically, they show zero dollars in income. Let's look at the receipts."*
-* **Thumbnail text:** The Billion-Dollar Illusion
+### 2. The Budget Airline Illusion
+* **Case title:** The Mystery of the $20 Airplane Ticket
+* **Why it will work:** Hits the high-performing niche proven by *Until It Prints* (**1,085 VPH**, **1.95 outlier**) and directly addresses high search queries for *"why are prices so high"* and *"how to save money"*.
+* **The angle competitors missed:** Competitors list standard ancillary fees (carry-on bags, seat selection). Lex reveals the deeper corporate investigation: budget airlines aren’t actually transportation companies—they operate as disguised loyalty-points banks and fuel hedges that happen to own aircraft.
+* **Hook line:** "A flight from London to Rome that costs less than a sandwich? The airline isn’t losing money—you just aren't looking at the real product."
+* **Thumbnail text:** THE TICKET TRAP
 
-### 3. **Case Title:** Is the Stock Market a Rigged Casino?
-* **Why it will work:** Aligns with the spike in search demand for *"is the stock market a scam"* and *"is the stock market gambling,"* hitting peak curiosity during market anxiety.
-* **Competitors missed:** Most finance channels either panic-monger or give sketchy stock picks. Lex will act as a forensic accountant separating actual market mechanics from casino psychology.
-* **Hook line:** *"People call Wall Street a casino, but the house rules are hiding right in the open. Case file open."*
-* **Thumbnail text:** Rigged or Real?
+### 3. The King's Counterfeit Operation
+* **Case title:** Why the King Poisoned His Own Currency
+* **Why it will work:** Validates the breakout performance of *Cash Flow Sketch* (**12.89 outlier** on Henry VIII's copper coins) combined with the massive interest in currency manipulation (**307.0 outlier** on printing money).
+* **The angle competitors missed:** History channels recount royal drama; Lex approaches Henry VIII as a forensic counterfeiting suspect, illustrating the metallurgical debasement (The "Great Debasement") as a state-sponsored scam that triggered modern inflation tracking.
+* **Hook line:** "When King Henry ran out of gold, he didn't raise taxes. He secretly hired chemists to commit the largest coin heist in royal history."
+* **Thumbnail text:** ROYAL FAKE MONEY
 
-### 4. **Case Title:** Where Did All the Grocery Money Go?
-* **Why it will work:** Directly answers the surging search trends around *"why are prices so high"* and *"how to save money on groceries."*
-* **Competitors missed:** General inflation videos talk about macroeconomics. Lex will zoom into a single receipt item (like eggs or cereal) and track every middleman markup from farm to shelf.
-* **Hook line:** *"Your grocery bill doubled, but the farmer didn't get richer. Detective Lex is tracking down the middleman."*
-* **Thumbnail text:** The Grocery Heist
+### 4. The Cash Register Anti-Theft Origin
+* **Case title:** The True Reason Prices End in .99
+* **Why it will work:** Taps directly into persistent search demand (*"why are priced 99"*, *"why prices are like 999"*, *"why are prices rising"*) and matches retail anomaly curiosity seen in the Costco hot dog case study.
+* **The angle competitors missed:** Competitors focus solely on psychological "charm pricing" (making $4.99 look like $4.00). Lex uncovers the forgotten historical audit: .99 cents was originally a security device engineered to force store clerks to open the cash register and ring up the sale, preventing employee theft.
+* **Hook line:** "That ninety-nine cent tag on your receipt wasn't designed to fool your brain. It was invented to catch cashiers stealing."
+* **Thumbnail text:** THE .99¢ TRAP
 
-### 5. **Case Title:** Should You Pay Off Debt or Invest First?
-* **Why it will work:** Directly leverages the high-demand search query *"should i pay off debt or invest"* with a definitive, highly practical problem-solving format.
-* **Competitors missed:** Competitors offer generic spreadsheets. Lex will frame it as a rescue mission for a balanced budget, calculating the exact mathematical tipping point.
-* **Hook line:** *"You've got savings in one hand and a stack of bills in the other. Which one gets fed first? Let's run the numbers."*
-* **Debt or Invest?** (Thumbnail text)
+### 5. The "Buy, Borrow, Die" Ledger
+* **Case title:** How Billionaires Spend Without Income
+* **Why it will work:** Targets top search queries (*"how do billionaires avoid paying taxes"*, *"how do billionaires pay for things"*, *"how do billionaires live"*).
+* **The angle competitors missed:** Avoids moralizing or political policy debates. Lex audits the "Buy, Borrow, Die" strategy strictly through asset-backed lending mechanics—showing the mathematical loop of how pledged stock produces tax-free liquidity without triggering a taxable event.
+* **Hook line:** "Zero salary, zero shares sold, but a new fifty-million-dollar estate. How do you spend millions every year using money that technically doesn't exist?"
+* **Thumbnail text:** BORROW TO SPEND
 
 ---
 
 ## Avoid
-* **Fear-Baiting Collapse Predictions:** Avoid sensationalizing terms like "total economic collapse" or "imminent doom" (e.g., *is the stock market crashing* queries); keep it grounded in constructive, brand-safe financial literacy.
-* **Direct Financial Advice:** Never tell viewers what specific stocks to buy, or give personalized debt payoff instructions—always frame content as educational tracking and case studies.
+
+* **Cringe-Based "Crashout" Personal Audits:** While Caleb Hammer’s search terms yield massive numbers (**55k+ VPH**), the format relies entirely on interpersonal reality-TV drama, yelling, and guest humiliation. This is incompatible with Detective Lex’s brand-safe, animated investigative character.
+* **Generic "Budgeting Rule" Shorts:** Basic listicle content like *"The 50/30/20 Money Rule Explained"* showed weak momentum compared to deeper narrative cases. Audiences ignore textbook financial planning advice in favor of investigative, problem-solving stories.
+* **Market-Crash Panic Bait:** Despite searches for *"is the stock market crashing"*, producing fear-driven macro predictions creates brand risk, dates content rapidly, and violates the channel's non-alarmist, no-financial-advice mandate.
 
 ## 🚀 Viral right now (views per hour)
-1. **Financial Audit’s Biggest Crashout** — Caleb Hammer · 1.2M views in 15h (76.7K/h) · 3.1× their usual · [watch](https://www.youtube.com/watch?v=7MW3ngL1wJg)
-2. **How Much Money Truck Drivers Make** — Caleb Hammer · 179.6K views in 8h (21.6K/h) · 0.5× their usual · [watch](https://www.youtube.com/watch?v=9nSvGhxXnNU)
-3. **How Much Money Amazon Warehouse Workers Make!** — Caleb Hammer · 304.9K views in 14h (21.3K/h) · 0.8× their usual · [watch](https://www.youtube.com/watch?v=t2IFxW2a55U)
-4. **Dad Turned Down a $25,000 College Fund** — Caleb Hammer · 504.6K views in 35h (14.3K/h) · 1.3× their usual · [watch](https://www.youtube.com/watch?v=7V3vYSA8-Io)
-5. **2026 Finance Year in Review** — The Plain Bagel · 164.6K views in 14h (11.6K/h) · 0.4× their usual · [watch](https://www.youtube.com/watch?v=3m4YYczUUQ0)
-6. **Spain's Economic Turnaround Is a Lie** — Economics Explained · 452.3K views in 39h (11.5K/h) · 0.6× their usual · [watch](https://www.youtube.com/watch?v=minKP7pAnW8)
-7. **He Turnt it Down** — Caleb Hammer · 82.1K views in 11h (7.3K/h) · 0.2× their usual · [watch](https://www.youtube.com/watch?v=BJowhJ0oMdc)
-8. **Sugar Daddy Bought Me a HOUSE** — Caleb Hammer · 204.5K views in 32h (6.3K/h) · 0.5× their usual · [watch](https://www.youtube.com/watch?v=FdUa1Wf0qS4)
-9. **Entire Life Savings Spent on POKEMON CARDS** — Caleb Hammer · 205.6K views in 38h (5.4K/h) · 0.5× their usual · [watch](https://www.youtube.com/watch?v=4ZmxVawmuKY)
-10. **Neoclouds Are Failing As Bank of Nvidia Closes Its Doors** — Wall Street Millennial · 203.7K views in 38h (5.3K/h) · 1.1× their usual · [watch](https://www.youtube.com/watch?v=M3_UgI_qmn0)
-11. **I Bought The World’s Rarest Disney Art** — Graham Stephan · 41.8K views in 10h (4.1K/h) · 0.6× their usual · [watch](https://www.youtube.com/watch?v=uAAVmTB9l9A)
-12. **How Tipping Got This Bad** — Modern MBA · 104.7K views in 33h (3.2K/h) · 0.3× their usual · [watch](https://www.youtube.com/watch?v=Mu5ye52aSzc)
+1. **Financial Audit’s Biggest Crashout** — Caleb Hammer · 2.2M views in 40h (55.2K/h) · 5.0× their usual · [watch](https://www.youtube.com/watch?v=7MW3ngL1wJg)
+2. **Well... At Least We Aren't Europe...** — How Money Works · 630.5K views in 16h (38.6K/h) · 0.5× their usual · [watch](https://www.youtube.com/watch?v=dh_Q5ZrwD-w)
+3. **What Would You Do For $30,000?** — Caleb Hammer · 294.1K views in 9h (34.0K/h) · 0.7× their usual · [watch](https://www.youtube.com/watch?v=A7iM1WqJ_w8)
+4. **Buc-ee's Employees Make Bank!** — Caleb Hammer · 484.1K views in 15h (33.0K/h) · 1.1× their usual · [watch](https://www.youtube.com/watch?v=hRakV2wJZp4)
+5. **How Much Money Truck Drivers Make** — Caleb Hammer · 452.8K views in 33h (13.9K/h) · 1.0× their usual · [watch](https://www.youtube.com/watch?v=9nSvGhxXnNU)
+6. **How Much Money Amazon Warehouse Workers Make!** — Caleb Hammer · 422.3K views in 39h (10.9K/h) · 1.0× their usual · [watch](https://www.youtube.com/watch?v=t2IFxW2a55U)
+7. **Trump JUST f**k'd stocks** — Meet Kevin · 82.5K views in 11h (7.6K/h) · 0.9× their usual · [watch](https://www.youtube.com/watch?v=8AMAF-KrsBI)
+8. **2026 Finance Year in Review** — The Plain Bagel · 287.9K views in 39h (7.5K/h) · 0.8× their usual · [watch](https://www.youtube.com/watch?v=3m4YYczUUQ0)
+9. **He Turnt it Down** — Caleb Hammer · 186.7K views in 36h (5.2K/h) · 0.4× their usual · [watch](https://www.youtube.com/watch?v=BJowhJ0oMdc)
+10. **To My Fellow Millionaires** — Mark Tilbury · 79.4K views in 16h (5.0K/h) · 0.0× their usual · [watch](https://www.youtube.com/watch?v=HtDe992sD78)
+11. **Financial Audit Guest Turns Down $30k** — Caleb Hammer · 56.3K views in 12h (4.8K/h) · 0.1× their usual · [watch](https://www.youtube.com/watch?v=_cBnXb6_j9M)
+12. **How Our Mexican Ice Pop Business Brings In $2 Million/Year** — CNBC Make It · 51.1K views in 15h (3.5K/h) · 7.9× their usual · [watch](https://www.youtube.com/watch?v=_PsKjg9H1nI)
 
 ## 🎯 Breakout videos (beat their own channel's normal)
-1. **Why $100 Disappears So Fast 💸 #money #psychology  #financialliteracy** — OwnVex (7 subs) · **3.9×** · 1.3K views · [watch](https://www.youtube.com/watch?v=4CFB8YsCI3E)
-2. **Financial Audit’s Biggest Crashout** — Caleb Hammer (4.3M subs) · **3.1×** · 1.2M views · [watch](https://www.youtube.com/watch?v=7MW3ngL1wJg)
-3. **Every Investment Fits Into One of 5 Boxes #Shorts** — Gilt Lantern (2.6K subs) · **3.1×** · 6.3K views · [watch](https://www.youtube.com/watch?v=d8lTUmHq27M)
-4. **Inflation Explained: How Rome Turned 10 Coins Into 20** — sprout the coin (9 subs) · **3.1×** · 1.3K views · [watch](https://www.youtube.com/watch?v=1G_sp_79xwE)
-5. **How Can a Ship Go Uphill? The Panama Canal Explained #money #automobile #bitcoin #history #investing** — SilkMap (9 subs) · **2.1×** · 1.8K views · [watch](https://www.youtube.com/watch?v=J4RRTQhJhRE)
-6. **When Money Became Free #finance #money #trending #ytshorts** — Daily Finance  (5 subs) · **1.4×** · 1.5K views · [watch](https://www.youtube.com/watch?v=Ii0Y9SZUCSk)
-7. **Why Money Loses Value Every Year (Inflation Explained) #shorts** — What If Money Story (21 subs) · **1.3×** · 1.2K views · [watch](https://www.youtube.com/watch?v=6LNp2cD_qPU)
-8. **If robots make everything, who has the money to buy it? #economics #ai** — Ink & Interest (184 subs) · **1.3×** · 1.8K views · [watch](https://www.youtube.com/watch?v=wr17pfi_Kqk)
-9. **Dad Turned Down a $25,000 College Fund** — Caleb Hammer (4.3M subs) · **1.3×** · 504.6K views · [watch](https://www.youtube.com/watch?v=7V3vYSA8-Io)
-10. **In this town, money shrinks (inflation explained) #shorts** — Blocky Budget (3 subs) · **1.3×** · 1.1K views · [watch](https://www.youtube.com/watch?v=8H-YXv78YLs)
+1. **He Copied Every Dollar. Then Bread Cost $1,000,000 #shorts** — Alex in Moneyland (7 subs) · **307.0×** · 1.2K views · [watch](https://www.youtube.com/watch?v=ccfrIUCpfEs)
+2. **UPI Frauds Explained: How to Protect Your Money From Digital Payment Fraud | Spotlight** — Firstpost (9.9M subs) · **29.6×** · 18.2K views · [watch](https://www.youtube.com/watch?v=CBKnBZ3KSdc)
+3. **Why Did a King Fill His Coins With Copper? #historyofmoney  #henryviii  #moneyexplained** — Cash Flow Sketch (3 subs) · **12.9×** · 567 views · [watch](https://www.youtube.com/watch?v=_IWPGf3LTT8)
+4. **How Our Mexican Ice Pop Business Brings In $2 Million/Year** — CNBC Make It (2.0M subs) · **7.9×** · 51.1K views · [watch](https://www.youtube.com/watch?v=_PsKjg9H1nI)
+5. **The 50/30/20 Money Rule Explained      #shorts #explained** — How ? (2 subs) · **5.9×** · 1.1K views · [watch](https://www.youtube.com/watch?v=I5heHL7cxKM)
+6. **Financial Audit’s Biggest Crashout** — Caleb Hammer (4.3M subs) · **5.0×** · 2.2M views · [watch](https://www.youtube.com/watch?v=7MW3ngL1wJg)
+7. **How Manchester United Was Bought With Its Own Money 😱🤑** — Money Decoded (11 subs) · **3.4×** · 1.2K views · [watch](https://www.youtube.com/watch?v=PmVbrpYgXqE)
+8. **Money Shift Explained: 10,000 RPM With No Throttle?** — Mechanics in 3D (1 subs) · **2.6×** · 1.6K views · [watch](https://www.youtube.com/watch?v=xFDLW3Iv8Zs)
+9. **#airplanes #money #shorts #explained** — TILL (73.8K subs) · **2.0×** · 724 views · [watch](https://www.youtube.com/watch?v=U5rV4Xmv7vk)
+10. **How a $20 Flight Makes Billions #businessmodel #airline #money #explained** — Until It Prints (12 subs) · **1.9×** · 43.3K views · [watch](https://www.youtube.com/watch?v=HJmIIlhgqS0)
 
 ## 🔥 Hot topics (many creators + big views)
-- **money** — 26 videos, avg 1.8K views/h · e.g. _How the Rich Actually Make Money (15 Rules of Money Explained)_
-- **actually** — 4 videos, avg 618 views/h · e.g. _How the Rich Actually Make Money (15 Rules of Money Explained)_
-- **explained** — 19 videos, avg 53 views/h · e.g. _How the Rich Actually Make Money (15 Rules of Money Explained)_
-- **every** — 6 videos, avg 50 views/h · e.g. _Every Investment Fits Into One of 5 Boxes #Shorts_
+- **000** — 4 videos, avg 8.5K views/h · e.g. _He Copied Every Dollar. Then Bread Cost $1,000,000 #shorts_
+- **money** — 28 videos, avg 991 views/h · e.g. _How a $20 Flight Makes Billions #businessmodel #airline #money #explained_
+- **finance** — 6 videos, avg 1.3K views/h · e.g. _When Money Became Free #finance #money #trending #ytshorts_
+- **explained** — 23 videos, avg 124 views/h · e.g. _How a $20 Flight Makes Billions #businessmodel #airline #money #explained_
 
 ## 💎 Gaps (big views, few videos → best openings)
-- **biggest crashout** — 1 video(s), avg 76.7K views/h · _Financial Audit’s Biggest Crashout_
-- **audit biggest** — 1 video(s), avg 76.7K views/h · _Financial Audit’s Biggest Crashout_
-- **financial audit** — 1 video(s), avg 76.7K views/h · _Financial Audit’s Biggest Crashout_
-- **truck drivers** — 1 video(s), avg 21.6K views/h · _How Much Money Truck Drivers Make_
-- **money truck** — 1 video(s), avg 21.6K views/h · _How Much Money Truck Drivers Make_
-- **much money** — 2 video(s), avg 21.5K views/h · _How Much Money Truck Drivers Make_
-- **money amazon** — 1 video(s), avg 21.3K views/h · _How Much Money Amazon Warehouse Workers Make!_
-- **amazon warehouse** — 1 video(s), avg 21.3K views/h · _How Much Money Amazon Warehouse Workers Make!_
-- **warehouse workers** — 1 video(s), avg 21.3K views/h · _How Much Money Amazon Warehouse Workers Make!_
-- **dad turned** — 1 video(s), avg 14.3K views/h · _Dad Turned Down a $25,000 College Fund_
+- **audit biggest** — 1 video(s), avg 55.2K views/h · _Financial Audit’s Biggest Crashout_
+- **biggest crashout** — 1 video(s), avg 55.2K views/h · _Financial Audit’s Biggest Crashout_
+- **aren't europe** — 1 video(s), avg 38.6K views/h · _Well... At Least We Aren't Europe..._
+- **well least** — 1 video(s), avg 38.6K views/h · _Well... At Least We Aren't Europe..._
+- **least aren't** — 1 video(s), avg 38.6K views/h · _Well... At Least We Aren't Europe..._
+- **$30 000** — 1 video(s), avg 34.0K views/h · _What Would You Do For $30,000?_
+- **buc ee's** — 1 video(s), avg 33.0K views/h · _Buc-ee's Employees Make Bank!_
+- **ee's employees** — 1 video(s), avg 33.0K views/h · _Buc-ee's Employees Make Bank!_
+- **employees bank** — 1 video(s), avg 33.0K views/h · _Buc-ee's Employees Make Bank!_
+- **financial audit** — 2 video(s), avg 30.0K views/h · _Financial Audit Guest Turns Down $30k_
 
 ## 🌱 Small channels punching above their weight (study the format)
+- **How a $20 Flight Makes Billions #businessmodel #airline #money #explained** — Until It Prints (12 subs) · 43.3K views · [watch](https://www.youtube.com/watch?v=HJmIIlhgqS0)
 
 ## 🔍 What people type into YouTube search
-- _why is money…_ → why is money so important · why is money important · why is money so hard to get · why is money worthless · why is money dirty · why is moneyball so good
+- _why is money…_ → why is money so important · why is money important · why is money so hard to get · why is money worthless · why is money valuable · why is money dirty
 - _why are prices…_ → why are prices so high · why are prices going up · why are priced 99 · why are prices rising · why are prices going up bbc · why prices are like 999
 - _how do billionaires…_ → how do billionaires avoid paying taxes · how do billionaires live · how do billionaires think · how do billionaires become billionaires · how do billionaires spend their money · how do billionaires use astrology
 - _is the stock market…_ → is the stock market crashing · is the stock market going to crash soon · is the stock market overvalued · is the stock market going to crash · is the stock market a scam · is the stock market open today
-- _should i pay off…_ → should i pay off my mortgage early · should i pay off my car loan early · should i pay off my mortgage or invest · should i pay off my house · should i pay off my student loans early · should i pay off debt or invest
-- _how to save money…_ → how to save money · how to save money as a teenager · how to save money fast · how to save money on groceries · how to save money with low income · how to save money as a kid
-- _why is everything…_ → why is everything phonk · why is everything chrome · why is everything funk · why is everything so heavy · why is everything so expensive · why is everything in america orange
-- _what happens if…_ → what happens if you abuse a robot · what happens if you delete the app store · what happens if · what happens if you don't sleep · what happens if you drink too much water · what happens if you don't brush your teeth
+- _should i pay off…_ → should i pay off my mortgage early · should i pay off my car loan early · should i pay off my house · should i pay off my mortgage or invest · should i pay off debt or invest · should i pay off my mortgage
+- _how to save money…_ → how to save money · how to save money as a teenager · how to save money fast · how to save money on groceries · how to save money as a kid · how to save money in gta 6
+- _why is everything…_ → why is everything phonk · why is everything funk · why is everything chrome · why is everything so heavy · why is everything so expensive · why is everything in america orange
+- _what happens if…_ → what happens if you delete the app store · what happens if you abuse a robot · what happens if · what happens if you don't sleep · what happens if you drink too much water · what happens if you don't brush your teeth
 
 _Use this to pick the topic; then make it better: real sources, a sharper angle, Lex's case format. Never copy titles or scripts._
