@@ -90,7 +90,7 @@ def covermesh(P,n,mk,col,name='cov',thick=.02):
 def averts(a,skip=()):
     out=[]
     for n,p in a.parts.items():
-        if n=='body' or 'suit' in n: v=np.empty(len(p[0].data.vertices)*3,np.float32); p[0].data.vertices.foreach_get('co',v); out.append(v.reshape(-1,3))
+        if n in('body','stock') or 'suit' in n: v=np.empty(len(p[0].data.vertices)*3,np.float32); p[0].data.vertices.foreach_get('co',v); out.append(v.reshape(-1,3))
     return np.concatenate(out)
 class Dog:
     """a scruffy hall dog lying with its head on its paws; the head can lift and turn"""
@@ -123,6 +123,10 @@ class Curt:
     def set(s,cl,sway=0.,t=0.):
         """cl: how far it is closed (0.18 bunched .. 1 closed)"""
         cl=max(.16,cl); u=np.linspace(0,1,s.nu+1); v=np.linspace(0,1,s.nv+1)[:,None]; d=s.b-s.a; L=np.linalg.norm(d); d=d/L; no=np.array([-d[1],d[0],0]); am=s.amp*(1+.9*(1-cl)); lag=.05*sway*np.sin(pi*v); w=am*(.5+.5*v)*(np.sin(2*pi*s.n*u+s.seed)+.35*np.sin(2*pi*s.n*u*2.3+1.7+v+s.seed)); x=u*cl*L-lag*L*cl*u; P=s.a+x[...,None]*d+(w+.02*math.sin(t*2)*v*sway)[...,None]*no; P=np.broadcast_to(P,(s.nv+1,s.nu+1,3)).copy(); P[...,2]=s.z1+(s.z0-s.z1)*v+.012*np.sin(9*u+s.seed)*(v==1); s.o.data.vertices.foreach_set('co',P.astype(np.float32).ravel()); s.o.data.update()
+class FaceAt:
+    """stands in for an actor, so that a sleeper made of one mesh can breathe"""
+    def __init__(s,p,d): d=np.asarray(d,float); d/=np.linalg.norm(d); y=-d; x=np.cross(y,[0,0,1.]) if abs(y[2])<.95 else np.array([1.,0,0]); x/=np.linalg.norm(x); s.p=np.asarray(p,float); s.d={'mouth':0}; s.I={'Head':0}; s.R=[np.stack([x,y,np.cross(x,y)],1)]
+    def head_point(s,_): return s.p
 def newobs(fn):
     pre=set(bpy.data.objects); fn(); return list(set(bpy.data.objects)-pre)
 def isbody(o):

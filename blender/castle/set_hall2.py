@@ -28,16 +28,17 @@ def RESET():
 _sp=[l for l in bpy.data.objects if l.type=='LIGHT' and l.name.startswith('moon')]
 def blaze(t,f,m=1.,sm=1.,rt=1.): F.o.hide_render=False; F.frame(2+int(f*rt)%146,m); ash(0); sparks(t); SMK.set(t,.16*sm); air(t)
 def k4(t,f): men(t,False); FILL.data.energy=120; air(t+3); embers(t,26); tom(t+30,yaw=key(t,(0,.0),(1.6,.0),(2.6,-.22)),pit=key(t,(0,.10),(1.7,.08),(2.8,-.16)),sh=1.5); h=Vector((TX+fw[0]*.11,TY+fw[1]*.11,.80)); u=t/4.3; view(h+Vector((fw[0]*.95-.62,fw[1]*.95-.28,.10-.05*u)),h+Vector((0,0,-.05)),mix3((44,0,0),(52,0,0),u)[0],4.5,None,t,.004)
-def h2(t,f): men(t,False); tom(t+40); blaze(t+10,f,1.15,rt=.86); FILL.data.energy=95; u=ease(t/7.2); view(mix3((3.7,-6.3,4.7),(1.9,-3.9,1.65),u),mix3((-.7,3.4,.6),(-.35,2.4,.35),u),mix3((22,0,0),(27,0,0),u)[0],7,None,t,.01)
+def h2(t,f): men(t,False); tom(t+40); blaze(t+10,f,1.15,rt=.86); FILL.data.energy=170; u=ease(t/7.2); view(mix3((3.7,-6.3,4.7),(1.9,-3.9,1.65),u),mix3((-.7,3.4,.6),(-.35,2.4,.35),u),mix3((22,0,0),(27,0,0),u)[0],7,None,t,.01)
 def h3(t,f): men(t,False); tomshow(False); blaze(t+20,f,1.2,rt=.73); FILL.data.energy=80; u=ease(t/8.2*.94+.03); a=mix3((-.95,0,0),(.42,0,0),u)[0]; r_=3.9-1.0*u; view((r_*math.sin(a),-r_*math.cos(a),1.0-.25*u),(0,0,.80),mix3((27,0,0),(32,0,0),u)[0],4,None,t,.006)
 def h4(t,f): men(t,False); tomshow(False); blaze(t+30,f+70,1.2,1.7); FILL.data.energy=120; u=ease(t/3.0); view(mix3((1.35,-2.6,1.0),(.75,-1.3,5.3),u),mix3((.1,.15,1.9),(.72,.75,9.3),ease(t/1.9)),mix3((25,0,0),(27,0,0),u)[0],6,None,t,.008)
 def a1(t,f): air(t+4); F.frame(110+t*20,1-.55*t/1.4); ash(.28+.30*t/1.4); AK[0]=.28+.30*t/1.4; sparks(t+3); men(t+5); tomshow(False); ee.inputs[1].default_value=8; view(mix3((-1.55,-1.0,.44),(-1.35,-1.12,.42),t/1.4),(.15,.35,.38),32,2.6,None,t,.006)
-def a2(t,f): men(t,False); tomshow(False); blaze(t+44,f+20,.75,.6); FILL.data.energy=200; u=ease(t/4.9); view(mix3((1.05,1.42,.13),(.35,.2,3.3),u),mix3((.1,2.55,.03),(.15,4.7,.05),ease(t/3.6)),mix3((36,0,0),(24,0,0),u)[0],mix3((3.2,0,0),(6,0,0),u)[0],None,t,.004)
+def a2(t,f): men(t,False); tomshow(False); blaze(t+44,f+20,.75,.6); FILL.data.energy=200+190*ease(t/3.); u=ease(t/4.9); view(mix3((1.05,1.42,.13),(.35,.2,3.3),u),mix3((.1,2.55,.03),(.15,4.7,.05),ease(t/3.6)),mix3((36,0,0),(24,0,0),u)[0],mix3((3.2,0,0),(6,0,0),u)[0],None,t,.004)
 def a3(t,f):
     men(t,False); tomshow(False); blaze(t+50,f+20,.7,.3); FILL.data.energy=150; p0=Vector((.55,.45,.62)); p1=Vector((1.22,1.62,.028)); q=min(1,t/1.05); p=p0.lerp(p1,q)+Vector((0,0,.38*math.sin(pi*q)*(1-q*.3)+.02*math.sin(t*21)*(1-q))); show(SPARK,True); SPARK.location=p; g=max(0,t-1.05); SPARK.scale=(1+2.2*g,)*2+(1,); SPL.location=p+Vector((0,0,.05)); SPL.data.energy=.12+g*1.1*(1+.25*math.sin(t*31)); view((1.62-.05*t,.98+.04*t,.20),(1.20,1.62,.05),58,2.2,.77,t,.002)
 def a6(t,f):
     men(t,False); tom(t+60); air(t+60); u=ease((t-.1)/3.0); F.frame(60+t*20,max(0,.62*(1-u*1.25))); ash(.40+.60*u); sparks(t,1-u); SMK.set(t,.10*(1-u)); FILL.data.energy=60+260*u; ee.inputs[1].default_value=7-4*u; EMB.data.energy=26*(1-.45*u); view(mix3((2.9,-4.6,2.9),(2.5,-4.1,3.2),t/4.9),(-.35,2.7,.35),25,7,None,t,.008)
-def u1(t,f): men(t,False); tomshow(False); embers(t,30); air(t+66); FILL.data.energy=300; u=ease(t/5.4); view(mix3((-2.15,2.95,1.10),(-2.45,2.72,.72),u),mix3((-3.15,2.35,.12),(-3.38,2.55,.16),u),mix3((30,0,0),(40,0,0),u)[0],3.4,None,t,.004)
+SNOR=FaceAt((-3.33,2.72,.335),(.16,-.10,1.))
+def u1(t,f): men(t,False); tomshow(False); BRE.update(t,SNOR,per=2.6,ph=.5,amp=1.5,sc=1.1); embers(t,30); air(t+66); FILL.data.energy=300; u=ease(t/5.4); view(mix3((-2.15,2.95,1.10),(-2.45,2.72,.72),u),mix3((-3.15,2.35,.12),(-3.38,2.55,.16),u),mix3((30,0,0),(40,0,0),u)[0],3.4,None,t,.004)
 def heatmix(t): # sleepers warm up one after another
     amp=[ease((t-1.2-.42*i)/1.1) for i in range(18)]; o_=[4,5,6,0,1,2,8,9,10,11,3,12,7,13,14,15,16,17]; L=[]
     for r_,i in enumerate(o_): pheat(i,amp[r_]); h=HOTP[i]; L.append((h.x,h.y,.1,.62,.20*amp[r_]))
