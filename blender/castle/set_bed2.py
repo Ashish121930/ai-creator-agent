@@ -83,7 +83,7 @@ def b1(t,f): fire(t,f,1.); FIL.data.energy=70*ease((t-1.4)/1.5); lord(t+40,lk=(k
 def b2(t,f): fire(t,f,.95,off=20); FIL.data.energy=75; INB.data.energy=3.; lordshow(False); bedshow(True); lordbed(t); u=ease(t/4.6); view(mix3((.55,-2.75,1.50),(-.10,-2.10,1.42),u),mix3((-1.9,.9,1.30),(-1.85,1.0,1.20),u),mix3((25,0,0),(27,0,0),u)[0],5,None,t,.005)
 def b3(t,f):
     fire(t,f,.9,off=6); FIL.data.energy=75; lordshow(False); bedshow(True); lordbed(t,br=False); hidebreath(); k=lambda a,b,o,c: key(t,(a,o),(b,c)); v=(k(.55,1.55,.24,1.02),k(.65,1.62,.24,1.02),k(2.85,3.95,.22,1.03),k(1.75,2.65,.26,1.03),1.); sw=max(0,1-abs(t-1.3)/.9)+max(0,1-abs(t-2.3)/.8)+max(0,1-abs(t-3.6)/.8); curt(v,sw,t*1.5); INB.data.energy=3.*max(0,1-t/3.5); u=ease(t/6.); view(mix3((1.05,-2.55,1.55),(.35,-2.05,1.42),u),mix3((-1.75,.75,1.25),(-1.7,.7,1.22),u),mix3((24,0,0),(27,0,0),u)[0],5,None,t,.005)
-def b4(t,f): fire(t,f,.4); lordshow(False); bedshow(True); curt(SHUT); lordbed(t,br=False); hidebreath(); INB.data.energy=5.5; u=ease(t/7.5); view(mix3((BX-.45,BY-.80,1.72),(BX-.15,BY-.45,1.46),u),mix3((BX+.10,BY+.35,.90),(BX+.34,BY+.62,.96),u),mix3((22,0,0),(27,0,0),u)[0],3.5,None,t,.003)
+def b4(t,f): fire(t,f,.4); lordshow(False); bedshow(True); curt(SHUT); lordbed(t,br=False,lk=(key(t,(0,-.35),(3,-.30),(5,-.15)),0)); hidebreath(); INB.data.energy=10.; h=lhead(LB.a,0); u=ease(t/7.5); view(h+mix3((-.98,-.62,.66),(-.52,-.40,.50),u),h+mix3((-.16,-.16,-.06),(-.02,-.02,-.02),u),mix3((28,0,0),(33,0,0),u)[0],3.5,None,t,.003)
 def bodyheat(v):
     for o in LB.a.objs+[FC,SHT]: o['body']=1; o['heat']=(.62 if o in(FC,SHT) else 1.0)*v; o.update_tag()
 def b5(t,f):
