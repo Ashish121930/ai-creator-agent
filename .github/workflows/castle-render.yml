@@ -9,7 +9,7 @@ on:
 jobs:
   render:
     runs-on: ubuntu-latest
-    timeout-minutes: 350
+    timeout-minutes: 355
     strategy:
       fail-fast: false
       matrix: {part: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39]}
@@ -22,12 +22,12 @@ jobs:
       - if: ${{ matrix.part < fromJSON(inputs.parts) }}
         run: pip install -q bpy==5.3.1 numpy scipy opencv-python-headless && sudo apt-get update -qq && sudo apt-get install -y -qq libegl1 libgl1 libxi6 libxxf86vm1 libxfixes3 libxrender1 libxkbcommon0 libsm6 >/dev/null
       - if: ${{ matrix.part < fromJSON(inputs.parts) }}
-        env: {W: '${{ inputs.width }}', SPP: '${{ inputs.samples }}', SHOTS: '${{ inputs.shots }}', P: '${{ matrix.part }}', N: '${{ inputs.parts }}'}
+        env: {W: '${{ inputs.width }}', SPP: '${{ inputs.samples }}', SHOTS: '${{ inputs.shots }}', PD: '0', P: '${{ matrix.part }}', N: '${{ inputs.parts }}'}
         run: |
           cd blender/castle
           IFS=/ read -ra G <<< "$SHOTS"
           for g in "${G[@]}"; do j=""; for s in ${g//,/ }; do j="$j;$s:$P%$N"; done
-            python film.py --jobs "${j:1}" --w "$W" --spp "$SPP" --out ../../out 2>&1 | grep -E "^frame|Error|line [0-9]"; done
+            timeout 300m python film.py --jobs "${j:1}" --w "$W" --spp "$SPP" --out ../../out 2>&1 | grep -E "^frame|Error|line [0-9]"; done
           ls ../../out | wc -l
       - uses: actions/upload-artifact@v4
         if: ${{ matrix.part < fromJSON(inputs.parts) }}

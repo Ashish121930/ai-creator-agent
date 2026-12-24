@@ -57,3 +57,5 @@ def s11(t,f):
     w=max(0,1-(t-TB)/.16) if t>TB else 1.; dr=.0+.3*max(0,min(1,(t-2.9)))*math.sin(t*5)*(t<TD); fl_=(1+.12*math.sin(t*11)+.08*math.sin(t*17))*w; CL_.data.energy=5*fl_; FLM.scale=(1,1,max(.01,(1+.15*math.sin(t*13))*w)); FLM.rotation_euler=(.35*dr+(.9*(1-w)),.2*dr,0); show(FLM,w>.02)
     IF_.data.energy=16 if t<TD else 3+13*ease((t-TB)/.2); u=ease(t/9.7); sk=.012*math.exp(-abs(t-TD)*6)*math.sin(t*70)*(t>TD)+.010*math.exp(-max(0,t-TB)*2.5)*math.sin(t*61)*(t>TB); view(mix3((.62,-2.75,1.62),(.20,-2.10,1.74),u)+Vector((sk,0,sk)),Vector((-.02,.5,1.70+sk)),30,4.,2.7-.5*u,t,.004)
 ANIM['s11']=s11
+
+ANIM['z11']=lambda t,f:s11(t+6.8,f)
