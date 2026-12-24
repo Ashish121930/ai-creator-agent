@@ -38,7 +38,7 @@ def onfloor(r):
         x,y=r.uniform(-W,W),L0+(L1-L0)*r.random()**1.25
         if math.hypot(x,y)>1.12: return (x,y,.004+abs(r.normal(0,.012)))
 straw(150000,1,onfloor)
-SP=[(-2.55,2.7,1.45,'cas1'),(-2.7,1.55,1.62,'cas0'),(-2.6,3.9,1.5,'cas2'),(-2.8,5.2,1.7,'man3'),(-.75,3.15,.12,'cas3'),(.45,3.3,-.08,'cas1'),(1.65,3.05,-.15,'kid0'),(-2.6,6.5,1.5,'cas0'),(-.7,5.7,.05,'cas2'),(.55,5.9,.1,'cas4'),(1.8,5.6,-.1,'cas3'),(2.75,1.7,-1.5,'cas0'),(2.7,.45,-1.62,'cas4'),(-2.7,7.9,1.6,'cas1'),(-.6,8.2,0,'cas3'),(.8,8.4,.1,'cas2'),(2.,8.1,0,'cas0'),(2.75,-1.0,-1.5,'cas1')]
+SP=[(-2.55,2.7,1.45,'cas1'),(-2.7,1.55,1.62,'cas0'),(-2.6,3.9,1.5,'cas2'),(-2.8,5.2,1.7,'cas3'),(-.75,3.15,.12,'cas3'),(.45,3.3,-.08,'cas1'),(1.65,3.05,-.15,'cas4'),(-2.6,6.5,1.5,'cas0'),(-.7,5.7,.05,'cas2'),(.55,5.9,.1,'cas4'),(1.8,5.6,-.1,'cas3'),(2.75,1.7,-1.5,'cas0'),(2.7,.45,-1.62,'cas4'),(-2.7,7.9,1.6,'cas1'),(-.6,8.2,0,'cas3'),(.8,8.4,.1,'cas2'),(2.,8.1,0,'cas0'),(2.75,-1.0,-1.5,'cas1')]
 for i,(x,y,z,w) in enumerate(SP): pallet(x,y+(.55 if abs(x)<1.7 and y<4.5 else 0),z,w,(i*5+2)%6,100+i)
 # ---- the fire, its embers, the ash
 F=Fire(sc=1.32,e=58)
@@ -76,13 +76,16 @@ TOM=Person('boy',2,'short02',(.17,.115,.065),TOMC); ball('sack',(TX-fw[0]*.03,TY
 BRE=Breath()
 # ---- the two men with rakes
 def mkrake(): cyl('wood',(0,0,0),(0,0,2.15),.017,(.17,.11,.06),seg=10); box('wood',(0,0,.0),(.34,.028,.10),(.10,.065,.038)); box('wood',(0,.0,.055),(.20,.030,.03),(.10,.065,.038)); [box('iron',(x,0,.03),(.02,.040,.05),IR) for x in(-.03,.03)]
-def rakepose(a,t,x,y,rz,tip,seed=0,lk=(0,.32),lean=.20):
+def rakepose(a,t,x,y,rz,tip,seed=0,lk=(0,.32),lean=.20,gr=None):
     k=a.k; G=a.rest(); ph=seed*2.1; Q=Rz(rz); T=Q.T@(np.asarray(tip,float)-np.array([x,y,0])); reach=np.clip((-T[1]-1.45)*.5,-.12,.16); root=a.h('Hips').copy(); root[2]+=-a.floor-.045*k; root[1]+=-.05-reach*.5; tw=.10*math.sin(t*2.3+ph); G['Hips']=Rx(lean*.35)@Rz(tw*.3); G['LHipJoint']=G['RHipJoint']=G['Hips']; G['LowerBack']=Rx(lean*.7+reach*.3)@Rz(tw*.5); G['Spine']=Rx(lean+reach*.6)@Rz(tw*.8); G['Spine1']=Rx(lean*1.35+reach)@Rz(tw)
     for b in a.bones:
         if b.startswith(('LeftSh','RightSh','Neck','Head')): G[b]=G['Spine1'].copy()
     for sd,l,s,dy in(('Left','LL',1,-.20),('Right','RL',-1,.16)): a.ik(G,root,l,np.array([s*.12*k,(a.h(sd+'Foot')[1]+dy*k),a.h(sd+'Foot')[2]-a.floor]),(s*.3,-1,0)); G[sd+'Foot']=Rz(s*.25); G[sd+'ToeBase']=G[sd+'Foot']
-    P=a.fk(G,root); c=(P[a.I['LeftArm']]+P[a.I['RightArm']])/2+np.array([-.04,-.36*k,-.30*k]); d=(T-c); d/=np.linalg.norm(d)
-    for sd,l,s,u in(('Left','LA',1,.27),('Right','RA',-1,-.12)): a.ik(G,root,l,c+d*u*k+np.array([s*.02,0,.015]),(s*.9,.35,-.5)); a.hand(G,l[0],G[sd+'ForeArm'])
+    P=a.fk(G,root); c=(P[a.I['LeftArm']]+P[a.I['RightArm']])/2+np.array([.03*np.sign(T[0]),-.29*k,-.27*k]); d=(T-c); d/=np.linalg.norm(d)
+    lo=.05; hi=-.24; lf=T[0]>0
+    for sd,s,u in(('Left',1,lo if lf else hi),('Right',-1,hi if lf else lo)):
+        if gr: gr.hold(G,root,sd,c+d*u*k,d,(s*.9,.45,-.6)); a.gerr=max(getattr(a,'gerr',0),gr.err)
+        else: l=sd[0]+'A'; a.ik(G,root,l,c+d*u*k+np.array([s*.02,0,.015]),(s*.9,.35,-.5)); a.hand(G,l[0],G[sd+'ForeArm'])
     look(G,*lk); a.zfloor=0; a.apply(G,root,(x,y,0),rz,{'blink':blinkf(t,seed+3)},(0,.05)); return Q@(-d)
 MENP=[('father','short04',.72,1.95,.18,'cloak_m0.npz',(.085,.095,.085),(.10,.075,.05),4),('cop','short04',-.62,2.0,-.12,'cloak_m1.npz',(.13,.07,.05),(.08,.085,.09),9)]
 def tipat(i,t): 
@@ -91,15 +94,16 @@ MEN=[]
 USEM=any(j[0] in('s1a','s1b','s2') for j in JOBS) or A.sim
 if USEM:
     for i,(nm,cap,x,y,rz,cp,cc,tc,sd) in enumerate(MENP):
-        if A.sim or not os.path.exists(cp): _a=Actor(nm,1); tunicize(_a); _a.sk=None; rakepose(_a,0,x,y,rz,tipat(i,0),sd); simcloak(_a,cp,(math.sin(rz),-math.cos(rz),0),rad=.52,R0=.084,lift=-.004,slope=.8); [bpy.data.objects.remove(o) for o in _a.objs]
+        if A.sim or not os.path.exists(cp): _a=Actor(nm,1); tunicize(_a); _a.sk=None; rakepose(_a,0,x,y,rz,tipat(i,0),sd,gr=Grip(_a,nm)); simcloak(_a,cp,(math.sin(rz),-math.cos(rz),0),rad=.52,R0=.084,lift=-.004,slope=.8); [bpy.data.objects.remove(o) for o in _a.objs]
         MEN.append((Person(nm,1,cap,cc,cp,tunic=tc,nh=26000),x,y,rz,sd,group(mkrake)))
+GR=[Grip(m[0].a,q[0]) for m,q in zip(MEN,MENP)]
 def men(t,on=True):
     for p,*_,rk in MEN:
         for o in p.a.objs+[h.o for h in p.things]+[p.ck.o]: o.hide_render=(not on) or bool(o.get('hid'))
         show(rk,on)
     if not on: return
     for i,(p,x,y,rz,sd,rk) in enumerate(MEN):
-        tip=tipat(i,t); d=rakepose(p.a,t,x,y,rz,tip,sd); p.sync(); dv=Vector(d); xv=dv.cross(Vector((0,0,1))).normalized(); yv=dv.cross(xv); rk.matrix_world=Matrix.Translation(Vector(tip))@Matrix((xv,yv,dv)).transposed().to_4x4()
+        tip=tipat(i,t); d=rakepose(p.a,t,x,y,rz,tip,sd,gr=GR[i]); p.sync(); dv=Vector(d); xv=dv.cross(Vector((0,0,1))).normalized(); yv=dv.cross(xv); rk.matrix_world=Matrix.Translation(Vector(tip))@Matrix((xv,yv,dv)).transposed().to_4x4()
 # ---- light and air
 for y in(-.2,3.8,7.8,11.4):
     o=light('SPOT',(-W-5.2,y-1.2,8.1),(-W-.4,y,3.62),23000 if y<7 else 9000,(.36,.58,1),.18,'moon'); o.data.spot_size=.36; o.data.spot_blend=.4

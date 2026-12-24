@@ -103,14 +103,17 @@ def dress(objs):
             if any(k in nm for k in('hair','eyebrow','eyelash','ponytail','short0','long0','strand','h_eye')) or nm.startswith(('h_brown','h_blue','h_hazel')): o.hide_render=True; continue
             if nm.endswith('_skin') or '_skin.' in nm: o.data.materials[0]=PM; continue
         if '_suit' in nm and not mt.get('w'): wool(mt,WC[sum(map(ord,nm))%6]); mt['w']=1
+def flat(c):
+    """feet and knees lie low, so no blanket stands up like a tent"""
+    f=1-.80*np.clip((-.20-c[:,1])/.30,0,1)-.25*np.clip((.10-c[:,1])/.3,0,1)*(c[:,1]>-.5); f=np.clip(f,.18,1); return np.where(c[:,2]>.13,.13+(c[:,2]-.13)*f,c[:,2])+.0
 def pallet(x,y,rz,who,b,seed,hi=0):
     r=random.Random(seed); loc=(x,y,.0); put(grid('pal','sack',kit._mt,28,44,(.27,.215,.14)),loc,rz,(1,1,1),(1.02,1.02,.80)); ms,hd=bedmeshes(who,hi); Q=Matrix.Rotation(rz,3,'Z'); z=-.026; os_=[]
     put(grid('pls','sack',kit._pl,22,16,(.30,.24,.16)),Vector((x,y,z))+Q@Vector((float(hd[0])*.8,float(hd[1])+.02,float(hd[2])-.078)),rz)
     for me,sm in ms:
-        me=me.copy(); co=np.empty(len(me.vertices)*3,np.float32); me.vertices.foreach_get('co',co); co=co.reshape(-1,3); t=np.clip((-.42-co[:,1])/.25,0,1); co[:,2]=np.where(co[:,2]>.16,co[:,2]-t*np.minimum(.075,co[:,2]-.16),co[:,2]); me.vertices.foreach_set('co',co.ravel()); me.update()
+        me=me.copy(); co=np.empty(len(me.vertices)*3,np.float32); me.vertices.foreach_get('co',co); co=co.reshape(-1,3); co[:,2]=flat(co)-.022*np.clip((-.30-co[:,1])/.2,0,1)*(co[:,2]>.12); me.vertices.foreach_set('co',co.ravel()); me.update()
         o=put(me,(x,y,z),rz); os_.append(o)
         if sm: s=o.modifiers.new('s','SUBSURF'); s.levels=s.render_levels=1
-    dress(os_); k=seed%2 if who[:3]=='cas' else 1; put(blanket(who,k,'bl0'),(x,y,z),rz,jit(BC[b],.12))
+    dress(os_); k=seed%2 if who[:3]=='cas' else 1; bm_=blanket(who,k,'bl0').copy(); co=np.empty(len(bm_.vertices)*3,np.float32); bm_.vertices.foreach_get('co',co); co=co.reshape(-1,3); z0_=co[:,2].copy(); co[:,2]=np.maximum(flat(co),np.minimum(z0_,.232)); bm_.vertices.foreach_set('co',co.ravel()); bm_.update(); put(bm_,(x,y,z),rz,jit(BC[b],.12))
     straw(500,seed+50,lambda q:(x+q.normal(0,.55),y+q.normal(0,.85),.01+abs(q.normal(0,.02))))
 r=random.Random(3)
 SP=[(-2.55,2.7,1.45,'cas1'),(-2.7,1.55,1.62,'cas0'),(-2.6,3.9,1.5,'cas2'),(-2.8,5.2,1.7,'man3'),(-.75,3.15,.12,'cas3'),(.45,3.3,-.08,'cas1'),(1.65,3.05,-.15,'kid0'),(-2.6,6.5,1.5,'cas0'),(-.7,5.7,.05,'cas2'),(.55,5.9,.1,'cas4'),(1.8,5.6,-.1,'cas3'),(2.75,1.7,-1.5,'cas0'),(2.7,.45,-1.62,'cas4'),(-2.7,7.9,1.6,'cas1'),(-.6,8.2,0,'cas3'),(.8,8.4,.1,'cas2'),(2.,8.1,0,'cas0'),(2.75,-1.0,-1.5,'cas1')]

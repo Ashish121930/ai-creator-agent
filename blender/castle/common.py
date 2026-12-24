@@ -51,14 +51,17 @@ def dress(objs):
             if any(k in nm for k in('hair','eyebrow','eyelash','ponytail','short0','long0','strand','h_eye')) or nm.startswith(('h_brown','h_blue','h_hazel')): o.hide_render=True; continue
             if nm.endswith('_skin') or '_skin.' in nm: o.data.materials[0]=PM; continue
         if '_suit' in nm and not mt.get('w'): wool(mt,WC[sum(map(ord,nm))%6]); mt['w']=1
+def flat(c):
+    """feet and knees lie low, so no blanket stands up like a tent"""
+    f=1-.80*np.clip((-.20-c[:,1])/.30,0,1)-.25*np.clip((.10-c[:,1])/.3,0,1)*(c[:,1]>-.5); f=np.clip(f,.18,1); return np.where(c[:,2]>.13,.13+(c[:,2]-.13)*f,c[:,2])+.0
 def pallet(x,y,rz,who,b,seed,hi=0):
     r=random.Random(seed); loc=(x,y,.0); put(grid('pal','sack',kit._mt,28,44,(.27,.215,.14)),loc,rz,(1,1,1),(1.02,1.02,.80)); ms,hd=bedmeshes(who,hi); Q=Matrix.Rotation(rz,3,'Z'); z=-.026; os_=[]
     put(grid('pls','sack',kit._pl,22,16,(.30,.24,.16)),Vector((x,y,z))+Q@Vector((float(hd[0])*.8,float(hd[1])+.02,float(hd[2])-.078)),rz)
     for me,sm in ms:
-        me=me.copy(); co=np.empty(len(me.vertices)*3,np.float32); me.vertices.foreach_get('co',co); co=co.reshape(-1,3); t=np.clip((-.42-co[:,1])/.25,0,1); co[:,2]=np.where(co[:,2]>.16,co[:,2]-t*np.minimum(.075,co[:,2]-.16),co[:,2]); me.vertices.foreach_set('co',co.ravel()); me.update()
+        me=me.copy(); co=np.empty(len(me.vertices)*3,np.float32); me.vertices.foreach_get('co',co); co=co.reshape(-1,3); co[:,2]=flat(co)-.022*np.clip((-.30-co[:,1])/.2,0,1)*(co[:,2]>.12); me.vertices.foreach_set('co',co.ravel()); me.update()
         o=put(me,(x,y,z),rz); os_.append(o)
         if sm: s=o.modifiers.new('s','SUBSURF'); s.levels=s.render_levels=1
-    dress(os_); k=seed%2 if who[:3]=='cas' else 1; put(blanket(who,k,'bl0'),(x,y,z),rz,jit(BC[b],.12))
+    dress(os_); k=seed%2 if who[:3]=='cas' else 1; bm_=blanket(who,k,'bl0').copy(); co=np.empty(len(bm_.vertices)*3,np.float32); bm_.vertices.foreach_get('co',co); co=co.reshape(-1,3); z0_=co[:,2].copy(); co[:,2]=np.maximum(flat(co),np.minimum(z0_,.232)); bm_.vertices.foreach_set('co',co.ravel()); bm_.update(); put(bm_,(x,y,z),rz,jit(BC[b],.12))
     straw(500,seed+50,lambda q:(x+q.normal(0,.55),y+q.normal(0,.85),.01+abs(q.normal(0,.02))))
 M['cloak']=pbr('cloak',rough=.97,noise=.22,nscale=9,bump=.0012,bscale=520,obj=True,spec=.12); nt=M['cloak'].node_tree; bs=[n for n in nt.nodes if n.type=='BSDF_PRINCIPLED'][0]; bs.inputs['Sheen Weight'].default_value=.45; bs.inputs['Sheen Roughness'].default_value=.4
 uvn=nt.nodes.new('ShaderNodeUVMap'); wa=nt.nodes.new('ShaderNodeTexWave'); wa.bands_direction='DIAGONAL'; wa.inputs['Scale'].default_value=230; wa.inputs['Distortion'].default_value=1.2; nt.links.new(uvn.outputs[0],wa.inputs[0]); bw=nt.nodes.new('ShaderNodeBump'); bw.inputs['Distance'].default_value=.0009; bw.inputs['Strength'].default_value=.6; nt.links.new(wa.outputs[1],bw.inputs['Height']); ob=[n for n in nt.nodes if n.type=='BUMP' and n!=bw][0]; nt.links.new(ob.outputs[0],bw.inputs['Normal']); nt.links.new(bw.outputs[0],bs.inputs['Normal'])
@@ -177,7 +180,30 @@ class Snow:
     """n flakes inside a box, blown by wind w, wrapped, stretched along their motion"""
     def __init__(s,n,lo,hi,w,r=(.004,.012),seed=1,shutter=.5,near=0.):
         s.near=near
-        g=np.random.default_rng(seed); s.lo,s.sz=np.array(lo,float),np.array(hi,float)-np.array(lo,float); s.p=g.random((n,3))*s.sz; s.w=np.array(w,float)*g.uniform(.75,1.25,(n,1)); s.ph=g.uniform(0,6.28,(n,3)); s.r=g.uniform(*r,n); s.sh=shutter/24; ic=np.array([(0,0,1),(.94,0,0),(-.47,.82,0),(-.47,-.82,0),(0,0,-1)]); s.ic=ic; F=np.array([(0,1,2),(0,2,3),(0,3,1),(4,2,1),(4,3,2),(4,1,3)]); f=(F[None]+np.arange(n)[:,None,None]*5).reshape(-1,3); me=bpy.data.meshes.new('snow'); me.from_pydata(np.zeros((5*n,3)).tolist(),[],f.tolist()); me.polygons.foreach_set('use_smooth',np.ones(len(f),bool)); me.materials.append(flakemat()); s.me=me; s.o=bpy.data.objects.new('snow',me); S.collection.objects.link(s.o); s.o.visible_shadow=False
+        g=np.random.default_rng(seed); s.lo,s.sz=np.array(lo,float),np.array(hi,float)-np.array(lo,float); s.p=g.random((n,3))*s.sz; s.w=np.array(w,float)*g.uniform(.75,1.25,(n,1)); s.ph=g.uniform(0,6.28,(n,3)); s.r=g.uniform(*r,n); s.sh=shutter/24; g_=(1+5**.5)/2; ic=np.array([(-1,g_,0),(1,g_,0),(-1,-g_,0),(1,-g_,0),(0,-1,g_),(0,1,g_),(0,-1,-g_),(0,1,-g_),(g_,0,-1),(g_,0,1),(-g_,0,-1),(-g_,0,1)])/math.hypot(1,g_); s.ic=ic; F=np.array([(0,11,5),(0,5,1),(0,1,7),(0,7,10),(0,10,11),(1,5,9),(5,11,4),(11,10,2),(10,7,6),(7,1,8),(3,9,4),(3,4,2),(3,2,6),(3,6,8),(3,8,9),(4,9,5),(2,4,11),(6,2,10),(8,6,7),(9,8,1)]); f=(F[None]+np.arange(n)[:,None,None]*12).reshape(-1,3); me=bpy.data.meshes.new('snow'); me.from_pydata(np.zeros((12*n,3)).tolist(),[],f.tolist()); me.polygons.foreach_set('use_smooth',np.ones(len(f),bool)); me.materials.append(flakemat()); s.me=me; s.o=bpy.data.objects.new('snow',me); S.collection.objects.link(s.o); s.o.visible_shadow=False
     def update(s,t,gust=None):
         sw=np.stack([np.sin(t*1.9+s.ph[:,0]),np.cos(t*1.6+s.ph[:,1]),.4*np.sin(t*2.3+s.ph[:,2])],1); x=(s.p+s.w*t+.12*sw)%s.sz+s.lo; v=s.w+.2*sw; L=np.linalg.norm(v,axis=1,keepdims=True); d=v/L; e1=np.cross(d,[0,0,1.]); e1/=np.linalg.norm(e1,axis=1,keepdims=True)+1e-9; e2=np.cross(d,e1); far=np.clip((np.linalg.norm(x-np.array(cam.location),axis=1)-s.near)/(s.near*2+1e-6),0,1) if s.near else 1.; R_=s.r*far; st=(R_[:,None]+L*s.sh*.5*np.reshape(far,(-1,1)) if s.near else R_[:,None]+L*s.sh*.5); V=x[:,None]+s.ic[None,:,0:1]*(e1*R_[:,None])[:,None]+s.ic[None,:,1:2]*(e2*R_[:,None])[:,None]+s.ic[None,:,2:3]*(d*st)[:,None]; s.me.vertices.foreach_set('co',V.astype(np.float32).ravel()); s.me.update()
 def shiver(t,a=1.): return a*(math.sin(t*41)*.5+math.sin(t*53+1)*.5)*max(0,math.sin(t*1.9+.4))**2
+# ================= hands that close round a pole
+class Grip:
+    def __init__(s,a,name):
+        g=np.load(NY+'/hum/'+name+'_grip.npz'); s.a=a; p=list(a.parts['body']); p[1]=g['v'].astype(np.asarray(p[1]).dtype); a.parts['body']=tuple(p) if isinstance(a.parts['body'],tuple) else p
+        s.d={sd:(g[q+'c'].astype(float),g[q+'a'].astype(float)/np.linalg.norm(g[q+'a']),a.h(sd+'Hand')) for sd,q in(('Left','L'),('Right','R'))}; s.sg={}
+    def hold(s,G,root,sd,pt,ax,pole):
+        """close the hand of side sd round the axis ax at pt (local space)"""
+        c,ar,wr=s.d[sd]; a=s.a; ax=np.asarray(ax,float)/np.linalg.norm(ax); limb=sd[0]+'A'; pt=np.asarray(pt,float); W=pt.copy(); R=None
+        for it in range(7):
+            a.ik(G,root,limb,W,pole); Fq=G[sd+'ForeArm']; v=Fq@ar
+            if sd not in s.sg: s.sg[sd]=1. if v@ax>0 else -1.
+            t=ax*s.sg[sd]; cr=np.cross(v,t); n=np.linalg.norm(cr); Q=rv(cr/n,math.atan2(n,v@t))@Fq if n>1e-6 else Fq
+            R=Q; W=.5*W+.5*(pt-R@(c-wr))
+        _,w=a.ik(G,root,limb,pt-R@(c-wr),pole); a.hand(G,sd[0],R); s.err=np.linalg.norm(w-(pt-R@(c-wr))); return math.degrees(math.acos(max(-1,min(1,(np.trace(R@G[sd+'ForeArm'].T)-1)/2))))
+
+# ================= a fir with drooping, ragged, snow-loaded branches
+def fir(x,y,z,h,q,snow=(.62,.71,.82),dark=(.018,.030,.026),mk='snk'):
+    cyl('wood',(x,y,z-.3),(x,y,z+h*.3),h*.022,(.05,.035,.025),seg=7); nt_=8; m=22
+    for k in range(nt_):
+        u=k/(nt_-1); zt=z+h*(.26+.74*(u*.90+.10)); r_=h*.205*(1-u)**.85+h*.018; dz=h*.17*(1-.45*u); ph=q.uniform(0,6.28); P=[(x,y,zt)]; P2=[(x,y,zt+.012*h)]
+        for i in range(m): a=ph+2*pi*i/m; rr_=r_*(1. if i%2 else .60)*q.uniform(.82,1.14); P.append((x+rr_*math.cos(a),y+rr_*math.sin(a),zt-dz*(1. if i%2 else .72)*q.uniform(.9,1.1))); s_=.70*q.uniform(.72,1.05); P2.append((x+rr_*s_*math.cos(a),y+rr_*s_*math.sin(a),zt-dz*s_*.92+.012*h))
+        F=[(0,1+i,1+(i+1)%m) for i in range(m)]; bt('needle').add([Vector(p) for p in P],F,jit(dark,.25)); bt(mk).add([Vector(p) for p in P2],F,snow,True)
+M['needle']=pbr('needle',rough=.95,noise=.4,nscale=5,bump=.02,bscale=30,spec=.1)

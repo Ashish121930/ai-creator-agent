@@ -37,11 +37,11 @@ def hill(u,v): x,y=u*70,6+(v+1)*60; return (x,y,-7+3.2*math.sin(x*.07+1)*math.co
 M['snw']=pbr('snw',rough=.8,noise=.1,nscale=.6,bump=.05,bscale=3,spec=.2); put(grid('hills','snw',hill,90,70,(.60,.70,.82)),(0,0,0)); tr_=random.Random(3)
 for i in range(70):
     x,y=tr_.uniform(-28,28),tr_.uniform(24,100); z=hill(x/70,(y-6)/60-1)[2]; h=tr_.uniform(2.5,5); 
-    for k in range(4): cyl('wood',(x,y,z+h*(.12+.2*k)),(x,y,z+h*(.45+.2*k)),h*.24*(1-.2*k),(.020,.030,.030),r2=.02,seg=9)
+    fir(x,y,z,h,tr_,(.60,.70,.82),mk='snw')
 for i in range(5):
     x,y=(-4.5+i*2.3,46+3*math.sin(i*2)); z=hill(x/70,(y-6)/60-1)[2]; box('plaster',(x,y,z+.6),(1.7,1.5,1.4),(.10,.085,.07)); bt('snw').add([Vector(v) for v in((x-1.1,y-1,z+1.2),(x+1.1,y-1,z+1.2),(x,y-1,z+2.2),(x-1.1,y+1,z+1.2),(x+1.1,y+1,z+1.2),(x,y+1,z+2.2))],[(0,1,2),(1,4,5,2),(0,2,5,3)],(.6,.7,.8)); (i%2==0) and box('win',(x,y-.78,z+.7),(.25,.03,.35),(1,1,1))
 flush()
-OUTS=Snow(9000,(-9,1.7,-3),(9,30,9),(1.6,-1.1,-2.2),r=(.006,.014)); INS=Snow(9500,(-1.7,-4.2,.1),(1.7,.7,2.9),(.35,-3.2,-.55),r=(.0026,.0068),seed=6,shutter=.35); INP=INS.p.copy()
+OUTS=Snow(9000,(-9,1.7,-3),(9,30,9),(1.6,-1.1,-2.2),r=(.006,.014)); INS=Snow(8000,(-1.7,-4.2,.1),(1.7,.7,2.9),(.35,-3.2,-.55),r=(.0026,.0068),seed=6,shutter=.35); INP=INS.p.copy()
 light('SUN',(18,30,32),(0,0,0),2.0,(.50,.67,1),.03); MOON=light('SPOT',(3.4,9.5,9.),(0,.4,1.55),5200,(.40,.60,1),.25,'m'); MOON.data.spot_size=.42; MOON.data.spot_blend=.5; IF_=light('AREA',(1.8,-3.4,2.8),(0,0,1.7),16,(.40,.55,1),1.6); sky((.021,.033,.060),(.010,.016,.032),1.)
 HZ=haze((0,-1.0,1.9),(6.6,4.6,4.2),.006,.032); 
 TD,TB=6.12,6.95
@@ -51,7 +51,7 @@ def s11(t,f):
     if t>=5.7: ang=key(t,(5.7,1.30),(5.86,1.36),(TD,0.)) if t<TD else (.05*math.exp(-(t-TD)*9)*abs(math.sin((t-TD)*30)) if t<TB else 2.0*(1-math.exp(-(t-TB)*9.))*(1+.10*math.exp(-(t-TB)*3)*math.sin((t-TB)*16)))
     for s,o in zip((-1,1),LV): a=ang*(1+.03*s*math.sin(t*1.3)); o.rotation_euler=(0,0,s*a)
     ins=ease((t-3.3)/1.0)*.10 if t<TD else (0 if t<TB else 1.); n=len(INS.p); 
-    INS.update(t if t<TB else t*1.0+(t-TB)*.6); keep=np.arange(n)<n*ins; X=np.empty(n*15,np.float32); INS.me.vertices.foreach_get('co',X); X=X.reshape(n,5,3); X[~keep]=X[~keep][:,:1]
+    INS.update(t if t<TB else t*1.0+(t-TB)*.6); keep=np.arange(n)<n*ins; X=np.empty(n*36,np.float32); INS.me.vertices.foreach_get('co',X); X=X.reshape(n,12,3); X[~keep]=X[~keep][:,:1]
     if t>=TB: front=-3.6*(t-TB)*1.35+.5; m=X[:,0,1]<front; X[m]=X[m][:,:1]
     INS.me.vertices.foreach_set('co',X.ravel()); INS.me.update()
     w=max(0,1-(t-TB)/.16) if t>TB else 1.; dr=.0+.3*max(0,min(1,(t-2.9)))*math.sin(t*5)*(t<TD); fl_=(1+.12*math.sin(t*11)+.08*math.sin(t*17))*w; CL_.data.energy=5*fl_; FLM.scale=(1,1,max(.01,(1+.15*math.sin(t*13))*w)); FLM.rotation_euler=(.35*dr+(.9*(1-w)),.2*dr,0); show(FLM,w>.02)

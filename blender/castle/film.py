@@ -24,4 +24,4 @@ for sh,fl in JOBS:
         if '%' in p: a,b=p.split('%'); fr+=[f for f in range(f1-f0) if (f+f0)%int(b)==int(a)]
         else: fr.append(int(float(p)*(f1-f0-1)) if '.' in p else int(p))
     for f in fr:
-        T0=time.time(); t=f/24; ANIM[sh](t,f0+f); r.filepath=os.path.abspath(f'{A.out}/'+(f'{f0+f:05d}.png' if '%' in fl else f'{sh}_{f:03d}.png')); bpy.ops.render.render(write_still=True); print('frame',sh,f,round(time.time()-T0,1),'s',flush=True)
+        T0=time.time(); t=f/24; SET in('river','keep') and ANIM[sh](t,f0+f); ANIM[sh](t,f0+f); r.filepath=os.path.abspath(f'{A.out}/'+(f'{f0+f:05d}.png' if '%' in fl else f'{sh}_{f:03d}.png')); bpy.ops.render.render(write_still=True); print('frame',sh,f,round(time.time()-T0,1),'s',flush=True)
