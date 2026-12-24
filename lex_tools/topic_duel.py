@@ -30,7 +30,7 @@ def main():
     ids = list(of); R = []; C = {}
     for i in range(0, len(ids), 50):
         for it in yt("videos", part="snippet,statistics,contentDetails", id=",".join(ids[i:i+50])).get("items", []):
-            s = it["snippet"]; lang = (s.get("defaultAudioLanguage") or s.get("defaultLanguage") or "en")[:2]; D = dur(it["contentDetails"]["duration"])
+            s = it["snippet"]; lang = (s.get("defaultAudioLanguage") or s.get("defaultLanguage") or "en")[:2]; D = dur(it["contentDetails"].get("duration") or "PT0S")
             if lang != "en" or D < 200: continue
             for t in of[it["id"]]:
                 _, r1, r2 = T[t]
