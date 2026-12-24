@@ -1,0 +1,26 @@
+name: castle-preview
+on:
+  workflow_dispatch:
+    inputs:
+      width: {default: '480'}
+      samples: {default: '8'}
+      at: {default: '0.03,0.5,0.97'}
+      groups: {default: '["k4,h2,h3,h4","a1,a2,a3,a6","u1,u2,u3,u4","f1,f2","a5,l2,l4,l5","b1,b2,b3,b4","b5,c1,d1,d2","e1,e2,e3,e4","e5,e6,e7","e8,m3,n1","h1,x10,l1,l3","k1,k2","p1","r1","t1","c2","c3,c4,c5","g1","g2,g3","i1,i2,i3,i4","m1,m2","n2","n3"]'}
+jobs:
+  p:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    strategy: {fail-fast: false, matrix: {g: '${{ fromJSON(inputs.groups) }}'}}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.13'}
+      - run: pip install -q bpy==5.3.1 numpy scipy opencv-python-headless && sudo apt-get update -qq && sudo apt-get install -y -qq libegl1 libgl1 libxi6 libxxf86vm1 libxfixes3 libxrender1 libxkbcommon0 libsm6 >/dev/null
+      - env: {G: '${{ matrix.g }}', AT: '${{ inputs.at }}', W: '${{ inputs.width }}', SPP: '${{ inputs.samples }}', PD: '0'}
+        run: |
+          cd blender/castle; j=""; for s in ${G//,/ }; do for a in ${AT//,/ }; do j="$j;$s:$a"; done; done
+          python film.py --jobs "${j:1}" --w "$W" --spp "$SPP" --out ../../out 2>&1 | grep -E "^frame|Error|line [0-9]|built"; ls ../../out
+          echo "N=${G%%,*}" >> $GITHUB_ENV
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: {name: 'p-${{ env.N }}', path: out}

@@ -39,7 +39,8 @@ def onfloor(r):
         if math.hypot(x,y)>1.12: return (x,y,.004+abs(r.normal(0,.012)))
 straw(150000,1,onfloor)
 SP=[(-2.55,2.7,1.45,'cas1'),(-2.7,1.55,1.62,'cas0'),(-2.6,3.9,1.5,'cas2'),(-2.8,5.2,1.7,'cas3'),(-.75,3.15,.12,'cas3'),(.45,3.3,-.08,'cas1'),(1.65,3.05,-.15,'cas4'),(-2.6,6.5,1.5,'cas0'),(-.7,5.7,.05,'cas2'),(.55,5.9,.1,'cas4'),(1.8,5.6,-.1,'cas3'),(2.75,1.7,-1.5,'cas0'),(2.7,.45,-1.62,'cas4'),(-2.7,7.9,1.6,'cas1'),(-.6,8.2,0,'cas3'),(.8,8.4,.1,'cas2'),(2.,8.1,0,'cas0'),(2.75,-1.0,-1.5,'cas1')]
-for i,(x,y,z,w) in enumerate(SP): pallet(x,y+(.55 if abs(x)<1.7 and y<4.5 else 0),z,w,(i*5+2)%6,100+i)
+PAL=[]
+for i,(x,y,z,w) in enumerate(SP): pr_=set(bpy.data.objects); pallet(x,y+(.55 if abs(x)<1.7 and y<4.5 else 0),z,w,(i*5+2)%6,100+i); PAL.append(list(set(bpy.data.objects)-pr_))
 # ---- the fire, its embers, the ash
 F=Fire(sc=1.32,e=58)
 AN=150; ax_=np.linspace(-.92,.92,AN); AX,AY=np.meshgrid(ax_,ax_); ag=np.random.default_rng(3)
@@ -88,10 +89,11 @@ def rakepose(a,t,x,y,rz,tip,seed=0,lk=(0,.32),lean=.20,gr=None):
         else: l=sd[0]+'A'; a.ik(G,root,l,c+d*u*k+np.array([s*.02,0,.015]),(s*.9,.35,-.5)); a.hand(G,l[0],G[sd+'ForeArm'])
     look(G,*lk); a.zfloor=0; a.apply(G,root,(x,y,0),rz,{'blink':blinkf(t,seed+3)},(0,.05)); return Q@(-d)
 MENP=[('father','short04',.72,1.95,.18,'cloak_m0.npz',(.085,.095,.085),(.10,.075,.05),4),('cop','short04',-.62,2.0,-.12,'cloak_m1.npz',(.13,.07,.05),(.08,.085,.09),9)]
+AK=[0.]
 def tipat(i,t): 
-    c=t*1.9+i*2.4; s=.5-.5*math.cos(c); return np.array([.30-.62*i+.10*math.sin(c*.5),.62-.62*s,.40-.06*s+.10*max(0,-math.sin(c))])
+    c=t*1.9+i*2.4; s=.5-.5*math.cos(c); x,y=.30-.62*i+.10*math.sin(c*.5),.62-.62*s; k=min(1,AK[0]*1.6); zh=.40-.06*s; zl=.36*math.exp(-(math.hypot(x,y-.03)/.52)**2.4)+.055; return np.array([x,y,zh*(1-k)+max(zl,.30*(1-k))*k+(.10-.05*k)*max(0,-math.sin(c))])
 MEN=[]
-USEM=any(j[0] in('s1a','s1b','s2') for j in JOBS) or A.sim
+USEM=any(j[0] in('s1a','s1b','s2','a1','f1') for j in JOBS) or A.sim
 if USEM:
     for i,(nm,cap,x,y,rz,cp,cc,tc,sd) in enumerate(MENP):
         if A.sim or not os.path.exists(cp): _a=Actor(nm,1); tunicize(_a); _a.sk=None; rakepose(_a,0,x,y,rz,tipat(i,0),sd,gr=Grip(_a,nm)); simcloak(_a,cp,(math.sin(rz),-math.cos(rz),0),rad=.52,R0=.084,lift=-.004,slope=.8); [bpy.data.objects.remove(o) for o in _a.objs]
@@ -117,7 +119,7 @@ def s1a(t,f):
 def s1b(t,f):
     air(t+3.2); F.frame(f); ash(.0+.10*ease(t/2.9)); sparks(t+3); men(t+3.25); tom(t+3.25); u=t/2.95; view(mix3((-1.75,-1.05,.62),(-1.45,-1.30,.70),u),(.12,1.2,1.12),30,2.4,2.9,t,.008)
 def s2(t,f):
-    air(t+6.2); u=t/2.7; F.frame(150+t*24*1.0,max(.0,1-ease((t-1.0)/1.6))); a=min(1,(t+.02)/2.55)**1.1; ash(.12+.88*a); sparks(t+6,1.5*(1-u*.6)); men(t+6.2); tom(t+6.2); ee.inputs[1].default_value=9*(1-.80*ease(t/2.4)); EMB.data.energy=26*(1-.75*ease((t-.6)/1.9)); view(mix3((.78,-1.72,.78),(.60,-1.42,.72),u),(-.02,.12,.32),34,2.2,1.75,t,.005)
+    air(t+6.2); u=t/2.7; F.frame(150+t*24*1.0,max(.0,1-ease((t-1.0)/1.6))); a=min(1,(t+.02)/2.55)**1.1; ash(.12+.88*a); AK[0]=.12+.88*a; sparks(t+6,1.5*(1-u*.6)); men(t+6.2); tom(t+6.2); ee.inputs[1].default_value=9*(1-.80*ease(t/2.4)); EMB.data.energy=26*(1-.75*ease((t-.6)/1.9)); view(mix3((.78,-1.72,.78),(.60,-1.42,.72),u),(-.02,.12,.32),34,2.2,1.75,t,.005)
 def embers(t,e=7.): ash(1.); F.o.hide_render=True; [setattr(l.data,'energy',0) for l in F.l]; ee.inputs[1].default_value=4; EMB.data.energy=e*(1+.10*math.sin(t*5.1)+.07*math.sin(t*8.7+1)); sparks(t,0)
 def s3(t,f):
     men(t,False); FILL.data.energy=150; air(t+9); embers(t,34*(1-.55*ease(t/3.8))); yaw=key(t,(0,-.05),(1.5,-.05),(2.6,.10),(4.6,.13)); pit=key(t,(0,.10),(1.5,.10),(2.7,-.20),(4.6,-.24)); tom(t,yaw=yaw,pit=pit,gz=(0,key(t,(0,.12),(1.4,.12),(2.2,-.10)))); h=Vector(TOM.a.Pw[TOM.a.I['Head']])*0+Vector((TX,TY,0))+Vector((fw[0]*.11,fw[1]*.11,.815)); c=h+Vector((fw[0]*.80+.10,fw[1]*.80-.66,.05)); v_=t/4.6; view(c.lerp(h,.10*v_),h+Vector((.05,.12,-.03)),46,5.,(h-c).length*(1-.10*v_)-.02,t,.003)
