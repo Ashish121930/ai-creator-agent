@@ -1,43 +1,154 @@
-# 🔭 Trend Scout — Thu, Dec 24 2026
+# 🔭 Trend Scout — Fri, Dec 25 2026
 
 _US audience · niches: markets, billionaires, personal_finance, economy · generated 17:49 UTC_
 
 ## Top picks
 
-1. 💳 **Ex-college football star, NFL quarterback signals retirement at 27** — 80/100
-2. 🏦 **Million Dollar Baby** — 73/100
-3. 🤑 **Jeff Bezos** — 63/100
-4. 🏦 **A Fistful of Dollars** — 54/100
-5. 📈 **Moderna's 700% moonshot and Nvidia's $1.2 trillion free fall are making 2026 the stock market's wildest ride in years** — 45/100
-6. 🏦 **Dollars Trilogy** — 45/100
-7. 🤑 **Elon Musk** — 27/100
+1. 📈 **The rise & fall of Nike: Sales slump, stock slammed, and star-power shrinking** — 86/100
+2. 💳 **Expert Advice: Buy or Lease a Car?!** — 79/100
+3. 📈 **Nvidia Lost Everything Jensen Won Back** — 76/100
+4. 🏦 **Fox News Left Scrambling After Damning Data Revealed** — 75/100
+5. 📈 **Tell me ONE thing $700 Trillion can't buy** — 75/100
+6. 📈 **Nightmare of Corruption: Rep. Raskin on Trump’s Red Cross Deal, Crypto, Nvidia & New Congress** — 73/100
+7. 🤑 **The 5 BEST Home Improvements You Can Make for Resale Value** — 72/100
+8. 🏦 **Million Dollar Baby** — 72/100
+9. 🤑 **Elon Musk on Christmas 2008: The closest I've ever come** — 68/100
+10. 💳 **This Money Box Makes Saving Cash So Satisfying!** — 64/100
 
 ---
 
-## 1. Ex-college football star, NFL quarterback signals retirement at 27
+## 1. The rise & fall of Nike: Sales slump, stock slammed, and star-power shrinking
 
-💳 **Personal Finance** · **Score 80/100**
+📈 **Markets** · **Score 86/100**
 
 - **Growth:** 🚀 Very high
-- **Competition:** 🟢 Low (3 similar videos in last 7d, median 18.6K views)
+- **Competition:** 🟢 Low (3 similar videos in last 7d, median 42 views)
 
-🎣 **Hook:** “This headline sounds boring, but it could cost you: Ex-college football star, NFL quarterback signals retirement at 27.”
+🎣 **Hook:** “If you have a paycheck, a 401(k), or any debt, watch this: The rise & fall of Nike: Sales slump, stock slammed, and star-power….”
 
-🔁 **Alt hook:** “If you have a paycheck, a 401(k), or any debt, watch this: Ex-college football star, NFL quarterback signals retirement at 27.”
+🔁 **Alt hook:** “This headline sounds boring, but it could cost you: The rise & fall of Nike: Sales slump, stock slammed, and star-power….”
+
+🎬 **Angle:** What happened (with the real number) → why it happened → who it affects → what a normal person can learn. Add 'not financial advice'.
+
+**Why it's trending:**
+- [YouTube search "stock market news"](https://www.youtube.com/watch?v=56ozoq9CDgg) — 1.1M views in 40h (NBC News)
+
+---
+
+## 2. Expert Advice: Buy or Lease a Car?!
+
+💳 **Personal Finance** · **Score 79/100**
+
+- **Growth:** 🚀 Very high
+- **Competition:** 🟢 Low (3 similar videos in last 7d, median 372 views)
+
+🎣 **Hook:** “This headline sounds boring, but it could cost you: Expert Advice: Buy or Lease a Car.”
+
+🔁 **Alt hook:** “If you have a paycheck, a 401(k), or any debt, watch this: Expert Advice: Buy or Lease a Car.”
 
 🎬 **Angle:** The trap → the real cost in dollars → the fix the viewer can do today. Add 'not financial advice'.
 
 **Why it's trending:**
-- [Google Trends](https://www.foxnews.com/outkick-sports/ex-college-football-star-nfl-quarterback-signals-retirement-27) — "27 year old quarterback retiring" — 5K+ US searches, trending for 1h
+- [YouTube search "personal finance"](https://www.youtube.com/watch?v=utrTHFaAWUs) — 235.1K views in 42h (TorqueCams )
 
 ---
 
-## 2. Million Dollar Baby
+## 3. Nvidia Lost Everything Jensen Won Back
 
-🏦 **Economy** · **Score 73/100**
+📈 **Markets** · **Score 76/100**
 
 - **Growth:** 🚀 Very high
-- **Competition:** Unknown (not checked)
+- **Competition:** 🟢 Low (6 similar videos in last 7d, median 22 views)
+
+🎣 **Hook:** “Before you spend another dollar, look at this: Nvidia Lost Everything Jensen Won Back.”
+
+🔁 **Alt hook:** “This affects your money this week: Nvidia Lost Everything Jensen Won Back. Here's what it means in 30 seconds.”
+
+🎬 **Angle:** What happened (with the real number) → why it happened → who it affects → what a normal person can learn. Add 'not financial advice'.
+
+**Why it's trending:**
+- [YouTube search "nvidia stock"](https://www.youtube.com/watch?v=7nup5sKNk2k) — 298.1K views in 42h (Bellular News)
+
+---
+
+## 4. Fox News Left Scrambling After Damning Data Revealed
+
+🏦 **Economy** · **Score 75/100**
+
+- **Growth:** 🚀 Very high
+- **Competition:** 🟡 Medium (2 similar videos in last 7d, median 124.8K views)
+
+🎣 **Hook:** “Everyone's talking about this — Fox News Left Scrambling After Damning Data Revealed. Here's what nobody is explaining.”
+
+🔁 **Alt hook:** “Before you spend another dollar, look at this: Fox News Left Scrambling After Damning Data Revealed.”
+
+🎬 **Angle:** What changed → how it hits the viewer's wallet → what to do this month. Add 'not financial advice'.
+
+**Why it's trending:**
+- [YouTube search "economy news"](https://www.youtube.com/watch?v=_4b453ir2kc) — 249.6K views in 23h (The Damage Report)
+
+---
+
+## 5. Tell me ONE thing $700 Trillion can't buy
+
+📈 **Markets** · **Score 75/100**
+
+- **Growth:** 🚀 Very high
+- **Competition:** 🟡 Medium (1 similar video in last 7d, median 479.1K views)
+
+🎣 **Hook:** “This affects your money this week: Tell me ONE thing $700 Trillion can't buy. Here's what it means in 30 seconds.”
+
+🔁 **Alt hook:** “Follow the money: Tell me ONE thing $700 Trillion can't buy.”
+
+🎬 **Angle:** What happened (with the real number) → why it happened → who it affects → what a normal person can learn. Add 'not financial advice'.
+
+**Why it's trending:**
+- [YouTube search "billionaire net worth"](https://www.youtube.com/watch?v=xukPvYx1S9g) — 479.1K views in 42h (TJR Wisdom)
+
+---
+
+## 6. Nightmare of Corruption: Rep. Raskin on Trump’s Red Cross Deal, Crypto, Nvidia & New Congress
+
+📈 **Markets** · **Score 73/100**
+
+- **Growth:** 🚀 Very high
+- **Competition:** 🟡 Medium (1 similar video in last 7d, median 519.1K views)
+
+🎣 **Hook:** “Wall Street doesn't want you to notice this: Nightmare of Corruption: Rep. Raskin on Trump’s Red Cross Deal, Crypto, Nvidia….”
+
+🔁 **Alt hook:** “If you have a paycheck, a 401(k), or any debt, watch this: Nightmare of Corruption: Rep. Raskin on Trump’s Red Cross Deal, Crypto, Nvidia….”
+
+🎬 **Angle:** What happened (with the real number) → why it happened → who it affects → what a normal person can learn. Add 'not financial advice'.
+
+**Why it's trending:**
+- [YouTube Trending](https://www.youtube.com/watch?v=8VTLkjk9fNU) — 519.1K views in 50h (Democracy Now!)
+
+---
+
+## 7. The 5 BEST Home Improvements You Can Make for Resale Value
+
+🤑 **Billionaires** · **Score 72/100**
+
+- **Growth:** 📈 High
+- **Competition:** 🟢 Low (4 similar videos in last 7d, median 2.4K views)
+
+🎣 **Hook:** “Where does the money actually come from? The 5 BEST Home Improvements You Can Make for Resale Value.”
+
+🔁 **Alt hook:** “Here's what the headlines leave out: The 5 BEST Home Improvements You Can Make for Resale Value.”
+
+🎬 **Angle:** Follow the money: where the wealth really comes from, the number in context, the lesson for a normal person. No personal attacks.
+
+**Why it's trending:**
+- [YouTube search "personal finance"](https://www.youtube.com/watch?v=aWNpJBZWgyI) — 103.3K views in 30h (Tyler Gardner )
+
+---
+
+## 8. Million Dollar Baby
+
+🏦 **Economy** · **Score 72/100**
+
+- **Growth:** 🚀 Very high
+- **Competition:** 🟡 Medium (10 similar videos in last 7d, median 8.9K views)
 
 🎣 **Hook:** “If you have a paycheck, a 401(k), or any debt, watch this: Million Dollar Baby.”
 
@@ -46,109 +157,53 @@ _US audience · niches: markets, billionaires, personal_finance, economy · gene
 🎬 **Angle:** What changed → how it hits the viewer's wallet → what to do this month. Add 'not financial advice'.
 
 **Why it's trending:**
-- [Wikipedia most-viewed](https://en.wikipedia.org/wiki/Million_Dollar_Baby) — 86K Wikipedia views yesterday (#37)
+- [Wikipedia most-viewed](https://en.wikipedia.org/wiki/Million_Dollar_Baby) — 38.5K Wikipedia views yesterday (#84)
 
 ---
 
-## 3. Jeff Bezos
+## 9. Elon Musk on Christmas 2008: The closest I've ever come
 
-🤑 **Billionaires** · **Score 63/100**
+🤑 **Billionaires** · **Score 68/100**
 
 - **Growth:** 📈 High
-- **Competition:** Unknown (not checked)
+- **Competition:** 🟢 Low (1 similar video in last 7d, median 64.2K views)
 
-🎣 **Hook:** “Follow the money: Jeff Bezos.”
+🎣 **Hook:** “The number sounds fake, but it's real: Elon Musk on Christmas 2008: The closest I've ever come.”
 
-🔁 **Alt hook:** “Where does the money actually come from? Jeff Bezos.”
+🔁 **Alt hook:** “Follow the money: Elon Musk on Christmas 2008: The closest I've ever come.”
 
 🎬 **Angle:** Follow the money: where the wealth really comes from, the number in context, the lesson for a normal person. No personal attacks.
 
 **Why it's trending:**
-- [Wikipedia most-viewed](https://en.wikipedia.org/wiki/Jeff_Bezos) — 44.6K Wikipedia views yesterday (#80)
+- [YouTube search "elon musk money"](https://www.youtube.com/watch?v=Iv347S3otsE) — 64.2K views in 22h (Muqsit)
 
 ---
 
-## 4. A Fistful of Dollars
+## 10. This Money Box Makes Saving Cash So Satisfying!
 
-🏦 **Economy** · **Score 54/100**
+💳 **Personal Finance** · **Score 64/100**
 
-- **Growth:** 📈 High
-- **Competition:** Unknown (not checked)
+- **Growth:** 🚀 Very high
+- **Competition:** 🟡 Medium (8 similar videos in last 7d, median 31.6K views)
 
-🎣 **Hook:** “This headline sounds boring, but it could cost you: A Fistful of Dollars.”
+🎣 **Hook:** “If you have a paycheck, a 401(k), or any debt, watch this: This Money Box Makes Saving Cash So Satisfying.”
 
-🔁 **Alt hook:** “Everyone's talking about this — A Fistful of Dollars. Here's what nobody is explaining.”
+🔁 **Alt hook:** “This headline sounds boring, but it could cost you: This Money Box Makes Saving Cash So Satisfying.”
 
-🎬 **Angle:** What changed → how it hits the viewer's wallet → what to do this month. Add 'not financial advice'.
-
-**Why it's trending:**
-- [Wikipedia most-viewed](https://en.wikipedia.org/wiki/A_Fistful_of_Dollars) — 44.1K Wikipedia views yesterday (#81)
-- [Wikipedia most-viewed](https://en.wikipedia.org/wiki/For_a_Few_Dollars_More) — 20K Wikipedia views yesterday (#248)
-
----
-
-## 5. Moderna's 700% moonshot and Nvidia's $1.2 trillion free fall are making 2026 the stock market's wildest ride in years
-
-📈 **Markets** · **Score 45/100**
-
-- **Growth:** ↗️ Moderate
-- **Competition:** Unknown (not checked)
-
-🎣 **Hook:** “Wall Street doesn't want you to notice this: Moderna's 700% moonshot and Nvidia's $1.2 trillion free fall are making 2026….”
-
-🔁 **Alt hook:** “If you have a paycheck, a 401(k), or any debt, watch this: Moderna's 700% moonshot and Nvidia's $1.2 trillion free fall are making 2026….”
-
-🎬 **Angle:** What happened (with the real number) → why it happened → who it affects → what a normal person can learn. Add 'not financial advice'.
+🎬 **Angle:** The trap → the real cost in dollars → the fix the viewer can do today. Add 'not financial advice'.
 
 **Why it's trending:**
-- [Google Trends](https://finance.yahoo.com/markets/article/modernas-700-moonshot-and-nvidias-12-trillion-free-fall-are-making-2026-the-stock-markets-wildest-ride-in-years-130000242.html) — "market close today" — 1K+ US searches, trending for 1h
-
----
-
-## 6. Dollars Trilogy
-
-🏦 **Economy** · **Score 45/100**
-
-- **Growth:** ↗️ Moderate
-- **Competition:** Unknown (not checked)
-
-🎣 **Hook:** “This is why your bills keep going up: Dollars Trilogy.”
-
-🔁 **Alt hook:** “If you have a paycheck, a 401(k), or any debt, watch this: Dollars Trilogy.”
-
-🎬 **Angle:** What changed → how it hits the viewer's wallet → what to do this month. Add 'not financial advice'.
-
-**Why it's trending:**
-- [Wikipedia most-viewed](https://en.wikipedia.org/wiki/Dollars_Trilogy) — 27.2K Wikipedia views yesterday (#165)
-
----
-
-## 7. Elon Musk
-
-🤑 **Billionaires** · **Score 27/100**
-
-- **Growth:** ↗️ Moderate
-- **Competition:** Unknown (not checked)
-
-🎣 **Hook:** “Where does the money actually come from? Elon Musk.”
-
-🔁 **Alt hook:** “Here's what the headlines leave out: Elon Musk.”
-
-🎬 **Angle:** Follow the money: where the wealth really comes from, the number in context, the lesson for a normal person. No personal attacks.
-
-**Why it's trending:**
-- [Wikipedia most-viewed](https://en.wikipedia.org/wiki/Elon_Musk) — 18.8K Wikipedia views yesterday (#266)
+- [YouTube search "personal finance"](https://www.youtube.com/watch?v=kZmCbz954Ro) — 245.5K views in 46h (Zelis Things)
 
 ---
 
 ## Source status
 
-- ❌ YouTube failed: YouTube search HTTP 429: Quota exceeded for quota metric 'Search Queries' and limit 'Search Queries per day' of service 'youtube.googleapis.com' for consumer 'project_number:552395516140'.
+- ✅ YouTube: 81 niche videos
 - ⏭️ Reddit skipped (no REDDIT_CLIENT_ID / REDDIT_CLIENT_SECRET)
-- ✅ Wikipedia most-viewed: 6 money matches
-- ✅ Google Trends: 2 niche matches
-- ⚠️ Competition check stopped early: YouTube search HTTP 429: Quota exceeded for quota metric 'Search Queries' and limit 'Search Queries per day' of service 'youtube.googleapis.com' for consumer 'project_number:552395516140'.
-- YouTube quota used: ~1,113 / 10,000 units
+- ✅ Wikipedia most-viewed: 4 money matches
+- ✅ Google Trends: 0 niche matches
+- YouTube quota used: ~2,832 / 10,000 units
 
 <details><summary>How the score works</summary>
 
@@ -161,21 +216,21 @@ _US audience · niches: markets, billionaires, personal_finance, economy · gene
 ## 🕵️ Competitor radar (last 30 days)
 _Videos that beat their own channel's typical views = topics the audience wants. Study the angle, don't copy._
 
-1. **I Bought A $12K Home Near Hiroshima, Japan** — CNBC Make It · 289.6× their median · 1,918,257 views (100,342/day) · [watch](https://www.youtube.com/watch?v=7jWv2pUEPwU)
-2. **I Make $323K/Year In DC – And Spend Less Than $20K/Year** — CNBC Make It · 88.1× their median · 583,684 views (20,103/day) · [watch](https://www.youtube.com/watch?v=z9Cd0WqlFwQ)
-3. **It's Not Just You: Why Everything You Buy Sucks Now** — CNBC Make It · 78.8× their median · 521,770 views (19,241/day) · [watch](https://www.youtube.com/watch?v=LIQXGtPzxBA)
-4. **Your Wealth Is About To Be Extracted** — Andrei Jikh · 29.7× their median · 1,250,994 views (139,347/day) · [watch](https://www.youtube.com/watch?v=kogjyJTh9fg)
-5. **Gen Z Nearing 30: This USPS Mail Carrier Earns $44K A Year** — CNBC Make It · 26.9× their median · 178,404 views (34,862/day) · [watch](https://www.youtube.com/watch?v=wEdomEGmTHo)
-6. **This Is Financial Advice** — Andrei Jikh · 26.1× their median · 1,097,266 views (1,185,159/day) · [watch](https://www.youtube.com/watch?v=7-thgLAYWd0)
-7. **How Our Mexican Ice Pop Business Brings In $2 Million/Year** — CNBC Make It · 18.5× their median · 122,478 views (60,218/day) · [watch](https://www.youtube.com/watch?v=_PsKjg9H1nI)
-8. **I Left My Day Job To Open A Jane Austen-Themed Bookshop** — CNBC Make It · 7.6× their median · 50,526 views (3,361/day) · [watch](https://www.youtube.com/watch?v=MsgavDL7Pgw)
-9. **The Temu Situation Gets Worse…** — Logically Answered · 4.8× their median · 632,204 views (48,975/day) · [watch](https://www.youtube.com/watch?v=JQqLCcgOxfo)
-10. **They’re About To Make A Lot Of Regular People Rich** — Minority Mindset · 3.8× their median · 926,748 views (38,261/day) · [watch](https://www.youtube.com/watch?v=YvGI2-QPDqc)
-11. **The Secret Reason Everything Is Getting Worse** — Two Cents · 3.8× their median · 426,558 views (52,957/day) · [watch](https://www.youtube.com/watch?v=JUjcoI1iOgU)
-12. **AI Is Speedrunning India's Economic Demise** — Economics Explained · 3.6× their median · 2,684,728 views (92,093/day) · [watch](https://www.youtube.com/watch?v=4hPRHFTY08I)
-13. **Trust Facts Over Fear When Money Gets Scary | December 17, 2026** — The Ramsey Show · 3.5× their median · 125,675 views (17,553/day) · [watch](https://www.youtube.com/watch?v=q-MRw_jypeM)
-14. **Why Everyone Is Buying "Dumb" Tech Again** — Logically Answered · 3.5× their median · 453,323 views (76,716/day) · [watch](https://www.youtube.com/watch?v=jOyx9G0EMBg)
-15. **It Turns Out Layoffs Have Consequences** — How Money Works · 2.9× their median · 2,997,978 views (228,108/day) · [watch](https://www.youtube.com/watch?v=2zsPXbWKMwE)
+1. **I Bought A $12K Home Near Hiroshima, Japan** — CNBC Make It · 293.1× their median · 1,946,332 views (96,748/day) · [watch](https://www.youtube.com/watch?v=7jWv2pUEPwU)
+2. **It's Not Just You: Why Everything You Buy Sucks Now** — CNBC Make It · 78.9× their median · 524,084 views (18,639/day) · [watch](https://www.youtube.com/watch?v=LIQXGtPzxBA)
+3. **This Is Financial Advice** — Andrei Jikh · 37.2× their median · 1,740,522 views (903,594/day) · [watch](https://www.youtube.com/watch?v=7-thgLAYWd0)
+4. **Gen Z Nearing 30: This USPS Mail Carrier Earns $44K A Year** — CNBC Make It · 27.2× their median · 180,841 views (29,559/day) · [watch](https://www.youtube.com/watch?v=wEdomEGmTHo)
+5. **How Our Mexican Ice Pop Business Brings In $2 Million/Year** — CNBC Make It · 26.8× their median · 178,255 views (58,747/day) · [watch](https://www.youtube.com/watch?v=_PsKjg9H1nI)
+6. **I Left My Day Job To Open A Jane Austen-Themed Bookshop** — CNBC Make It · 7.6× their median · 50,797 views (3,168/day) · [watch](https://www.youtube.com/watch?v=MsgavDL7Pgw)
+7. **The Temu Situation Gets Worse…** — Logically Answered · 4.9× their median · 644,289 views (46,321/day) · [watch](https://www.youtube.com/watch?v=JQqLCcgOxfo)
+8. **Trust Facts Over Fear When Money Gets Scary | December 17, 2026** — The Ramsey Show · 4.2× their median · 127,707 views (15,650/day) · [watch](https://www.youtube.com/watch?v=q-MRw_jypeM)
+9. **They’re About To Make A Lot Of Regular People Rich** — Minority Mindset · 4.0× their median · 929,120 views (36,838/day) · [watch](https://www.youtube.com/watch?v=YvGI2-QPDqc)
+10. **The Secret Reason Everything Is Getting Worse** — Two Cents · 3.9× their median · 440,024 views (48,593/day) · [watch](https://www.youtube.com/watch?v=JUjcoI1iOgU)
+11. **Why Everyone Is Buying "Dumb" Tech Again** — Logically Answered · 3.5× their median · 465,203 views (67,329/day) · [watch](https://www.youtube.com/watch?v=jOyx9G0EMBg)
+12. **liquidated.** — Meet Kevin · 3.2× their median · 232,762 views (16,678/day) · [watch](https://www.youtube.com/watch?v=W7kGc3RzpDM)
+13. **Does Her Husband Have Too Much Control Over Her?** — The Ramsey Show · 3.0× their median · 90,130 views (6,893/day) · [watch](https://www.youtube.com/watch?v=_YJWdoMrHd8)
+14. **Trump's 2027 Plan Starts On January 1st (Prepare Now)** — Minority Mindset · 2.9× their median · 666,106 views (72,229/day) · [watch](https://www.youtube.com/watch?v=feVE15lwD4g)
+15. **You Don't Drift Into Wealth. You Decide. | December 16, 2026** — The Ramsey Show · 2.7× their median · 82,836 views (9,043/day) · [watch](https://www.youtube.com/watch?v=gEZPiaQxKNo)
 
 <details><summary>Radar notes</summary>
 
