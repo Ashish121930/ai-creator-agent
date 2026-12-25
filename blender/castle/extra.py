@@ -80,11 +80,11 @@ def lie(a,loc,rz,t=0,side=0.,lift=.10,up=.16,arms=1,mor={},lk=(0,0),gz=(0,0)):
     root=np.array([0,0,lift]); P=a.fk(G,root); ch=P[a.I['Spine1']]
     for sd,l,s_ in(('Left','LA',1),('Right','RA',-1)): a.ik(G,root,l,ch+Ry(side)@np.array([s_*.03*k,-.10*k,.115*k]),Ry(side)@np.array([s_*1.,-.4,-.35])); a.hand(G,l[0],G[sd+'ForeArm'])
     look(G,*lk); a.zfloor=-9; a.apply(G,root,loc,rz,mor,gz); return P
-def cover(V,x0,x1,y0,y1,base,nx=70,ny=90,th=.03,seed=1,edge=.35,bl=2.2,am=.012,top=None):
+def cover(V,x0,x1,y0,y1,base,nx=70,ny=90,th=.03,seed=1,edge=.35,bl=2.2,am=.012,top=None,dil=5):
     """a blanket that lies on whatever is under it (V: vertices), local frame"""
     import cv2
     H=np.full((ny+1,nx+1),base,np.float32); i=((V[:,0]-x0)/(x1-x0)*nx).round().astype(int); j=((V[:,1]-y0)/(y1-y0)*ny).round().astype(int); ok=(i>=0)&(i<=nx)&(j>=0)&(j<=ny); np.maximum.at(H,(j[ok],i[ok]),V[ok,2])
-    H=cv2.dilate(H,np.ones((5,5))); H=cv2.GaussianBlur(H,(0,0),bl); H=np.maximum(H,cv2.GaussianBlur(H,(0,0),bl*2.2)); g=np.random.default_rng(seed); X,Y=np.meshgrid(np.linspace(x0,x1,nx+1),np.linspace(y0,y1,ny+1)); q=cv2.GaussianBlur(g.normal(size=H.shape).astype(np.float32),(0,0),3.2); q/=q.std(); w=.006*np.sin(26*X+9*Y+3*np.sin(5*Y))+am*.7*q; ex=np.minimum((X-x0),(x1-X))/edge; Z=H+th+w*np.clip((H-base)*4+.5,0,1); return np.stack([X,Y,Z],-1).reshape(-1,3),(nx,ny)
+    H=cv2.dilate(H,cv2.getStructuringElement(cv2.MORPH_ELLIPSE,(dil,dil)) if dil>5 else np.ones((5,5))); H=cv2.GaussianBlur(H,(0,0),bl); H=np.maximum(H,cv2.GaussianBlur(H,(0,0),bl*2.2)); g=np.random.default_rng(seed); X,Y=np.meshgrid(np.linspace(x0,x1,nx+1),np.linspace(y0,y1,ny+1)); q=cv2.GaussianBlur(g.normal(size=H.shape).astype(np.float32),(0,0),3.2); q/=q.std(); w=.006*np.sin(26*X+9*Y+3*np.sin(5*Y))+am*.7*q; ex=np.minimum((X-x0),(x1-X))/edge; Z=H+th+w*np.clip((H-base)*4+.5,0,1); return np.stack([X,Y,Z],-1).reshape(-1,3),(nx,ny)
 def covermesh(P,n,mk,col,name='cov',thick=.02):
     nx,ny=n; f=np.array([(j*(nx+1)+i,j*(nx+1)+i+1,(j+1)*(nx+1)+i+1,(j+1)*(nx+1)+i) for j in range(ny) for i in range(nx)]); uv=np.array([((q%(nx+1))/nx,(q//(nx+1))/nx) for q in f.ravel()]); o=bmesh(name,P,np.full(len(f),4),f.ravel(),uv,M[mk],1); m=o.modifiers.new('t','SOLIDIFY'); m.thickness=thick; ca=o.data.color_attributes.new('tint','FLOAT_COLOR','POINT'); ca.data.foreach_set('color',np.ones(len(P)*4,np.float32) if mk in('furm','cloak') else np.tile(np.array([*col,1],np.float32),len(P))); o.color=(*col,1); return o
 def averts(a,skip=()):
@@ -95,14 +95,14 @@ def averts(a,skip=()):
 class Dog:
     """a scruffy hall dog lying with its head on its paws; the head can lift and turn"""
     def __init__(s,col=(.46,.70),n=90000,seed=3,scale=1.):
-        g=np.random.default_rng(seed); s.root=bpy.data.objects.new('dog',None); s.hd=bpy.data.objects.new('dhead',None); [S.collection.objects.link(o) for o in(s.root,s.hd)]; s.hd.parent=s.root; s.root.scale=(scale,)*3; s.neck=Vector((0,-.20,.17)); s.hd.location=s.neck; hm=hairmat('dogf',*col); hm2=hairmat('dogl',.28,.55); dk=pbr('dogskin',rough=.9,noise=.3,nscale=8,bump=.002,bscale=120,spec=.2)
+        g=np.random.default_rng(seed); s.root=bpy.data.objects.new('dog',None); s.hd=bpy.data.objects.new('dhead',None); [S.collection.objects.link(o) for o in(s.root,s.hd)]; s.hd.parent=s.root; s.root.scale=(scale,)*3; s.neck=Vector((0,-.20,.17)); s.hd.location=s.neck; hm=hairmat('dogf',*col); hm2=hairmat('dogl',.10,.45); dk=pbr('dogskin',rough=.9,noise=.3,nscale=8,bump=.002,bscale=120,spec=.2)
         E=[((0,.02,.125),(.112,.24,.118)),((0,.15,.120),(.116,.24,.113)),((0,.27,.112),(.112,.18,.108)),((0,-.10,.150),(.090,.14,.092)),((0,-.17,.165),(.074,.11,.078)),((.10,.28,.085),(.052,.115,.080)),((-.10,.28,.085),(.052,.115,.080)),((.115,.17,.030),(.030,.095,.028)),((-.115,.17,.030),(.030,.095,.028)),((.062,-.22,.030),(.030,.155,.028)),((-.062,-.22,.030),(.030,.155,.028)),((.065,-.06,.075),(.045,.09,.065)),((-.065,-.06,.075),(.045,.09,.065))]
         E+=[((.05+.17*math.sin(a)*.9,.42+.10*math.cos(a)-.16*(a/2.4)**2,.045),(.030-.007*a/2.4,)*2+(.028,)) for a in np.linspace(0,2.4,9)]
         nk=np.array(s.neck); Hd=[((0,-.085,.030),(.064,.080,.058)),((0,-.150,.010),(.036,.045,.032)),((0,-.195,-.002),(.027,.046,.025)),((0,-.165,-.022),(.022,.05,.014)),((0,-.02,.0),(.066,.07,.066)),((.066,-.060,.030),(.013,.030,.044)),((-.066,-.060,.030),(.013,.030,.044))]
         s.o=[]
         for Es,par,num in((E,s.root,int(n*.72)),(Hd,s.hd,int(n*.28))):
             c=np.array([e[0] for e in Es],float); r=np.array([e[1] for e in Es],float)
-            for ci,ri in zip(c,r): bpy.ops.mesh.primitive_uv_sphere_add(segments=28,ring_count=16,radius=1,location=tuple(ci)); o=bpy.context.object; o.scale=tuple(ri*.97); o.data.materials.append(dk); [setattr(p_,'use_smooth',True) for p_ in o.data.polygons]; o.parent=par; o.color=(.10,.06,.035,1); s.o.append(o)
+            for ci,ri in zip(c,r): bpy.ops.mesh.primitive_uv_sphere_add(segments=28,ring_count=16,radius=1,location=tuple(ci)); o=bpy.context.object; o.scale=tuple(ri*.97); o.data.materials.append(dk); [setattr(p_,'use_smooth',True) for p_ in o.data.polygons]; o.parent=par; o.color=(.30,.19,.10,1); s.o.append(o)
             ar=(r[:,0]*r[:,1]+r[:,1]*r[:,2]+r[:,0]*r[:,2]); w=ar/ar.sum(); i=g.choice(len(Es),num*2,p=w); u=g.normal(size=(num*2,3)); u/=np.linalg.norm(u,axis=1,keepdims=True); P=c[i]+u*r[i]; N=u/r[i]; N/=np.linalg.norm(N,axis=1,keepdims=True); ins=np.zeros(len(P),bool)
             for q in range(len(Es)): ins|=(((P-c[q])/r[q])**2).sum(1)<.94
             face=(par is s.hd)&(P[:,1]<-.10); ok=~ins&(P[:,2]>(.004 if par is s.root else -9)); P,N,i,face=P[ok][:num],N[ok][:num],i[ok][:num],face[ok][:num]; m=len(P); L=(.046 if par is s.root else .024)*g.uniform(.6,1.35,m)*np.where(face,.42,1.); fl=np.array([0,.95,-.35]) if par is s.root else np.array([0,.9,-.15]); d=N*.75+fl*.55+g.normal(0,.22,(m,3)); d/=np.linalg.norm(d,axis=1,keepdims=True); sg=5; X=np.zeros((m,sg,3)); X[:,0]=P; q=P.copy()

@@ -50,15 +50,15 @@ def tombed(t,top,blink=1.,lk=(0,0),gz=(0,0),dogin=None):
     """top: how far up the wool reaches (metres past the neck, towards the nose)"""
     global WC_
     lie(TB.a,LOCT,pi,t,up=.24,mor={'blink':blink,'worry':.0},lk=lk,gz=gz); TB.sync(); V=averts(TB.a); ny=TB.a.Pw[TB.a.I['Neck']][1]; yt=ny-top; V=V[V[:,1]>yt-.01]; X,Y=np.meshgrid(np.linspace(CXY[0]-.55,CXY[0]+.6,44),np.linspace(yt,CXY[1]+1.62,74)); g=np.c_[X.ravel(),Y.ravel(),moundz(X.ravel()-CXY[0],Y.ravel()-CXY[1])]; V=np.concatenate([V,g])
-    P,n=cover(V,CXY[0]-.56,CXY[0]+.62,yt,CXY[1]+1.60,.0,nx=90,ny=140,th=.016,am=.012,bl=1.7,seed=4)
-    if WC_ is None: M['twool']=woolmat((.15,.10,.058)); WC_=covermesh(P,n,'twool',(1,1,1),'wool',.014)
+    P,n=cover(V,CXY[0]-.56,CXY[0]+.62,yt,CXY[1]+1.60,.0,nx=90,ny=140,th=.016,am=.016,bl=2.9,seed=4,dil=13)
+    if WC_ is None: M['twool']=woolmat((.115,.026,.018)); WC_=covermesh(P,n,'twool',(1,1,1),'wool',.014)
     else: WC_.data.vertices.foreach_set('co',P.astype(np.float32).ravel()); WC_.data.update()
     BRE.update(t,TB.a,per=3.2,ph=.4,amp=.8,sc=.7)
 def tomlshow(v):
     if TOML:
         for o in TB.a.objs+[h.o for h in TB.things]: o.hide_render=(not v) or bool(o.get('hid'))
         if WC_: WC_.hide_render=not v
-DOG=Dog(scale=.82) if SH_('e6','e7','e8','n1') else None
+DOG=Dog(scale=.82,col=(.20,.55)) if SH_('e6','e7','e8','n1') else None
 # a copper fire cover, the couvre-feu
 def cov_(u,v): a=(u+1)*pi/2; e=(v+1)*pi/4; r=.43; return (-r*math.sin(a)*math.cos(e)*.95,r*math.cos(a)*math.cos(e)*1.15,r*math.sin(e)*1.02)
 M['copp']=pbr('copp',rough=.38,noise=.35,nscale=6,bump=.006,bscale=26,metal=1); CVO=put(grid('cvf','copp',cov_,40,24,(.55,.27,.13)),(FX,FY,.10)); CVO.modifiers.new('t','SOLIDIFY').thickness=.012; CVH=group(lambda:[cyl('copp',(-.30,-.10,.40),(-.40,-.10,.47),.012,(.5,.25,.12)),cyl('copp',(-.30,.10,.40),(-.40,.10,.47),.012,(.5,.25,.12)),cyl('copp',(-.40,-.11,.47),(-.40,.11,.47),.016,(.5,.25,.12)),[cyl('copp',(-.43*.95*math.sin(a),.43*1.15*math.cos(a),0),(-.43*.95*math.sin(a+.12),.43*1.15*math.cos(a+.12),0),.016,(.5,.25,.12)) for a in np.arange(0,pi-.06,.12)]]); CVH.parent=CVO; CVH.location=(0,0,0)
@@ -103,16 +103,16 @@ def e4(t,f):
     view(mix3((1.25,-.55,.62),(1.35,-.75,.48),t/3.8),(2.66,-2.0,.20),30,4,None,t,.004)
 def corner(t,k=1.): coals(t+40,1.5*k); lordshow(False); curt(SHUT); moundset(1.); MOE.location=(*CXY,0); MOE.rotation_euler=(0,0,0); FIL.data.energy=105; tomlshow(True)
 def tface(): return lhead(TB.a,0)
-def e5(t,f): corner(t); tombed(t,key(t,(0,-.10),(.5,-.10),(1.7,.050)),blink=blinkf(t,8) if t<1.9 else .3,gz=(0,.1)); h=tface(); view(h+mix3((-.72,.62,.62),(-.62,.55,.50),t/2.3),h+Vector((0,.10,-.03)),34,3.4,None,t,.003)
+def e5(t,f): corner(t); tombed(t,key(t,(0,-.10),(.5,-.10),(1.7,.036)),blink=blinkf(t,8) if t<1.9 else .3,gz=(0,.1)); h=tface(); view(h+mix3((-.72,.62,.62),(-.62,.55,.50),t/2.3),h+Vector((0,.10,-.03)),34,3.4,None,t,.003)
 def dogat(t,q,lift=0,yaw=0,pit=0): DOG.show(True); w=math.sin(t*13)*.02*(0<q<1); DOG.pose((CXY[0]-.37-.62*(1-q),CXY[1]-.16+.18*(1-q)+w,.075+.02*abs(math.sin(t*13))*(0<q<1)),.45*(1-q)-.08+w,yaw,pit,lift)
-def e6(t,f): corner(t+3); q=ease((t-.35)/1.35); tombed(t+4,.050,blink=max(blinkf(t,9),.25) if t<2.6 else .9,lk=(key(t,(.4,0),(1.2,.22),(2.6,.10)),0)); dogat(t,q,key(t,(0,.10),(1.7,.10),(2.7,.0)),key(t,(0,.0),(1.6,.35),(2.8,-.25)),key(t,(0,-.15),(1.8,-.10),(2.8,.12))); u=ease(t/3.6); view(mix3((1.05,-.95,.95),(1.35,-1.25,.82),u),(2.45,-2.15,.18),mix3((30,0,0),(36,0,0),u)[0],4,None,t,.003)
+def e6(t,f): corner(t+3); q=ease((t-.35)/1.35); tombed(t+4,.036,blink=max(blinkf(t,9),.25) if t<2.6 else .9,lk=(key(t,(.4,0),(1.2,.22),(2.6,.10)),0)); dogat(t,q,key(t,(0,.10),(1.7,.10),(2.7,.0)),key(t,(0,.0),(1.6,.35),(2.8,-.25)),key(t,(0,-.15),(1.8,-.10),(2.8,.12))); u=ease(t/3.6); view(mix3((1.05,-.95,.95),(1.35,-1.25,.82),u),(2.45,-2.15,.18),mix3((30,0,0),(36,0,0),u)[0],4,None,t,.003)
 def e7(t,f):
-    corner(t+8); tombed(t+8,.050,blink=1.); dogat(9,1.,0,-.25,.12); h=tface()
+    corner(t+8); tombed(t+8,.036,blink=1.); dogat(9,1.,0,-.25,.12); h=tface()
     if t<.95: view((.55,-.15,1.25),(2.75,-2.3,.35),26,5,None,t,.004)
     elif t<1.9: view((1.75,-.62+.05*t,.20),(2.6,-1.05,.10),50,2.4,None,t,.002)
     elif t<2.85: view((1.85,-1.05,.62-.04*t),(2.70,-1.62,.25),46,2.8,None,t,.002)
     else: d=DOG.hd.matrix_world.translation if False else Vector(DOG.root.location)+Vector((-.02,-.36,.13)); view(d+Vector((-.55,-.42+.03*(t-2.85),.16)),d+Vector((0,.04,0)),50,3,None,t,.002)
-def e8(t,f): corner(t+14,.95); bedshow(True); lordbed(t,br=False); hidebreath(); FIL.data.energy=120; tombed(t+12,.050,blink=1.); dogat(9,1.,0,-.25,.12); u=ease((t-.2)/5.2); view(mix3((1.6,-.75,1.05),(.95,3.05,3.25),u),mix3((2.5,-2.1,.25),(.30,-.75,.35),u),mix3((28,0,0),(20,0,0),u)[0],7,None,t,.004)
+def e8(t,f): corner(t+14,.95); bedshow(True); lordbed(t,br=False); hidebreath(); FIL.data.energy=120; tombed(t+12,.036,blink=1.); dogat(9,1.,0,-.25,.12); u=ease((t-.2)/5.2); view(mix3((1.6,-.75,1.05),(.95,3.05,3.25),u),mix3((2.5,-2.1,.25),(.30,-.75,.35),u),mix3((28,0,0),(20,0,0),u)[0],7,None,t,.004)
 def m3(t,f): fire(t,f,1.); lord(t+60,lk=(key(t,(0,.0),(2,.12)),key(t,(0,-.02),(2.5,.10))),sh=2.0); h=lhead(LORD.a); u=ease(t/3.9); view(h+mix3((1.05,-.70,.10),(.72,-.44,.02),u),h+Vector((.03,0,-.03)),50,4,None,t,.003)
-def n1(t,f): corner(t+20,1.1); FIL.data.energy=150; tombed(t+20,.050,blink=1.); dogat(9,1.,key(t,(0,0),(.9,0),(1.5,.10)),key(t,(0,-.2),(.9,-.2),(1.6,-.95)),key(t,(0,.12),(.9,.12),(1.5,-.12))); u=ease(t/3.9); view(mix3((1.25,-2.72,.62),(1.42,-2.70,.48),u),(2.46,-2.10,.17),mix3((32,0,0),(37,0,0),u)[0],3.6,None,t,.003)
+def n1(t,f): corner(t+20,1.1); FIL.data.energy=150; tombed(t+20,.036,blink=1.); dogat(9,1.,key(t,(0,0),(.9,0),(1.5,.10)),key(t,(0,-.2),(.9,-.2),(1.6,-.95)),key(t,(0,.12),(.9,.12),(1.5,-.12))); u=ease(t/3.9); view(mix3((1.25,-2.72,.62),(1.42,-2.70,.48),u),(2.46,-2.10,.17),mix3((32,0,0),(37,0,0),u)[0],3.6,None,t,.003)
 for q in('a5','l2','l4','l5','b1','b2','b3','b4','b5','c1','d1','d2','e1','e2','e3','e4','e5','e6','e7','e8','m3','n1'): ANIM[q]=globals()[q]
