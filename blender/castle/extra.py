@@ -93,27 +93,44 @@ def averts(a,skip=()):
         if n in('body','stock') or 'suit' in n: v=np.empty(len(p[0].data.vertices)*3,np.float32); p[0].data.vertices.foreach_get('co',v); out.append(v.reshape(-1,3))
     return np.concatenate(out)
 class Dog:
-    """a scruffy hall dog lying with its head on its paws; the head can lift and turn"""
-    def __init__(s,col=(.46,.70),n=90000,seed=3,scale=1.):
-        g=np.random.default_rng(seed); s.root=bpy.data.objects.new('dog',None); s.hd=bpy.data.objects.new('dhead',None); [S.collection.objects.link(o) for o in(s.root,s.hd)]; s.hd.parent=s.root; s.root.scale=(scale,)*3; s.neck=Vector((0,-.20,.17)); s.hd.location=s.neck; hm=hairmat('dogf',*col); hm2=hairmat('dogl',.10,.45); dk=pbr('dogskin',rough=.9,noise=.3,nscale=8,bump=.002,bscale=120,spec=.2)
-        E=[((0,.02,.125),(.112,.24,.118)),((0,.15,.120),(.116,.24,.113)),((0,.27,.112),(.112,.18,.108)),((0,-.10,.150),(.090,.14,.092)),((0,-.17,.165),(.074,.11,.078)),((.10,.28,.085),(.052,.115,.080)),((-.10,.28,.085),(.052,.115,.080)),((.115,.17,.030),(.030,.095,.028)),((-.115,.17,.030),(.030,.095,.028)),((.062,-.22,.030),(.030,.155,.028)),((-.062,-.22,.030),(.030,.155,.028)),((.065,-.06,.075),(.045,.09,.065)),((-.065,-.06,.075),(.045,.09,.065))]
-        E+=[((.05+.17*math.sin(a)*.9,.42+.10*math.cos(a)-.16*(a/2.4)**2,.045),(.030-.007*a/2.4,)*2+(.028,)) for a in np.linspace(0,2.4,9)]
-        nk=np.array(s.neck); Hd=[((0,-.085,.030),(.064,.080,.058)),((0,-.150,.010),(.036,.045,.032)),((0,-.195,-.002),(.027,.046,.025)),((0,-.165,-.022),(.022,.05,.014)),((0,-.02,.0),(.066,.07,.066)),((.066,-.060,.030),(.013,.030,.044)),((-.066,-.060,.030),(.013,.030,.044))]
-        s.o=[]
-        for Es,par,num in((E,s.root,int(n*.72)),(Hd,s.hd,int(n*.28))):
-            c=np.array([e[0] for e in Es],float); r=np.array([e[1] for e in Es],float)
-            for ci,ri in zip(c,r): bpy.ops.mesh.primitive_uv_sphere_add(segments=28,ring_count=16,radius=1,location=tuple(ci)); o=bpy.context.object; o.scale=tuple(ri*.97); o.data.materials.append(dk); [setattr(p_,'use_smooth',True) for p_ in o.data.polygons]; o.parent=par; o.color=(.30,.19,.10,1); s.o.append(o)
-            ar=(r[:,0]*r[:,1]+r[:,1]*r[:,2]+r[:,0]*r[:,2]); w=ar/ar.sum(); i=g.choice(len(Es),num*2,p=w); u=g.normal(size=(num*2,3)); u/=np.linalg.norm(u,axis=1,keepdims=True); P=c[i]+u*r[i]; N=u/r[i]; N/=np.linalg.norm(N,axis=1,keepdims=True); ins=np.zeros(len(P),bool)
-            for q in range(len(Es)): ins|=(((P-c[q])/r[q])**2).sum(1)<.94
-            face=(par is s.hd)&(P[:,1]<-.10); ok=~ins&(P[:,2]>(.004 if par is s.root else -9)); P,N,i,face=P[ok][:num],N[ok][:num],i[ok][:num],face[ok][:num]; m=len(P); L=(.046 if par is s.root else .024)*g.uniform(.6,1.35,m)*np.where(face,.42,1.); fl=np.array([0,.95,-.35]) if par is s.root else np.array([0,.9,-.15]); d=N*.75+fl*.55+g.normal(0,.22,(m,3)); d/=np.linalg.norm(d,axis=1,keepdims=True); sg=5; X=np.zeros((m,sg,3)); X[:,0]=P; q=P.copy()
-            for k in range(1,sg): d=d+np.array([0,.10,-.14])+g.normal(0,.10,(m,3)); d/=np.linalg.norm(d,axis=1,keepdims=True); q=q+d*(L/(sg-1))[:,None]; X[:,k]=q
-            for sel,mt in((g.random(m)<.80,hm),(None,hm2)):
-                if sel is None: sel=~last
-                last=sel; Y=X[sel]; cu=bpy.data.hair_curves.new('dh'); cu.add_curves([sg]*len(Y)); ra=cu.attributes.get('radius') or cu.attributes.new('radius','FLOAT','POINT'); ra.data.foreach_set('value',np.tile(np.linspace(.00026,.00006,sg),len(Y)).astype(np.float32)); cu.materials.append(mt); h=bpy.data.objects.new('dh',cu); S.collection.objects.link(h); cu.attributes['position'].data.foreach_set('vector',Y.astype(np.float32).ravel()); h.parent=par; s.o.append(h)
-        gm=pbr('dogeye',rough=.12,noise=0,spec=.9)
-        for p,r_,c_ in(((0,-.240,.006),.0125,(.012,.010,.010)),((.030,-.138,.050),.0098,(.03,.014,.006)),((-.030,-.138,.050),.0098,(.03,.014,.006))): bpy.ops.mesh.primitive_uv_sphere_add(segments=20,ring_count=12,radius=r_,location=p); o=bpy.context.object; o.data.materials.append(gm); [setattr(q,'use_smooth',True) for q in o.data.polygons]; o.parent=s.hd; o.color=(*c_,1); s.o.append(o)
+    """a floppy-eared hall hound lying with its head on its paws (shape: dogmesh.npz); the head can lift and turn"""
+    def __init__(s,n=230000,seed=3,scale=1.,**_):
+        g=np.random.default_rng(seed); D=np.load(HERE_+'/dogmesh.npz'); s.root=bpy.data.objects.new('dog',None); s.hd=bpy.data.objects.new('dhead',None); [S.collection.objects.link(o) for o in(s.root,s.hd)]; s.hd.parent=s.root; s.root.scale=(scale,)*3; s.neck=Vector((0,-.20,.17)); s.hd.location=s.neck; s.o=[]
+        mts=[hairmat('dogtan',.16,.62),hairmat('dogdark',.55,.55),hairmat('dogwhite',.025,.35)]; dk=pbr('dogskin',rough=.9,noise=.3,nscale=8,bump=.001,bscale=120,spec=.15); X=[[],[],[]]
+        pa=[('body',s.root,.50),('head',s.hd,.42),('earL',s.hd,.08),('earR',s.hd,.08)]; jobs={}
+        for nm,par,fr in pa:
+            v,f=D[nm+'_v'],D[nm+'_f']; me=bpy.data.meshes.new('dog'+nm); me.from_pydata(v.tolist(),[],f.tolist()); me.update(); [setattr(q,'use_smooth',True) for q in me.polygons]; o=bpy.data.objects.new('dog'+nm,me); S.collection.objects.link(o); o.parent=par; o.data.materials.append(dk); o.color=(.34,.21,.11,1) if nm=='body' else (.46,.33,.22,1) if nm=='head' else (.075,.040,.022,1); s.o.append(o)
+            a,b,c=v[f[:,0]],v[f[:,1]],v[f[:,2]]; nn=np.cross(b-a,c-a); ar=np.linalg.norm(nn,axis=1); ar[ar==0]=1e-12; cy=(a+b+c)[:,1]/3; aw=ar*np.where((nm=='head')&(cy<-.10),2.6,1.)
+            if ((nn*((a+b+c)/3-v.mean(0))).sum(1)).mean()<0: nn=-nn
+            m=int(n*fr); i=g.choice(len(f),m,p=aw/aw.sum()); u,w=g.random(m),g.random(m); k=u+w>1; u[k],w[k]=1-u[k],1-w[k]; P=a[i]+u[:,None]*(b[i]-a[i])+w[:,None]*(c[i]-a[i]); N=nn[i]/ar[i][:,None]; x,y,z=P.T; no=.012*np.sin(23*x+3)*np.cos(19*y)+.010*np.sin(41*z+7*y)+g.normal(0,.004,m)
+            if nm=='body':
+                cl=np.where((z+.35*np.abs(x)*0+no>.172)&(y+3.2*no>-.01)&(y+2*no<.37),1,0); paw=((y<-.17)&(z<.062))|((np.abs(x)>.12)&(y<.33)&(z<.05)); chest=(y<-.13)&(z<.150+no); tip=(x>.19)&(y<.36); cl=np.where(paw|chest|tip,2,cl); L=np.where(z<.06,.010,.017)*g.uniform(.6,1.3,m); fl=np.array([0,.95,-.30])
+            elif nm=='head':
+                cl=np.where((z>.060+no*.4)&(y>-.09)&(np.abs(x)>.016),1,0); mz=(y<-.150+no*.6)|((np.abs(x)<.0125+no*.25)&(z>.02))|((z<-.012+no*.4)&(y<-.05)); cl=np.where(mz,2,cl); L=np.where(y<-.10,.0045,.009)*g.uniform(.6,1.3,m); fl=np.array([0,.95,-.05])
+                bad=(np.hypot(np.hypot(np.abs(x)-.031,y+.128),z-.034)<.0125)|(np.hypot(np.hypot(x,y+.226),z-.006)<.0145)|((np.abs(z+.0225+.05*np.abs(x))<.0016)&(y<-.12)); P,N,cl,L=P[~bad],N[~bad],cl[~bad],L[~bad]
+            else: cl=np.ones(m,int); L=.0085*g.uniform(.6,1.3,m); fl=np.array([0,.15,-.95])
+            m=len(P); d=N*.42+fl*.85+g.normal(0,.13,(m,3)); d-=np.minimum((d*N).sum(1)-.22,0)[:,None]*N; d/=np.linalg.norm(d,axis=1,keepdims=True); sg=4; Y=np.zeros((m,sg,3)); Y[:,0]=P-N*.0008; q=Y[:,0].copy()
+            for k in range(1,sg): q=q+d*(L/(sg-1))[:,None]; Y[:,k]=q-N*.0012*(k/sg)**2
+            for j in range(3):
+                Z=Y[cl==j]
+                if not len(Z): continue
+                cu=bpy.data.hair_curves.new('dh'); cu.add_curves([sg]*len(Z)); ra=cu.attributes.get('radius') or cu.attributes.new('radius','FLOAT','POINT'); ra.data.foreach_set('value',np.tile(np.linspace(.00042,.00010,sg),len(Z)).astype(np.float32)); cu.materials.append(mts[j]); h=bpy.data.objects.new('dh',cu); S.collection.objects.link(h); cu.attributes['position'].data.foreach_set('vector',Z.astype(np.float32).ravel()); h.parent=par; s.o.append(h)
+        def flat(nm_,c_,ro):
+            mm=bpy.data.materials.new(nm_); mm.use_nodes=True; b=next(q for q in mm.node_tree.nodes if q.type=='BSDF_PRINCIPLED'); b.inputs['Base Color'].default_value=(*c_,1); b.inputs['Roughness'].default_value=ro; return mm
+        for o in s.o:
+            if o.type=='MESH': o.data.materials[0]=flat(o.name+'m',tuple(o.color)[:3],.9)
+        lidm=flat('doglid',(.36,.25,.165),.85)
+        gm=pbr('dogeye',rough=.10,noise=0,spec=.9); nm_=pbr('dognose',rough=.38,noise=0,spec=.6)
+        def ball(p,r,c_,mt): bpy.ops.mesh.primitive_uv_sphere_add(segments=24,ring_count=16,radius=1,location=p); o=bpy.context.object; o.scale=r; o.data.materials.append(mt); [setattr(q,'use_smooth',True) for q in o.data.polygons]; o.parent=s.hd; o.color=(*c_,1); s.o.append(o); return o
+        ball((0,-.2265,.0065),(.0145,.0095,.0105),(.010,.008,.008),nm_); s.lid=[]; s.pup=[]; s.lash=[]
+        for q in(1,-1): ball((q*.0305,-.1200,.0325),(.0108,)*3,(.055,.022,.008),gm); s.pup.append(ball((q*.0325,-.1285,.0338),(.0058,.0030,.0058),(.002,.002,.002),gm)); s.lash.append(ball((q*.0335,-.1318,.0270),(.0088,.0028,.0010),(.02,.012,.008),flat('doglash',(.02,.012,.008),.7))); s.lid.append(ball((q*.0305,-.1195,.0330),(.0117,)*3,(.13,.075,.045),lidm))
+        bpy.ops.mesh.primitive_torus_add(major_segments=48,minor_segments=10,major_radius=.0635,minor_radius=.0085,location=(0,.012,.002),rotation=(math.radians(82),0,0)); o=bpy.context.object; o.scale=(1.,1.,1.5); o.data.materials.append(pbr('dogcollar',rough=.55,noise=.4,nscale=20,bump=.001,bscale=90,spec=.4)); [setattr(q,'use_smooth',True) for q in o.data.polygons]; o.parent=s.hd; o.color=(.16,.035,.02,1); s.o.append(o)
         for o in s.o: o['body']=1
-    def pose(s,loc,rz,yaw=0,pit=0,lift=0,roll=0,sq=1.): s.root.location=loc; s.root.rotation_euler=(0,0,rz); s.hd.rotation_euler=(pit,roll,yaw); s.hd.location=s.neck+Vector((0,0,lift-.045))
+    def pose(s,loc,rz,yaw=0,pit=0,lift=0,roll=0,sq=1.,shut=0.):
+        s.root.location=loc; s.root.rotation_euler=(0,0,rz); s.hd.rotation_euler=(pit,roll,yaw); s.hd.location=s.neck+Vector((0,0,lift-.075))
+        for o in s.lid: o.location.z=.0330+.0085*(1-shut); o.location.y=-.1195+.0045*(1-shut)
+        for o in s.pup: o.location.y=-.1285+.0065*min(1,shut*1.6)
+        for o in s.lash: o.location.y=-.1318+.012*(1-min(1,max(0,shut*2-1)))
     def show(s,v):
         for o in s.o: o.hide_render=not v
 class Curt:
