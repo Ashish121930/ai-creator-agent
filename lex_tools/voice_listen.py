@@ -11,10 +11,12 @@ Under 250 words."""
 
 def ask(f):
     d = base64.b64encode(open(f, "rb").read()).decode(); last = ""
-    for m in (os.environ.get("GEMINI_MODEL") or "gemini-flash-latest", "gemini-flash-latest", "gemini-2.5-flash", "gemini-flash-lite-latest"):
-        for _ in range(2):
-            r = requests.post(f"{B}/v1beta/models/{m}:generateContent", headers={"x-goog-api-key": K}, timeout=240,
-                json={"contents": [{"parts": [{"inline_data": {"mime_type": "audio/mp3", "data": d}}, {"text": P}]}]})
+    for m in ("gemini-flash-latest", "gemini-flash-lite-latest", "gemini-2.5-flash", "gemini-flash-lite-latest"):
+        for _ in range(1):
+            try:
+                r = requests.post(f"{B}/v1beta/models/{m}:generateContent", headers={"x-goog-api-key": K}, timeout=80,
+                    json={"contents": [{"parts": [{"inline_data": {"mime_type": "audio/mp3", "data": d}}, {"text": P}]}]})
+            except requests.RequestException as e: last = f"{m} {type(e).__name__}"; continue
             if r.ok:
                 try: return f"(model {m})\n" + "".join(p.get("text", "") for p in r.json()["candidates"][0]["content"]["parts"])
                 except Exception: last = "empty answer"
@@ -25,5 +27,5 @@ def ask(f):
 
 if __name__ == "__main__":
     os.makedirs(os.path.dirname(sys.argv[1]) or ".", exist_ok=True)
-    with ThreadPoolExecutor(2) as ex: out = list(ex.map(ask, sys.argv[2:]))
+    with ThreadPoolExecutor(4) as ex: out = list(ex.map(ask, sys.argv[2:]))
     open(sys.argv[1], "w").write("\n\n".join(f"## {os.path.basename(f)}\n{t}" for f, t in zip(sys.argv[2:], out)))
