@@ -21,7 +21,7 @@ def parse(j):
             s,f=q.split(':'); yield s,[x for p in f.split(',') for x in range(int(p.split('-')[0]),int(p.split('-')[-1])+1)]
 def plan(proj,jobs,n):
     S=shots(proj); C=costs(proj); d=sorted(C.values())[len(C)//2] if C else 120.
-    F=[(S[s][0],s,f,C.get(s,d)) for s,fr in parse(jobs) for f in fr]; F.sort(key=lambda x:x[0]); tot=sum(x[3] for x in F); n=max(1,min(n,len(F))); P=[[] for _ in range(n)]; w=0
+    F=[(S[s][0],s,f,C.get(s,d)) for s,fr in parse(jobs) for f in fr]; F.sort(key=lambda x:x[0]); tot=sum(x[3] for x in F); n=max(1,min(n*3 if tot>n*1800 else n,len(F),240)); P=[[] for _ in range(n)]; w=0
     for x in F: P[min(n-1,int((w+x[3]/2)/tot*n))].append(x); w+=x[3]
     out=[]
     for p in P:
@@ -48,8 +48,8 @@ def go(A):
     for att in range(3):
         j=missing(A.proj,A.out,only,A.head)
         if not j: print('all frames ready'); return
-        P=plan(A.proj,j,A.machines); print(f'round {att+1}: {sum(len(f) for _,f in parse(j))} frames, {len(P)} machines, about {max(p["est"] for p in P)} min of rendering',flush=True)
-        h=max(p['est'] for p in P)/60
+        P=plan(A.proj,j,A.machines); print(f'round {att+1}: {sum(len(f) for _,f in parse(j))} frames, {len(P)} machines, about {sum(p["est"] for p in P)/min(len(P),A.machines):.0f} min of rendering',flush=True)
+        h=sum(p['est'] for p in P)/min(len(P),A.machines)/60
         if h>A.max_hours:
             C=costs(A.proj); fr={s:len(f) for s,f in parse(j)}; n=sum(fr.values()); lim=A.max_hours*3600*A.machines/n
             print(f'STOPPED: about {h:.1f} h, limit {A.max_hours} h. Average must be {lim:.0f} s per frame. Scenes to make lighter first:')
