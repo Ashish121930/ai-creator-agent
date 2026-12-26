@@ -1,0 +1,14 @@
+name: logo-census
+on: workflow_dispatch
+permissions: {contents: read}
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install -q requests
+      - env: {YOUTUBE_API_KEY: '${{ secrets.YOUTUBE_API_KEY }}'}
+        run: python3 lex_tools/logo_census.py out
+      - uses: actions/upload-artifact@v4
+        with: {name: logos, path: out, retention-days: 1}
