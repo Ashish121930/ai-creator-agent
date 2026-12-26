@@ -4,6 +4,7 @@ for sd in(1,-1): LG.append(area((sd*1.05,3.2,.95),(sd*1.0,3.2,3),.8,10,(1,.92,.8
 for k in C.door: C.drop(k,3,.52)
 HR_=3; EY=HR_*PIT   # hero row, left block, middle seat
 P1=Pax('man0',(.055,.085,.14)); P2=Pax('wom0',(.24,.095,.085)); P3=Pax('man1',(.20,.20,.19)); P4=Pax('wom1',(.07,.13,.12)); P5=Pax('man2',(.22,.16,.08)); P6=Pax('boy',(.12,.17,.10))
+def lowres(): [q.modifiers.clear() for q in CL_]
 G0=Gen((PX+.0,EY-.16,PZ+.10),(0,0,0),straps=True); G0.set(0,0,cordto=(GL/2-.02,.03,-.055))
 KL=area((.3,EY-1.2,1.75),(PX,EY,1.2),.35,9,(1,.95,.88)); inn=point((PX+.12,EY-.02,PZ+.14),.0,(1,.8,.6),.03)
 CL_=[]; KH=[]
@@ -24,6 +25,7 @@ if SET=='cab':
         p.row,p.sd=rw_,sd
         for b in(-4,-2,2):
             if 0<=rw_+b<=8 and (sd,rw_+b)!=(1,HR_-1) and (sd,rw_+b,i)!=(1,HR_,1): clones(p,[(0,b*PIT,0,0)])
+lowres()
 def others(t,pull=False,skip=()):
     for n,(p,sd,rw_,i) in enumerate(B0):
         if p in skip: continue

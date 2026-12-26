@@ -25,6 +25,7 @@ def debris(t,t0,on=True):
         b=Vector((1.9,HY+.1,1.0)); u=min(1,(x*1.6*s_)**1.8); p_=a.lerp(b,u)+Vector((0,.15*math.sin(9*x+a.z*5),.10*math.sin(7*x+a.y*4)))*(1-u)
         if u>=1: y=x-1/(1.6*s_); p_=b+Vector((3*y+.5*math.sin(a.z*9)*y,26*y,-.8*y))
         o.location=p_; o.rotation_euler=w*x
+        if (p_-Vector((.45,HY+.92,1.42))).length<.75: o.hide_render=True
 # mist that condenses at the hole
 class Mist:
     def __init__(s):
@@ -55,7 +56,7 @@ def e3(t,x,u):   # the wall behind his window
     view(Vector((.62+.30*smooth(u),HY-.02+.05*u,1.30-.05*u))+hand(t,1+3*x_),(1.85,HY-.06,1.03),30+3*u,3.2)
 def e4(t,x,u):   # from outside
     gone(t); k=max(0,t-TB); masks(t,TB+.10,.9); people(t,1,.8 if k>0 else 0); debris(t,TB+.02,k>0); moon.data.energy=170; KF.data.energy=4; MI.set((2.9,HY+1.6+1.2*min(k,1),1.0),(3.0,5.2,2.2),2.6*math.exp(-1.5*k)*(k>0)+.28*(k>0),(0,-24*t,0)); h=.05*math.exp(-2.5*k)*(k>0)+.004; LG[0].data.energy=66*.55*(1+.5*(k>0)*math.sin(40*t)*math.exp(-3*k)); C.ends[1].hide_render=False
-    view(Vector((7.4+1.2*smooth(u),HY-2.6+4.0*smooth(u),1.75))+Vector((h*math.sin(61*t),h*math.sin(53*t),h*math.cos(71*t))),(1.9,HY+.25+.6*u,1.05),30,None)
+    view(Vector((6.3-1.1*smooth(u),HY-2.3+3.7*smooth(u),1.60))+Vector((h*math.sin(61*t),h*math.sin(53*t),h*math.cos(71*t))),(1.9,HY+.35-.10*u,1.03),32,None)
 def seat_twist(t):
     a=smooth((t-55.6)/1.2); return a
 SR=C.seat[1,HR_]; HB=None; _p=P_(); headrest(_p,lambda x,y,z:Vector((x,y,z-.665)),Matrix.Identity(3)); HD=ob(_p.make('hr'))
@@ -71,6 +72,6 @@ def shirt_pts(t):
     return P
 _c.from_pydata(shirt_pts(0),[],[(j*(SHN+1)+i,j*(SHN+1)+i+1,(j+1)*(SHN+1)+i+1,(j+1)*(SHN+1)+i) for j in range(SHN) for i in range(SHN)]); _c.polygons.foreach_set('use_smooth',[True]*len(_c.polygons)); _c.materials.append(sm('tee',(.62,.64,.66),.9)); SHT=ob(_c); SHT.modifiers.new('t','SOLIDIFY').thickness=.003
 def e6(t,x,u):   # outside again: a shirt goes past into the dark
-    gone(99); [setattr(o,'hide_render',True) for o in pl.children]; masks(t,50.8,1.); people(t,1,1.); [p_.a.show(False) for p_ in(KID,)]; debris(t,56.2); KF.data.energy=4; HD.hide_render=True; SHT.hide_render=False; y=x-.12; SHT.hide_render=y<0; SHT.location=Vector((1.9+2.2*y+.5*y*y,HY+.2+1.0*y+3.6*y*y,1.15+.20*math.sin(4*y)-.10*y)); SHT.rotation_euler=(.9+2.1*y,.6*math.sin(5*y)+.4,1.0+1.5*y); _c.vertices.foreach_set('co',np.array(shirt_pts(t),np.float32).ravel()); _c.update(); moon.data.energy=170; rim.data.energy=6; MI.set((2.7,HY+2.2,1.0),(2.4,5.2,2.0),.35,(0,-24*t,0)); s=.012
-    view(Vector((6.6,HY+3.4+1.2*u,1.45))+Vector((s*math.sin(57*t),s*math.sin(49*t),s*math.cos(61*t))),(2.2+.6*u,HY+.6+1.3*u,1.05),30,None)
+    gone(99); [setattr(o,'hide_render',True) for o in pl.children]; masks(t,50.8,1.); people(t,1,1.); [p_.a.show(False) for p_ in(KID,)]; debris(t,56.2); KF.data.energy=4; HD.hide_render=True; SHT.hide_render=False; y=x-.12; SHT.hide_render=y<0; SHT.location=Vector((1.9+1.5*y,HY+.2+.7*y+.95*y*y,1.12+.16*math.sin(4*y)+.05*y)); SHT.rotation_euler=(.9+2.1*y,.6*math.sin(5*y)+.4,1.0+1.5*y); _c.vertices.foreach_set('co',np.array(shirt_pts(t),np.float32).ravel()); _c.update(); moon.data.energy=170; rim.data.energy=6; MI.set((2.7,HY+2.2,1.0),(2.4,5.2,2.0),.35,(0,-24*t,0)); s=.012
+    view(Vector((5.9,HY+3.0+.8*u,1.45))+Vector((s*math.sin(57*t),s*math.sin(49*t),s*math.cos(61*t))),(2.2+.5*u,HY+.55+.9*u,1.08),32,None)
 HD.hide_render=True; SHT.hide_render=True; ANIM.update(e1=e1,e2=e2,e3=e3,e4=e4,e5=e5,e6=e6); EXPO=.95
