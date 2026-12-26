@@ -1,0 +1,14 @@
+name: banner-census
+on: workflow_dispatch
+permissions: {contents: read}
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install -q requests
+      - env: {YOUTUBE_API_KEY: '${{ secrets.YOUTUBE_API_KEY }}'}
+        run: python3 lex_tools/banner_census.py out
+      - uses: actions/upload-artifact@v4
+        with: {name: banners, path: out, retention-days: 1}
