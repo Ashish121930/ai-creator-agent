@@ -4,6 +4,11 @@ for sd in(1,-1): LG.append(area((sd*1.05,2,.95),(sd,2,3),.8,3,(1,.88,.76),5))
 RD=[spot((sd_x,EY-.36,1.60),(sd_x,EY-.12,.7),7,1.1,(1,.88,.72),.03,.8) for sd_x in(.53,1.01,1.49)]
 for k in C.door: C.drop(k,3,.42)
 KID=Pax('boy',(.42,.44,.46)); MOM=Pax('mother',(.20,.085,.09)); WOM=Pax('wom0',(.10,.17,.16)); BK=Pax('man1',(.05,.055,.06)); 
+for n,p in WOM.a.parts.items():   # darker hair, so the two women do not look alike
+    if n[:4]!='eye_' and str(WOM.a.d[n+'/mat']).startswith('hair'):
+        for q in p[0].data.materials[0].node_tree.nodes:
+            if q.type=='MIX': q.inputs[7].default_value=(.10,.085,.08,1)
+            if q.type=='BSDF_PRINCIPLED' and not q.inputs[0].links: q.inputs[0].default_value=(.008,.007,.006,1)
 BUN=[p[0] for n,p in MOM.a.parts.items() if n[:4]!='eye_' and str(MOM.a.d[n+'/mat']).startswith('hair:')]; print('bun',len(BUN))
 # the plug: panels already in C.plug; make it one piece that can fly, plus the frame it leaves
 pl=empty((1.86,HY,1.0)); bpy.context.view_layer.update()
@@ -52,10 +57,11 @@ def e1(t,x,u):   # through the window
     gone(0); masks(0,99); debris(0,99,False); MI.set((0,0,0),(1,1,1),0,(0,0,0)); people(t); moon.data.energy=110; KF.data.energy=9; wy=C.hy-WP; w=hand(t,2)
     KID.sit(t,(1.49,EY,0),lk=(1.05-.35*smooth((t-40.6)/1.3),.0),seed=2,lean=-.14,shift=(.0,-.03,.09)); view(Vector((2.86-.42*smooth(u),wy-.13+.14*u,1.20))+w,(1.50,EY-.06,1.10),38,3.5,1.38-.38*smooth(u))
 def e2(t,x,u):   # window seat, middle, aisle
-    gone(0); masks(0,99); debris(0,99,False); MI.set((0,0,0),(1,1,1),0,(0,0,0)); people(t); KF.data.energy=4.4; v=smooth((t-43.6)/2.1); a=Vector((1.30,EY-.10,1.11)).lerp(Vector((.60,EY-.10,1.16)),v); c_=Vector((1.02,EY-.88,1.47)).lerp(Vector((.24,EY-.98,1.42)),v); KF.location=c_+Vector((-.25,.05,.25)); aim(KF,a); view(c_+hand(t,1.2),a,33,2.8)
+    gone(0); masks(0,99); debris(0,99,False); MI.set((0,0,0),(1,1,1),0,(0,0,0)); people(t); LG[0].data.energy=66*.55; v=smooth((t-43.6)/2.1); KF.data.energy=4.4-1.7*v; a=Vector((1.30,EY-.10,1.11)).lerp(Vector((.60,EY-.10,1.16)),v); c_=Vector((1.02,EY-.88,1.47)).lerp(Vector((.24,EY-.98,1.42)),v); KF.location=c_+Vector((-.25,.05,.25)); aim(KF,a); view(c_+hand(t,1.2),a,33,2.8)
 def e3(t,x,u):   # the wall behind his window
-    x_=max(0,t-49.2)/1.45; s=.0035*x_*x_; gone(0); masks(0,99); debris(0,99,False); MI.set((0,0,0),(1,1,1),0,(0,0,0)); people(t); pl.location+=Vector((.020*x_**2+s*math.sin(71*t),s*math.sin(83*t),0)); FRM.hide_render=False; KF.data.energy=2
-    view(Vector((.62+.30*smooth(u),HY-.02+.05*u,1.30-.05*u))+hand(t,1+3*x_),(1.85,HY-.06,1.03),30+3*u,3.2)
+    x_=max(0,t-49.2)/1.45; s=.0035*x_*x_; gone(0); masks(0,99); debris(0,99,False); MI.set((0,0,0),(1,1,1),0,(0,0,0)); people(t); pl.location+=Vector((.020*x_**2+s*math.sin(71*t),s*math.sin(83*t),0)); FRM.hide_render=False; KF.data.energy=4.5; KF.location=(.50,EY-.75,1.75); aim(KF,(1.5,EY+.1,1.1))
+    KID.sit(t,(1.49,EY,0),lk=(.35-.9*smooth((t-49.75)/.45),.0),seed=2,lean=-.14,shift=(-.02,-.02,.07),mor={'worry':.9*smooth((t-49.6)/.5)},shake=.5*x_)
+    LG[0].data.energy=66*.55*(1-.55*(x_>0)*(math.sin(47*t)>.55)); k=smooth((t-48.5)/.8); w=hand(t,1.2+7*x_); view(Vector((.74+.20*smooth(u),EY-.70+.08*u,1.42-.03*u))+w,Vector((1.52,EY+.02,1.13)).lerp(Vector((1.72,HY-.14,.92)),smooth(u)*.62),31+6*smooth(u),2.6,.98+.42*k)
 def e4(t,x,u):   # from outside
     gone(t); k=max(0,t-TB); masks(t,TB+.10,.9); people(t,1,.8 if k>0 else 0); debris(t,TB+.02,k>0); moon.data.energy=170; KF.data.energy=4; MI.set((2.9,HY+1.6+1.2*min(k,1),1.0),(3.0,5.2,2.2),2.6*math.exp(-1.5*k)*(k>0)+.28*(k>0),(0,-24*t,0)); h=.05*math.exp(-2.5*k)*(k>0)+.004; LG[0].data.energy=66*.55*(1+.5*(k>0)*math.sin(40*t)*math.exp(-3*k)); C.ends[1].hide_render=False
     view(Vector((6.3-1.1*smooth(u),HY-2.3+3.7*smooth(u),1.60))+Vector((h*math.sin(61*t),h*math.sin(53*t),h*math.cos(71*t))),(1.9,HY+.35-.10*u,1.03),32,None)

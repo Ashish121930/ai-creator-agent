@@ -38,13 +38,15 @@ def others(t,pull=False,skip=()):
             if u<.98 and v<=0: 
                 continue
             o=np.array([0,b*PIT,0]); a_=h0+[0,0,-d]; P0=a_*(1-v)+f_*v; q0=Euler((-.12,.1,.3)).to_quaternion(); m.show(True); m.at(P0+o,q0.slerp(qf,v),slack=.4*(1-v),t=t,bagsw=(-1.62*v,0))
+HAMP=1.
 def hangall(t,t0,amp=1.):
     for (sd,rw_),ms in C.masks.items():
         q=random.Random(rw_*3+sd); d=t0+q.uniform(-.12,.12) if (sd,rw_)!=(1,HR_) else t0; C.opendoor((sd,rw_),1.75*smooth((t-d+.28)/.22)+.12*math.sin(9*(t-d))*math.exp(-3*max(0,t-d))*(t>d))
-        for i,m in enumerate(ms): m.hang(t,d+q.uniform(0,.10),amp)
+        for i,m in enumerate(ms): m.hang(t,d+q.uniform(0,.10),amp*(HAMP if (sd,rw_)==(1,HR_) else 1))
 def a1(t,x,u):   # the hatch over your own seat drops the masks in front of you
     C.seat[1,HR_].hide_render=True; C.seat[1,HR_+1].hide_render=True; [setattr(o,'hide_render',True) for o in KH]
-    pax(True); showc(True); others(t,skip=(P3,)); P3.a.show(False); hangall(t,1.30); m=C.masks[1,HR_][1]
+    global HAMP; HAMP=.42
+    pax(True); showc(True); others(t,skip=(P3,)); P3.a.show(False); hangall(t,1.30); m=C.masks[1,HR_][1]; [q.show(False) for q in C.masks[1,HR_+1]]
     s=.02*math.exp(-3*max(0,t-1.45))*(t>1.45); view(Vector((PX+.03,EY+.50-.08*u,1.20))+hand(t,1.6)+Vector((s*math.sin(60*t),0,s*math.cos(47*t))),(PX+.01,EY-.25,key(t,(0,1.50),(1.10,1.50),(1.75,1.20))),key(t,(0,24),(1.2,24),(2.5,35)),2.6,.68)
     inn.data.energy=.25*(t>1.05); KL.data.energy=9
 def a2(t,x,u):   # someone just sits and waits
@@ -55,7 +57,9 @@ def a3(t,x,u):   # up into the dark hatch
     restore()
     pax(True); showc(True); others(t,skip=(P1,)); P1.a.show(False); P3.a.show(False); hangall(t,1.30,.9); C.opendoor((1,HR_),1.85); inn.data.energy=.35*smooth(u*1.4)
     view(Vector((PX-.05+.03*u,EY+.12-.15*u,1.12+.36*smooth(u)))+hand(t),(PX,EY-.17+.012*u,1.80),24+4*u,2.8,.55-.25*u)
-def restore(): C.seat[1,HR_].hide_render=False; C.seat[1,HR_+1].hide_render=False
+def restore():
+    global HAMP; HAMP=1.
+    C.seat[1,HR_].hide_render=False; C.seat[1,HR_+1].hide_render=False
 def b5(t,x,u):   # your hand, your pull
     restore()
     pax(True); showc(True); others(t,skip=(P1,P3)); P3.a.show(False); hangall(t,1.30,.35); m=C.masks[1,HR_][1]; m.all and None; p0=np.array([PX+.005,EY-.17,1.235]); d=.155*smooth((t-20.36)/.16)*(1-.25*smooth((t-20.6)/.4)); g=smooth((t-19.35)/.75); p=p0-[0,-.02*d*6,d]
@@ -63,7 +67,7 @@ def b5(t,x,u):   # your hand, your pull
     view(Vector((PX-.50,EY-.66,1.40-.03*u))+hand(t),(PX+.0,EY-.10,1.24-.05*smooth((t-20.36)/.2)),36,2.6,.74)
 def c1(t,x,u):   # a whole planeload pulls
     restore()
-    pax(True); showc(True); hangall(t,20.6,.6); others(t,pull=True); KL.data.energy=0; w=hand(t,2.4); view(Vector((-.05,-.35+.85*smooth(u*.95),1.62))+w,(.10,4.6,1.02),25+2*u,5.6,2.9)
+    pax(True); showc(True); hangall(t,20.6,.6); others(t,pull=True); KL.data.energy=0; w=hand(t,2.4); view(Vector((-.05,.42+.75*smooth(u*.95),1.60))+w,(.10,4.6,1.02),25+2*u,5.6,2.9)
 def c2(t,x,u):   # later, empty and dark, one flashlight
     pax(False); showc(False); hangall(t,1.3,.0)
     for k in C.door: C.opendoor(k,1.75)
