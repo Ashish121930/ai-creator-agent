@@ -36,6 +36,12 @@ if ISN: exec(open(HERE_+'/extra.py').read())
 exec(open(HERE_+'/set_'+SET+'.py').read())
 r=S.render; r.engine='CYCLES'; c=S.cycles; c.device='CPU'; c.samples=A.spp; c.use_adaptive_sampling=True; c.adaptive_threshold=.02; c.use_denoising=True; c.denoiser='OPENIMAGEDENOISE'; c.transparent_max_bounces=20; c.max_bounces=5; c.diffuse_bounces=3; c.glossy_bounces=2; c.transmission_bounces=2; c.volume_bounces=0; c.sample_clamp_indirect=2; c.sample_clamp_direct=8; c.caustics_reflective=False; c.use_light_tree=True; r.use_persistent_data=os.environ.get('PD','1')=='1'
 r.resolution_x=A.w; r.resolution_y=round(A.w*804/1920/2)*2; r.image_settings.file_format='PNG'; r.image_settings.color_mode='RGB'; S.view_settings.view_transform='AgX'; S.view_settings.look='AgX - Medium High Contrast'; S.view_settings.exposure=EXPO
+if os.environ.get('GPU'):   # NVIDIA GPU: OPTIX (fast ray tracing); ENG=EEVEE for the real-time engine
+    P_=bpy.context.preferences.addons['cycles'].preferences; P_.compute_device_type=os.environ['GPU']; P_.get_devices()
+    for d_ in P_.devices: d_.use=d_.type==os.environ['GPU']
+    c.device='GPU'; c.denoising_use_gpu=True; print('devices',[(d_.name,d_.type,d_.use) for d_ in P_.devices],flush=True)
+if os.environ.get('ENG')=='EEVEE':
+    r.engine=[e for e in ('BLENDER_EEVEE','BLENDER_EEVEE_NEXT') if e in [i.identifier for i in r.bl_rna.properties['engine'].enum_items]][0]; S.eevee.taa_render_samples=A.spp; S.eevee.use_raytracing=True; S.eevee.use_shadows=True
 os.makedirs(A.out,exist_ok=True); print('built',round(time.time()-T00),flush=True)
 for sh,fl in JOBS:
     _,t0,t1=SH[sh]; f0,f1=round(t0*24),round(t1*24); fr=[]
