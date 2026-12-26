@@ -9,92 +9,80 @@ Finish with the three changes that would raise the score most.
 === SCRIPT ===
 There's no oxygen in the oxygen mask above your airplane seat.
 
-Not yet.
+Not until you make some.
 
-On a lot of jets, there's no tank up there, either. Just a metal can, hiding in the ceiling, about the size of two soda cans. When it goes off, it can get as hot as a kitchen oven. And the person who sets it off is you.
+On a lot of jets, there isn't even a tank up there. There's a metal can hiding in the ceiling, about the size of two soda cans, and when it goes off, the outside can hit five hundred degrees. The person who sets it off is you.
 
-On January fifth, 2024, a whole planeload of people set theirs off at once. And when investigators looked up inside that ceiling, sixty of the sixty-two cans were out of place.
+On January fifth, 2024, a whole planeload of people set theirs off at once. And when investigators opened that ceiling, they found something wrong with almost every can.
 
-It's a Friday night, out of Portland, Oregon. Alaska Airlines, 1282. In row twenty-five, there's a fifteen-year-old kid in the window seat. His mom's next to him. On the aisle, there's a woman they've never met.
+It's a Friday night, out of Portland, Oregon. Alaska Airlines, 1282. In row twenty-five, there's a fifteen-year-old kid in the window seat, with his mom right next to him. On the aisle, there's a woman they've never met.
 
-Six minutes after takeoff, the wall behind his window is gone.
+Six minutes after takeoff, the wall behind his window blows out.
 
-A piece of the plane the size of a door, just gone. It takes the headrest off his seat. It takes his phone. It takes the shirt off his back. His whole seat twists toward the hole. And his mom grabs him, and pulls.
+It's a hole the size of a door. It rips the headrest off his seat, and the phone out of his hands, and the shirt right off his back. His whole seat twists toward the dark. And his mom grabs him around the body, and pulls.
 
-The masks drop. And the woman on the aisle does something that sounds selfish. She does her own first.
+The masks drop. And the woman on the aisle does something that sounds selfish. She puts on her own first.
 
 Then she reaches across, and puts one on a stranger's son. Then she turns his mother's head, and gets one on her.
 
-She had it exactly right. And here's why. They were at about sixteen thousand feet, which bought them some time. But up where jets cruise, around thirty-five thousand, you'd have thirty seconds. Maybe a minute. That's not how long you'd live. That's how long you could still think. After that, the mask could be hanging in front of your face, and you wouldn't know what to do with it.
+She had it exactly right. They were only at about sixteen thousand feet, so they had some time. But up where jets cruise, at thirty-five thousand, you'd have maybe thirty seconds to a minute. And that's not how long you'd live, it's how long you could still think. After that, the mask could be hanging right in front of your face, and you wouldn't know what to do with it.
 
-You might not even mind. When they test people in a chamber, some of them feel great. They're smiling, while their brain is shutting down.
+You might not even mind. When they test people in a chamber, some of them feel great. They'll sit there smiling while their brain shuts down. So if you help your kid first, there might be nobody left to help either one of you.
 
-So if you help your kid first, half a minute later, there might be nobody left to help either one of you.
+That's three masks on, in one row. And right above their heads, one can just woke up.
 
-Okay. So what did she just turn on?
+Here's what's inside it.
 
-Let's cut it open.
+There's a pin, and a cord that runs from the pin down to your mask. That's why they tell you to pull, because if you let it hang there, nothing comes out. When you do pull, the pin slides out, a spring lets go, and a tiny hammer hits a cap, like an old cap gun. That's the spark.
 
-Behind that little door over your head, there's the can. There's a pin in it, and a cord runs from that pin down to your mask. That's why they say to pull. If you just let it hang there, nothing comes out.
+And what it lights is a block of salt. It's not the kind on your fries. In this one, there's oxygen trapped in the salt itself, and when it gets hot enough, it lets the oxygen go. When it's all done, you know what's left in the can? The kind on your fries.
 
-So, pull. The pin slides out. A spring lets go. A tiny hammer hits a cap, like an old cap gun. And that wakes up what's inside.
+Engineers call it an oxygen candle. One pull usually lights it for your whole row, and after that, nobody can blow it out. It can't slow down, either. It pours out oxygen whether you're breathing in or not, and that's what the bag is for. It catches what you'd miss, and saves it for your next breath. So if the bag looks flat, that doesn't mean it's broken. Keep it on, and keep breathing.
 
-It's a block of salt. Not the kind on your fries. In this one, there's oxygen trapped in the salt itself. Get it hot enough, and it lets the oxygen go. And you know what's left when it's done? The kind on your fries.
+Now, that candle has a clock on it. On a lot of planes, it burns for about twelve minutes.
 
-Engineers call it an oxygen candle. One pull usually lights it for your whole row. And once it's lit, nobody can blow it out. Even the pilot can't.
+Twelve minutes, when you could be an hour from an airport. But it was never supposed to get you home. The pilots have their own oxygen, and their job is to get everybody down, fast, to where the air's thick enough to breathe. The candle just covers you on the way.
 
-And that's what the bag is for. You know, the one that may not inflate? A candle can't tell when you're breathing. It just keeps pouring. So the bag catches what comes out while you exhale, and saves it for your next breath. A flat bag doesn't mean it's broken. Keep it on, and keep breathing.
+If nobody's awake to fly it down, twelve minutes is all you get. In 2005, a jet left Cyprus with a pressure problem the pilots didn't catch, and they passed out. It flew itself for more than two hours. Nobody survived.
 
-Back in row twenty-five, the wind finally dies down. And his mom's thinking, what if the next panel goes? So they unbuckle him, and they get him out of there.
+So on 1282, the clock's running. In the cockpit, it's so loud that the pilots are yelling, and using their hands to talk. But their masks are on, and they're turning around.
 
-But it's too loud to hear anybody. And the word doesn't get around.
+Back in row twenty-five, the wind finally dies down. And his mom's thinking, what if the next panel goes? So they unbuckle her son, and they get him out of there.
 
-So when the crew looks at that hole, they see five empty seats. And one flight attendant remembers a mother on the floor, shaking, telling her, I think my son blew out.
+But it's too loud for anybody to hear, and the word never gets around.
 
-They think they've lost people. And the candles are already burning down.
+So when the crew looks at that hole, what they see is five empty seats. And one of the flight attendants remembers a mother on the floor, shaking, telling her, I think my son blew out.
 
-On a lot of planes, you get about twelve minutes.
+They're sure they've lost people. And there's nothing they can do about it but land.
 
-Twelve minutes, when you could be an hour from an airport. But the candle was never supposed to get you home. The pilots have their own oxygen, and their job is to get the plane down, fast, to where everybody can breathe. The candle just has to cover you on the way.
+Fourteen minutes after the wall came off, they're on the ground. And now somebody has to go and count.
 
-And that only works if somebody's flying.
+Two of those five seats had been empty the whole time. The people who booked them got to the airport too late.
 
-In 2005, a Helios Airways jet left Cyprus, and the cabin never pressurized. The pilots misread the alarm, and they passed out. In the back, the candles burned down to nothing, and the plane just kept going, for more than two hours. By the time a flight attendant got into the cockpit, it was too late. A hundred and twenty-one people died.
+The other three had moved. And the kid was sitting a few rows up, on the far side of the plane, with no shirt, and his mask on.
 
-On 1282, the pilots had their masks on right away. It was so loud, they had to yell, and use their hands to talk. But they turned that plane around.
+A hundred and seventy-seven people got on that plane. A hundred and seventy-seven got off.
 
-Fourteen minutes after the wall came off, they're on the ground. And now somebody has to go count.
+Then the investigators opened the ceiling.
 
-Two of those five seats were never filled. The passengers who booked them got to the airport too late.
-
-The other three had moved. And the kid? He was a few rows up, on the far side of the plane. No shirt. Mask on.
-
-A hundred and seventy-seven people got on. A hundred and seventy-seven got off.
-
-And then somebody looked up.
-
-Now, investigators know these cans. Strapped in the ceiling, one of them can save your whole row. Loose in the wrong place, it can take down a plane.
-
-It's happened. In 1996, workers pulled a bunch of old ones out of some jets. They were expired, but a lot of them had never been lit. Each one needed a little plastic cap, so the hammer couldn't fire. Nobody put the caps on. They went into cardboard boxes. Somebody wrote the word "empty." And the boxes went under the floor of a passenger plane. ValuJet, flight 592.
+They take these cans seriously, and there's a reason. In 1996, workers pulled a bunch of old ones out of some jets. They were expired, but a lot of them had never been lit. Each one was supposed to get a little plastic cap, so the hammer couldn't fire, and nobody put the caps on. They got packed in cardboard boxes. Somebody wrote the word "empty" on the paperwork. And the boxes went under the floor of a passenger plane. ValuJet, flight 592.
 
 Around takeoff, at least one of them went off in the dark.
 
-Think about what that is. It's hot enough to start a fire. And it's making oxygen to feed it. That cargo hold was built to smother a fire, by letting it run out of air. This fire brought its own.
+Think about what that means. It's hot enough to start a fire, and it's making oxygen to feed it. That cargo hold was built to smother a fire, by letting it run out of air. This fire brought its own.
 
 A hundred and ten people died. It's why a cargo hold like that has to have smoke detectors now, and a way to put a fire out.
 
-So now it's 2024, and they're looking up at sixty-two of these cans. Every one of them is supposed to be strapped in tight.
+So that's what's on their minds in Portland, when they look up at sixty-two of these cans. Every one of them should be sitting right where the factory put it.
 
-Two of them were.
+Sixty of them had moved.
 
-The other sixty had slid. It was the glue. The straps had pads on them, and the pads had let go. And if a can slides far enough, you can pull that mask as hard as you want, and get nothing.
+The straps that held them had pads, and the glue on the pads had let go. The cans were sliding around over people's heads, and nobody knew, because nobody ever sees them. On this flight, they still worked, all of them. But if one slides far enough, you could pull that mask as hard as you want, and it might never light.
 
-On 1282, they all still fired. Every single one. But it wasn't just that plane. That summer, the FAA told airlines to go look over the seats of more than twenty-six hundred more.
+And it wasn't just one plane. That summer, the FAA ordered checks on more than twenty-six hundred of them.
 
-So the next time you sit down, look up. There's a little seam in the plastic, right over your head. If that door ever opens, pull hard. Cover your nose, too. Do yours first.
+So next time you sit down, look up. There's a little seam in the plastic, right over your head. If that door ever opens, do your own first, cover your nose, too, and pull like you mean it.
 
-Because that mask is empty.
+Because that mask is empty. It's waiting for you to light the candle.
 
-It's waiting for you to light the candle.
-
-There's one more box on that plane, built to survive almost anything. We're cutting that one open next. Subscribe, so you don't miss it. And tell me in the comments what to open after that.
+Next, we're cutting open the black box, which, by the way, isn't black. Subscribe so you don't miss it, and tell me in the comments what we should open after that.
