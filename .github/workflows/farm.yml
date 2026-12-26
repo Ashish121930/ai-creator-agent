@@ -29,7 +29,7 @@ jobs:
       - uses: actions/setup-python@v5
         with: {python-version: '3.13'}
       - run: pip install -q bpy==5.3.1 numpy scipy opencv-python-headless && sudo apt-get update -qq && sudo apt-get install -y -qq libegl1 libgl1 libxi6 libxxf86vm1 libxfixes3 libxrender1 libxkbcommon0 libsm6 >/dev/null
-      - env: {PROJ: '${{ inputs.proj }}', J: '${{ matrix.t.jobs }}', SPP: '${{ inputs.spp }}', W: '${{ inputs.w }}'}
+      - env: {PROJ: '${{ inputs.proj }}', J: '${{ matrix.t.jobs }}', SPP: '${{ inputs.spp }}', W: '${{ inputs.w }}', PD: '0'}
         run: |
           cd "blender/$PROJ"
           IFS=/ read -ra G <<< "$J"
