@@ -4,6 +4,7 @@ for sd in(1,-1): LG.append(area((sd*1.05,2,.95),(sd,2,3),.8,3,(1,.88,.76),5))
 RD=[spot((sd_x,EY-.36,1.60),(sd_x,EY-.12,.7),7,1.1,(1,.88,.72),.03,.8) for sd_x in(.53,1.01,1.49)]
 for k in C.door: C.drop(k,3,.42)
 KID=Pax('boy',(.42,.44,.46)); MOM=Pax('mother',(.20,.085,.09)); WOM=Pax('wom0',(.10,.17,.16)); BK=Pax('man1',(.05,.055,.06)); 
+BUN=[p[0] for n,p in MOM.a.parts.items() if n[:4]!='eye_' and str(MOM.a.d[n+'/mat']).startswith('hair:')]; print('bun',len(BUN))
 # the plug: panels already in C.plug; make it one piece that can fly, plus the frame it leaves
 pl=empty((1.86,HY,1.0)); bpy.context.view_layer.update()
 for o in C.plug: o.parent=pl; o.location=Vector(o.location)-Vector((1.86,HY,1.0))
@@ -46,6 +47,7 @@ def masks(t,t0,wind=0.):
 def people(t,mode=0,wind=0.):
     KID.sit(t,(1.49,EY,0),lk=(.55 if mode==0 else .15,.02),seed=2,lean=-.14,shake=wind,mor={'worry':.8*wind},shift=(-.03,-.02,.07)); MOM.sit(t,(1.01,EY,0),lk=(.30 if mode==0 else .75,.05),seed=5,lean=-.14,shake=wind,mor={'worry':.8*wind},L=None if mode==0 else (1.40,EY-.24,.92),R=None if mode==0 else (1.28,EY-.27,1.05)); WOM.sit(t,(.53,EY,0),lk=(-.05 if mode==0 else .5,.10),seed=8,lean=-.14,shake=wind,mor={'worry':.6*wind})
     BK.sit(t,(.53,EY+PIT,0),seed=9,lk=(0,.1),shake=wind)
+    HD.hide_render=False; HD.location=(1.49,EY+.345,1.095); HD.rotation_euler=(-.20,0,0); SHT.hide_render=True; BK.a.show(mode==0); BUN and [setattr(o,'hide_render',True) for o in BUN]
 def e1(t,x,u):   # through the window
     gone(0); masks(0,99); debris(0,99,False); MI.set((0,0,0),(1,1,1),0,(0,0,0)); people(t); moon.data.energy=110; KF.data.energy=9; wy=C.hy-WP; w=hand(t,2)
     KID.sit(t,(1.49,EY,0),lk=(1.05-.35*smooth((t-40.6)/1.3),.0),seed=2,lean=-.14,shift=(.0,-.03,.09)); view(Vector((2.86-.42*smooth(u),wy-.13+.14*u,1.20))+w,(1.50,EY-.06,1.10),38,3.5,1.38-.38*smooth(u))
