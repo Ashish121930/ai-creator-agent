@@ -49,6 +49,12 @@ def go(A):
         j=missing(A.proj,A.out,only,A.head)
         if not j: print('all frames ready'); return
         P=plan(A.proj,j,A.machines); print(f'round {att+1}: {sum(len(f) for _,f in parse(j))} frames, {len(P)} machines, about {max(p["est"] for p in P)} min of rendering',flush=True)
+        h=max(p['est'] for p in P)/60
+        if h>A.max_hours:
+            C=costs(A.proj); fr={s:len(f) for s,f in parse(j)}; n=sum(fr.values()); lim=A.max_hours*3600*A.machines/n
+            print(f'STOPPED: about {h:.1f} h, limit {A.max_hours} h. Average must be {lim:.0f} s per frame. Scenes to make lighter first:')
+            for s in sorted(fr,key=lambda s:-C.get(s,120)*fr[s])[:12]: print(f'  {s}: {C.get(s,120):.0f} s x {fr[s]} frames = {C.get(s,120)*fr[s]/3600/A.machines:.1f} h')
+            return
         t0=time.time(); W=f'repos/{R}/actions/workflows/farm.yml'; old=api(W+'/runs?per_page=1','-q','.workflow_runs[0].id // 0').strip()
         api('-X','POST',W+'/dispatches','-f','ref=main','-f',f'inputs[proj]={A.proj}','-f',f'inputs[jobs]={j}','-f',f'inputs[machines]={A.machines}','-f',f'inputs[spp]={A.spp}','-f',f'inputs[w]={A.w}')
         while (i:=api(W+'/runs?per_page=1','-q','.workflow_runs[0].id // 0').strip())==old: time.sleep(4)
@@ -65,4 +71,4 @@ def go(A):
     print('still missing:',missing(A.proj,A.out,only,A.head)[:500])
 if __name__=='__main__':
     if sys.argv[1]=='plan': print(json.dumps(plan(sys.argv[2],sys.argv[3],int(sys.argv[4])))); sys.exit()
-    p=argparse.ArgumentParser(); p.add_argument('cmd'); p.add_argument('proj'); p.add_argument('out'); p.add_argument('--shots'); p.add_argument('--head',type=int,default=0); p.add_argument('--machines',type=int,default=20); p.add_argument('--spp',type=int,default=28); p.add_argument('--w',type=int,default=1920); go(p.parse_args())
+    p=argparse.ArgumentParser(); p.add_argument('cmd'); p.add_argument('proj'); p.add_argument('out'); p.add_argument('--shots'); p.add_argument('--head',type=int,default=0); p.add_argument('--machines',type=int,default=20); p.add_argument('--max-hours',type=float,default=5); p.add_argument('--spp',type=int,default=28); p.add_argument('--w',type=int,default=1920); go(p.parse_args())
