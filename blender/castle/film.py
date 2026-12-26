@@ -47,7 +47,8 @@ for sh,fl in JOBS:
     _,t0,t1=SH[sh]; f0,f1=round(t0*24),round(t1*24); fr=[]
     for p in fl.split(','):
         if '%' in p: a,b=p.split('%'); fr+=[f for f in range(f1-f0) if (f+f0)%int(b)==int(a)]
+        elif '-' in p: a,b=p.split('-'); fr+=range(int(a),min(int(b),f1-f0-1)+1)
         else: fr.append(int(float(p)*(f1-f0-1)) if '.' in p else int(p))
     if ISN and 'RESET' in globals(): RESET()
     for f in fr:
-        T0=time.time(); t=f/24; SET in('river','keep','keep2') and ANIM[sh](t,f0+f); ANIM[sh](t,f0+f); r.filepath=os.path.abspath(f'{A.out}/'+(f'{f0+f:05d}.png' if '%' in fl else f'{sh}_{f:03d}.png')); bpy.ops.render.render(write_still=True); print('frame',sh,f,round(time.time()-T0,1),'s',flush=True)
+        T0=time.time(); t=f/24; SET in('river','keep','keep2') and ANIM[sh](t,f0+f); ANIM[sh](t,f0+f); r.filepath=os.path.abspath(f'{A.out}/'+(f'{f0+f:05d}.png' if '%' in fl or '-' in fl else f'{sh}_{f:03d}.png')); bpy.ops.render.render(write_still=True); print('frame',sh,f,round(time.time()-T0,1),'s',flush=True)
