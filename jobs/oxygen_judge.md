@@ -5,6 +5,7 @@ One script for a realistic-3D documentary of about 7 to 8 minutes for American v
 Give a table: Topic curiosity | Hook | After the hook | Middle | Ending | Call to action | Clarity for a 14-year-old | Natural spoken American English | Open loops | Accuracy | OVERALL, each scored with one decimal.
 Then list every line that lowers the score: quote it, say what is wrong, and give a rewritten line that is better, spoken, short and factually honest. Name any boring stretch, confusing jump, cliche or AI-sounding phrase.
 Finish with the three changes that would raise the score most.
+After ValuJet 592 the FAA required fire detection and suppression in that class of cargo hold on passenger jets.
 
 === SCRIPT ===
 There's no oxygen in the oxygen mask above your airplane seat.
@@ -27,21 +28,21 @@ Then she reaches across, and puts one on a stranger's son. Then she turns his mo
 
 She had it exactly right. At sixteen thousand feet, they had a little time. But up where jets cruise, you'd have maybe thirty seconds to a minute. That's not how long you'd live. It's how long you could still think. And you might not even mind, because when they test people in a chamber, some of them feel great. They sit there smiling while their brain shuts down. So if you help your kid first, there might be nobody left to help either one of you.
 
-Now look up, right above those three. Somebody's pull just woke up the can.
+And right above those three, one hard pull has just set off the can.
 
-There's a pin in it, on a cord that runs down to the mask. That's why they tell you to pull. If you let it hang there, nothing comes out. Pull, and the pin slides free, a spring lets go, and a tiny hammer hits a cap, like an old cap gun.
+There's a pin in it, on a cord that runs down to the mask. If you let the mask hang there, nothing comes out. Pull, and the pin slides free, a spring lets go, and a tiny hammer hits a cap, like an old cap gun.
 
 That spark lights a block of salt. It's a special kind, with oxygen trapped inside the salt itself, and when it gets hot enough, it lets the oxygen go. When it's all done, what's left in the can is mostly the kind you put on your fries.
 
 Engineers call it an oxygen candle. And once it's lit, nobody can blow it out.
 
-So that's what the three of them are breathing, with a hole in the wall behind them. The bags on their masks might look flat, and that's okay. The bag just catches what you'd miss between breaths. Flat doesn't mean broken.
+So that's what the three of them are breathing, with a hole in the wall behind them. If the bags on their masks look flat, that's okay. The bag just catches what you'd miss between breaths.
 
 But a candle burns down. On a lot of planes, you get about twelve minutes.
 
-Twelve minutes, when you could be an hour from an airport. That sounds crazy, until you see what it's for. It isn't there to get you home. It's there to cover you while the pilots get the plane down to where the air's thick enough to breathe.
+You could be an hour from an airport. But the candle isn't there to get you home. It's there to cover you while the pilots get the plane down to where the air's thick enough to breathe.
 
-So now it's a race. In the cockpit, it's so loud that the pilots are yelling, and using their hands to talk. But their own masks are on, and they're turning around, and they're going down.
+And they're already on it. In the cockpit, it's so loud that the pilots are yelling, and using their hands to talk. But their own masks are on, and they're turning around, and they're headed down.
 
 It takes them about five and a half minutes. The warning light goes out. Everybody on that plane can breathe again.
 
@@ -69,7 +70,9 @@ Sixty of them had moved.
 
 The straps that held them had pads, and the glue on the pads had let go. They all still worked that night, every one. But if a can slides far enough, you could pull that mask as hard as you want, and it might never light.
 
-And you do not want one of these where it doesn't belong. We found that out the hard way.
+That summer, the FAA ordered checks on more than twenty-six hundred planes.
+
+Because a can that won't light is a problem. And a can that lights in the wrong place is a whole lot worse.
 
 In 1996, workers pulled a bunch of old ones out of some jets. They were expired, but a lot of them had never been lit. Each one was supposed to get a little plastic cap, so the hammer couldn't fire, and nobody put the caps on. They got packed in cardboard boxes. Somebody wrote the word "empty" on the paperwork. And the boxes went under the floor of a passenger plane.
 
@@ -77,12 +80,10 @@ Around takeoff, at least one of them went off in the dark.
 
 It's hot enough to start a fire, and it's making oxygen to feed it. That cargo hold was built to smother a fire, by letting it run out of air. This fire brought its own.
 
-That was ValuJet, flight 592. A hundred and ten people died.
+That was ValuJet, flight 592. A hundred and ten people died. It's why a cargo hold like that has to have smoke detectors now, and a way to put a fire out.
 
-So nobody shrugged off a loose can. The summer after that night in Portland, the FAA ordered checks on more than twenty-six hundred planes.
+So the next time you sit down on a plane, look up. There's a little seam in the plastic, right over your head. If that door ever opens, pull hard, get it over your nose and your mouth, and do your own first.
 
-Which means one of them might be the next one you get on. So when you sit down, look up. There's a little seam in the plastic, right over your head. If that door ever opens, pull hard, get it over your nose and your mouth, and do your own first.
+Because on a lot of planes, the oxygen isn't up there waiting for you. You have to make it.
 
-Because there's no oxygen in that mask. There's just a candle, and it's waiting for you.
-
-There's a lot more hiding on that plane. So what do you want me to cut open next? The black box, the engine, or the toilet? Subscribe, tell me in the comments, and the one with the most votes gets opened.
+Next, I'm cutting open either the black box, or the airplane toilet. You pick. Tell me which one in the comments, and subscribe, so you see who wins.
