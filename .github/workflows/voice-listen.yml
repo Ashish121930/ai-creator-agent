@@ -1,0 +1,17 @@
+name: Voice Listen (Gemini hears narration faults)
+on: { workflow_dispatch: { inputs: { folder: { default: "voicecheck" } } } }
+permissions: { contents: read }
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with: { persist-credentials: false }
+      - uses: actions/checkout@v4
+        with: { repository: Ashish121930/lex-assets, token: "${{ secrets.LEX_ASSETS_TOKEN }}", path: _a, persist-credentials: false, sparse-checkout: "${{ inputs.folder }}" }
+      - run: pip install -q requests
+      - env: { GEMINI_API_KEY: "${{ secrets.GEMINI_API_KEY }}", GEMINI_MODEL: "${{ vars.GEMINI_MODEL }}", D: "${{ inputs.folder }}" }
+        run: python3 -m lex_tools.voice_listen out/report.md _a/"$D"/*.mp3
+      - uses: actions/upload-artifact@v4
+        with: { name: listen, path: out/, retention-days: 3 }
