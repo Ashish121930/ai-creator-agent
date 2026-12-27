@@ -84,7 +84,7 @@ def lite(am=1.,rd=1.): setem(MT['leda'],1.0*am); setem(MT['ledr'],1.5*rd)
 SHK=lambda t,s:Vector((s*math.sin(57*t),s*math.sin(49*t+1),s*math.sin(66*t+2)))
 def l1(t,x,u): lite(); out(.05*math.sin(t)); crew(t,lkc=(-.15,.1),lkf=(.2,.15),yk=.05*math.sin(2*t)); view(Vector((.0,1.62-.22*u,1.50))+SHK(t,.004),(0,-.5,1.12),23,None)
 def l2(t,x,u):
-    lite(); out(0); s=np.array([.13,-.06,1.27]); w=x*2*pi*.9; y=smooth(x/.5)*(1-smooth((x-3.4)/.6)); R_=np.array([.40,-.05,.86])*(1-y)+(s+np.array([.02*math.sin(w),-.05*max(0,math.sin(w)),-.10*max(0,math.sin(w))+.03]))*y; crew(t,lkc=(-.62*y-.05,.05),lkf=(.62*y,.02),R=R_,mor={'squint':.8,'worry':.5}); view(Vector((.02+.05*u,-1.02,1.40))+SHK(t,.004),(0,.35,1.17),27,4,1.45)
+    lite(); out(0); s=np.array([.13,-.06,1.27]); w=x*2*pi*.9; y=smooth(x/.5)*(1-smooth((x-3.4)/.6)); R_=np.array([.40,-.05,.86])*(1-y)+(s+np.array([.02*math.sin(w),-.05*max(0,math.sin(w)),-.10*max(0,math.sin(w))+.03]))*y; crew(t,lkc=(-.62*y-.05,.05),lkf=(.62*y,.02),R=R_,mor={'squint':.8,'worry':.5}); view(Vector((.17+.03*u,-.98,1.40))+SHK(t,.003),(.02,.35,1.17),27,4,1.45)
 def l3(t,x,u): b=smooth(x/2.6); lite(); out(-.34*b,-.10*smooth((x-1.6)/2.2)); crew(t,lkc=(.10,.12),lkf=(.15,.12),yk=.55*math.sin(pi*min(1,x/2.4))); view(Vector((.24,1.12-.12*u,1.46))+SHK(t,.004),(.12,-.8,1.12),24,None)
 # altimeter
 AX=Vector((0,-6,-60)); q=P_(); M_=Matrix.Translation(AX)@Matrix.Rotation(-pi/2,4,'X'); q.lathe('pan2',[(.115,.02),(.106,.03),(.100,.026),(.098,.0)],64,M_); q.lathe('knob',[(0,.0),(.10,.0)],64,M_); q.rbox('pan',AX+Vector((0,-.012,0)),(.6,.01,.4),.004,2)

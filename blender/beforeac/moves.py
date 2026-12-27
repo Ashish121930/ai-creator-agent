@@ -63,6 +63,10 @@ def stand(a,t,x,y,z,rz,seed=0,arms='down',lk=(0,0),gaze=(0,0),sway=1.,worry=.5,l
         twist(G,Rx(-.07),UP); ch=a.fk(G,root)[a.I['Spine1']]; cen=ch+np.array([0,-.345*k,-.055*k+.004*br*k])
         for s,sg in(('L',1),('R',-1)): a.ik(G,root,s+'A',cen+np.array([sg*.235*k,.030*k,-.132*k]),(sg*.75,.45,-.7)); a.hand(G,s)
         a.bund=(cen,0)
+    elif arms=='box':   # palms flat on both sides of a carton
+        ch=a.fk(G,root)[a.I['Spine1']]; cen=ch+np.array([0,-.36*k,-.10*k+.004*br*k])
+        for s,sg in(('L',1),('R',-1)): a.ik(G,root,s+'A',cen+np.array([sg*.232,.085*k,-.045*k]),(sg*.8,.6,-.7)); f=G[('Left' if sg>0 else 'Right')+'ForeArm']; a.hand(G,s,Rz(-sg*.18)@f)
+        a.bund=(cen,0)
     elif arms=='quilt':
         cen=cradle(a,G,root,0,.004*br*k)
         a.bund=(cen,0)
@@ -71,7 +75,7 @@ def stand(a,t,x,y,z,rz,seed=0,arms='down',lk=(0,0),gaze=(0,0),sway=1.,worry=.5,l
     elif arms=='halt':   # palm raised
         sh=P[a.I['LeftArm']]; a.ik(G,root,'LA',sh+np.array([.06*k,.02*k,-.52*k]),(.6,1,0)); a.hand(G,'L'); u=ease(t/.9); sh=P[a.I['RightArm']]; tg=(sh+np.array([-.07*k,-.05*k,-.51*k]))*(1-u)+(sh+np.array([-.02*k,-.47*k,-.05*k+.01*math.sin(t*2)]))*u; a.ik(G,root,'RA',tg,(-.8,.2,-.7)); f=G['RightForeArm']; a.hand(G,'R',Rx(-1.15*u)@f)
     look(G,*lk); a.zfloor=z; a.apply(G,root,(x,y,z),rz,{'blink':blinkf(t,seed+3),'worry':worry,**mor},gaze)
-    if arms in('bundle','quilt'): a.bund=(Rz(rz)@a.bund[0]+np.array([x,y,z]),rz)
+    if arms in('bundle','quilt','box'): a.bund=(Rz(rz)@a.bund[0]+np.array([x,y,z]),rz)
 def sit(a,t,x,y,z,rz,seat=.46,seed=0,fan=False,lk=(0,0),lean=.10,knee=0,spread=.13):
     k=a.k; r=np.random.default_rng(seed); ph=r.uniform(0,6.28,6); G=a.rest(); br=math.sin(2*math.pi*t/3.4+ph[0]); root=np.array([0,0,seat+.085*k]); G['Hips']=Rx(-.10); G['LHipJoint']=G['RHipJoint']=G['Hips']; G['LowerBack']=Rx(lean*.5); G['Spine']=Rx(lean+.004*br); G['Spine1']=Rx(lean*1.5-.010*br)@Rz(.03*math.sin(t*.6+ph[1]))
     for b in a.bones:

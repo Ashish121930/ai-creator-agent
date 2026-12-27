@@ -147,7 +147,7 @@ _p=P_(); _p.rbox('strapd',(-.13,0,0),(.22,.048,.004),.001,1); BL1=ob(_p.make('be
 def m4(t,x,u):   # the belt comes off
     base(t,.3,-20,'b',(KID,MOM)); [setattr(o,'hide_render',False) for o in BELT]; a=smooth((x-.75)/.35); b=smooth((x-1.15)/.55); z=.665; c_=Vector((1.36,EY-.115,z)); T_=(.42,0,.0)
     BL1.location=c_+Vector((-.05*b,.0,.004*b)); BL1.rotation_euler=(.42,.10*b,0); BR1.location=c_+Vector((.22*b,-.01*b,.03*math.sin(pi*b))); BR1.rotation_euler=(.42,-.25*b,.1*b); BK2.rotation_euler=(0,1.25*a*(1-.6*b),0)
-    g=smooth(x/.6); R_=np.array(c_)+[-.05-.05*b,-.115,.075+.05*(1-g)+.05*b]; pose3(t,1,1,1,ml=(.5,.35),shake=.25,mR=tuple(R_),mL=(1.60,EY-.18,.93)); KF.location=(.95,EY-.95,1.45); aim(KF,c_); KF.data.energy=7; C.seat[1,1].hide_render=True; view(Vector((1.24+.05*u,EY-.70,1.10))+shk(t,.0015),c_+Vector((0,-.01,.01)),46,3.2)
+    g=smooth(x/.6); tp=np.array(c_)+[-.030-.05*b,-.025,.030+.05*(1-g)+.05*b]; R_=tp+[-.082+.032*smooth(x/.6)*(1-b),-.035,.050]; pose3(t,1,1,1,ml=(.5,.35),shake=.25,mR=tuple(R_),mL=(1.30,EY+.20,1.15)); KID.sit(t,(1.36,EY,0),.12,lk=(-.35,.12),seed=2,lean=-.10,roll=.22,shake=.25,mor={'worry':.9},L=(1.74,EY+.30,.70),R=(1.40,EY+.30,.78)); KID.wear(mk(2),t,.12*math.sin(17*t+2)); KF.location=(.95,EY-.95,1.45); aim(KF,c_); KF.data.energy=7; C.seat[1,1].hide_render=True; view(Vector((1.24+.05*u,EY-.70,1.10))+shk(t,.0015),c_+Vector((.015,.0,.022)),58,3.2)
 def _nb(): [setattr(o,'hide_render',True) for o in BELT]
 def m5(t,x,u):   # nobody left in the row
     base(t,1.,-20,'b',(),True); debris(t,205.2); view(Vector((.40-.10*u,EY-1.10-.25*u,1.52))+shk(t,.007),(1.42,EY+.40,1.00),29,4,1.8)

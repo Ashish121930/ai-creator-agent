@@ -25,7 +25,7 @@ def k2(t,x,u):   # the bag stays flat, fills a little between breaths
 def k5(t,x,u): beg(t,-3,.4,'mask'); KL.data.energy=0; w=hand(t,2); view(Vector((-.05,-.25+.45*smooth(u),1.62))+w,(.05,4.2,1.02),24,5.6,2.9)
 def fsit(p,t,y,**k): return p.sit(t,(.02,y,0),seat=.02,legs=((.16,-.56,.08),(-.05,-.60,.08)),**k)
 def m7(t,x,u):   # on the aisle floor
-    beg(t,-3,.2,'mask',only=(MOM,CRW)); P1.a.show(False); KL.data.energy=6; KL.location=(-.1,1.1,2.1); aim(KL,(0,2.3,.7)); a=smooth((x-3.2)/.8); wR=np.array([-.10,2.02,.62]); MOM.sit(t,(.05,2.45,0),.0,seat=.02,legs=((.17,-.55,.09),(-.10,-.60,.09)),lk=(.05,.30-.38*a),lean=-.02+.10,seed=5,shake=2.2,mor={'worry':1.,'open':.45*max(0,math.sin(9*x))*(x>4.8)},L=(.17,2.20,.60),R=np.array([.02,2.17,.62])); hs_=MOM.a.Pw[MOM.a.I['LeftArm']]
+    beg(t,-3,.2,'mask',only=(MOM,CRW)); P1.a.show(False); KL.data.energy=6; KL.location=(-.1,1.1,2.1); aim(KL,(0,2.3,.7)); a=smooth((x-3.2)/.8); wR=np.array([-.10,2.02,.62]); MOM.sit(t,(.05,2.45,0),.0,seat=.02,legs=((.17,-.55,.09),(-.10,-.60,.09)),lk=(.05,.30-.38*a),lean=-.02+.10,seed=5,shake=2.2,mor={'worry':1.,'open':.45*max(0,math.sin(9*x))*(x>4.8)}); hs_=MOM.a.Pw[MOM.a.I['LeftArm']]
     CRW.sit(t,(-.13,1.56,0),pi-.25,seat=.20,legs=((.13,-.30,.09),(-.13,-.12,.09)),lk=(.0,.22),lean=-.34,seed=6,mor={'worry':.8},R=np.array(hs_)+[.02,-.14,.02],L=(-.20,1.86,.62)); view(Vector((.13+.05*u,.35+.45*smooth(u),1.42-.12*u))+hand(t,1.1),(.0,2.28,.80),30+4*u,3.2)
 _wc=clip('07_01')
 def n2(t,x,u):   # somebody walks and counts

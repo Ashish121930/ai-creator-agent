@@ -1,0 +1,23 @@
+name: Film Review
+on:
+  workflow_dispatch:
+    inputs:
+      url: { required: true }
+      dur: { default: "366" }
+permissions: { contents: read }
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+        with: { persist-credentials: false }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install -q requests
+      - env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
+          URL: ${{ inputs.url }}
+          DUR: ${{ inputs.dur }}
+        run: python -u -m lex_tools.film_review --url "$URL" --dur "$DUR"

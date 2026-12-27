@@ -40,7 +40,7 @@ KW=area(fx+Vector((-.25,.15,.45)),fx,.15,2.6,(1,.93,.82)); KW2=area(fx+Vector((.
 def wpt(q): return Vector((fx.x-.060+.0235*q[0]+.004*q[1],fx.y-.0165+.0225*q[1],.0062))
 def grp(): CAP.hide_render=True; BXH.hide_render=True; PEN.hide_render=True; [setattr(T_.o,'hide_render',True) for T_ in WTB]
 def q1(t,x,u):
-    grp(); BXH.hide_render=False; MAN.a.show(True); d_=smooth((x-.2)/1.7); stand(MAN.a,t,-.15,.98-.20*d_,-.98,0,seed=3,lk=(.10*math.sin(.9*x),.40),worry=.2,lean=.05+.12*d_,arms='bundle'); BXH.location=Vector(MAN.a.bund[0])+Vector((0,0,0)); BXH.rotation_euler=(0,0,0); view(Vector((-.95+.35*u,-1.55+.10*u,.72-.05*u))+hand(t),(-.12,.25,.30),28,4,1.6)
+    grp(); BXH.hide_render=False; MAN.a.show(True); d_=smooth((x-.2)/1.7); stand(MAN.a,t,-.15,.98-.20*d_,-.98,0,seed=3,lk=(.10*math.sin(.9*x),.40),worry=.2,lean=.05+.12*d_,arms='box'); BXH.location=Vector(MAN.a.bund[0])+Vector((0,0,0)); BXH.rotation_euler=(0,0,0); view(Vector((-.95+.35*u,-1.55+.10*u,.72-.05*u))+hand(t),(-.12,.25,.30),28,4,1.6)
 def q2(t,x,u): grp(); MAN.a.show(False); view(Vector((-.55+.55*u,-.62,.215))+hand(t,.6),(-.30+.42*u,-.08,.03),40,4,.62)
 def q3(t,x,u):   # one little cap would have done it
     grp(); MAN.a.show(False); CAP.hide_render=False; e=Vector((.42+GL/2+.0305,-.17,GR+.003)); a=smooth((x-.5)/1.5); CAP.location=e+Vector((.10*(1-a)+.012,-.02*(1-a),.10*(1-a)**1.5)); CAP.rotation_euler=(0,-pi/2-.9*(1-a),0); b=smooth((x-3.5)/1.5); view(Vector((.70+.12*b,-.52-.10*b,.17+.10*b))+hand(t,.4),Vector((.565,-.17,.045)).lerp(Vector((.66,-.09,.03)),b),46-8*b,5,.38+.10*b)
