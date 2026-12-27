@@ -43,7 +43,7 @@ sm('wall',(.74,.735,.71),.52,nor='plastic_n',ns=5,nst=.35,grime=.10); sm('ceil',
 sm('psu',(.60,.60,.585),.45,nor='plastic_n',ns=9,nst=.45,grime=.10); sm('psudark',(.05,.05,.052),.6); sm('leather',(.020,.030,.055),.42,nor='leather_n',ns=5.5,nst=.55,grime=.25,gs=1.6); sm('leather2',(.035,.055,.10),.40,nor='leather_n',ns=5.5,nst=.5)
 sm('shell',(.33,.34,.35),.45,nor='plastic_n',ns=9,nst=.4,grime=.12); sm('carpet',(.045,.052,.075),.98,nor='carpet_n',ns=5,nst=1.,grime=.3); sm('alu',(.62,.63,.65),.32,1,nor='brushed_n',ns=3,nst=.35,grime=.25,gs=2); sm('steel',(.72,.72,.73),.20,1,nor='brushed_n',ns=5,nst=.45,grime=.30,gs=5); sm('steel2',(.52,.53,.55),.30,1,grime=.35,gs=9)
 sm('primer',(.20,.245,.125),.55,nor='plastic_n',ns=6,nst=.4,grime=.35,gs=1.2); sm('insul',(.60,.57,.45),.95,nor='weave_n',ns=3,nst=1,grime=.4); sm('blanket',(.66,.67,.70),.35,.6,nor='carpet_n',ns=1.2,nst=.9,grime=.3)
-sm('mask',(.86,.52,.018),.34,sss=.25,nor='plastic_n',ns=30,nst=.12,coat=.2); sm('maskin',(.80,.47,.02),.42,sss=.2); sm('strap',(.80,.80,.77),.8,nor='weave_n',ns=40,nst=.6); sm('tube',(.80,.86,.88),.12,trans=.6,ior=1.15,coat=.3); sm('bag',(.86,.90,.92),.16,alpha=.30,coat=.6,spec=.8); sm('cord',(.80,.78,.70),.8)
+sm('strapd',(.05,.055,.065),.75,nor='weave_n',ns=30,nst=.8); sm('mask',(.86,.52,.018),.34,sss=.25,nor='plastic_n',ns=30,nst=.12,coat=.2); sm('maskin',(.80,.47,.02),.42,sss=.2); sm('strap',(.80,.80,.77),.8,nor='weave_n',ns=40,nst=.6); sm('tube',(.80,.86,.88),.12,trans=.6,ior=1.15,coat=.3); sm('bag',(.86,.90,.92),.16,alpha=.30,coat=.6,spec=.8); sm('cord',(.80,.78,.70),.8)
 sm('label',(1,1,1),.42,img='can_label',uv=True,coat=.15); sm('sodaA',(1,1,1),.28,.55,img='soda_a',coat=.4); sm('sodaB',(1,1,1),.28,.55,img='soda_b',coat=.4); sm('red',(.55,.02,.015),.4); sm('brass',(.75,.52,.20),.28,1,grime=.3,gs=9); sm('pad',(.75,.42,.10),.9); sm('black',(.015,.015,.017),.5); sm('band',(.80,.36,.05),.6)
 sm('skinout',(.80,.81,.82),.30,.0,grime=.10,gs=.35,coat=.35); sm('navy',(.016,.035,.085),.28,coat=.4); sm('wing',(.52,.54,.56),.36,.4,grime=.12,gs=.3); sm('dark',(.012,.013,.015),.5); sm('glass',(.02,.025,.03),.06,spec=.9,alpha=.22); sm('table',(.045,.042,.040),.36,grime=.25,gs=2); sm('paper',(.75,.74,.70),.85); sm('magazine',(.35,.16,.10),.4)
 # ---------- mesh building
@@ -240,9 +240,10 @@ def seat_mesh(tilt=.20,head=True,cush=True):
 def headrest(p,at,T):
     p.cushion('leather2',at(0,-.004,.665),(.40,.10,.215),.045,T,.016)
     for s in(-1,1): p.cushion('leather2',at(s*.175,-.030,.655),(.085,.10,.185),.035,T@Matrix.Rotation(-s*.45,3,'Z'),.006,8)
-def row_mesh(nohead=()):
+def row_mesh(nohead=(),skip=()):
     p=P_(); X=(.53,1.01,1.49)
     for i,x in enumerate(X):
+        if i in skip: continue
         q=seat_mesh(head=i not in nohead)
         o=len(p.v); p.v+=[(v[0]+x,v[1],v[2]) for v in q.v]
         for k in q.ms: k in p.ms or p.ms.append(k)
@@ -297,7 +298,7 @@ em('winfar',(1,.80,.55),1.1)
 class Cabin:
     """rows of seats at y=i*PIT; both sides; hole=(row index) opens the left wall behind that row"""
     def __init__(s,r0,r1,sides=(1,-1),hole=None,outer=False,skiprow=(),liner=True):
-        Y0,Y1=(r0-.9)*PIT,(r1+1.1)*PIT; L=Y1-Y0; yc=(Y0+Y1)/2; s.Y0,s.Y1=Y0,Y1; s.bin={}; s.val={}; s.door={}; s.plug=[]; s.masks={}; s.seat={}
+        Y0,Y1=(r0-.9)*PIT,(r1+1.1)*PIT; L=Y1-Y0; yc=(Y0+Y1)/2; s.Y0,s.Y1=Y0,Y1; s.bin={}; s.val={}; s.door={}; s.plug=[]; s.masks={}; s.seat={}; s.side={}
         sw=side_mesh(); ou=out_mesh() if outer else None; rw=row_mesh(); ps=psu_mesh(liner); dr=door_mesh(); bn=bins_mesh(L); vl=valance_mesh(L)
         ob(P_().rbox('carpet',(0,yc,-.03),(3.06,L,.06),.0,1).make('floor')); ob(ceil_mesh(L),(0,yc,0)); s.ends=[ob(P_().add([(1.79*math.cos(2*pi*k/64),q,1+1.79*math.sin(2*pi*k/64)) for k in range(64)],[tuple(range(64))],'wall',False).rbox('psu',(0,q+(.03 if q<yc else -.03),1.02),(.80,.03,2.02),.02,3).rbox('alu',(.30,q+(.055 if q<yc else -.055),1.02),(.03,.03,.16),.008,2).make('end')) for q in(Y0,Y1)]; s.hy=(hole*PIT+.52) if hole is not None else None
         n=round(L/WP)+1
@@ -308,7 +309,7 @@ class Cabin:
             for k in ks:
                 yy=y+k*WP
                 if yy<Y0-.1 or yy>Y1+.1: continue
-                q=ob(sw,(0,yy,0),sc=f); 
+                q=ob(sw,(0,yy,0),sc=f); s.side[sd,k]=q
                 if outer and sd>0: q2=ob(ou,(0,yy,0))
                 if sd>0 and s.hy is not None and k in(0,1): s.plug.append(q); outer and s.plug.append(q2)
             for r in range(r0,r1+1):
@@ -327,24 +328,33 @@ def plain(col,nm):
     if nm in _pc: return _pc[nm]
     _pc[nm]=sm('cl_'+nm,col,.92,nor='weave_n',ns=(16,16,16),nst=.55,uv=True,sheen=.25,spec=.2); return _pc[nm]
 class Pax:
-    def __init__(s,name,col,nm=None,sub=1):
+    def __init__(s,name,col=None,nm=None,sub=1):
         s.a=a=Actor(name,sub); s.nm=name; a.skirt and setattr(a.skirt,'hide_render',True)
+        if col is None: return
         for n,p in a.parts.items():
             if 'suit' in n or str(p[0].data.materials[0].name).endswith('_suit'):
                 m=p[0].data.materials[0]; nt=m.node_tree; c=plain(col,nm or name); f=f'{HERE_}/../beforeac/hum/tex/{name}_suit_n.jpg'
                 if os.path.exists(f):
                     n_=c.node_tree.nodes; t=n_.new('ShaderNodeTexImage'); t.image=bpy.data.images.load(f,check_existing=True); t.image.colorspace_settings.name='Non-Color'; q=n_.new('ShaderNodeNormalMap'); q.inputs[0].default_value=1.1; c.node_tree.links.new(t.outputs[0],q.inputs[1]); c.node_tree.links.new(q.outputs[0],[b for b in n_ if b.type=='BSDF_PRINCIPLED'][0].inputs['Normal'])
                 p[0].data.materials[0]=c
-    def sit(s,t,loc,rz=0.,L=None,R=None,lk=(0,0),lean=-.16,seed=0,mor={},gz=(0,.0),lp=(1,.35,-.6),rp=(-1,.35,-.6),shake=0.,fist=False,shift=(0,0,0)):
+    def sit(s,t,loc,rz=0.,L=None,R=None,lk=(0,0),lean=-.16,seed=0,mor={},gz=(0,.0),lp=(1,.35,-.6),rp=(-1,.35,-.6),shake=0.,fist=False,shift=(0,0,0),roll=0.,seat=.468,legs=None,hx=0.,yaw=0.):
         """L/R: world points for the wrists (None = hands on the lap)"""
-        a=s.a; k=a.k; G=a.rest(); r=np.random.default_rng(seed); ph=r.uniform(0,6.28,6); br=math.sin(2*pi*t/3.2+ph[0]); root=np.array([0,.02,.468+.085*k])+np.array(shift); G['Hips']=Rx(-.12+lean*.6); G['LHipJoint']=G['RHipJoint']=G['Hips']; G['LowerBack']=Rx(lean); G['Spine']=Rx(lean+.004*br); G['Spine1']=Rx(lean*.9-.010*br)@Rz(.03*math.sin(t*.6+ph[1]))
+        a=s.a; k=a.k; G=a.rest(); r=np.random.default_rng(seed); ph=r.uniform(0,6.28,6); br=math.sin(2*pi*t/3.2+ph[0]); root=np.array([0,.02,seat+.085*k])+np.array(shift); G['Hips']=Rx(-.12+lean*.6); G['LHipJoint']=G['RHipJoint']=G['Hips']; G['LowerBack']=Rx(lean); G['Spine']=Rx(lean+.004*br); G['Spine1']=Rx(lean*.9-.010*br)@Rz(.03*math.sin(t*.6+ph[1]))
+        if roll or yaw:
+            for b,f in(('LowerBack',.4),('Spine',.75),('Spine1',1.)): G[b]=Rz(yaw*f)@Ry(roll*f)@G[b]
         if shake: q=Rx(shake*.02*math.sin(t*37+ph[2]))@Ry(shake*.02*math.sin(t*31+ph[3])); G['Spine1']=q@G['Spine1']
         for b in a.bones:
             if b.startswith(('LeftSh','RightSh','Neck','Head')): G[b]=G['Spine1'].copy()
-        for sd,l,q in(('Left','LL',1),('Right','RL',-1)): tg=np.array([q*.12*k,-.47*k,a.h(sd+'Foot')[2]-a.floor]); a.ik(G,root,l,tg,(q*.3,-1,.8)); G[sd+'Foot']=Rz(q*.2); G[sd+'ToeBase']=G[sd+'Foot']
+        for sd,l,q in(('Left','LL',1),('Right','RL',-1)): tg=np.array([q*.12*k,-.47*k,a.h(sd+'Foot')[2]-a.floor]) if legs is None else np.array(legs[0 if q>0 else 1],float); a.ik(G,root,l,tg,(q*.3,-1,.8)); G[sd+'Foot']=Rz(q*.2); G[sd+'ToeBase']=G[sd+'Foot']
         P=a.fk(G,root); Q=Rz(-rz); 
         for sd,l,W,po,q in(('Left','LA',L,lp,1),('Right','RA',R,rp,-1)):
             if W is None: a.ik(G,root,l,P[a.I[sd+'Leg']]+np.array([-q*.03*k,.14*k,.075*k]),po); a.hand(G,sd[0],Rx(.35)@G[sd+'ForeArm'])
             else: a.ik(G,root,l,Q@(np.asarray(W,float)-np.asarray(loc,float)),po); a.hand(G,sd[0],G[sd+'ForeArm'])
         look(G,*lk); a.zfloor=-9; a.apply(G,root,loc,rz,{'blink':blinkf(t,seed+3),**mor},gz); return a.Pw
+    def head(s): return s.a.Pw[s.a.I['Head']]
+    def face(s,off=.022):
+        """where a mask sits: point and rotation"""
+        a=s.a; Rh=a.R[a.I['Head']].astype(float); return a.head_point(a.d['mouth'])+Rh@np.array([0,-off,.008]),Matrix((Rh@Rx(pi/2+.10)).tolist()).to_quaternion()
+    def wear(s,m,t=0,bag=0.):
+        f,q=s.face(); m.show(True); m.at(f,q,t=t,slack=0,bagsw=(-1.62+bag,0)); return f
     def frozen(s): return [(o.data.copy(),o) for o in s.a.objs if not o.hide_render]

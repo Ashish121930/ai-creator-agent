@@ -46,4 +46,8 @@ def d1(t,x,u):
     p=Vector((-60,2600-95*x,1050+17*x)); fly(t,p,.16,-.05); view(p+Vector((74-9*u,-62+34*u,33-6*u)),p+Vector((-4,5+6*u,-9)),30,None)
 def d2(t,x,u):
     p=Vector((300,1700-100*x,1500+15*x)); fly(t,p,.12); view(p+Vector((23-14.2*smooth(u),4.5+2.0*smooth(u),2.4-1.6*smooth(u)))+hand(t,8),p+Vector((1.0,6.9-.3*u,.5)),34+4*u,None)
-ANIM.update(d1=d1,d2=d2); EXPO=1.2
+def g1(t,x,u):   # sixteen thousand feet
+    p=Vector((3300,2300-110*x,2500)); setem(MT['land'],30); fly(t,p,.02,.03*math.sin(x)); view(p+Vector((44-7*u,-36+14*u,27-3*u)),p+Vector((-3,3,-6)),32,None)
+def m9(t,x,u):   # nose down, lights on, home
+    p=Vector((200,-3800-120*x,620-14*x)); fly(t,p,-.055,-.10+.10*smooth(u)); setem(MT['land'],160); view(p+Vector((30-6*u,-66+4*u,19-3*u)),p+Vector((0,0,-3)),34,None)
+ANIM.update(d1=d1,d2=d2,g1=g1,m9=m9); EXPO=1.2

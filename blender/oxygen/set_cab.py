@@ -3,7 +3,7 @@ W_=world((.02,.024,.035),.25); C=Cabin(0,8); LG=lights(8,3.4,1.5)
 for sd in(1,-1): LG.append(area((sd*1.05,3.2,.95),(sd*1.0,3.2,3),.8,10,(1,.92,.82),7.2)) # bounce from laps and floor, lifts the service panels
 for k in C.door: C.drop(k,3,.52)
 HR_=3; EY=HR_*PIT   # hero row, left block, middle seat
-P1=Pax('man0',(.055,.085,.14)); P2=Pax('wom0',(.24,.095,.085)); P3=Pax('man1',(.20,.20,.19)); P4=Pax('wom1',(.07,.13,.12)); P5=Pax('man2',(.22,.16,.08)); P6=Pax('boy',(.12,.17,.10))
+P1=Pax('man0',(.055,.085,.14)); _mo=P1.a.parts.pop('mous')[0]; P1.a.objs.remove(_mo); bpy.data.objects.remove(_mo); P2=Pax('aff'); P3=Pax('dad'); P4=Pax('asf'); P5=Pax('afm'); P6=Pax('asm')
 def lowres(): [q.modifiers.clear() for q in CL_]
 G0=Gen((PX+.0,EY-.16,PZ+.10),(0,0,0),straps=True); G0.set(0,0,cordto=(GL/2-.02,.03,-.055))
 KL=area((.3,EY-1.2,1.75),(PX,EY,1.2),.35,9,(1,.95,.88)); inn=point((PX+.12,EY-.02,PZ+.14),.0,(1,.8,.6),.03)
@@ -73,7 +73,11 @@ def c2(t,x,u):   # later, empty and dark, one flashlight
     for k in C.door: C.opendoor(k,1.75)
     a=-.5+1.25*smooth(u*1.05); view(Vector((-.10+.10*u,5.9-.55*u,1.45))+hand(t,1.6),(.55,2.8,1.45),25,4,2.6); FL.location=(-.25,6.0-.5*u,1.38); aim(FL,(1.05+.10*math.sin(3*t),4.6-2.6*u,1.62+.05*math.sin(4.1*t)))
 for k_ in list('ab'): pass
-ANIM.update(a1=a1,a2=a2,a3=a3,b5=b5,c1=c1,c2=c2)
+def o1(t,x,u):   # the investigators walk in
+    pax(False); showc(False); hangall(t,1.3,.0)
+    for k in C.door: C.opendoor(k,1.75)
+    a=smooth(u); view(Vector((.02,1.0+1.0*a,1.38+.02*a))+hand(t,1.4),Vector((.35,4.6,1.30)).lerp(Vector((1.02,3.6,1.82)),smooth((u-.35)/.6)),26,4,2.4); FL.location=(.1,.8+1.0*a,1.25); aim(FL,(.95+.16*math.sin(2.1*t),3.7+.5*math.sin(1.3*t),1.55+.12*a))
+ANIM.update(o1=o1,a1=a1,a2=a2,a3=a3,b5=b5,c1=c1,c2=c2)
 if SET=='dark':
     for o in LG: o.data.energy*=.012
-    KL.data.energy=0; setem(MT['cove'],.02); setem(MT['readl'],.05); setem(MT['sign'],.1); W_.inputs[1].default_value=.35; W_.inputs[0].default_value=(.03,.05,.10,1); FL=spot((0,6,1.4),(1,3,1.6),260,.42,(1,.95,.86),.02,.45); EXPO=.75
+    KL.data.energy=0; setem(MT['cove'],.02); setem(MT['readl'],.05); setem(MT['sign'],.1); W_.inputs[1].default_value=.08; W_.inputs[0].default_value=(.03,.05,.10,1); FL=spot((0,6,1.4),(1,3,1.6),260,.42,(1,.95,.86),.02,.45); EXPO=.75

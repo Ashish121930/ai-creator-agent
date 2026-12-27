@@ -54,6 +54,7 @@ def material(kind,name,h):
         t=img(S+name+'.png'); base=(.045,.028,.018) if kind=='eyebrows' else (.012,.009,.008); b.inputs[0].default_value=(*[min(.5,c*x) for c,x in zip(base,ht)],1); b.inputs['Roughness'].default_value=.6; l.new(t.outputs[1],b.inputs['Alpha'])
     elif kind=='hairstrand': b.inputs[0].default_value=(*[min(.55,c*x) for c,x in zip((.052,.031,.019),ht)],1); b.inputs['Roughness'].default_value=.5
     elif kind=='stock': b.inputs[0].default_value=(.018,.017,.018,1); b.inputs['Roughness'].default_value=.95; l.new(bump(.002,700),b.inputs['Normal'])
+    elif kind=='shoe' and name=='shoes05': t=img(S+'shoes05_diffuse.png'); l.new(t.outputs[0],b.inputs[0]); b.inputs['Roughness'].default_value=.5
     elif kind=='shoe': b.inputs[0].default_value=(.022,.015,.011,1); b.inputs['Roughness'].default_value=.38; l.new(bump(.0012,160),b.inputs['Normal'])
     elif kind in('skirt','apron'):
         c=tuple(float(x) for x in h.d['dress']) if kind=='skirt' else (.62,.59,.52); z=n.new('ShaderNodeTexNoise'); z.inputs['Scale'].default_value=7; tc=n.new('ShaderNodeTexCoord'); l.new(tc.outputs['UV'],z.inputs['Vector']); r=n.new('ShaderNodeMapRange'); r.inputs[3].default_value=.78; r.inputs[4].default_value=1.18; l.new(z.outputs[0],r.inputs[0]); x=n.new('ShaderNodeMix'); x.data_type='RGBA'; x.blend_type='MULTIPLY'; x.inputs[0].default_value=1; x.inputs[6].default_value=(*c,1); l.new(r.outputs[0],x.inputs[7]); l.new(x.outputs[2],b.inputs[0]); b.inputs['Roughness'].default_value=.95; b.inputs['Specular IOR Level'].default_value=.15; b.inputs['Sheen Weight'].default_value=.2; l.new(bump(.0015,420,2),b.inputs['Normal'])
@@ -80,7 +81,7 @@ class Actor:
             mt=str(d[n+'/mat']); kind,nm={'skin':('skin',mt)}.get(n,(None,None))
             if n=='body': kind,nm='skin',mt
             elif mt.endswith('_suit'): kind,nm='cloth',mt
-            elif n.startswith('shoes'): kind,nm='shoe','shoe'
+            elif n.startswith('shoes'): kind,nm='shoe',('shoes05' if n=='shoes05' else 'shoe')
             elif mt=='hair': kind,nm='hair',n
             elif mt.startswith('hair:'): kind,nm='bun',mt[5:]
             elif mt in('eyebrows','eyelashes'): kind,nm=mt,n

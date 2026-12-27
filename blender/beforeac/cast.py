@@ -28,7 +28,7 @@ def suit(h,name,key,S=1536,shirt=(.66,.62,.53),stripe=(.22,.27,.40),sw=.5,trous=
     at=np.c_[v,ar]; o,m=bake(F,FT,T,at.astype(np.float32),S); x,y,z,a=[o[...,i] for i in range(4)]
     src=rd(key+'_diffuse',S); hs=cv2.cvtColor((src*255).astype(np.uint8),cv2.COLOR_BGR2HSV); g=src.mean(2)
     ao=rd(key+'_ao',S).mean(2) if os.path.exists(SRC+key+'_ao.png') else np.ones((S,S)); ao=.45+.55*np.clip(ao/np.percentile(ao[m>0],85),0,1)
-    HJ=h.H; waist=HJ['Hips'][2]+.055*h.k; neck=HJ['Neck'][2]; front=y<(HJ['Spine1'][1]+.0)
+    HJ=h.H; waist=HJ['Hips'][2]+WD.get(key,.055)*h.k; neck=HJ['Neck'][2]; front=y<(HJ['Spine1'][1]+.0)
     leg=z<(waist if key!='female_elegantsuit01' and not nolegs else -9)
     det=g/np.maximum(cv2.GaussianBlur(g,(0,0),S/60),.02)
     # striped shirt: the source stripe mask
@@ -88,6 +88,7 @@ def finish(h,name,mats,morphs={},extra={}):
         for mn,D in morphs.items():
             if n in D: d[f'{n}/m_{mn}']=D[n][used].astype(np.float32)
     d['H']=np.array([h.H[b] for b in ORDER]); d['A']=np.array([h.A[b] for b in ORDER]); d['par']=np.array([BI[RIG[b]['parent']] if RIG[b]['parent'] else -1 for b in ORDER]); d['bones']=np.array(ORDER); d['floor']=h.floor; d['k']=h.k; d['names']=np.array(d['names']); d.update(extra); np.savez_compressed(f'hum/{name}.npz',**d); print(name,{n:len(d[n+'/v']) for n in d['names']},'height',round(float(h.P['body'][0][:,2].max()-h.floor),2),flush=True)
+WD={'male_casualsuit06':-.052,'male_casualsuit02':-.052,'female_casualsuit01':-.010,'male_casualsuit05':-.075}
 MORPH=dict(blink={'eye-left-closure':1,'eye-right-closure':1},worry={'eyebrows-left-inner-up':1.,'eyebrows-right-inner-up':1.,'mouth-depression':.55},squint={'eye-left-slit':.6,'eye-right-slit':.6,'eyebrows-left-down':.6,'eyebrows-right-down':.6},open={'mouth-open':.30})
 def morphs(h,shp,which=('blink','worry','squint','open')):
     out={}; ex0=dict(shp.get('extra',{})); ex0.update({'expression/units/caucasian/'+k:v for k,v in h.expr.items()}); sh={k:v for k,v in shp.items() if k!='extra'}; b0=shape(extra=ex0,**sh)
