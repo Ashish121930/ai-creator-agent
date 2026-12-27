@@ -5,7 +5,9 @@ PROJECT = folder in blender/ whose film.py has SH=dict(shot=('set',t0,t1),...). 
 Each machine gets an equal share of measured WORK (not frames), as consecutive frames of as few sets as possible, so scenes load once."""
 import sys,os,re,json,subprocess,time,argparse,zipfile,io,glob
 R='Ashish121930/ai-creator-agent'; ROOT=os.path.dirname(os.path.dirname(os.path.abspath(__file__))); LOAD=25
-def shots(proj): return {m[0]:(m[1],round(float(m[2])*24),round(float(m[3])*24)) for m in re.findall(r"(\w+)=\('(\w+)',([\d.]+),([\d.]+)\)",open(f'{ROOT}/blender/{proj}/film.py').read())}
+def shots(proj):
+    q=open(f'{ROOT}/blender/{proj}/film.py').read(); f=re.search(r'^FPS=(\d+)',q,re.M); f=int(f[1]) if f else 24
+    return {m[0]:(m[1],round(float(m[2])*f),round(float(m[3])*f)) for m in re.findall(r"(\w+)=\('(\w+)',([\d.]+),([\d.]+)\)",q)}
 def costs(proj):
     try: return json.load(open(f'{ROOT}/blender/{proj}/costs.json'))
     except OSError: return {}
