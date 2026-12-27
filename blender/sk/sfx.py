@@ -9,6 +9,7 @@ def n(d): return R.standard_normal(int(d*SR))
 def t(d): return np.arange(int(d*SR))/SR
 def nz(x): return x/(np.abs(x).max()+1e-9)
 def fade(x,a=.01,b=.05):
+    a=min(a,len(x)/SR*.4); b=min(b,len(x)/SR*.4)
     x=x.copy(); a=int(a*SR); b=int(b*SR); x[:a]*=np.linspace(0,1,a); x[-b:]*=np.linspace(1,0,b); return x
 def whoosh(d=.5,lo=250,hi=2600):
     T=t(d); x=n(d); o=np.zeros_like(x); N=12
