@@ -1,0 +1,17 @@
+env('studio_small_03_1k',.75,1.0,*BG); EXPO=-.1; studio(1.); os.environ['TMB']='30'; sm('cubg',(.55,.80,1.),.02,alpha=.13,coat=1.); sm('cube_',(.85,.94,1.),.2,alpha=.8); em('gdot',(.45,.92,1.),1.7); sm('n2',(.10,.30,.95),.25,coat=1.,emit=(.03,.15,.9,.25)); sm('he',(1.,.62,.08),.25,coat=1.,emit=(1,.5,.03,.25))
+def ball_o(mt,r): return P_().lathe(mt,[(r*math.sin(q),-r*math.cos(q)) for q in L_(0,pi,26)],36)
+BX=empty(); p=P_(); p.rbox('cubg',(0,0,0),(1,1,1),.0,1); [p.tube('cube_',[(a*.5,b*.5,-.5),(a*.5,b*.5,.5)],.006,8) for a in(-1,1) for b in(-1,1)]; [p.tube('cube_',[(a*.5,-.5,b*.5),(a*.5,.5,b*.5)],.006,8) for a in(-1,1) for b in(-1,1)]; [p.tube('cube_',[(-.5,a*.5,b*.5),(.5,a*.5,b*.5)],.006,8) for a in(-1,1) for b in(-1,1)]; ob(p.make('cube'),par=BX); GD=Dots('gdot',.018,520,2); q9=np.random.default_rng(3).uniform(-1,1,(520,4)); AR=[arrow_(.42,.055) for _ in range(6)]; T10=text3('10x','arr',.34,.03,None,(0,-.2,-1.10),(pi/2,0,0)); T1=text3('1x','cube_',.24,.02,None,(0,-.2,-1.10),(pi/2,0,0))
+N2=[empty((-.62-.0,0,0)),empty((.62,0,0))]; p=ball_o('n2',.20); q=Matrix.Translation((.24,0,0)); p.lathe('n2',[(.20*math.sin(a),-.20*math.cos(a)) for a in L_(0,pi,26)],36,q); ob(p.make('nn'),(-.12,0,0),par=N2[0]); ob(ball_o('he',.17).make('hh'),par=N2[1]); TN=[text3('NITROGEN','cube_',.15,.01,None,(-.62,-.1,-.62),(pi/2,0,0)),text3('HELIUM','cube_',.15,.01,None,(.62,-.1,-.62),(pi/2,0,0))]; ND=Dots('n2',.030,90,2); HD9=Dots('he',.026,160,2); XX=None
+em('redem',(1,.03,.015),2.2); p=P_(); [p.rbox('redem',(0,0,0),(1.15,.05,.12),.02,2,Matrix.Rotation(q_*pi/4,3,'Y')) for q_ in(1,-1)]; XX=ob(p.make('x'))
+def cu(a,b,lens,t,amp=2.): view(V3(a)+hand(t,amp),V3(b),lens)
+def b4(t,x,u):
+    [hide([e]) for e in N2]; hide(TN+[XX]); ND.set(np.full((90,3),-99.)); HD9.set(np.full((160,3),-99.)); k=smooth((t-25.0)/1.9); s=1.55*(1-.535*k); BX.scale=(s,)*3; BX.rotation_euler=(0,0,.45+.25*math.sin(x*.5)); R=BX.rotation_euler.to_matrix(); P=(q9[:,:3]+.10*np.sin(t*(2+q9[:,3:4])+q9[:,[1,2,0]]*20))*.47*s; P=np.clip(P,-.485*s,.485*s); GD.set((np.array(R)@P.T).T)
+    for i,a in enumerate(AR): d=np.array([(1,0,0),(-1,0,0),(0,0,1),(0,0,-1),(.0,1,0),(0,-1,0)][i],float); d=np.array(R)@d; v=smooth((t-24.95)/.4)*(1-smooth((t-28.3)/.5)*0); hide([a],v<.03 or i==5); a.scale=(v+.001,)*3; a.location=d*(s*.5+.56); a.rotation_mode='QUATERNION'; a.rotation_quaternion=V3(-d).to_track_quat('Z','Y')
+    n=bump(t,26.6,10,7); hide([T10],n<.03); T10.scale=(max(.01,n),)*3; hide([T1],t>26.5); q=smooth(u); cu((.5-.5*q,-4.9+.4*q,.45),(0,0,-.12),40,t)
+ANIM['b4']=b4
+def d9(t,x,u):
+    hide([BX,T10,T1]+AR); GD.set(np.full((520,3),-99.)); hide([XX]); s=smooth((t-105.6)/.7)
+    for i,e in enumerate(N2): hide([e],False)
+    w=.07*math.sin(t*3.5); N2[0].location=(-.62-1.6*s,0,.10+.05*math.sin(t*2)); N2[0].rotation_euler=(0,w*3,0); N2[1].location=(.62+1.4*(1-s)-.62*s,0,.10+.07*math.sin(t*4)); N2[0].scale=(1.25,)*3; N2[1].scale=(1.25+.35*s,)*3; hide([TN[0]],s>.5); TN[0].location=(-.62-1.6*s,-.1,-.52); hide([TN[1]],s<.5); TN[1].location=(.0,-.1,-.62); xk=bump(t,104.55,11,8)*(s<.5); hide([XX],xk<.03 or s>.5); XX.location=(-.62-1.6*s,-.5,.10); XX.scale=(max(.01,xk),)*3
+    ND.set(np.where((q9[:90,3:4]<.9)&(s<.99),np.stack([-.62-1.6*s+1.2*q9[:90,0],.6+.8*q9[:90,1],.1+.9*q9[:90,2]+.05*np.sin(t*2+q9[:90,3]*9)],1),-99)); HD9.set(np.where(s>.01,np.stack([1.7*(1-s)+1.7*q9[:160,0],.5+.9*q9[:160,1],.1+1.0*q9[:160,2]+.06*np.sin(t*4+q9[:160,3]*9)],1),-99)); q=smooth(u); cu((.15-.3*q,-3.6,.18),(-.62*(1-s),0,.0),40,t)
+ANIM['d9']=d9

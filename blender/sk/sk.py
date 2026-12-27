@@ -72,7 +72,7 @@ def args():
     ap=argparse.ArgumentParser(); ap.add_argument('--jobs',required=True); ap.add_argument('--w',type=int,default=540); ap.add_argument('--spp',type=int,default=16); ap.add_argument('--out',default='prev'); return ap.parse_args()
 def run(A,SH,JOBS,ANIM,expo=0.,look=None,bounce=(5,3,3,5)):
     r=S.render; r.engine='CYCLES'; c=S.cycles; c.device='CPU'; c.samples=A.spp; c.use_adaptive_sampling=True; c.adaptive_threshold=float(os.environ.get('THR','.08')); c.adaptive_min_samples=int(os.environ.get('MINS','4')); c.use_denoising=True; c.denoiser='OPENIMAGEDENOISE'; c.max_bounces,c.diffuse_bounces,c.glossy_bounces,c.transmission_bounces=bounce; c.transparent_max_bounces=int(os.environ.get("TMB","14")); c.sample_clamp_indirect=4; c.caustics_reflective=c.caustics_refractive=False; c.use_light_tree=False; r.use_persistent_data=os.environ.get('PDS','0')=='1'
-    r.resolution_x=A.w; r.resolution_y=A.w*16//9; r.image_settings.file_format='PNG'; r.image_settings.color_mode='RGB'; S.view_settings.view_transform='Khronos PBR Neutral'; os.makedirs(A.out,exist_ok=True); print('built',flush=True)
+    r.resolution_x=A.w; r.resolution_y=(A.w*9//16//2*2 if globals().get('WIDE') or getattr(sys.modules['__main__'],'WIDE',False) else A.w*16//9); r.image_settings.file_format='PNG'; r.image_settings.color_mode='RGB'; S.view_settings.view_transform='Khronos PBR Neutral'; os.makedirs(A.out,exist_ok=True); print('built',flush=True)
     for sh,fl in JOBS:
         _,t0,t1=SH[sh]; f0,f1=round(t0*FPS),round(t1*FPS); fr=[]
         for p in fl.split(','):
