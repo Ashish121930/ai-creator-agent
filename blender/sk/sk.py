@@ -58,7 +58,7 @@ def car(loc=(0,0,0),rz=0.,paint=None):
             if o.name.startswith(k): o.hide_render=True
     if paint:
         for m in bpy.data.materials:
-            if m.name.startswith('Paint 1'): b=[q for q in m.node_tree.nodes if q.type=='BSDF_PRINCIPLED'][0]; [m.node_tree.links.remove(k) for k in list(b.inputs['Base Color'].links)]; b.inputs['Base Color'].default_value=(*paint,1)
+            if m.name.startswith('Paint 1'): b=[q for q in m.node_tree.nodes if q.type=='BSDF_PRINCIPLED'][0]; [m.node_tree.links.remove(k) for k in list(b.inputs['Base Color'].links)]; b.inputs['Base Color'].default_value=(*paint,1); [m.node_tree.links.remove(k) for k in list(b.inputs['Normal'].links)]
     return e,new
 def hide(objs,v=True): 
     for o in objs:
@@ -100,3 +100,13 @@ class Flame:
     def set(s,t,k=1.,lean=(0,0)):
         u=s.u; w=s.wd; H=s.h*k*(1+.13*w*math.sin(t*13+s.ph)+.09*w*math.sin(t*21.7+s.ph*2)); prof=np.sin(np.pi*np.minimum(1,u*.98+.02)**.55)**.9*(1-u**2.2)+.05*(1-u); R=s.r*prof*(1+.10*w*np.sin(t*17+u*7+s.ph)); x=s.r*w*.75*u**1.4*np.sin(t*9.5-u*4.5+s.ph)+lean[0]*u**1.5*H; y=s.r*w*.6*u**1.4*np.sin(t*8.1-u*4+s.ph*1.7)+lean[1]*u**1.5*H; a=2*np.pi*np.arange(s.na)/s.na
         P=np.stack([x[:,None]+R[:,None]*np.cos(a),y[:,None]+R[:,None]*np.sin(a),(u*H)[:,None]*np.ones(s.na)],2); s.o.data.vertices.foreach_set('co',P.astype(np.float32).ravel()); s.o.data.update()
+
+class Car:
+    """the driving car: faces -y, wheels roll with the distance"""
+    def __init__(s,paint=None): s.e,s.o=car((0,0,0),0.,paint); s.w=[(bpy.data.objects['WheelFrontL'],1),(bpy.data.objects['WheelFrontR'],1),(bpy.data.objects['WheelRearL'],0),(bpy.data.objects['WheelRearR'],0)]; [setattr(o,'rotation_mode','XYZ') for o,_ in s.w]; s.base={o.name:o.matrix_world.translation.copy() for o,_ in s.w}
+    def set(s,y,x=0.,z=0.,rz=0.,steer=0.,pitch=0.,d=None):
+        s.e.location=(x,y,z); s.e.rotation_euler=(pitch,0,rz); a=(y if d is None else d)/.38
+        for i,(o,f) in enumerate(s.w): o.rotation_euler=(a+i,0,steer*f)
+    def emis(s,name,v):
+        for m in bpy.data.materials:
+            if m.name.startswith(name): b=[q for q in m.node_tree.nodes if q.type=='BSDF_PRINCIPLED'][0]; b.inputs['Emission Strength'].default_value=v
