@@ -136,3 +136,20 @@ def fogify(names,d0,d1,col,mx=1.):
     """far things fade into the air colour (cheap haze)"""
     for k in names:
         m=MT[k]; nt=m.node_tree; n=nt.nodes; l=nt.links; o=[q for q in n if q.type=='OUTPUT_MATERIAL' and q.is_active_output][0]; src=o.inputs[0].links[0].from_socket; cd=n.new('ShaderNodeCameraData'); mr=n.new('ShaderNodeMapRange'); mr.inputs[1].default_value=d0; mr.inputs[2].default_value=d1; mr.inputs[4].default_value=mx; l.new(cd.outputs['View Distance'],mr.inputs[0]); e=n.new('ShaderNodeEmission'); e.inputs[0].default_value=(*col,1); x=n.new('ShaderNodeMixShader'); l.new(mr.outputs[0],x.inputs[0]); l.new(src,x.inputs[1]); l.new(e.outputs[0],x.inputs[2]); l.new(x.outputs[0],o.inputs[0])
+def act(a,t,loc,rz,L=None,R=None,lean=0.,crouch=0.,feet=((.11,-.02),(-.11,.03)),lk=(0,0),lp=(.8,.6,-.7),rp=(-.8,.6,-.7),mor={},gz=(0,0),seed=0,shift=(0,0),twist_=0.,hipx=0.,lift=(0,0),fist=0.):
+    """a standing performance: feet planted, body leaning, wrists at world points"""
+    k=a.k; G=a.rest(); r=np.random.default_rng(seed); ph=r.uniform(0,6.28,4); br=math.sin(2*pi*t/3.4+ph[0]); root=a.h('Hips').copy(); root[2]+=-a.floor-.012*k-crouch; root[0]+=shift[0]; root[1]+=shift[1]
+    G['Hips']=Rx(hipx+lean*.35)@Rz(twist_*.3); G['LHipJoint']=G['RHipJoint']=G['Hips']; G['LowerBack']=Rz(twist_*.5)@Rx(hipx+lean*.6); G['Spine']=Rz(twist_*.8)@Rx(hipx+lean*.85+.004*br); G['Spine1']=Rz(twist_)@Rx(hipx+lean-.010*br)
+    for b in a.bones:
+        if b.startswith(('LeftSh','RightSh','Neck','Head')): G[b]=G['Spine1'].copy()
+    for i,(sd,l,s) in enumerate((('Left','LL',1),('Right','RL',-1))): tg=np.array([feet[i][0]*k,feet[i][1]*k+a.h(sd+'Foot')[1],a.h(sd+'Foot')[2]-a.floor+lift[i]]); a.ik(G,root,l,tg,(s*.25,-1,0)); G[sd+'Foot']=Rz(s*.18); G[sd+'ToeBase']=G[sd+'Foot']
+    P=a.fk(G,root); Q=Rz(-rz)
+    for sd,l,W,po,s in(('Left','LA',L,lp,1),('Right','RA',R,rp,-1)):
+        if W is None: sh=P[a.I[sd+'Arm']]; a.ik(G,root,l,sh+np.array([s*.085*k,-.05*k,-.51*k]),(s*.6,1,0)); a.hand(G,sd[0],G[sd+'ForeArm'])
+        else: a.ik(G,root,l,Q@(np.asarray(W,float)-np.asarray(loc,float)),po); a.hand(G,sd[0],G[sd+'ForeArm'])
+    if fist: grip_(G,'Left',fist); grip_(G,'Right',fist)
+    look(G,*lk); a.zfloor=-99; a.apply(G,root,loc,rz,{'blink':blinkf(t,seed+3),**mor},gz); return a.Pw
+def rot_(ax,an): ax=np.asarray(ax,float); return np.array(Matrix.Rotation(an,3,Vector(ax/np.linalg.norm(ax))))
+def grip_(G,sd,f,palm=(0,0,-1)):
+    """turn the palm toward a direction and close the fingers"""
+    s=1 if sd=='Left' else -1; F=G[sd+'ForeArm'].copy(); d=F@np.array([s*.507,-.712,-.483]); N=F@np.array([-s*.84,.35,.21]); q=lambda v:(lambda u:u/(np.linalg.norm(u)+1e-9))(v-d*(v@d)); N=q(N); T=q(np.asarray(palm,float)); an=math.atan2(np.cross(N,T)@d,N@T)*min(1,f*1.0); G[sd+'ForeArm']=rot_(d,an*.45)@F; H=rot_(d,an)@F; W=np.array([-.33,-s*.16,-s*.93]); G[sd+'Hand']=H; G[sd+'FingerBase']=H@rot_(W,f*.30); G[sd+'HandFinger1']=H@rot_(W,f*1.35); G[sd[0]+'Thumb']=H
