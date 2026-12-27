@@ -1,0 +1,16 @@
+"""back up in the open air"""
+env('spruit_sunrise_1k',.85,2.,(.10,.24,.50),(.78,.76,.72)); EXPO=.05; SUN=bpy.data.lights.new('sun','SUN'); SUN.energy=2.2; SUN.color=(1,.86,.70); SUN.angle=.03; so=ob(SUN); so.rotation_euler=(.95,.2,-.6); FC=(.70,.72,.72); area((-1.6,-2.6,2.2),(0,0,1),1.2,40,(1,.92,.84))
+sm('oce',(.03,.10,.13),.2,coat=.3); sm('brka',(.30,.12,.08),.85); p=P_(); r=random.Random(3); p.rbox('oce',(0,60,-1.6),(400,200,.1),0,1); [p.rbox('tim1' if i%2 else 'tim2',(-4.8+.30*i,1.,-.04),(.285,7.,.08),.01,1) for i in range(33)]; [p.lathe('tim2',[(0,1.05),(.15,1.02),(.17,.9),(.17,-1.6)],18,Matrix.Translation((x,3.6,0))) for x in(-3.4,0.9,3.8)]; p.tube('timc',resample([(-3.4,3.6,.85),(-1.2,3.6,.55),(.9,3.6,.85),(2.4,3.6,.6),(3.8,3.6,.85)],[1]*5,40)[0],.03,8)
+p.lathe('iron',[(.72,0),(.72,1.9),(.78,1.92),(.78,2.0),(.0,2.06)],36,Matrix.Translation((1.75,2.2,0))); p.lathe('iron',[(.30,2.06),(.30,2.2),(0,2.24)],24,Matrix.Translation((1.75,2.2,0))); [p.rbox('timc',(-2.6+.0*i,2.5,.28+.56*i),(.9-.1*i,.8,.54),.02,2) for i in range(2)]
+for i in range(60): x=r.uniform(-120,120); w=r.uniform(6,14); h=r.uniform(4,8.5); p.rbox('brka',(x,118+r.uniform(0,20),h/2-1),(w,8,h),0,1)
+ob(p.make('dock')); fogify(['oce','brka'],10,170,FC,.90); A1=Pax('man1'); A2=Pax('man0'); H1,put1=hat(A1,1); H2,put2=hat(A2,0); SV=Shovel(); B1=Boots(A1); B2=Boots(A2); sm('rdot',(.9,.03,.02),.4,emit=(1,.02,.008,.5)); GL=[ob(ball_g(.05)) for _ in range(5)] if False else []; RG=[ob(P_().lathe('rdot',[(.034*math.sin(q),-.034*math.cos(q)) for q in np.linspace(0,pi,16)],20).make('rg')) for _ in range(5)]; PL9=[point((0,0,0),0,(1,.10,.04),.05) for _ in range(5)]
+def pain(P,names,t,on):
+    a=P.a
+    for i,o in enumerate(RG):
+        if i>=len(names) or on<=.02: hide([o]); PL9[i].data.energy=0; continue
+        hide([o],False); s=on*(1.15+.30*math.sin(t*9+i)); c=np.array(a.Pw[a.I[names[i]]],float); R=a.R[a.I['Hips']].astype(float); c=c+R@np.array([0,-.075,0]); o.location=c; o.scale=(s*1.25,)*3; PL9[i].location=c+np.array([0,-.10,0]); PL9[i].data.energy=2.2*s
+def d1(t,x,u): hide(A2.a.objs+[H2,SV.o]); k=smooth((t-37.7)/1.0); act(A1.a,t,(0,.4,0),.18,L=np.array([.17,.40-.42*k+.0,.95-.33*k]) if k>.02 else None,R=np.array([-.15,.36-.36*k,.95-.33*k]) if k>.02 else None,lean=.05+.62*k+.02*math.sin(t*6),crouch=.03+.13*k,feet=((.17,-.06),(-.16,.08)),lk=(.05,-.30*k),seed=2,mor={'worry':1.,'squint':.9*k,'open':.55*k}); put1(); B1.set(); B2.set(False); pain(A1,['LeftLeg','RightLeg','LeftArm','LeftForeArm'],t,smooth((t-38.7)/.5)); q=smooth(u); view(V3((-.75+.45*q,-2.9+.35*q,1.25))+hand(t,3),V3((.02,.25,.92)),34)
+ANIM['d1']=d1
+def d2(t,x,u):
+    k=smooth((t-41.75)/.7); hide(A1.a.objs+[H1]); hide(A2.a.objs+[SV.o,H2],False); A2.sit(t,(-1.35,.95,-.30),.45,L=np.array([-1.02,.30,.62]),R=np.array([-1.32,.28,.62]),lk=(0,.35),lean=.22,seed=4,mor={'worry':1.,'squint':.9,'open':.3},seat=.44,legs=((.14,-.46,.42),(-.12,-.44,.42))); B1.set(False); B2.set(); H2.matrix_world=Matrix.Translation((1.02,.55,.03))@Matrix.Rotation(.3,4,'Z'); SV.o.matrix_world=Matrix.Translation((1.42,1.42,1.28))@Matrix.Rotation(-.18,4,'X'); hide([SV.d]); pain(A2,['LeftLeg','RightLeg'],t,1-k); view(V3((-1.35+2.15*k,-2.1-.0*k,1.15-.10*k))+hand(t,3),V3((-1.25+2.40*k,.75,.62-.30*k)),34)
+ANIM['d2']=d2

@@ -61,6 +61,7 @@ def car(loc=(0,0,0),rz=0.,paint=None):
             if m.name.startswith('Paint 1'): b=[q for q in m.node_tree.nodes if q.type=='BSDF_PRINCIPLED'][0]; [m.node_tree.links.remove(k) for k in list(b.inputs['Base Color'].links)]; b.inputs['Base Color'].default_value=(*paint,1); [m.node_tree.links.remove(k) for k in list(b.inputs['Normal'].links)]
     return e,new
 def hide(objs,v=True): 
+    v=bool(v)
     for o in objs:
         if o is None: continue
         o.hide_render=v

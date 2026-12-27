@@ -1,0 +1,12 @@
+import os; B=os.path.dirname(os.path.abspath(__file__))+'/../sk/'; VOICE=B+'voice/Short_07_bridge.mp3'; WORDS=B+'words/bridge.json'
+MUSIC='/home/claude/audio_lib/Lex_Audio_Library/Music/Kevin_MacLeod_-_Hidden_Agenda.mp3'; FIX={}
+LABELS=[(16.0,17.75,'168 ft',430,200),(35.0,37.1,'60,000,000 lb',430,120)] and [(16.0,17.75,'168 ft',430,200)]
+def sound(m,s):
+    def dig(t,g=1.): m.add(t,s.hiss(.28,900,5200),.20*g).add(t+.03,s.thunk(115),.30*g).add(t+.75,s.hiss(.35,500,2600),.12*g)
+    m.add(0,s.rumble(6.2,60),.35); [dig(.25+.83*i,1.-.10*i) for i in range(7)]; m.add(3.1,s.whoosh(2.6,120,900),.25).add(4.2,s.liquid(2.0,8,200,600),.12)
+    m.add(6.2,s.whoosh(.4),.14).add(7.15,s.whoosh(.55,400,2600),.28).add(7.85,s.ding(1760),.08).add(8.3,s.liquid(2.,24,300,1000),.22).add(8.75,s.splash(.5),.18).add(10.0,s.thunk(150),.3).add(10.35,s.whoosh(.4),.12); [m.add(12.45+.07*i,s.pop(420+45*i),.24) for i in range(5)]; m.add(14.75,s.pop(200),.5).add(14.8,s.whoosh(.5),.25).add(14.95,s.thunk(120),.4)
+    m.add(17.75,s.whoosh(.5),.18).add(17.8,s.liquid(3.9,10,220,700),.14).add(19.0,s.rumble(2.6,60),.5).add(19.1,s.splash(1.5),.25).add(19.6,s.splash(1.3),.2).add(21.75,s.hiss(4.4,700,4200),.13).add(21.9,s.whoosh(1.1,250,2200),.25); [m.add(23.2+.07*i,s.pop(380+45*i),.22) for i in range(6)]; [m.add(24.35+.28*i,s.clack(620+40*(i%2)),.30) for i in range(7)]; [dig(26.3+.8*i,.9) for i in range(3)]
+    for i in range(3): m.add(28.6+1.05*i,s.metal((210,430,690),.7,5),.10).add(29.25+1.05*i,s.thunk(58),.75).add(29.25+1.05*i,s.clack(420),.3)
+    m.add(31.7,s.rumble(2.8,50),.7).add(31.8,s.metal((70,140,235),2.4,1.4),.22).add(34.4,s.whoosh(.4),.14); [m.add(34.75+.08*i,s.pop(300+40*i),.26) for i in range(5)]; m.add(35.6,s.thunk(44),.8).add(35.7,s.rumble(1.5,48),.55)
+    m.add(37.2,s.hiss(6.,200,800),.06).add(37.2,s.liquid(6.,5,200,600),.07); [m.add(t,s.thunk(50),.42) for t in(38.7,39.4,40.1,40.9,41.6)]; m.add(38.75,s.buzz(1.3,72),.12).add(42.3,s.thunk(140),.2).add(43.2,s.whoosh(.4),.14).add(43.6,s.liquid(3.1,40,500,1800),.24).add(44.0,s.buzz(2.5,66),.10); [m.add(44.2+.13*i,s.pop(700+60*(i%6)),.10) for i in range(18)]
+    m.add(46.85,s.whoosh(.35),.10); [m.add(47.0+.5*i,s.tick(1900 if i%2 else 1500),.20) for i in range(4)]; m.add(48.85,s.whoosh(.4),.12).add(48.85,s.hiss(3.3,200,900),.07); [m.add(49.05+.55*i,s.thunk(170),.22) for i in range(6)]; m.add(52.15,s.whoosh(.6),.18).add(54.7,s.whoosh(.7,120,900),.35).add(54.75,s.liquid(1.6,14,220,700),.18).add(55.1,s.thunk(62),.5).add(56.35,s.whoosh(.6),.18).add(56.8,s.ding(1175),.16)
