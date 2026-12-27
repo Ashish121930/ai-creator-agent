@@ -32,12 +32,13 @@ def others(t,pull=False,skip=()):
         x=sd*seatx(i); y=rw_*PIT; q=random.Random(n); t1=23.1+q.uniform(0,1.5)
         if not pull: p.sit(t,(x,y,0),lk=(.25*math.sin(t*.5+n),-.12),seed=n); continue
         j=i; ms=[(b,C.masks[sd,rw_+b][j]) for b in(-4,-2,0,2) if 0<=rw_+b<=8]; m0=[m for b,m in ms if b==0][0]; h0=np.array(m0.e.location); u=smooth((t-t1)/.5); d=.13*smooth((t-t1-.5)/.14); v=smooth((t-t1-.95)/.5); g=np.array([x-.04,y-.30,.72])*(1-u)+(h0+[-.05,.11,-.05-d])*u
-        p.sit(t,(x,y,0),R=g*(1-v)+np.array([x-.07,y-.20,1.00])*v,lk=(0,-.22*u*(1-v)-.04),lean=-.14,seed=n,rp=(-1,.2,-.9)); mo=p.a.head_point(p.a.d['mouth']); Rh=p.a.R[p.a.I['Head']].astype(float); qf=Matrix((Rh@Rx(pi/2+.10)).tolist()).to_quaternion(); f_=mo+Rh@np.array([0,-.022,.008]); g=g*(1-v)+(f_+[-.055,.02,-.075])*v if v>0 else g
+        p.sit(t,(x,y,0),R=g*(1-v)+np.array([x-.07,y-.20,1.00])*v,lk=(0,-.22*u*(1-v)-.04),lean=-.14,seed=n,rp=(-1,.2,-.9)); mo=p.a.head_point(p.a.d['mouth']); Rh=p.a.R[p.a.I['Head']].astype(float); qf=Matrix((Rh@Rx(pi/2+.10)).tolist()).to_quaternion(); f_=mo+Rh@np.array([0,-.008,.008]); g=g*(1-v)+(f_+[-.055,.02,-.075])*v if v>0 else g
         if v>0: p.sit(t,(x,y,0),R=g,lk=(0,-.22*u*(1-v)-.04),lean=-.14,seed=n,rp=(-1,.2,-.9))
         for b,m in ms:
+            if b and ((sd,rw_+b)==(1,HR_-1) or (sd,rw_+b,i)==(1,HR_,1)): continue   # nobody sits there
             if u<.98 and v<=0: 
                 continue
-            o=np.array([0,b*PIT,0]); a_=h0+[0,0,-d]; P0=a_*(1-v)+f_*v; q0=Euler((-.12,.1,.3)).to_quaternion(); m.show(True); m.at(P0+o,q0.slerp(qf,v),slack=.4*(1-v),t=t,bagsw=(-1.62*v,0))
+            o=np.array([0,b*PIT,0]); a_=h0+[0,0,-d]; P0=a_*(1-v)+f_*v; q0=Euler((-.12,.1,.3)).to_quaternion(); m.show(True); m.band(v>.9); m.at(P0+o,q0.slerp(qf,v),slack=.4*(1-v),t=t,bagsw=(-1.62*v,0))
 HAMP=1.
 def hangall(t,t0,amp=1.):
     for (sd,rw_),ms in C.masks.items():

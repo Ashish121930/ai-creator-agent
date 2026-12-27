@@ -115,7 +115,7 @@ def rch(p,P,sd):
 def grab(p,m,a,b,t,side,rest,kw):
     """hand goes to the mask (a), mask goes to the face (b)"""
     h=np.array(m.e.location); f,q=p.face(); P=h*(1-b)+f*b; return P,q
-def carry(m,P,q0,q,b,t): m.show(True); m.at(P,q0.slerp(q,b),slack=.35*(1-b),t=t,bagsw=(-1.62*b,0))
+def carry(m,P,q0,q,b,t): m.show(True); m.band(b>.9); m.at(P,q0.slerp(q,b),slack=.35*(1-b),t=t,bagsw=(-1.62*b,0))
 QH=Euler((-.15,.1,.3)).to_quaternion()
 def f2(t,x,u,close=False):   # the woman on the aisle takes hers
     base(t,.55,64.32,'b',(KID,MOM,WOM)); m=mk(0); a=smooth((t-66.3)/.9); b=smooth((t-68.9)/.9); h=np.array(m.e.location); T=np.array([.80,EY-.24,1.24]); P=h*(1-a)+T*a

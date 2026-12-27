@@ -157,12 +157,15 @@ class Gen:
     def set(s,pull,fire,cordto=None,wob=0):
         h=GL/2; x=h+.0365-.0275*fire; s.ham.location=(x,0,0); n=120; u=np.linspace(0,1,n); a=2*pi*9*u; xa=x+.0125; xb=h+.0575; s.spr.set(np.stack([xa+(xb-xa)*u,.0075*np.cos(a),.0075*np.sin(a)],1)); s.pin.location=(h+.0345,0,-.002-.034*pull if pull<=1 else -.036-(pull-1)*.12); z=s.pin.location[2]; P0=np.array([h+.0345,0,z-.036]); c=np.array(cordto if cordto is not None else (h+.03,0,-.30)); s.cord.bez(P0,P0+[0,0,-.03+.02*wob],c+[.0,.01*wob,.05],c,.004*wob)
 # ---------- mask
-def mask_mesh():
+def mask_mesh(worn=False):
     p=P_(); r=.0425; out=[(.0085,.060),(.014,.060),(.020,.057),(.031,.050),(.039,.038),(.0425,.022),(.0435,.006),(.0465,.001),(.0475,-.002),(.0465,-.005),(.0435,-.0045)]; inn=[(.0435,-.0045),(.0415,.002),(.0405,.018),(.0365,.035),(.028,.047),(.012,.054),(0,.055)]
     p.lathe('mask',out,56); p.lathe('maskin',inn,56); p.lathe('mask',[(0,.074),(.0075,.074),(.0085,.071),(.0085,.060)],24)
     for a in(0,2*pi/3,4*pi/3): c=Vector((.0265*math.cos(a+.5),.0265*math.sin(a+.5),.0525)); n_=Vector((math.cos(a+.5)*.55,math.sin(a+.5)*.55,.83)).normalized(); q=n_.to_track_quat('Z','Y').to_matrix().to_4x4(); p.lathe('strap',[(0,.004),(.0055,.004),(.0068,.0025),(.0068,-.002)],20,Matrix.Translation(c)@q)
     P=[]
     for k in range(41): a=pi*k/40; P.append((.046*math.cos(a)*(1+.5*math.sin(a)),.016+.105*math.sin(a),.012-.030*math.sin(a)**2))
+    if worn:   # band goes over the ears and around the back of the head
+        P=[]
+        for k in range(41): a=pi*k/40; c_=math.cos(a); s_=math.sin(a); P.append(((.046 if abs(c_)>.995 else .046+.036*min(1,s_*2.2))*math.copysign(min(1,abs(c_)*1.6)**.6,c_),.012+.045*s_,.004-.175*min(1,s_*1.15)**.9))
     V=[];F=[]
     for i,q in enumerate(P): V+=[Vector(q)+Vector((0,0,.0035)),Vector(q)-Vector((0,0,.0035))]
     F=[(2*i,2*i+1,2*i+3,2*i+2) for i in range(40)]; p.add(V,F,'strap'); return p.make('mask')
@@ -180,17 +183,18 @@ def bag_mesh():
 class Mask:
     me=bg=None
     def __init__(s,top,L=.42,ph=0.,tw=0.,cord=False):
-        if Mask.me is None: Mask.me=mask_mesh(); Mask.bg=bag_mesh()
-        s.top=np.array(top,float); s.L=L; s.ph=ph; s.e=empty(); s.m=ob(Mask.me,par=s.e); s.m.rotation_euler=(0,0,tw); s.b=ob(Mask.bg,(0,.012,.066),(0,0,tw),s.e); s.t=Tube('tube',.0031,26); s.e.rotation_mode='QUATERNION'; s.all=[s.m,s.b,s.t.o]
+        if Mask.me is None: Mask.me=mask_mesh(); Mask.mw=mask_mesh(True); Mask.bg=bag_mesh()
+        s.top=np.array(top,float); s.L=L; s.ph=ph; s.tw=tw; s.wz=0.; s.e=empty(); s.m=ob(Mask.me,par=s.e); s.m.rotation_euler=(0,0,tw); s.b=ob(Mask.bg,(0,.012,.066),(0,0,tw),s.e); s.t=Tube('tube',.0031,26); s.e.rotation_mode='QUATERNION'; s.all=[s.m,s.b,s.t.o]
     def show(s,v): [setattr(o,'hide_render',not v) for o in s.all]
     def hang(s,t,t0=-9.,amp=1.,drift=(0,0),L=None):
         """dropped at t0, bounces on its hose, then swings"""
-        L=L or s.L; x=t-t0; s.show(x>0)
+        L=L or s.L; x=t-t0; s.show(x>0); s.band(False)
         if x<=0: return
         fall=.5*9.8*x*x*.75; tl=math.sqrt(2*(L)/(9.8*.75)); y=x-tl; z=fall if x<tl else L+.085*math.exp(-2.6*y)*math.sin(15*y)*min(1,amp); d=math.exp(-.55*max(0,y))*amp; a=(.30*math.sin(4.9*x+s.ph)*d+.035*math.sin(1.3*t+s.ph))*min(1,x/.25)+drift[0]; b=(.24*math.sin(4.6*x+s.ph*1.7+1)*d+.03*math.sin(1.1*t+2*s.ph))*min(1,x/.25)+drift[1]; tw=.8*math.sin(2.1*x+s.ph)*math.exp(-.35*x)
         p=s.top+z*np.array([math.sin(a),math.sin(b),-math.cos(a)*math.cos(b)]); s.at(p,Euler((-b*1.6+.10*math.sin(6*x+s.ph)*d,a*1.6+.12*math.sin(7*x)*d,tw)).to_quaternion(),slack=max(0,1-z/L),t=t,bagsw=(.35*math.sin(5*x-.8+s.ph)*d,.3*math.sin(4.4*x-1)*d)); return p
+    def band(s,w): s.m.data=Mask.mw if w else Mask.me; s.m.rotation_euler=(0,0,s.wz if w else s.tw)
     def at(s,p,q,slack=0.,t=0,bagsw=(0,0),stretch=1.):
-        s.e.location=p; s.e.rotation_quaternion=q; s.b.rotation_euler=(pi*.055+bagsw[0],bagsw[1],s.m.rotation_euler[2]); up=np.array(q@Vector((0,0,1))); a=np.asarray(p,float)+up*.073; D=np.linalg.norm(s.top-a); s.t.bez(s.top,s.top-[0,0,D*.35],a+up*D*.30,a,.012+.05*slack,s.ph)
+        s.e.location=p; s.e.rotation_quaternion=q; s.b.rotation_euler=(pi*.055+bagsw[0],bagsw[1],s.tw); up=np.array(q@Vector((0,0,1))); a=np.asarray(p,float)+up*.073; D=np.linalg.norm(s.top-a); s.t.bez(s.top,s.top-[0,0,D*.35],a+up*D*.30,a,.012+.05*slack,s.ph)
 # ---------- cabin: x across, passengers face -y, left side of the plane is +x
 RI,ZC,RO=1.80,1.00,1.92; PIT=.80; WP=.508
 xi=lambda z,R_=RI:math.sqrt(max(0,R_*R_-(z-ZC)**2))
@@ -352,9 +356,9 @@ class Pax:
             else: a.ik(G,root,l,Q@(np.asarray(W,float)-np.asarray(loc,float)),po); a.hand(G,sd[0],G[sd+'ForeArm'])
         look(G,*lk); a.zfloor=-9; a.apply(G,root,loc,rz,{'blink':blinkf(t,seed+3),**mor},gz); return a.Pw
     def head(s): return s.a.Pw[s.a.I['Head']]
-    def face(s,off=.022):
+    def face(s,off=.008):
         """where a mask sits: point and rotation"""
         a=s.a; Rh=a.R[a.I['Head']].astype(float); return a.head_point(a.d['mouth'])+Rh@np.array([0,-off,.008]),Matrix((Rh@Rx(pi/2+.10)).tolist()).to_quaternion()
     def wear(s,m,t=0,bag=0.):
-        f,q=s.face(); m.show(True); m.at(f,q,t=t,slack=0,bagsw=(-1.62+bag,0)); return f
+        f,q=s.face(); m.show(True); m.band(True); m.at(f,q,t=t,slack=0,bagsw=(-1.62+bag,0)); return f
     def frozen(s): return [(o.data.copy(),o) for o in s.a.objs if not o.hide_render]

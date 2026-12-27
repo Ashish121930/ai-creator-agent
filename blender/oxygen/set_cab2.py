@@ -4,9 +4,9 @@ LASS=Pax('lass'); MOM=Pax('mom'); CRW=Pax('crew'); KB=Pax('teenb'); EXTRA=[LASS,
 FIL=area((0,0,2.2),(0,0,1),.5,0,(1,.95,.88))
 def rch(p,P,sd): sh=p.a.Pw[p.a.I[('Left' if sd=='L' else 'Right')+'Arm']]; d=np.asarray(P)-sh; return np.asarray(P)-d/np.linalg.norm(d)*.125+np.array([0,0,-.015])
 def beg(t,t0,amp=.5,crowd='sit',only=()):
-    restore(); [p.a.show(False) for p in EXTRA]; pax(True); showc(True); hangall(t,t0,amp); others(t if crowd=='sit' else 60+t%20,pull=crowd=='mask',skip=(P1,)); P1.a.show(False); [p.a.show(True) for p in only]; KL.data.energy=11; KL.location=(.3,EY-1.2,1.75); aim(KL,(PX,EY,1.2)); FIL.data.energy=0
+    restore(); [p.a.show(False) for p in EXTRA]; pax(True); showc(True); hangall(t,t0,amp); others(t if crowd=='sit' else 60+t%20,pull=crowd=='mask',skip=(P1,)); P1.sit(t,(PX,EY,0),lk=(.1,-.1),lean=-.12,seed=4); P1.a.show(False); [p.a.show(True) for p in only]; KL.data.energy=11; KL.location=(.3,EY-1.2,1.75); aim(KL,(PX,EY,1.2)); FIL.data.energy=0
     if t0<9000 and crowd!='mask': pass
-def carry(m,P,q0,q,b,t): m.show(True); m.at(P,q0.slerp(q,b),slack=.35*(1-b),t=t,bagsw=(-1.62*b,0))
+def carry(m,P,q0,q,b,t): m.show(True); m.band(b>.9); m.at(P,q0.slerp(q,b),slack=.35*(1-b),t=t,bagsw=(-1.62*b,0))
 def noP3(keep=(0,1,2)):
     P3.a.show(False); [q.show(False) for q in C.masks[1,HR_-1]]; C.opendoor((1,HR_-1),0); [q.show(False) for i,q in enumerate(C.masks[1,HR_]) if i not in keep]
 def g3(t,x,u):   # thirty seconds up there: the look goes first
@@ -31,10 +31,10 @@ _wc=clip('07_01')
 def n2(t,x,u):   # somebody walks and counts
     beg(t,-3,.15,'mask',only=(CRW,)); P1.a.show(False); KL.data.energy=9; KL.location=(0,1.2,2.1); aim(KL,(0,2.6,1.4)); a=CRW.a; G,p=a.walk(_wc,.3+x*.8,0.); _,q=a.walk(_wc,.3,0.); r_=np.array([0,(p[1]-q[1]),0.]); r_[2]-=a.ground(G,r_); s_=math.sin(x*3.4); P=a.fk(G,r_); sh=P[a.I['RightArm']]; a.ik(G,r_,'RA',sh+np.array([-.12-.14*s_,-.42,.03+.05*abs(s_)]),(-.8,.2,-.7)); a.hand(G,'R'); look(G,.42*s_,.10); a.zfloor=0; a.apply(G,r_,(0,3.9,0),0,{'blink':blinkf(t,3),'worry':.5,'open':.2*abs(math.sin(8*x))}); y=a.Pw[a.I['Head']][1]; view(Vector((.02,y-1.75+.1*u,1.48))+hand(t,1.4),(.0,y,1.36),31,3.2)
 def n6(t,x,u):   # there he is
-    beg(t,-3,.25,'mask',only=(KB,)); P1.a.show(False); P2.a.show(False); x0,y0=-1.01,2*PIT; m=C.masks[-1,2][1]; KB.sit(t,(x0,y0,0),lk=(.10+.22*smooth((x-3.4)/1.2),.10),seed=2,lean=-.12,mor={'worry':.6}); [q_.show(False) for q_ in C.masks[-1,2]]; KB.wear(m,t,.05*math.sin(2*t)); a=smooth(u*1.02); KL.data.energy=8; KL.location=(.05,y0-1.0,1.8); aim(KL,(x0,y0,1.1)); [q_.hide_render for q_ in CL_]
+    beg(t,-3,.25,'mask',only=(KB,)); P1.a.show(False); P2.a.show(False); x0,y0=-1.01,2*PIT; m=C.masks[-1,2][1]; KB.sit(t,(x0,y0,0),lk=(.10+.22*smooth((x-3.4)/1.2),.10),seed=2,lean=-.12,mor={'worry':.6}); [q_.show(False) for q_ in C.masks[-1,2]+[C.masks[-1,3][0]]]; KB.wear(m,t,.05*math.sin(2*t)); a=smooth(u*1.02); KL.data.energy=8; KL.location=(.05,y0-1.0,1.8); aim(KL,(x0,y0,1.1)); [q_.hide_render for q_ in CL_]
     for q_ in CL_:
         e=q_.parent
-    view(Vector((.12-.04*a,-.45+1.22*a,1.62-.12*a))+hand(t,1.3),Vector((-.10,2.6,1.15)).lerp(Vector((x0+.02,y0-.10,1.21)),smooth(u/.6)),26+17*a,3.0)
+    view(Vector((.12-.04*a,-.45+1.22*a,1.62-.12*a))+hand(t,1.3),Vector((-.10,2.6,1.15)).lerp(Vector((x0+.02,y0-.10,1.285)),smooth(u/.6)),26+24*a,3.0)
 def s1(t,x,u):   # your next flight
     beg(t,9999,only=(P1,)); noP3(); y=smooth((x-1.9)/.8); P1.sit(t,(PX,EY,0),lk=(-.10*(1-y),.06-.62*y),lean=-.14-.06*y,seed=4,mor={'smile':.15}); view(Vector((.66-.04*u,EY-1.02+.06*u,1.34-.08*y))+hand(t),(PX,EY-.10,1.17+.05*y),35,2.8)
 def s3(t,x,u):   # it opens: pull hard
