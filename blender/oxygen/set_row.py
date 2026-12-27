@@ -119,7 +119,7 @@ def carry(m,P,q0,q,b,t): m.show(True); m.band(b>.9); m.at(P,q0.slerp(q,b),slack=
 QH=Euler((-.15,.1,.3)).to_quaternion()
 def f2(t,x,u,close=False):   # the woman on the aisle takes hers
     base(t,.55,64.32,'b',(KID,MOM,WOM)); m=mk(0); a=smooth((t-66.3)/.9); b=smooth((t-68.9)/.9); h=np.array(m.e.location); T=np.array([.80,EY-.24,1.24]); P=h*(1-a)+T*a
-    pose3(t,0,0,0,wl=(.42*(1-b),-.20+.15*b)); f,q=WOM.face(); P=P*(1-b)+f*b; L_=np.array([.62,EY-.32,.74])*(1-a)+(rch(WOM,P,'L')*(1-b)+(P+np.array([.05,.03,-.085]))*b)*a; R_=np.array([.44,EY-.32,.74])*(1-smooth((t-68.8)/.7))+(P+np.array([-.055,.02,-.07]))*smooth((t-68.8)/.7); pose3(t,0,0,0,wl=(.42*(1-b),-.20+.15*b),wL=L_,wR=R_); f,q=WOM.face(); carry(m,h*(1-a)+T*a if b<=0 else T*(1-b)+f*b,QH,q,b,t)
+    pose3(t,0,0,0,wl=(.42*(1-b),-.20+.15*b)); f,q=WOM.face(); P=P*(1-b)+f*b; L_=np.array([.62,EY-.32,.74])*(1-a)+(rch(WOM,P,'L')*(1-b)+(P+np.array([.05,.03,-.085]))*b)*a; R_=np.array([.44,EY-.32,.74])*(1-smooth((t-68.8)/.7))+(P+np.array([-.055,.02,-.07]))*smooth((t-68.8)/.7); w=smooth((t-69.75)/.75); L_=L_*(1-w)+np.array([.63,EY-.34,.74])*w; R_=R_*(1-w)+np.array([.45,EY-.34,.74])*w; pose3(t,0,0,0,wl=(.42*(1-b),-.20+.15*b),wL=L_,wR=R_); f,q=WOM.face(); carry(m,h*(1-a)+T*a if b<=0 else T*(1-b)+f*b,QH,q,b,t)
     if close: view(Vector((.10+.03*u,EY-.86+.05*u,1.36))+shk(t,.004),(.60,EY-.12,1.20),40,2.8)
     else: view(Vector((.18+.06*u,EY-1.18+.12*u,1.46))+shk(t,.005),(.80,EY-.10,1.17),31,3.0)
 F2_=f2
