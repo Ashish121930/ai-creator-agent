@@ -44,7 +44,7 @@ yy,xx=np.mgrid[0:H,0:W].astype(np.float32); vg=1-.16*np.clip(((xx/W-.5)**2*1.4+(
 for i in range(NF):
     im=cv2.imread(FR+'%05d.png'%i)
     if im is None: miss+=1; im=last
-    if im.shape[1]!=W: im=cv2.resize(im,(W,H),interpolation=cv2.INTER_CUBIC)
+    if im.shape[1]!=W: im=cv2.resize(im,(W,H),interpolation=cv2.INTER_LANCZOS4); im=cv2.addWeighted(im,1.35,cv2.GaussianBlur(im,(0,0),1.1),-.35,0)
     last=im; T=i/FPS; o=cv2.multiply(im,vg,dtype=cv2.CV_8U); b=cv2.GaussianBlur(cv2.resize(cv2.subtract(im,(175,)*4),(270,480)),(0,0),6); o=cv2.addWeighted(o,1,cv2.resize(b,(W,H)),BL,0); o=cv2.cvtColor(o,cv2.COLOR_BGR2RGB)
     for a,b_,g0,c,al in CA:
         if a<=T<b_:
