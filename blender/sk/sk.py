@@ -79,3 +79,24 @@ def run(A,SH,JOBS,ANIM,expo=0.,look=None,bounce=(5,3,3,5)):
             else: fr.append(int(float(p)*(f1-f0-1)) if '.' in p else int(p))
         for f in fr:
             T0=time.time(); t=(f0+f)/FPS; S.view_settings.exposure=expo; ANIM[sh](t,t-t0,(t-t0)/(t1-t0)); bpy.context.view_layer.update(); r.filepath=os.path.abspath(f'{A.out}/'+(f'{f0+f:05d}.png' if '-' in fl else f'{sh}_{f:03d}.png')); bpy.ops.render.render(write_still=True); print('frame',sh,f,round(time.time()-T0,1),'s',flush=True)
+class Streaks:
+    """rain and spray: thin drops stretched along their speed"""
+    def __init__(s,mt,n,w=.004,par=None):
+        s.n=n; s.w=w; F=[]
+        for i in range(n): b=6*i; F+=[(b,b+1+k,b+1+(k+1)%4) for k in range(4)]+[(b+5,b+1+(k+1)%4,b+1+k) for k in range(4)]
+        me=bpy.data.meshes.new('streak'); me.from_pydata([(0,0,-99)]*(6*n),[],F); me.polygons.foreach_set('use_smooth',[True]*len(F)); me.materials.append(MT[mt]); s.o=ob(me,par=par)
+    def set(s,P,V,L=.02,ok=None):
+        """P points, V velocities, L seconds of travel shown"""
+        P=np.asarray(P,float); V=np.asarray(V,float); sp=np.linalg.norm(V,axis=1)[:,None]+1e-6; d=V/sp; a=np.cross(d,[.31,.77,.55]); a/=np.linalg.norm(a,axis=1)[:,None]+1e-9; b=np.cross(d,a); h=np.maximum(sp*L/2,s.w*1.1)*d; Q=np.stack([P-h,P+a*s.w,P+b*s.w,P-a*s.w,P-b*s.w,P+h],1)
+        if ok is not None: Q[~ok]=(0,0,-99)
+        s.o.data.vertices.foreach_set('co',Q.astype(np.float32).ravel()); s.o.data.update()
+    def off(s): s.o.hide_render=True
+def flamemat(nm,st=6.,blue=True):
+    m=bpy.data.materials.new(nm); m.use_nodes=True; nt=m.node_tree; nt.nodes.clear(); n=nt.nodes; l=nt.links; tc=n.new('ShaderNodeTexCoord'); sp=n.new('ShaderNodeSeparateXYZ'); l.new(tc.outputs['Generated'],sp.inputs[0]); r=n.new('ShaderNodeValToRGB'); e=r.color_ramp.elements; e[0].position=0; e[0].color=(.05,.18,1,1) if blue else (1,.30,.02,1); e[1].position=1; e[1].color=(1,.20,.01,1); k=e.new(.16); k.color=(1,.42,.05,1); k=e.new(.45); k.color=(1,.62,.16,1); k=e.new(.75); k.color=(1,.42,.05,1); l.new(sp.outputs[2],r.inputs[0]); em_=n.new('ShaderNodeEmission'); em_.inputs[1].default_value=st; l.new(r.outputs[0],em_.inputs[0]); tr=n.new('ShaderNodeBsdfTransparent'); mx=n.new('ShaderNodeMixShader'); lw=n.new('ShaderNodeLayerWeight'); lw.inputs[0].default_value=.5; mr=n.new('ShaderNodeMapRange'); mr.interpolation_type='SMOOTHSTEP'; mr.inputs[1].default_value=.15; mr.inputs[2].default_value=.85; mr.inputs[3].default_value=.95; mr.inputs[4].default_value=0; l.new(lw.outputs[1],mr.inputs[0]); a2=n.new('ShaderNodeMapRange'); a2.inputs[1].default_value=0; a2.inputs[2].default_value=.22; a2.inputs[3].default_value=.35 if blue else .1; l.new(sp.outputs[2],a2.inputs[0]); mm=n.new('ShaderNodeMath'); mm.operation='MULTIPLY'; l.new(mr.outputs[0],mm.inputs[0]); l.new(a2.outputs[0],mm.inputs[1]); l.new(mm.outputs[0],mx.inputs[0]); l.new(tr.outputs[0],mx.inputs[1]); l.new(em_.outputs[0],mx.inputs[2]); o=n.new('ShaderNodeOutputMaterial'); l.new(mx.outputs[0],o.inputs[0]); MT[nm]=m; return m
+class Flame:
+    """one licking tongue of fire, base at 0, height h, radius r"""
+    def __init__(s,mt,h,r,ph=0.,par=None,wild=1.):
+        s.h,s.r,s.ph,s.wd=h,r,ph,wild; s.nz,s.na=22,22; s.u=np.linspace(0,1,s.nz); F=[(i*s.na+k,i*s.na+(k+1)%s.na,(i+1)*s.na+(k+1)%s.na,(i+1)*s.na+k) for i in range(s.nz-1) for k in range(s.na)]; me=bpy.data.meshes.new('flame'); me.from_pydata([(0,0,0)]*(s.nz*s.na),[],F); me.polygons.foreach_set('use_smooth',[True]*len(F)); me.materials.append(MT[mt]); s.o=ob(me,par=par); s.o.visible_shadow=False; s.set(0)
+    def set(s,t,k=1.,lean=(0,0)):
+        u=s.u; w=s.wd; H=s.h*k*(1+.13*w*math.sin(t*13+s.ph)+.09*w*math.sin(t*21.7+s.ph*2)); prof=np.sin(np.pi*np.minimum(1,u*.98+.02)**.55)**.9*(1-u**2.2)+.05*(1-u); R=s.r*prof*(1+.10*w*np.sin(t*17+u*7+s.ph)); x=s.r*w*.75*u**1.4*np.sin(t*9.5-u*4.5+s.ph)+lean[0]*u**1.5*H; y=s.r*w*.6*u**1.4*np.sin(t*8.1-u*4+s.ph*1.7)+lean[1]*u**1.5*H; a=2*np.pi*np.arange(s.na)/s.na
+        P=np.stack([x[:,None]+R[:,None]*np.cos(a),y[:,None]+R[:,None]*np.sin(a),(u*H)[:,None]*np.ones(s.na)],2); s.o.data.vertices.foreach_set('co',P.astype(np.float32).ravel()); s.o.data.update()
