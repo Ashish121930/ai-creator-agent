@@ -131,3 +131,8 @@ class Puffs:
     def off(s): s.o.hide_render=True
 def text3(txt,mt,size=.01,ext=.0004,par=None,loc=(0,0,0),rot=(0,0,0),align='CENTER'):
     c=bpy.data.curves.new('t','FONT'); c.body=txt; c.size=size; c.extrude=ext; c.align_x=align; c.align_y='CENTER'; c.font=bpy.data.fonts.load(SKD+'/Montserrat-Bold.ttf',check_existing=True); c.materials.append(MT[mt]); return ob(c,loc,rot,par)
+
+def fogify(names,d0,d1,col,mx=1.):
+    """far things fade into the air colour (cheap haze)"""
+    for k in names:
+        m=MT[k]; nt=m.node_tree; n=nt.nodes; l=nt.links; o=[q for q in n if q.type=='OUTPUT_MATERIAL' and q.is_active_output][0]; src=o.inputs[0].links[0].from_socket; cd=n.new('ShaderNodeCameraData'); mr=n.new('ShaderNodeMapRange'); mr.inputs[1].default_value=d0; mr.inputs[2].default_value=d1; mr.inputs[4].default_value=mx; l.new(cd.outputs['View Distance'],mr.inputs[0]); e=n.new('ShaderNodeEmission'); e.inputs[0].default_value=(*col,1); x=n.new('ShaderNodeMixShader'); l.new(mr.outputs[0],x.inputs[0]); l.new(src,x.inputs[1]); l.new(e.outputs[0],x.inputs[2]); l.new(x.outputs[0],o.inputs[0])
