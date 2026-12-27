@@ -70,7 +70,7 @@ def bump(t,t0,k=9.,d=6.): x=t-t0; return 0. if x<0 else 1-math.exp(-d*x)*math.co
 def args():
     ap=argparse.ArgumentParser(); ap.add_argument('--jobs',required=True); ap.add_argument('--w',type=int,default=540); ap.add_argument('--spp',type=int,default=16); ap.add_argument('--out',default='prev'); return ap.parse_args()
 def run(A,SH,JOBS,ANIM,expo=0.,look=None,bounce=(5,3,3,5)):
-    r=S.render; r.engine='CYCLES'; c=S.cycles; c.device='CPU'; c.samples=A.spp; c.use_adaptive_sampling=True; c.adaptive_threshold=float(os.environ.get('THR','.06')); c.adaptive_min_samples=int(os.environ.get('MINS','6')); c.use_denoising=True; c.denoiser='OPENIMAGEDENOISE'; c.max_bounces,c.diffuse_bounces,c.glossy_bounces,c.transmission_bounces=bounce; c.transparent_max_bounces=14; c.sample_clamp_indirect=4; c.caustics_reflective=c.caustics_refractive=False; c.use_light_tree=False; r.use_persistent_data=False
+    r=S.render; r.engine='CYCLES'; c=S.cycles; c.device='CPU'; c.samples=A.spp; c.use_adaptive_sampling=True; c.adaptive_threshold=float(os.environ.get('THR','.06')); c.adaptive_min_samples=int(os.environ.get('MINS','6')); c.use_denoising=True; c.denoiser='OPENIMAGEDENOISE'; c.max_bounces,c.diffuse_bounces,c.glossy_bounces,c.transmission_bounces=bounce; c.transparent_max_bounces=int(os.environ.get("TMB","32")); c.sample_clamp_indirect=4; c.caustics_reflective=c.caustics_refractive=False; c.use_light_tree=False; r.use_persistent_data=False
     r.resolution_x=A.w; r.resolution_y=A.w*16//9; r.image_settings.file_format='PNG'; r.image_settings.color_mode='RGB'; S.view_settings.view_transform='Khronos PBR Neutral'; os.makedirs(A.out,exist_ok=True); print('built',flush=True)
     for sh,fl in JOBS:
         _,t0,t1=SH[sh]; f0,f1=round(t0*FPS),round(t1*FPS); fr=[]
@@ -110,3 +110,24 @@ class Car:
     def emis(s,name,v):
         for m in bpy.data.materials:
             if m.name.startswith(name): b=[q for q in m.node_tree.nodes if q.type=='BSDF_PRINCIPLED'][0]; b.inputs['Emission Strength'].default_value=v
+def softtex():
+    """a soft puff picture, made once"""
+    f='/tmp/sk_puff.png'
+    if not os.path.exists(f):
+        import cv2; r=np.random.default_rng(3); n=256; y,x=np.mgrid[0:n,0:n]/(n-1)*2-1; a=np.clip(1-np.hypot(x,y),0,1); q=np.zeros((n,n),np.float32)
+        for k,w in((4,1.),(8,.6),(16,.35),(32,.18)): q+=w*cv2.resize(r.uniform(-1,1,(k,k)).astype(np.float32),(n,n),interpolation=cv2.INTER_CUBIC)
+        a=np.clip(a*1.5+q*.35*(a>0)-.12,0,1)**1.4*np.clip((1-np.hypot(x,y))*3,0,1); im=np.zeros((n,n,4),np.uint8); im[...,:3]=255; im[...,3]=(a*255).astype(np.uint8); cv2.imwrite(f,im)
+    return f
+class Puffs:
+    """soft smoke: camera-facing puffs. set(P,size,alpha)"""
+    def __init__(s,n,col=(.45,.47,.50),lit=.35,par=None):
+        s.n=n; r=np.random.default_rng(n); s.rot=r.uniform(0,6.28,n); s.sp=r.uniform(-.5,.5,n); me=bpy.data.meshes.new('puffs'); me.from_pydata([(0,0,-99)]*(4*n),[],[(4*i,4*i+1,4*i+2,4*i+3) for i in range(n)]); u=me.uv_layers.new(name='UVMap'); u.data.foreach_set('uv',np.tile(np.array([0,0,1,0,1,1,0,1],np.float32),n)); s.ca=me.color_attributes.new('al','FLOAT_COLOR','POINT')
+        m=bpy.data.materials.new('puff'); m.use_nodes=True; nt=m.node_tree; nt.nodes.clear(); N=nt.nodes; l=nt.links; t=N.new('ShaderNodeTexImage'); t.image=bpy.data.images.load(softtex(),check_existing=True); at=N.new('ShaderNodeAttribute'); at.attribute_name='al'; mm=N.new('ShaderNodeMath'); mm.operation='MULTIPLY'; l.new(t.outputs[1],mm.inputs[0]); l.new(at.outputs['Fac'],mm.inputs[1]); d=N.new('ShaderNodeBsdfDiffuse'); d.inputs[0].default_value=(*col,1); tl=N.new('ShaderNodeBsdfTranslucent'); tl.inputs[0].default_value=(*col,1); ad=N.new('ShaderNodeMixShader'); l.new(d.outputs[0],ad.inputs[1]); l.new(tl.outputs[0],ad.inputs[2]); e=N.new('ShaderNodeEmission'); e.inputs[0].default_value=(*col,1); e.inputs[1].default_value=lit; a2=N.new('ShaderNodeAddShader'); l.new(ad.outputs[0],a2.inputs[0]); l.new(e.outputs[0],a2.inputs[1]); tr=N.new('ShaderNodeBsdfTransparent'); mx=N.new('ShaderNodeMixShader'); l.new(mm.outputs[0],mx.inputs[0]); l.new(tr.outputs[0],mx.inputs[1]); l.new(a2.outputs[0],mx.inputs[2]); o=N.new('ShaderNodeOutputMaterial'); l.new(mx.outputs[0],o.inputs[0]); me.materials.append(m); s.o=ob(me,par=par); s.o.visible_shadow=False
+    def set(s,P,size,alpha,t=0.):
+        """call after the camera is placed"""
+        s.o.hide_render=False; bpy.context.view_layer.update(); Q=np.array(cam.rotation_quaternion.to_matrix() if cam.rotation_mode=='QUATERNION' else cam.matrix_world.to_3x3()); P=np.asarray(P,float); a=s.rot+s.sp*t; c,q=np.cos(a),np.sin(a); z=np.broadcast_to(np.asarray(size,float),(s.n,)); V=[]
+        for x,y in((-1,-1),(1,-1),(1,1),(-1,1)): X=(x*c-y*q)*z; Y=(x*q+y*c)*z; V.append(P+X[:,None]*Q[:,0]+Y[:,None]*Q[:,1])
+        s.o.data.vertices.foreach_set('co',np.stack(V,1).astype(np.float32).ravel()); al=np.repeat(np.broadcast_to(np.asarray(alpha,np.float32),(s.n,)),4); s.ca.data.foreach_set('color',np.repeat(al[:,None],4,1).astype(np.float32).ravel()); s.o.data.update()
+    def off(s): s.o.hide_render=True
+def text3(txt,mt,size=.01,ext=.0004,par=None,loc=(0,0,0),rot=(0,0,0),align='CENTER'):
+    c=bpy.data.curves.new('t','FONT'); c.body=txt; c.size=size; c.extrude=ext; c.align_x=align; c.align_y='CENTER'; c.font=bpy.data.fonts.load(SKD+'/Montserrat-Bold.ttf',check_existing=True); c.materials.append(MT[mt]); return ob(c,loc,rot,par)

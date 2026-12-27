@@ -1,0 +1,8 @@
+import os; B=os.path.dirname(os.path.abspath(__file__))+'/../sk/'; VOICE=B+'voice/Short_09_smoke.mp3'; WORDS=B+'words/smoke.json'
+MUSIC='/home/claude/audio_lib/Lex_Audio_Library/Music/Pierrecarl_-_Petrole.mp3'; FIX={'amaryseum':'americium'}
+def sound(m,s):
+    m.add(0,s.rumble(3.5,70),.18).add(.0,s.whoosh(.8),.12).add(3.5,s.whoosh(.4),.12).add(4.5,s.beep(2900,.05),.07).add(5.1,s.whoosh(.9,200,1600),.25).add(5.1,s.clack(1500),.35).add(7.55,s.whoosh(.8),.22).add(7.55,s.metal(),.05).add(9.5,s.rumble(1.9,75),.42).add(9.5,s.liquid(1.9,30,300,1200,.1),.12).add(9.5,s.buzz(1.9,60),.05).add(11.4,s.tick(4200),.2).add(12.3,s.pop(520),.32)
+    [m.add(14+.13*i,s.tick(3600+200*(i%4)),.06) for i in range(22)]; [m.add(h,s.pop(330+45*i),.34).add(h,s.tick(3000),.2) for i,h in enumerate((17.45,18.15,18.75,19.25,19.7,20.1))]; m.add(16.8,s.whoosh(.4),.12).add(20.9,s.buzz(7.2,140),.07).add(20.9,s.whoosh(.5),.12)
+    m.add(25.1,s.hiss(1.7,200,1500),.12).add(26.7,s.whoosh(.8,150,900),.18); [m.add(27.0+.24*i,s.pop(200+15*i),.13) for i in range(9)]; m.add(28.4,s.rumble(1.8,60),.2)
+    [m.add(32.15+i*.323,s.beep(3100,.17,1,.03),.17) for i in range(8)]; m.add(35.0,s.whoosh(.4),.12).add(35.45,s.clack(1700),.6).add(35.47,s.boing(260),.12).add(35.6,s.hiss(4.7,2500,9000),.04); [m.add(39.42+i*.323,s.beep(3100,.17,1,.03),.12) for i in range(4)]
+    m.add(42.7,s.whoosh(.6),.2); [m.add(42.9+.12*i,s.tick(3300+150*(i%5)),.06) for i in range(30)]; m.add(46.7,s.whoosh(.5),.18).add(47.25,s.tick(1500),.25).add(47.55,s.buzz(.35,140),.2).add(47.55,s.thunk(120),.35).add(48.85,s.whoosh(.8),.22).add(50.75,s.ding(1200),.14).add(52.4,s.whoosh(.5),.12).add(53.0,s.beep(2900,.05),.07)
