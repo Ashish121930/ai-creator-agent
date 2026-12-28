@@ -1,203 +1,199 @@
-# 🔭 Trend Scout — Sun, Dec 27 2026
+# 🔭 Trend Scout — Mon, Dec 28 2026
 
-_US audience · niches: markets, billionaires, personal_finance, economy · generated 17:25 UTC_
+_US audience · niches: markets, billionaires, personal_finance, economy · generated 21:33 UTC_
 
 ## Top picks
 
-1. 🤑 **Palantir CEO Alex Karp sends strong warning to wealthy Americans** — 87/100
-2. 💳 **Restricted money** — 83/100
-3. 📈 **Only ONE Person Is A $500 Billion Billionaire?!** — 80/100
-4. 🤑 **Elon Musk Exposes How They Take Your Money 3 Times** — 76/100
-5. 🏦 **What’s Wrong With Vietnam Economy** — 75/100
-6. 📈 **Nightmare of Corruption: Rep. Raskin on Trump’s Red Cross Deal, Crypto, Nvidia & New Congress** — 74/100
-7. 🏦 **The cost of Donald Trump’s rampant corruption** — 73/100
-8. 📈 **Multi-Year Cybersecurity BOOM! Top ETFs & Stocks to Watch in 2027** — 73/100
-9. 💳 **Stop Pretending Money Doesn't Matter** — 72/100
-10. 🏦 **Carney says this is the moment for action on AI in year-end interview** — 71/100
+1. 📈 **The housing market is still struggling, but prices keep rising. Here's why** — 81/100
+2. 🏦 **Can Europe become a superpower? EU vs. US and China** — 80/100
+3. 🏦 **Bessent Brings Up Biden And Obama On Trump Economy Question, Watch What Happens Next** — 79/100
+4. 🏦 **How Much Is El Niño Going to Cost the Global Economy?** — 76/100
+5. 🏦 **Inexpensive, fast-charging Chinese EVs from BYD have U.S. auto industry raising alarms** — 75/100
+6. 📈 **How Many Billionaires Actually Exist?** — 74/100
+7. 💳 **Finance Ministry Gives Big Update On LTCG, STCG Reforms For Union Budget 2027** — 72/100
+8. 🤑 **Poor vs Rich: How They Pick a Product to Sell** — 71/100
+9. 🤑 **Jeff Bezos** — 68/100
+10. 💳 **Number plate** — 60/100
 
 ---
 
-## 1. Palantir CEO Alex Karp sends strong warning to wealthy Americans
+## 1. The housing market is still struggling, but prices keep rising. Here's why
 
-🤑 **Billionaires** · **Score 87/100**
-
-- **Growth:** 🚀 Very high
-- **Competition:** 🟢 Low (2 similar videos in last 7d, median 42 views)
-
-🎣 **Hook:** “Here's what the headlines leave out: Palantir CEO Alex Karp sends strong warning to wealthy Americans.”
-
-🔁 **Alt hook:** “The number sounds fake, but it's real: Palantir CEO Alex Karp sends strong warning to wealthy Americans.”
-
-🎬 **Angle:** Follow the money: where the wealth really comes from, the number in context, the lesson for a normal person. No personal attacks.
-
-**Why it's trending:**
-- [Google Trends](https://finance.yahoo.com/technology/ai/articles/palantir-ceo-alex-karp-sends-230700431.html) — "palantir ceo alex karp" — 200+ US searches, trending for 1h
-
----
-
-## 2. Restricted money
-
-💳 **Personal Finance** · **Score 83/100**
+📈 **Markets** · **Score 81/100**
 
 - **Growth:** 🚀 Very high
-- **Competition:** 🟢 Low (5 similar videos in last 7d, median 10 views)
+- **Competition:** 🟢 Low (2 similar videos in last 7d, median 19.5K views)
 
-🎣 **Hook:** “Everyone's talking about this — Restricted money. Here's what nobody is explaining.”
+🎣 **Hook:** “This affects your money this week: The housing market is still struggling, but prices keep rising. Here's why. Here's what it means in 30 seconds.”
 
-🔁 **Alt hook:** “Before you spend another dollar, look at this: Restricted money.”
-
-🎬 **Angle:** The trap → the real cost in dollars → the fix the viewer can do today. Add 'not financial advice'.
-
-**Why it's trending:**
-- [YouTube search "personal finance"](https://www.youtube.com/watch?v=JsRFOd_SJXw) — 873.9K views in 33h (Chris Kohler)
-
----
-
-## 3. Only ONE Person Is A $500 Billion Billionaire?!
-
-📈 **Markets** · **Score 80/100**
-
-- **Growth:** 🚀 Very high
-- **Competition:** 🟢 Low (5 similar videos in last 7d, median 134 views)
-
-🎣 **Hook:** “Wall Street doesn't want you to notice this: Only ONE Person Is A $500 Billion Billionaire.”
-
-🔁 **Alt hook:** “If you have a paycheck, a 401(k), or any debt, watch this: Only ONE Person Is A $500 Billion Billionaire.”
+🔁 **Alt hook:** “Follow the money: The housing market is still struggling, but prices keep rising. Here's why.”
 
 🎬 **Angle:** What happened (with the real number) → why it happened → who it affects → what a normal person can learn. Add 'not financial advice'.
 
 **Why it's trending:**
-- [YouTube search "billionaire net worth"](https://www.youtube.com/watch?v=H4zCVnjSUX0) — 292.2K views in 45h (MSDaily)
+- [Google Trends](https://www.cnbc.com/2026/12/28/the-housing-market-is-still-struggling-but-prices-keep-rising-heres-why.html) — "stock market index" — 200+ US searches, trending for 1h
 
 ---
 
-## 4. Elon Musk Exposes How They Take Your Money 3 Times
+## 2. Can Europe become a superpower? EU vs. US and China
 
-🤑 **Billionaires** · **Score 76/100**
+🏦 **Economy** · **Score 80/100**
 
 - **Growth:** 🚀 Very high
-- **Competition:** 🟡 Medium (4 similar videos in last 7d, median 20.5K views)
+- **Competition:** 🟢 Low (5 similar videos in last 7d, median 75 views)
 
-🎣 **Hook:** “Where does the money actually come from? Elon Musk Exposes How They Take Your Money 3 Times.”
+🎣 **Hook:** “Follow the money: Can Europe become a superpower? EU vs. US and China.”
 
-🔁 **Alt hook:** “Here's what the headlines leave out: Elon Musk Exposes How They Take Your Money 3 Times.”
+🔁 **Alt hook:** “This is why your bills keep going up: Can Europe become a superpower? EU vs. US and China.”
 
-🎬 **Angle:** Follow the money: where the wealth really comes from, the number in context, the lesson for a normal person. No personal attacks.
+🎬 **Angle:** What changed → how it hits the viewer's wallet → what to do this month. Add 'not financial advice'.
 
 **Why it's trending:**
-- [YouTube search "elon musk money"](https://www.youtube.com/watch?v=0Qgh1aQRX3g) — 155.6K views in 23h (TruthBro)
-- [YouTube search "elon musk money"](https://www.youtube.com/watch?v=KsCD-1IOpM8) — 42.3K views in 29h (The Blue-Eyed Cat)
-- [YouTube search "elon musk money"](https://www.youtube.com/watch?v=18BYMjG05Ng) — 17.6K views in 39h (Restaged)
+- [YouTube search "economy news"](https://www.youtube.com/watch?v=NcUIuhY4lwg) — 361.5K views in 36h (DW News)
 
 ---
 
-## 5. What’s Wrong With Vietnam Economy
+## 3. Bessent Brings Up Biden And Obama On Trump Economy Question, Watch What Happens Next
+
+🏦 **Economy** · **Score 79/100**
+
+- **Growth:** 🚀 Very high
+- **Competition:** 🟢 Low (7 similar videos in last 7d, median 611 views)
+
+🎣 **Hook:** “This is why your bills keep going up: Bessent Brings Up Biden And Obama On Trump Economy Question, Watch What….”
+
+🔁 **Alt hook:** “If you have a paycheck, a 401(k), or any debt, watch this: Bessent Brings Up Biden And Obama On Trump Economy Question, Watch What….”
+
+🎬 **Angle:** What changed → how it hits the viewer's wallet → what to do this month. Add 'not financial advice'.
+
+**Why it's trending:**
+- [YouTube search "economy news"](https://www.youtube.com/watch?v=YIzmTuBmHgQ) — 1.8M views in 30h (Hook Global)
+
+---
+
+## 4. How Much Is El Niño Going to Cost the Global Economy?
+
+🏦 **Economy** · **Score 76/100**
+
+- **Growth:** 🚀 Very high
+- **Competition:** 🟢 Low (1 similar video in last 7d, median 143K views)
+
+🎣 **Hook:** “Ever wondered how Much Is El Niño Going to Cost the Global Economy? The answer isn't what you think.”
+
+🔁 **Alt hook:** “This is why your bills keep going up: How Much Is El Niño Going to Cost the Global Economy.”
+
+🎬 **Angle:** What changed → how it hits the viewer's wallet → what to do this month. Add 'not financial advice'.
+
+**Why it's trending:**
+- [YouTube search "economy news"](https://www.youtube.com/watch?v=qbCfz2DSQSU) — 143K views in 7h (Economics Explained)
+
+---
+
+## 5. Inexpensive, fast-charging Chinese EVs from BYD have U.S. auto industry raising alarms
 
 🏦 **Economy** · **Score 75/100**
 
 - **Growth:** 🚀 Very high
-- **Competition:** 🟡 Medium (1 similar video in last 7d, median 166.9K views)
+- **Competition:** 🟡 Medium (1 similar video in last 7d, median 1.7M views)
 
-🎣 **Hook:** “This is why your bills keep going up: What’s Wrong With Vietnam Economy.”
+🎣 **Hook:** “Everyone's talking about this — Inexpensive, fast-charging Chinese EVs from BYD have U.S. auto industry raising alarms. Here's what nobody is explaining.”
 
-🔁 **Alt hook:** “If you have a paycheck, a 401(k), or any debt, watch this: What’s Wrong With Vietnam Economy.”
+🔁 **Alt hook:** “Before you spend another dollar, look at this: Inexpensive, fast-charging Chinese EVs from BYD have U.S. auto industry raising alarms.”
 
 🎬 **Angle:** What changed → how it hits the viewer's wallet → what to do this month. Add 'not financial advice'.
 
 **Why it's trending:**
-- [YouTube search "economy news"](https://www.youtube.com/watch?v=_CcSKjrIRGw) — 166.9K views in 27h (Firstpost)
+- [YouTube search "economy news"](https://www.youtube.com/watch?v=rANHw0VyES4) — 1.7M views in 17h (60 Minutes)
 
 ---
 
-## 6. Nightmare of Corruption: Rep. Raskin on Trump’s Red Cross Deal, Crypto, Nvidia & New Congress
+## 6. How Many Billionaires Actually Exist?
 
 📈 **Markets** · **Score 74/100**
 
 - **Growth:** 🚀 Very high
-- **Competition:** 🟡 Medium (1 similar video in last 7d, median 713.2K views)
+- **Competition:** 🟢 Low (8 similar videos in last 7d, median 628 views)
 
-🎣 **Hook:** “Wall Street doesn't want you to notice this: Nightmare of Corruption: Rep. Raskin on Trump’s Red Cross Deal, Crypto, Nvidia….”
+🎣 **Hook:** “Here's how Many Billionaires Actually Exist, and it's not what most people think.”
 
-🔁 **Alt hook:** “If you have a paycheck, a 401(k), or any debt, watch this: Nightmare of Corruption: Rep. Raskin on Trump’s Red Cross Deal, Crypto, Nvidia….”
-
-🎬 **Angle:** What happened (with the real number) → why it happened → who it affects → what a normal person can learn. Add 'not financial advice'.
-
-**Why it's trending:**
-- [YouTube Trending](https://www.youtube.com/watch?v=8VTLkjk9fNU) — 713.2K views in 97h (Democracy Now!)
-
----
-
-## 7. The cost of Donald Trump’s rampant corruption
-
-🏦 **Economy** · **Score 73/100**
-
-- **Growth:** 🚀 Very high
-- **Competition:** 🟡 Medium (1 similar video in last 7d, median 275.4K views)
-
-🎣 **Hook:** “This affects your money this week: The cost of Donald Trump’s rampant corruption. Here's what it means in 30 seconds.”
-
-🔁 **Alt hook:** “Follow the money: The cost of Donald Trump’s rampant corruption.”
-
-🎬 **Angle:** What changed → how it hits the viewer's wallet → what to do this month. Add 'not financial advice'.
-
-**Why it's trending:**
-- [YouTube search "economy news"](https://www.youtube.com/watch?v=UDWEt9INEEU) — 275.4K views in 46h (MS NOW)
-
----
-
-## 8. Multi-Year Cybersecurity BOOM! Top ETFs & Stocks to Watch in 2027
-
-📈 **Markets** · **Score 73/100**
-
-- **Growth:** 🚀 Very high
-- **Competition:** 🟢 Low (1 similar video in last 7d, median 138.8K views)
-
-🎣 **Hook:** “Before you spend another dollar, look at this: Multi-Year Cybersecurity BOOM! Top ETFs & Stocks to Watch in 2027.”
-
-🔁 **Alt hook:** “This affects your money this week: Multi-Year Cybersecurity BOOM! Top ETFs & Stocks to Watch in 2027. Here's what it means in 30 seconds.”
+🔁 **Alt hook:** “Before you spend another dollar, look at this: How Many Billionaires Actually Exist.”
 
 🎬 **Angle:** What happened (with the real number) → why it happened → who it affects → what a normal person can learn. Add 'not financial advice'.
 
 **Why it's trending:**
-- [YouTube search "ai stocks"](https://www.youtube.com/watch?v=nE7qUIKtKyA) — 138.8K views in 27h (Rahul Jain)
-- [YouTube search "ai stocks"](https://www.youtube.com/watch?v=So-RB4Ak9vE) — 28.3K views in 28h (Jerry Romine Stocks)
-- [YouTube search "ai stocks"](https://www.youtube.com/watch?v=SDW8bxo3l94) — 15.1K views in 21h (Dividend Talks)
+- [YouTube search "billionaire net worth"](https://www.youtube.com/watch?v=JM0BG4rpQdM) — 196.6K views in 26h (SnipStory)
 
 ---
 
-## 9. Stop Pretending Money Doesn't Matter
+## 7. Finance Ministry Gives Big Update On LTCG, STCG Reforms For Union Budget 2027
 
 💳 **Personal Finance** · **Score 72/100**
 
-- **Growth:** 🚀 Very high
-- **Competition:** 🟡 Medium (2 similar videos in last 7d, median 127.8K views)
+- **Growth:** 📈 High
+- **Competition:** 🟢 Low (1 similar video in last 7d, median 52.3K views)
 
-🎣 **Hook:** “Everyone's talking about this — Stop Pretending Money Doesn't Matter. Here's what nobody is explaining.”
+🎣 **Hook:** “If you have a paycheck, a 401(k), or any debt, watch this: Finance Ministry Gives Big Update On LTCG, STCG Reforms For Union Budget….”
 
-🔁 **Alt hook:** “Before you spend another dollar, look at this: Stop Pretending Money Doesn't Matter.”
+🔁 **Alt hook:** “This headline sounds boring, but it could cost you: Finance Ministry Gives Big Update On LTCG, STCG Reforms For Union Budget….”
 
 🎬 **Angle:** The trap → the real cost in dollars → the fix the viewer can do today. Add 'not financial advice'.
 
 **Why it's trending:**
-- [YouTube search "personal finance"](https://www.youtube.com/watch?v=e83xtqLNGQU) — 255.6K views in 47h (Vionec)
+- [YouTube search "stock market news"](https://www.youtube.com/watch?v=2cuWWuVZtCs) — 52.3K views in 10h (NDTV Profit)
 
 ---
 
-## 10. Carney says this is the moment for action on AI in year-end interview
+## 8. Poor vs Rich: How They Pick a Product to Sell
 
-🏦 **Economy** · **Score 71/100**
+🤑 **Billionaires** · **Score 71/100**
 
 - **Growth:** 🚀 Very high
-- **Competition:** 🟢 Low (1 similar video in last 7d, median 127.1K views)
+- **Competition:** 🟡 Medium (1 similar video in last 7d, median 211.7K views)
 
-🎣 **Hook:** “Follow the money: Carney says this is the moment for action on AI in year-end….”
+🎣 **Hook:** “The number sounds fake, but it's real: Poor vs Rich: How They Pick a Product to Sell.”
 
-🔁 **Alt hook:** “This is why your bills keep going up: Carney says this is the moment for action on AI in year-end….”
+🔁 **Alt hook:** “Follow the money: Poor vs Rich: How They Pick a Product to Sell.”
 
-🎬 **Angle:** What changed → how it hits the viewer's wallet → what to do this month. Add 'not financial advice'.
+🎬 **Angle:** Follow the money: where the wealth really comes from, the number in context, the lesson for a normal person. No personal attacks.
 
 **Why it's trending:**
-- [YouTube search "economy news"](https://www.youtube.com/watch?v=UZ3Zmx2oE_I) — 127.1K views in 43h (Global News)
+- [YouTube search "personal finance"](https://www.youtube.com/watch?v=kL6wcOnT0NQ) — 211.7K views in 29h (Sam vs Maya)
+
+---
+
+## 9. Jeff Bezos
+
+🤑 **Billionaires** · **Score 68/100**
+
+- **Growth:** 🚀 Very high
+- **Competition:** 🟡 Medium (22 similar videos in last 7d, median 1.5K views)
+
+🎣 **Hook:** “Follow the money: Jeff Bezos.”
+
+🔁 **Alt hook:** “Where does the money actually come from? Jeff Bezos.”
+
+🎬 **Angle:** Follow the money: where the wealth really comes from, the number in context, the lesson for a normal person. No personal attacks.
+
+**Why it's trending:**
+- [Wikipedia most-viewed](https://en.wikipedia.org/wiki/Jeff_Bezos) — 24.2K Wikipedia views yesterday (#182)
+
+---
+
+## 10. Number plate
+
+💳 **Personal Finance** · **Score 60/100**
+
+- **Growth:** 🚀 Very high
+- **Competition:** 🔴 High (22 similar videos in last 7d, median 11.9K views)
+
+🎣 **Hook:** “If you have a paycheck, a 401(k), or any debt, watch this: Number plate.”
+
+🔁 **Alt hook:** “This headline sounds boring, but it could cost you: Number plate.”
+
+🎬 **Angle:** The trap → the real cost in dollars → the fix the viewer can do today. Add 'not financial advice'.
+
+**Why it's trending:**
+- [YouTube search "personal finance"](https://www.youtube.com/watch?v=AuXHM3wcr68) — 410.4K views in 43h (CA Althaf Tuvvur)
 
 ---
 
@@ -205,7 +201,7 @@ _US audience · niches: markets, billionaires, personal_finance, economy · gene
 
 - ✅ YouTube: 77 niche videos
 - ⏭️ Reddit skipped (no REDDIT_CLIENT_ID / REDDIT_CLIENT_SECRET)
-- ✅ Wikipedia most-viewed: 1 money matches
+- ✅ Wikipedia most-viewed: 2 money matches
 - ✅ Google Trends: 1 niche matches
 - YouTube quota used: ~2,832 / 10,000 units
 
@@ -220,21 +216,21 @@ _US audience · niches: markets, billionaires, personal_finance, economy · gene
 ## 🕵️ Competitor radar (last 30 days)
 _Videos that beat their own channel's typical views = topics the audience wants. Study the angle, don't copy._
 
-1. **I Bought A $12K Home Near Hiroshima, Japan** — CNBC Make It · 300.6× their median · 2,010,106 views (90,953/day) · [watch](https://www.youtube.com/watch?v=7jWv2pUEPwU)
-2. **How Our Mexican Ice Pop Business Brings In $2 Million/Year** — CNBC Make It · 42.8× their median · 286,024 views (57,008/day) · [watch](https://www.youtube.com/watch?v=_PsKjg9H1nI)
-3. **Gen Z Nearing 30: This USPS Mail Carrier Earns $44K A Year** — CNBC Make It · 27.7× their median · 185,167 views (22,858/day) · [watch](https://www.youtube.com/watch?v=wEdomEGmTHo)
-4. **I Left My Day Job To Open A Jane Austen-Themed Bookshop** — CNBC Make It · 7.7× their median · 51,306 views (2,848/day) · [watch](https://www.youtube.com/watch?v=MsgavDL7Pgw)
-5. **The Temu Situation Gets Worse…** — Logically Answered · 4.7× their median · 672,583 views (42,322/day) · [watch](https://www.youtube.com/watch?v=JQqLCcgOxfo)
-6. **The Secret Reason Everything Is Getting Worse** — Two Cents · 4.2× their median · 474,092 views (42,950/day) · [watch](https://www.youtube.com/watch?v=JUjcoI1iOgU)
-7. **Trust Facts Over Fear When Money Gets Scary | December 17, 2026** — The Ramsey Show · 4.2× their median · 131,092 views (12,924/day) · [watch](https://www.youtube.com/watch?v=q-MRw_jypeM)
-8. **They’re About To Make A Lot Of Regular People Rich** — Minority Mindset · 4.0× their median · 934,641 views (34,356/day) · [watch](https://www.youtube.com/watch?v=YvGI2-QPDqc)
-9. **Why Everyone Is Buying "Dumb" Tech Again** — Logically Answered · 3.4× their median · 488,860 views (54,975/day) · [watch](https://www.youtube.com/watch?v=jOyx9G0EMBg)
-10. **Trump's 2027 Plan Starts On January 1st (Prepare Now)** — Minority Mindset · 3.0× their median · 704,793 views (62,899/day) · [watch](https://www.youtube.com/watch?v=feVE15lwD4g)
-11. **You Don't Drift Into Wealth. You Decide. | December 16, 2026** — The Ramsey Show · 2.7× their median · 85,107 views (7,638/day) · [watch](https://www.youtube.com/watch?v=gEZPiaQxKNo)
-12. **liquidated.** — Meet Kevin · 2.7× their median · 232,965 views (14,616/day) · [watch](https://www.youtube.com/watch?v=W7kGc3RzpDM)
-13. **It Turns Out Layoffs Have Consequences** — How Money Works · 2.4× their median · 3,055,504 views (189,475/day) · [watch](https://www.youtube.com/watch?v=2zsPXbWKMwE)
-14. **Life Happens, That's Why You Need a Plan | December 21, 2026** — The Ramsey Show · 2.1× their median · 65,087 views (10,595/day) · [watch](https://www.youtube.com/watch?v=7iAx7_YMkK0)
-15. **The UNTHINKABLE is About to Happen to Stocks (Emergency Update)** — Meet Kevin · 2.1× their median · 178,388 views (10,677/day) · [watch](https://www.youtube.com/watch?v=DLXD36Rx5tw)
+1. **I Bought A $12K Home Near Hiroshima, Japan** — CNBC Make It · 306.7× their median · 2,055,757 views (88,332/day) · [watch](https://www.youtube.com/watch?v=7jWv2pUEPwU)
+2. **How Our Mexican Ice Pop Business Brings In $2 Million/Year** — CNBC Make It · 51.8× their median · 346,891 views (56,042/day) · [watch](https://www.youtube.com/watch?v=_PsKjg9H1nI)
+3. **This Is Financial Advice** — Andrei Jikh · 30.5× their median · 2,596,850 views (511,019/day) · [watch](https://www.youtube.com/watch?v=7-thgLAYWd0)
+4. **Gen Z Nearing 30: This USPS Mail Carrier Earns $44K A Year** — CNBC Make It · 27.9× their median · 187,154 views (20,182/day) · [watch](https://www.youtube.com/watch?v=wEdomEGmTHo)
+5. **I Left My Day Job To Open A Jane Austen-Themed Bookshop** — CNBC Make It · 7.7× their median · 51,697 views (2,694/day) · [watch](https://www.youtube.com/watch?v=MsgavDL7Pgw)
+6. **The Secret Reason Everything Is Getting Worse** — Two Cents · 4.5× their median · 499,334 views (40,893/day) · [watch](https://www.youtube.com/watch?v=JUjcoI1iOgU)
+7. **They’re About To Make A Lot Of Regular People Rich** — Minority Mindset · 4.3× their median · 939,364 views (33,103/day) · [watch](https://www.youtube.com/watch?v=YvGI2-QPDqc)
+8. **Trust Facts Over Fear When Money Gets Scary | December 17, 2026** — The Ramsey Show · 4.2× their median · 134,141 views (11,854/day) · [watch](https://www.youtube.com/watch?v=q-MRw_jypeM)
+9. **The Temu Situation Gets Worse…** — Logically Answered · 4.1× their median · 685,565 views (40,175/day) · [watch](https://www.youtube.com/watch?v=JQqLCcgOxfo)
+10. **Trump's 2027 Plan Starts On January 1st (Prepare Now)** — Minority Mindset · 3.4× their median · 733,767 views (59,282/day) · [watch](https://www.youtube.com/watch?v=feVE15lwD4g)
+11. **liquidated.** — Meet Kevin · 3.0× their median · 233,036 views (13,619/day) · [watch](https://www.youtube.com/watch?v=W7kGc3RzpDM)
+12. **Why Everyone Is Buying "Dumb" Tech Again** — Logically Answered · 3.0× their median · 500,429 views (49,720/day) · [watch](https://www.youtube.com/watch?v=jOyx9G0EMBg)
+13. **You Don't Drift Into Wealth. You Decide. | December 16, 2026** — The Ramsey Show · 2.7× their median · 87,245 views (7,084/day) · [watch](https://www.youtube.com/watch?v=gEZPiaQxKNo)
+14. **EMERGENCY UPLOAD: Bitcoin Going To "Zero"** — Graham Stephan · 2.6× their median · 1,059,591 views (47,686/day) · [watch](https://www.youtube.com/watch?v=Z2zbs_j1z_g)
+15. **It Turns Out Layoffs Have Consequences** — How Money Works · 2.4× their median · 3,071,419 views (177,553/day) · [watch](https://www.youtube.com/watch?v=2zsPXbWKMwE)
 
 <details><summary>Radar notes</summary>
 
