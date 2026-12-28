@@ -27,7 +27,7 @@ def pic(g,act):
     for i,q in enumerate(T): d.text((x,100),q,font=f,fill=(255,214,20,255) if i==act else (255,255,255,255),stroke_width=11,stroke_fill=(8,10,18,255),anchor='lm'); x+=f.getlength(q)+f.getlength(' ')*.9
     a=np.asarray(im).astype(np.float32)/255; return a[...,:3],a[...,3:]
 CA=[]
-for i,g in enumerate(G):
+for i,g in enumerate([] if WD else G):
     end=min(g[-1][2]+.25,G[i+1][0][1] if i+1<len(G) else 1e9); 
     for j,q in enumerate(g): CA.append((q[1] if j else g[0][1],g[j+1][1] if j+1<len(g) else end,g[0][1],*pic(g,j)))
 CA=[] if WD else CA
