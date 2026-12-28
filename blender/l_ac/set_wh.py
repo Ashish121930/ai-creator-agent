@@ -1,0 +1,14 @@
+"""five years later"""
+sky((.08,.28,.70),(.80,.88,.93),.6,rot=1.2+pi); EXPO=-.25; SUN=bpy.data.lights.new('sun','SUN'); SUN.energy=3.9; SUN.color=(1,.93,.80); SUN.angle=.012; so=ob(SUN); so.rotation_euler=(.78,.05,-.6); FC=(.80,.85,.88); sm('whs',(.84,.83,.80),.6); sm('lawn',(.09,.22,.045),.95,nor='carpet_n',ns=.6,nst=.9,grime=.25,gs=.3); p=P_(); r=random.Random(5); p.rbox('lawn',(0,40,-.1),(260,140,.2),0,1); p.rbox('walk',(0,22,.0),(5,40,.04),0,1); Y=52
+p.rbox('whs',(0,Y+8,6.6),(46,16,13.2),0,1); p.rbox('whs',(0,Y-.1,12.7),(47,1.4,.8),.05,2); [p.rbox('whs',(-22.6+.75*k,Y-.5,14.0),(.30,.3,1.2),.02,1) for k in range(61)]; p.rbox('whs',(0,Y-.5,14.7),(46.5,.5,.25),.02,1); p.rbox('whs',(0,Y-2.6,.6),(16,6,1.2),.03,1); [p.rbox('walk',(0,Y-5.8-.35*k,1.1-.2*k),(14,.4,.2),.01,1) for k in range(6)]; [p.lathe('whs',[(0,1.2),(.72,1.2),(.72,1.5),(.55,1.6),(.46,10.8),(.72,11.2),(.72,11.6),(0,11.6)],26,Matrix.Translation((x,Y-4.4,0))) for x in(-6.6,-4.2,4.2,6.6)]; [p.lathe('whs',[(0,1.2),(.72,1.2),(.72,1.5),(.55,1.6),(.46,10.8),(.72,11.2),(.72,11.6),(0,11.6)],26,Matrix.Translation((x,Y-4.4,0))) for x in(-1.9,1.9)]; p.rbox('whs',(0,Y-2.4,12.2),(15.6,5.6,1.3),.05,2); p.add([(-7.9,Y-5.3,12.8),(7.9,Y-5.3,12.8),(0,Y-5.3,16.2),(-7.9,Y+1,12.8),(7.9,Y+1,12.8),(0,Y+1,16.2)],[(0,1,2),(0,2,5,3),(1,4,5,2)],'whs',False)
+for x in(-20,-16.6,-13.2,-9.8,9.8,13.2,16.6,20): [win_(p,x,Y,z,1.5,2.9,-1,'gln','whs','whs') for z in(4.0,9.4)]
+for x in(-2.4,0,2.4): [win_(p,x,Y,z,1.4,2.9,-1,'gln','whs','whs') for z in(3.2,9.0)]
+for i in range(30): x=r.choice((-1,1))*r.uniform(16,60); y=r.uniform(14,70); h=r.uniform(4,7); (abs(x)<27 and y>40) or (p.tube('wodd',[(x,y,0),(x,y,h)],.25,8),[p.cushion('leaf',(x+r.uniform(-1.8,1.8),y+r.uniform(-1.8,1.8),h+1.4+r.uniform(-1.4,2.)),(3.4,3.4,2.8),1.1,None,.07,5) for _ in range(6)])
+p.tube('spst',[(0,Y+4,14),(0,Y+4,24)],.10,8); ob(p.make('wh')); fogify(['whs','lawn','leaf','wodd'],40,220,FC,.7); em('fred',(.75,.04,.05),.9); sm('flg',(.70,.04,.05),.8); sm('flw',(.86,.86,.86),.8); sm('flb',(.02,.05,.25),.8); FL=ob(bpy.data.meshes.new('fl')); M=Man('cop',0); area((-3,-3,3),(0,1,1.3),1.5,70,(1,.94,.84)); T1=text3('5 YEARS LATER','gold',.42,.015,None,(0,0,0),(pi/2,0,0))
+def flag(t):
+    p=P_(); n=20; f=lambda i,j:(.12+5.2*i/n,52+4+.35*math.sin(i*.55-t*5)*i/n,23.8-2.9*j/13-.25*(i/n)**2)
+    for j in range(13):
+        for i in range(n): blu=j<7 and i<8; p.add([f(i,j),f(i+1,j),f(i+1,j+1),f(i,j+1)],[(0,1,2,3)],'flb' if blu else('flg' if j%2==0 else 'flw'),False)
+    old=FL.data; FL.data=p.make('fl'); bpy.data.meshes.remove(old)
+def c7(t,x,u): flag(t); M.walk('07_01',x+.3,0,2.2,.02,pi,speed=.8,lk=(0,-.05)); h=np.array(M.a.Pw[M.a.I['Hips']]); s=pp(t,99.75)*(1-smooth((t-101.6)/.3)); put(T1,(-.1,h[1]+2.5,3.75),s); q=smooth(u); cu((-1.7+.9*q,h[1]-4.6-.6*q,1.35+.35*q),(.55-.2*q,h[1]+6,2.35+.5*q),29,t,5)
+ANIM['c7']=c7

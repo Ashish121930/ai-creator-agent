@@ -1,0 +1,13 @@
+"""the locked rule of the park"""
+sky((.06,.12,.32),(.80,.46,.28),.35,'venice_sunset_1k'); EXPO=.25; SUN=bpy.data.lights.new('sun','SUN'); SUN.energy=1.5; SUN.color=(1,.70,.45); SUN.angle=.02; so=ob(SUN); so.rotation_euler=(1.05,.1,-.8); FC=(.55,.38,.32); sm('gras',(.07,.15,.035),.95,nor='carpet_n',ns=.7,nst=1.,grime=.4,gs=.4); sm('sgn',(.80,.76,.66),.6); sm('gpth',(.42,.34,.25),.9,grime=.3); p=P_(); r=random.Random(3); p.rbox('gras',(0,30,-.1),(160,70,.2),0,1); p.rbox('gpth',(0,28,.0),(3.6,64,.03),0,1); p.rbox('walk',(0,-3.4,-.05),(160,5.6,.14),.01,1)
+for i in range(46): x=r.uniform(-42,42); y=r.uniform(7,60); 
+for i in range(40):
+    x=r.choice((-1,1))*r.uniform(4,42); y=r.uniform(5,58); h=r.uniform(3.,4.6); p.tube('wodd',[(x,y,0),(x+.1,y,h)],[.20,.12],10); [p.cushion('leaf',(x+r.uniform(-1.4,1.4),y+r.uniform(-1.3,1.3),h+1.+r.uniform(-1.,1.4)),(2.4,2.4,1.9),.8,None,.07,5) for _ in range(6)]
+for sx in(-1,1):
+    p.rbox('limes',(sx*2.3,0,1.5),(.75,.75,3.),.02,2); p.rbox('limes',(sx*2.3,0,3.08),(.95,.95,.18),.02,2); ball_(p,'limes',(sx*2.3,0,3.42),.27,16); [p.tube('iron',[(sx*2.7,0,z),(sx*30,0,z)],.03,8) for z in(.3,2.0)]; [p.lathe('iron',[(.018,0),(.018,2.25),(.035,2.27),(0,2.42)],8,Matrix.Translation((sx*(2.8+.17*k),0,0))) for k in range(150)]
+    e=1; [p.tube('iron',[(sx*(1.9-.17*k),0,.12),(sx*(1.9-.17*k),0,2.3+.35*math.sin(k/11*pi/2))],.018,8) for k in range(12)]; [p.tube('iron',[(sx*1.93,0,z),(sx*.02,0,z)],.028,8) for z in(.18,1.1,2.1)]
+    [p.rbox('wodm',(sx*3.2,8+7*k,.45),(.5,1.6,.06),.01,1) or p.rbox('wodm',(sx*3.42,8+7*k,.72),(.05,1.6,.35),.01,1) for k in range(4)]
+ob(p.make('park')); SG=empty((0,-.10,1.62)); q=P_(); q.rbox('sgn',(0,0,0),(1.75,.05,.95),.02,2); q.rbox('wodd',(0,.02,0),(1.86,.05,1.06),.02,2); ob(q.make('sign'),par=SG); [text3(s,'ink',z,.003,SG,(0,-.029,h),(pi/2,0,0)) for s,z,h in(('NO SLEEPING',.215,.17),('IN THE PARK',.215,-.14))]; fogify(['leaf','gras','wodd'],16,80,FC,.75); area((2.5,-6,3.2),(0,-1,1.2),1.6,170,(1,.86,.70)); area((-4,-3,2.5),(0,-1,1.2),1.4,50,(.5,.65,1)); C=Man('cop',0); F1=Man('father',None,True); F2=Man('mother',None); K1=Man('kid0'); ROL=spiral()
+def b5(t,x,u):
+    C.act(t,(1.15,-1.05,.02),-.12,R=np.array([.98,-1.62,1.30+.02*math.sin(t*2)]) if t>55.2 else None,lk=(-.35,.05),seed=5,lp=(.9,.5,-.4),rp=(-.7,.3,-.7)); s=smooth((t-57.2)/.6); w=x*.34; F1.act(t,(-1.35-.1*s,-2.35,.02),pi-.45+.6*s,L=np.array([-1.62,-1.92,1.12]),R=np.array([-1.12,-1.98,1.12]),lk=(-.2,-.05),seed=3); ROL.location=(-1.33,-1.88,1.10); ROL.rotation_euler=(0,0,-.40+.4*s); F2.act(t,(-2.25,-2.2,.02),pi-.7+.5*s,lk=(-.2,0),seed=6); K1.act(t,(-.62,-2.45,.02),pi-.4,lk=(-.3,-.35),seed=7); q=smooth(u); cu((-.6+1.*q,-7.4+2.7*q,1.75-.05*q),(.0+.05*q,0,1.62),31+3*q,t,4)
+ANIM['b5']=b5

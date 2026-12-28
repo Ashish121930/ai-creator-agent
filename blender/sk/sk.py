@@ -149,7 +149,7 @@ def act(a,t,loc,rz,L=None,R=None,lean=0.,crouch=0.,feet=((.11,-.02),(-.11,.03)),
         if W is None: sh=P[a.I[sd+'Arm']]; a.ik(G,root,l,sh+np.array([s*.085*k,-.05*k,-.51*k]),(s*.6,1,0)); a.hand(G,sd[0],G[sd+'ForeArm'])
         else: a.ik(G,root,l,Q@(np.asarray(W,float)-np.asarray(loc,float)),po); a.hand(G,sd[0],G[sd+'ForeArm'])
     if fist: grip_(G,'Left',fist); grip_(G,'Right',fist)
-    look(G,*lk); a.zfloor=-99; a.apply(G,root,loc,rz,{'blink':blinkf(t,seed+3),**mor},gz); return a.Pw
+    look(G,*lk); a.zfloor=float(loc[2]) if a.skirt and not a.skirt.hide_render else -99; a.apply(G,root,loc,rz,{'blink':blinkf(t,seed+3),**mor},gz); return a.Pw
 def rot_(ax,an): ax=np.asarray(ax,float); return np.array(Matrix.Rotation(an,3,Vector(ax/np.linalg.norm(ax))))
 def grip_(G,sd,f,palm=(0,0,-1)):
     """turn the palm toward a direction and close the fingers"""
