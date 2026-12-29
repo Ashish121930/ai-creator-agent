@@ -1,115 +1,120 @@
-# 🔎 YouTube Research — Mon, Dec 28 2026
-_English money videos from the last 48 hours · 236 videos analysed · ~887 quota units_
+# 🔎 YouTube Research — Tue, Dec 29 2026
+_English money videos from the last 48 hours · 237 videos analysed · ~887 quota units_
 
 ## What's winning right now
 
-* **Billionaire Karma & Secret Wealth Stories:** Narrative-driven videos featuring hidden identities, airport seizures, and moral tests involving billionaires are generating massive outlier views (e.g., *K9 Stopped a Billionaire* with 34k+ VPH, 96x outlier score).
-* **End-of-Year "2027" Look-Aheads:** With today being December 28, 2026, content targeting the upcoming year (e.g., *Union Budget 2027*, *Tom Lee's 2027 Stock Market Prediction*) is spiking in immediate search and click-through rates.
-* **Everyday Economic Mysteries:** Audiences are actively searching for answers to persistent structural cost issues (*"why is everything so expensive"*, *"why are prices going up"*), alongside high-performing macro breakdowns (*Dark Side of Vietnam Economic Boom*).
+* **Industrial Disruption & Price Warfare:** The dominant breakout topic is international trade and manufacturing disruption, led by the massive interest in Chinese EVs (*60 Minutes* pulling **94,160 VPH**). Audiences are drawn to concrete, tangible products that are dramatically undercutting Western markets.
+* **The "2027 Horizon" Transition:** As 2026 wraps up, forward-looking economic forecasting is surging (e.g., *The Economist*’s 2027 preview at **30,072 VPH** and multiple "2027" titles trending across business outlets). Viewers want clear roadmaps of where money and technology are heading next.
+* **The Billionaire Fascination (Drama vs. Mechanism):** While the keyword `billionaire` dominates raw volume (31 videos), high search demand targets the *mechanics* of wealth (*"how do billionaires avoid paying taxes"*, *"how do billionaires pay for things"*). 
+* **Title & Emotion Dynamics:** High-performing content avoids doom-and-gloom doomerism in favor of "investigative reveals" and friction points (*"raising alarms"*, *"watch what happens"*, *"stories to watch"*).
 
 ---
 
 ## 5 video ideas for Lex
 
-### 1. How Billionaires Buy Yachts Without Paying Taxes
-* **Why it will work:** Directly targets high-volume search queries (*"how do billionaires avoid paying taxes"*, *"how do billionaires spend their money"*) while leveraging the viral interest in billionaire luxury spending (e.g., Bezos yacht video).
-* **Angle competitors missed:** Most videos rant about tax policy. Detective Lex breaks down the exact, legal paper trail of the "Buy, Borrow, Die" strategy step-by-step using visual case files without taking political sides.
-* **Hook line (0–5s):** "A five-hundred million dollar superyacht, but zero income tax reported. Detective Lex is opening the case file on 'Buy, Borrow, Die'."
-* **Thumbnail text:** ZERO TAX BILL
+### 1. The $10,000 EV: How China Cut the Cost
+* **Case title:** How Chinese EVs Got Shockingly Cheap (37 chars)
+* **Why it will work:** Capitalizes on the single largest data gap and outlier in the set (*Chinese EVs from BYD* holding **94,160 VPH**).
+* **The angle competitors missed:** Mainstream news frames this as a purely political threat or trade war. Detective Lex treats it as an industrial forensics case: mapping out vertical integration, battery supply contracts, and government subsidies that made the math work.
+* **Hook line (0–5s):** "A brand-new electric car for ten thousand dollars? Let's crack open the supply chain receipts."
+* **Thumbnail text:** THE $10K SECRET
 
-### 2. The Real Reason Everything Stayed Expensive in 2026
-* **Why it will work:** Capitalizes on end-of-year reflections (Dec 28, 2026 timing) and high search demand (*"why is everything so expensive"*, *"why are prices rising"*).
-* **Angle competitors missed:** Instead of generic inflation fear-bait or partisan finger-pointing, Lex traces a single basket of everyday goods through the supply chain to uncover where the profit margins actually landed this year.
-* **Hook line:** "Inflation dropped, but your grocery bill didn't. Case File 2026: Lex follows the money to find out who kept the change."
-* **Thumbnail text:** TRACING THE MARKUP
+### 2. The Paper Fortune: How Billionaires Spend Zero Cash
+* **Case title:** The Billionaire Loophole: Never Cash Out (41 chars)
+* **Why it will work:** Targets both high search intent (*"how do billionaires avoid paying taxes"*, *"how do billionaires pay for things"*) and the massive 31-video `billionaire` topic trend.
+* **The angle competitors missed:** Competitors lean into emotional outrage or fictional soap-opera drama. Lex conducts a brand-safe, forensic walk-through of "Buy, Borrow, Die"—explaining how equity-backed loans bypass capital gains legally.
+* **Hook line (0–5s):** "Billionaires don’t buy superyachts with a paycheck—mostly because they don’t take one. Follow the loans."
+* **Thumbnail text:** ZERO SALARY TRICK
 
-### 3. How Airport K9s Stop Illegal Billionaire Cash
-* **Why it will work:** Directly taps into the massive viral gap/outlier topic (*"stopped billionaire"*, *K9 Stopped a Billionaire* at 34k VPH) and "billionaire karma" framing.
-* **Angle competitors missed:** Replaces AI soap-opera drama with actual forensic investigation methods—explaining how border agents and financial detectives track bulk cash smuggling, bearer bonds, and shell company receipts.
-* **Hook line:** "A private jet on the tarmac, a suitcase of bearer bonds, and a nose trained for money. How do cash-smuggling elites get caught?"
-* **Thumbnail text:** CAUGHT AT CUSTOMS
+### 3. The Hidden Power Bill Behind AI
+* **Case title:** The Trillion-Dollar AI Power Bill (35 chars)
+* **Why it will work:** Matches the high-velocity tech infrastructure trend (*Reuters* on AI data centers at **5,184 VPH**; *NDTV* on 2027 AI investment sectors).
+* **The angle competitors missed:** Most tech channels focus on software and chip specs. Lex investigates the physical utility bottleneck: who is buying old power plants, securing water rights, and funding the next-gen grid expansion.
+* **Hook line (0–5s):** "Silicon Valley bought the software, but in 2027, the real bottleneck is running out of electrical plugs."
+* **Thumbnail text:** BUYING THE GRID
 
-### 4. The Hidden Money Trail Behind Made-in-Vietnam
-* **Why it will work:** Rides the trend of high-performing geopolitical/economic breakdown videos (*What's Wrong With Vietnam Economy*, 102x outlier) and search demand for global manufacturing origins.
-* **Angle competitors missed:** Focuses on detective work: Lex inspects a standard consumer item to expose how global supply chains use re-labeling and shell trade hubs to bypass tariffs and alter origin tags.
-* **Hook line:** "Check the tag on your jacket. Detective Lex traces this fifty-dollar coat across three oceans to reveal who really gets rich."
-* **Thumbnail text:** FOLLOW THE TAG
+### 4. The Grocery Shrinkflation Case File
+* **Case title:** The Hidden Truth Behind Rising Prices (38 chars)
+* **Why it will work:** Capitalizes on evergreen, high-volume search demand (*"why are prices so high"*, *"why is everything so expensive"*).
+* **The angle competitors missed:** Avoids generic inflation complaints. Lex treats retail aisles as a crime scene, showing how packaging redesigns, filler ingredients, and "shadow price hikes" trick consumer perception.
+* **Hook line (0–5s):** "Your favorite cereal box didn’t get more expensive—it just quietly went on a diet."
+* **Thumbnail text:** EVIDENCE OF SHRINKAGE
 
-### 5. How Fake Billionaires Fool Big Banks
-* **Why it will work:** Plays into top search intent (*"how do billionaires think"*, billionaire curiosity) and narrative financial crime interest without crossing into fear-bait.
-* **Angle competitors missed:** Instead of high-level scandal commentary, Lex conducts a step-by-step forensic audit showing how fraudsters create fake bank balances, falsified customer lists, and shell entities to trick due-diligence teams.
-* **Hook line:** "Private jets, forged bank statements, and hundreds of millions in loans. How do fake billionaires trick Wall Street's smartest auditors?"
-* **Thumbnail text:** FAKING BILLIONS
+### 5. The Mystery of the .99 Cent Price Tag
+* **Case title:** Why Every Price Tag Ends in .99 (33 chars)
+* **Why it will work:** Direct hit on recurring search queries (*"why are priced 99"*, *"why prices are like 999"*), perfectly tailored for evergreen investigative storytelling.
+* **The angle competitors missed:** Instead of a dry psychology lecture, Lex traces the historical and cash-register accounting reasons the 99-cent rule was invented—and how modern algorithmic pricing maximizes it.
+* **Hook line (0–5s):** "That missing single penny isn't an accident. Stores spent millions proving your brain reads backwards."
+* **Thumbnail text:** THE .99 TRICK
 
 ---
 
 ## Avoid
 
-* **Direct Stock Picking / Market Forecasting (e.g., "18 Stock Picks for 2027"):** Violates Detective Lex’s core positioning (brand-safe, no financial advice) and carries regulatory/credibility risks if market calls age poorly.
-* **AI-Generated Melodrama Soap Operas:** While titles like *"Billionaire Grandma Knelt and Begged Him"* generate views, copycatting low-quality dramatic scripts dilutes Lex’s analytical, detective persona and long-term brand equity.
-* **Partisan Political Outrage:** High-volume keywords like *"Trump crashed it"* carry high monetization risk and alienate segments of a global audience seeking educational, follow-the-money breakdowns.
+* **Partisan Political Finger-Pointing:** High-VPH political videos (e.g., Bessent/Trump/Biden economy debates) offer quick clicks but alienate global viewers and risk brand safety for an animated educational channel.
+* **Fictional "Billionaire vs. Maid" Drama Bait:** While fictional drama channels (*Soft Tales*, *StoryBurn*) generate views using the keyword "billionaire," copying this format undermines Lex's identity as a credible, analytical money detective.
 
 ## 🚀 Viral right now (views per hour)
-1. **Trump JUST CRASHED IT!!!** — MeidasTouch · 1.1M views in 8h (130.0K/h) · 2.3× their usual · [watch](https://www.youtube.com/watch?v=NUyRIAYbP7A)
-2. **The cleaner owns the ship🤫 #billionaire #karma #animation** — Denys Reach · 2.1M views in 33h (63.2K/h) · 0.5× their usual · [watch](https://www.youtube.com/watch?v=Pr7eCAGt3gw)
-3. **K9 Stopped a Billionaire From Boarding His Plane — His Wife Was Already Celebrating Her Inheritance** — Pollan Bierbaum · 1.4M views in 41h (34.2K/h) · 96.1× their usual · [watch](https://www.youtube.com/watch?v=zbiIljXUCGA)
-4. **He Became a BILLIONAIRE From Paw Patrol 🤯** — School of Hard Knocks · 396.8K views in 13h (29.6K/h) · 0.8× their usual · [watch](https://www.youtube.com/watch?v=baKUFAxcwkA)
-5. **Country Girl Rescued a Billionaire Buried in a Snowstorm — Never Expected Him to Be Her Destiny!** — Soren Speaks · 207.5K views in 16h (12.7K/h) · 1.1× their usual · [watch](https://www.youtube.com/watch?v=clnm5xGzPR4)
-6. **“Can I Hire You?” A Boy Paid a Billionaire $1 to Date His Sister—10 Minutes Later, He Fell for Her!** — @MidnightDrama · 210.5K views in 17h (12.1K/h) · 4.2× their usual · [watch](https://www.youtube.com/watch?v=xpcruLzYyd8)
-7. **Can Europe become a superpower? EU vs. US and China | DW News** — DW News · 276.1K views in 23h (12.0K/h) · 27.8× their usual · [watch](https://www.youtube.com/watch?v=NcUIuhY4lwg)
-8. **Trump loses REPUBLICAN SUPPORT at FATAL MOMENT!!** — MeidasTouch · 318.7K views in 27h (11.8K/h) · 0.7× their usual · [watch](https://www.youtube.com/watch?v=yhfMwaQcUbs)
-9. **AI data centers, Greenland's economy and Israel's Lebanon strikes | Reuters World News** — Reuters · 190.6K views in 17h (11.2K/h) · 31.4× their usual · [watch](https://www.youtube.com/watch?v=PG0I-aBqJ8o)
-10. **When You Babysit A BILLIONAIRE'S Kid...** — RICHLEV · 341.1K views in 32h (10.6K/h) · 1.2× their usual · [watch](https://www.youtube.com/watch?v=9IdrqAGstrg)
-11. **He Took a 40% Cut While Calling Himself Anti-Billionaire 😳** — basedxlily · 141.6K views in 14h (10.3K/h) · 2.9× their usual · [watch](https://www.youtube.com/watch?v=xxxqjOr-X-E)
-12. **Union Budget 2027: 8 Big Changes That Could Affect Your Wallet | Gold, Insurance, Cigarettes & More** — NDTV Profit · 400.7K views in 43h (9.2K/h) · 296.4× their usual · [watch](https://www.youtube.com/watch?v=EHrb44s66LA)
+1. **Inexpensive, fast-charging Chinese EVs from BYD have U.S. auto industry raising alarms | 60 Minutes** — 60 Minutes · 2.6M views in 28h (94.2K/h) · 95.1× their usual · [watch](https://www.youtube.com/watch?v=rANHw0VyES4)
+2. **Bessent Brings Up Biden And Obama On Trump Economy Question, Watch What Happens Next | Rewind 2026** — Hook Global · 2.2M views in 41h (53.0K/h) · 271.0× their usual · [watch](https://www.youtube.com/watch?v=YIzmTuBmHgQ)
+3. **Trump JUST CRASHED IT!!!** — MeidasTouch · 1.2M views in 32h (38.7K/h) · 3.1× their usual · [watch](https://www.youtube.com/watch?v=NUyRIAYbP7A)
+4. **Five stories to watch in 2027 | The Economist** — The Economist · 1.1M views in 38h (30.1K/h) · 18.1× their usual · [watch](https://www.youtube.com/watch?v=WSLotUrr9bU)
+5. **He Became a BILLIONAIRE From Paw Patrol 🤯** — School of Hard Knocks · 794.8K views in 37h (21.4K/h) · 1.4× their usual · [watch](https://www.youtube.com/watch?v=baKUFAxcwkA)
+6. **Why Trump’s Strike on Cuba May Be a Bigger Challenge Than Venezuela | WSJ** — The Wall Street Journal · 231.5K views in 13h (18.4K/h) · 5.5× their usual · [watch](https://www.youtube.com/watch?v=1ZqejFjbkPk)
+7. **What Happened When Billionaires Proposed To These Stars #celebritygossip #trending** — StarPulse · 687.7K views in 37h (18.4K/h) · 278.7× their usual · [watch](https://www.youtube.com/watch?v=t5K5ZbHH12g)
+8. **😱🔥 Never judge a book by its cover! #viral #billionaire #respect #nevergiveup #fyp #reels"** — @Funzo10 · 348.1K views in 33h (10.5K/h) · 25.3× their usual · [watch](https://www.youtube.com/watch?v=J_NAJQvjRsY)
+9. **Billionaire Froze Seeing the Necklace He Buried With His Daughter on a Vendor—She Revealed a Truth** — The Last Witness · 95.8K views in 10h (9.7K/h) · 1.9× their usual · [watch](https://www.youtube.com/watch?v=OTnfTiGl3x8)
+10. **“Can I Hire You?” A Boy Paid a Billionaire $1 to Date His Sister—10 Minutes Later, He Fell for Her!** — @MidnightDrama · 356.2K views in 41h (8.7K/h) · 6.0× their usual · [watch](https://www.youtube.com/watch?v=xpcruLzYyd8)
+11. **Can Europe become a superpower? EU vs. US and China | DW News** — DW News · 388.5K views in 47h (8.3K/h) · 14.2× their usual · [watch](https://www.youtube.com/watch?v=NcUIuhY4lwg)
+12. **Billionaire Tests 3 CEO Candidates as a Blind Beggar 😱 #shorts #kindness** — LifeDestiny Films · 124.4K views in 16h (7.9K/h) · 1.2× their usual · [watch](https://www.youtube.com/watch?v=wyC1Rx4Y89k)
 
 ## 🎯 Breakout videos (beat their own channel's normal)
-1. **Billionaire Grandma Knelt and Begged Him to Marry a Stranger—So He Walked Into Town as a Drifter** — Wisteria Court Dramas (10.0K subs) · **1788.1×** · 133.2K views · [watch](https://www.youtube.com/watch?v=ta2963UpkPM)
-2. **the poor boy who returned _10k_ the billionaire cruel test _viral _trending...** — Muhammad Irfan (1.4K subs) · **563.2×** · 219.9K views · [watch](https://www.youtube.com/watch?v=QpgDKxP-EdQ)
-3. **Union Budget 2027: 8 Big Changes That Could Affect Your Wallet | Gold, Insurance, Cigarettes & More** — NDTV Profit (1.9M subs) · **296.4×** · 400.7K views · [watch](https://www.youtube.com/watch?v=EHrb44s66LA)
-4. **When Jeff Bezos Spent $575 Million For a Yatch 😳 #jeffbezos** — Billion Dollar Fact (747 subs) · **148.6×** · 71.2K views · [watch](https://www.youtube.com/watch?v=7eVXbICwWNI)
-5. **Difference between billionaire and millionaire #shorts** — WealthNexus (452 subs) · **119.6×** · 177.6K views · [watch](https://www.youtube.com/watch?v=8TGRugE_ug8)
-6. **What’s Wrong With Vietnam Economy | Dark Side Of Vietnam Economic Boom | The Blueprint** — Firstpost (9.9M subs) · **102.1×** · 231.4K views · [watch](https://www.youtube.com/watch?v=_CcSKjrIRGw)
-7. **K9 Stopped a Billionaire From Boarding His Plane — His Wife Was Already Celebrating Her Inheritance** — Pollan Bierbaum (8.8K subs) · **96.1×** · 1.4M views · [watch](https://www.youtube.com/watch?v=zbiIljXUCGA)
-8. **Tom Lee's 2027 Stock Market Prediction: Best Odds of a 20% Gain Since 2023?** — The Finance Decoded (275 subs) · **74.9×** · 113.5K views · [watch](https://www.youtube.com/watch?v=YNyqPpMOOyM)
-9. **Trump Cuba and the billionaire super empire** — The Ghost Economy  (1.5K subs) · **59.3×** · 84.1K views · [watch](https://www.youtube.com/watch?v=dfn9qUff9h0)
-10. **Billionaire Came Home for New Year… His Mother Was Selling Firewood at His Gate** — Afro Grit TV (3.9K subs) · **47.2×** · 110.4K views · [watch](https://www.youtube.com/watch?v=A33KXnPGGBE)
+1. **The Billionaire Fell in Love With His Housekeeper | Full Romantic Drama Movie** — SOFT TALES  (864 subs) · **372.9×** · 130.5K views · [watch](https://www.youtube.com/watch?v=83-E3tYjer0)
+2. **What Happened When Billionaires Proposed To These Stars #celebritygossip #trending** — StarPulse (342 subs) · **278.7×** · 687.7K views · [watch](https://www.youtube.com/watch?v=t5K5ZbHH12g)
+3. **Bessent Brings Up Biden And Obama On Trump Economy Question, Watch What Happens Next | Rewind 2026** — Hook Global (1.2M subs) · **271.0×** · 2.2M views · [watch](https://www.youtube.com/watch?v=YIzmTuBmHgQ)
+4. **He Humiliated a Billionaire Because of His Appearance, But the Ending Will Make You Cry 💔** — Eric Studio (734 subs) · **128.0×** · 99.7K views · [watch](https://www.youtube.com/watch?v=mHTC58ybTW8)
+5. **Finance Ministry Gives Big Update On LTCG, STCG Reforms For Union Budget 2027** — NDTV Profit (1.9M subs) · **107.0×** · 57.7K views · [watch](https://www.youtube.com/watch?v=2cuWWuVZtCs)
+6. **Inexpensive, fast-charging Chinese EVs from BYD have U.S. auto industry raising alarms | 60 Minutes** — 60 Minutes (4.3M subs) · **95.1×** · 2.6M views · [watch](https://www.youtube.com/watch?v=rANHw0VyES4)
+7. **Sheru bhai from a Dusty Garage to a Billionaire Empire part 5 #sheru** — SAHIB SHAIKH  (5.2K subs) · **81.2×** · 106.6K views · [watch](https://www.youtube.com/watch?v=Q_IetUg4Czo)
+8. **AI data centers, Greenland's economy and Israel's Lebanon strikes | Reuters World News** — Reuters (4.4M subs) · **32.5×** · 211.3K views · [watch](https://www.youtube.com/watch?v=PG0I-aBqJ8o)
+9. **He Broke Into a Billionaire's Vault 90 Times to Leave Gold** — Drawn To Trouble (209 subs) · **31.2×** · 73.1K views · [watch](https://www.youtube.com/watch?v=ZG_NGfnLEZ0)
+10. **😱🔥 Never judge a book by its cover! #viral #billionaire #respect #nevergiveup #fyp #reels"** — @Funzo10 (503 subs) · **25.3×** · 348.1K views · [watch](https://www.youtube.com/watch?v=J_NAJQvjRsY)
 
 ## 🔥 Hot topics (many creators + big views)
-- **trump** — 6 videos, avg 24.6K views/h · e.g. _He Made 2 5 BILLION Today   Trump Bragged About It_
-- **billionaire** — 32 videos, avg 7.6K views/h · e.g. _The cleaner owns the ship🤫 #billionaire #karma #animation_
-- **news** — 5 videos, avg 4.9K views/h · e.g. _Nvidia Stock Prediction: How Will NVDA Perform Monday After Trump’s Chip Export Bill News? | NVDA_
-- **expected** — 4 videos, avg 4.8K views/h · e.g. _THEY'RE FINALLY PAYING UP… AND IT'S MORE THAN YOU EXPECTED! 💰👀_
-- **never** — 8 videos, avg 2.8K views/h · e.g. _He Saw His Billionaire CEO CRYING Alone on Christmas Eve—Then He Said One Line She NEVER Expected..._
-- **movie** — 4 videos, avg 3.6K views/h · e.g. _Full Movie: "Can I Sit Here" Billionaire Asked a Single Dad — He Was the Man She Sought for Years_
-- **later** — 4 videos, avg 3.6K views/h · e.g. _😱 12 MONTHS LATER! These 10 Popular Stocks Barely Moved! Where Did the Returns Go? 📉📊_
-- **fell** — 5 videos, avg 3.2K views/h · e.g. _“Can I Hire You?” A Boy Paid a Billionaire $1 to Date His Sister—10 Minutes Later, He Fell for Her!_
-- **country** — 4 videos, avg 3.3K views/h · e.g. _World Currencies Explained 🌍 | Country Names & Money . #WorldCurrencies #WorldKnowledge #geography_
-- **christmas** — 5 videos, avg 2.9K views/h · e.g. _He Saw His Billionaire CEO CRYING Alone on Christmas Eve—Then He Said One Line She NEVER Expected..._
-- **economy** — 14 videos, avg 1.7K views/h · e.g. _The world is $372 TRILLION in debt? #money #economy #finance #explained #shorts_
-- **took** — 4 videos, avg 2.9K views/h · e.g. _He Took a 40% Cut While Calling Himself Anti-Billionaire 😳_
+- **trump** — 7 videos, avg 16.4K views/h · e.g. _The Stock Market Has Until Wednesday… (Trump Strikes Cuba)_
+- **watch** — 5 videos, avg 16.7K views/h · e.g. _Bessent Brings Up Biden And Obama On Trump Economy Question, Watch What Happens Next | Rewind 2026_
+- **happens** — 4 videos, avg 13.4K views/h · e.g. _Nobody sat you down and explained what happens to the money if you're the one left_
+- **economy** — 6 videos, avg 10.1K views/h · e.g. _UPI Explained #shorts #ytshorts #explore #upi #economy #explained #facts #money_
+- **billionaire** — 31 videos, avg 4.1K views/h · e.g. _One Billionaire Bet Against Britain… And Won 🤯_
+- **cuba** — 6 videos, avg 4.9K views/h · e.g. _Markets react to U.S. strikes against Cuba_
+- **2027** — 15 videos, avg 2.6K views/h · e.g. _4 Family Tax Credits Updated for 2027 #Shorts_
+- **china** — 5 videos, avg 3.2K views/h · e.g. _Can Europe become a superpower? EU vs. US and China | DW News_
+- **news** — 7 videos, avg 2.7K views/h · e.g. _Bad News! US Launches Air Strikes on Cuba! Stock Market to Crash!_
+- **europe** — 4 videos, avg 3.3K views/h · e.g. _Can Europe become a superpower? EU vs. US and China | DW News_
+- **strikes** — 5 videos, avg 2.9K views/h · e.g. _Markets react to U.S. strikes against Cuba_
+- **movie** — 5 videos, avg 2.8K views/h · e.g. _Full Movie: "Can I Sit Here" Billionaire Asked a Single Dad — He Was the Man She Sought for Years_
 
 ## 💎 Gaps (big views, few videos → best openings)
-- **trump crashed** — 1 video(s), avg 130.0K views/h · _Trump JUST CRASHED IT!!!_
-- **billionaire karma** — 1 video(s), avg 63.2K views/h · _The cleaner owns the ship🤫 #billionaire #karma #animation_
-- **owns ship** — 1 video(s), avg 63.2K views/h · _The cleaner owns the ship🤫 #billionaire #karma #animation_
-- **karma animation** — 1 video(s), avg 63.2K views/h · _The cleaner owns the ship🤫 #billionaire #karma #animation_
-- **ship billionaire** — 1 video(s), avg 63.2K views/h · _The cleaner owns the ship🤫 #billionaire #karma #animation_
-- **cleaner owns** — 1 video(s), avg 63.2K views/h · _The cleaner owns the ship🤫 #billionaire #karma #animation_
-- **stopped billionaire** — 1 video(s), avg 34.2K views/h · _K9 Stopped a Billionaire From Boarding His Plane — His Wife Was Already Celebrating Her Inheritance_
-- **plane wife** — 1 video(s), avg 34.2K views/h · _K9 Stopped a Billionaire From Boarding His Plane — His Wife Was Already Celebrating Her Inheritance_
-- **celebrating inheritance** — 1 video(s), avg 34.2K views/h · _K9 Stopped a Billionaire From Boarding His Plane — His Wife Was Already Celebrating Her Inheritance_
-- **already celebrating** — 1 video(s), avg 34.2K views/h · _K9 Stopped a Billionaire From Boarding His Plane — His Wife Was Already Celebrating Her Inheritance_
+- **industry raising** — 1 video(s), avg 94.2K views/h · _Inexpensive, fast-charging Chinese EVs from BYD have U.S. auto industry raising alarms | 60 Minutes_
+- **fast charging** — 1 video(s), avg 94.2K views/h · _Inexpensive, fast-charging Chinese EVs from BYD have U.S. auto industry raising alarms | 60 Minutes_
+- **evs byd** — 1 video(s), avg 94.2K views/h · _Inexpensive, fast-charging Chinese EVs from BYD have U.S. auto industry raising alarms | 60 Minutes_
+- **alarms minutes** — 1 video(s), avg 94.2K views/h · _Inexpensive, fast-charging Chinese EVs from BYD have U.S. auto industry raising alarms | 60 Minutes_
+- **chinese evs** — 1 video(s), avg 94.2K views/h · _Inexpensive, fast-charging Chinese EVs from BYD have U.S. auto industry raising alarms | 60 Minutes_
+- **byd have** — 1 video(s), avg 94.2K views/h · _Inexpensive, fast-charging Chinese EVs from BYD have U.S. auto industry raising alarms | 60 Minutes_
+- **raising alarms** — 1 video(s), avg 94.2K views/h · _Inexpensive, fast-charging Chinese EVs from BYD have U.S. auto industry raising alarms | 60 Minutes_
+- **have auto** — 1 video(s), avg 94.2K views/h · _Inexpensive, fast-charging Chinese EVs from BYD have U.S. auto industry raising alarms | 60 Minutes_
+- **inexpensive fast** — 1 video(s), avg 94.2K views/h · _Inexpensive, fast-charging Chinese EVs from BYD have U.S. auto industry raising alarms | 60 Minutes_
+- **charging chinese** — 1 video(s), avg 94.2K views/h · _Inexpensive, fast-charging Chinese EVs from BYD have U.S. auto industry raising alarms | 60 Minutes_
 
 ## 🌱 Small channels punching above their weight (study the format)
-- **A Billionaire Helped a Little Girl Buy a Birthday Cake—Then Froze When He Saw Her Mother** — LifeTurn Studios (517 subs) · 255.6K views · [watch](https://www.youtube.com/watch?v=wTexyWtDbDw)
-- **Tom Lee's 2027 Stock Market Prediction: Best Odds of a 20% Gain Since 2023?** — The Finance Decoded (275 subs) · 113.5K views · [watch](https://www.youtube.com/watch?v=YNyqPpMOOyM)
-- **Difference between billionaire and millionaire #shorts** — WealthNexus (452 subs) · 177.6K views · [watch](https://www.youtube.com/watch?v=8TGRugE_ug8)
-- **Full Movie: "Can I Sit Here" Billionaire Asked a Single Dad — He Was the Man She Sought for Years** — Angela Flores (620 subs) · 205.7K views · [watch](https://www.youtube.com/watch?v=LqJJKRv8UhY)
-- **K9 Stopped a Billionaire From Boarding His Plane — His Wife Was Already Celebrating Her Inheritance** — Pollan Bierbaum (8.8K subs) · 1.4M views · [watch](https://www.youtube.com/watch?v=zbiIljXUCGA)
-- **the poor boy who returned _10k_ the billionaire cruel test _viral _trending...** — Muhammad Irfan (1.4K subs) · 219.9K views · [watch](https://www.youtube.com/watch?v=QpgDKxP-EdQ)
-- **When Jeff Bezos Spent $575 Million For a Yatch 😳 #jeffbezos** — Billion Dollar Fact (747 subs) · 71.2K views · [watch](https://www.youtube.com/watch?v=7eVXbICwWNI)
-- **SHE MARRIED A CAB DRIVER NOT KNOWING THAT HE IS A BILLIONAIRE** — GEF FILMS  (3.4K subs) · 260.7K views · [watch](https://www.youtube.com/watch?v=4yfMh2vR4v0)
+- **What Happened When Billionaires Proposed To These Stars #celebritygossip #trending** — StarPulse (342 subs) · 687.7K views · [watch](https://www.youtube.com/watch?v=t5K5ZbHH12g)
+- **😱🔥 Never judge a book by its cover! #viral #billionaire #respect #nevergiveup #fyp #reels"** — @Funzo10 (503 subs) · 348.1K views · [watch](https://www.youtube.com/watch?v=J_NAJQvjRsY)
+- **Full Movie: "Can I Sit Here" Billionaire Asked a Single Dad — He Was the Man She Sought for Years** — Angela Flores (832 subs) · 295.9K views · [watch](https://www.youtube.com/watch?v=LqJJKRv8UhY)
+- **He Broke Into a Billionaire's Vault 90 Times to Leave Gold** — Drawn To Trouble (209 subs) · 73.1K views · [watch](https://www.youtube.com/watch?v=ZG_NGfnLEZ0)
+- **Billionaire Tests 3 CEO Candidates as a Blind Beggar 😱 #shorts #kindness** — LifeDestiny Films (394 subs) · 124.4K views · [watch](https://www.youtube.com/watch?v=wyC1Rx4Y89k)
+- **The Billionaire Fell in Love With His Housekeeper | Full Romantic Drama Movie** — SOFT TALES  (864 subs) · 130.5K views · [watch](https://www.youtube.com/watch?v=83-E3tYjer0)
+- **He Humiliated a Billionaire Because of His Appearance, But the Ending Will Make You Cry 💔** — Eric Studio (734 subs) · 99.7K views · [watch](https://www.youtube.com/watch?v=mHTC58ybTW8)
+- **“Can I Hire You?” A Boy Paid a Billionaire $1 to Date His Sister—10 Minutes Later, He Fell for Her!** — @MidnightDrama (7.3K subs) · 356.2K views · [watch](https://www.youtube.com/watch?v=xpcruLzYyd8)
 
 ## 🔍 What people type into YouTube search
 - _why is money…_ → why is money so important · why is money important · why is money so hard to get · why is money worthless · why is money valuable · why is money dirty
@@ -117,8 +122,8 @@ _English money videos from the last 48 hours · 236 videos analysed · ~887 quot
 - _how do billionaires…_ → how do billionaires avoid paying taxes · how do billionaires live · how do billionaires think · how do billionaires become billionaires · how do billionaires spend their money · how do billionaires use astrology
 - _is the stock market…_ → is the stock market crashing · is the stock market going to crash soon · is the stock market overvalued · is the stock market going to crash · is the stock market a scam · is the stock market open today
 - _should i pay off…_ → should i pay off my mortgage early · should i pay off my car loan early · should i pay off my house · should i pay off my mortgage or invest · should i pay off debt or invest · should i pay off my mortgage
-- _how to save money…_ → how to save money · how to save money as a teenager · how to save money fast · how to save money on groceries · how to save money as a kid · how to save money in gta 6
-- _why is everything…_ → why is everything phonk · why is everything chrome · why is everything funk · why is everything so heavy · why is everything so expensive · why is everything in america orange
-- _what happens if…_ → what happens if you delete the app store · what happens if you abuse a robot · what happens if you don't sleep · what happens if · what happens if you drink too much water · what happens if you
+- _how to save money…_ → how to save money · how to save money fast · how to save money as a teenager · how to save money on groceries · how to save money with low income · how to save money as a kid
+- _why is everything…_ → why is everything phonk · why is everything funk · why is everything chrome · why is everything so heavy · why is everything so expensive · why is everything in america orange
+- _what happens if…_ → what happens if · what happens if you delete the app store · what happens if you abuse a robot · what happens if you don't sleep · what happens if you drink too much water · what happens if you don't brush your teeth
 
 _Use this to pick the topic; then make it better: real sources, a sharper angle, Lex's case format. Never copy titles or scripts._
