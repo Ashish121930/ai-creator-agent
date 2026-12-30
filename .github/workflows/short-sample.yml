@@ -1,0 +1,50 @@
+name: short-sample
+on: {push: {branches: [sample-render]}}
+permissions: {contents: write}
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs: {m: '${{ steps.p.outputs.m }}'}
+    steps:
+      - uses: actions/checkout@v4
+      - id: p
+        run: |
+          echo "m=$(cd lex_tools && python3 -c "import farm,json;print(json.dumps(farm.plan('s_heli',farm.missing('s_heli','/none',None,0),20)))")" >> "$GITHUB_OUTPUT"
+  render:
+    needs: plan
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    strategy:
+      fail-fast: false
+      matrix: {t: '${{ fromJSON(needs.plan.outputs.m) }}'}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.13'}
+      - run: pip install -q bpy==5.3.1 numpy scipy opencv-python-headless pillow && sudo apt-get update -qq && sudo apt-get install -y -qq fonts-dejavu-core libegl1 libgl1 libxi6 libxxf86vm1 libxfixes3 libxrender1 libxkbcommon0 libsm6 >/dev/null
+      - env: {J: '${{ matrix.t.jobs }}'}
+        run: |
+          cd blender/s_heli
+          IFS=/ read -ra G <<< "$J"
+          for g in "${G[@]}"; do python film.py --jobs "$g" --w 540 --spp 12 --out ../../out 2>&1 | grep -E "^frame|^built|Error|line [0-9]" || true; done
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: {name: 'f${{ strategy.job-index }}', path: out, compression-level: 0, retention-days: 3}
+  assemble:
+    needs: render
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.13'}
+      - uses: actions/download-artifact@v4
+        with: {path: /tmp/fr, merge-multiple: true}
+      - run: |
+          pip install -q numpy scipy opencv-python-headless pillow
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null
+          sudo mkdir -p /home/claude/sr /home/claude/audio_lib/Lex_Audio_Library/Music && sudo chown -R $USER /home/claude
+          mv /tmp/fr /home/claude/sr/s_heli
+          ffmpeg -v error -f lavfi -i anullsrc -t 70 /home/claude/audio_lib/Lex_Audio_Library/Music/Kevin_MacLeod_-_Hidden_Agenda.mp3
+          cd blender/sk && python post.py s_heli /tmp/heli_sample.mp4
+          git config --global user.name bot && git config --global user.email bot@users.noreply.github.com
+          cd "$GITHUB_WORKSPACE" && git checkout -q --orphan sample-out && git rm -rfq . && cp /tmp/heli_sample.mp4 . && git add heli_sample.mp4 && git commit -qm sample && git push -qf origin sample-out
