@@ -1,143 +1,138 @@
-# 🕵️ News Hunter — 2026-12-30 18:42 UTC
+# 🕵️ News Hunter — 2026-12-31 19:00 UTC
 
-1095 headlines from 560 outlets, grouped into 832 stories. Score = how many outlets carry it + freshness + fit for a Lex case. **Check every fact in the original source before scripting.**
+1183 headlines from 580 outlets, grouped into 921 stories. Score = how many outlets carry it + freshness + fit for a Lex case. **Check every fact in the original source before scripting.**
 
-## 1. Why a Tiny Stock Market Just Beat Wall Street
-**Score 42.9** · type: markets · 10 outlets · newest 1.1h ago
-- **Hook:** A small European stock market just outperformed Wall Street, but regular families there cannot feel the gains.
-- **Why viewers care:** It demonstrates why strong stock market index returns do not automatically translate to lower grocery bills or financial relief for everyday households.
-- **Format:** short · evergreen: False
-- **Verify first:** Bulgarian stock exchange annual return figures relative to S&P 500; Official Bulgarian inflation and consumer price index data; Tom Lee's official Fundstrat forecast regarding 2027 Federal Reserve monetary policy
-- ⚠️ **Care:** Avoid framing stock market commentary as actionable investing advice.
-  - [Bulgaria outperforms Wall Street, but Bulgarians face mounting economic pressures](https://news.google.com/rss/articles/CBMirgFBVV95cUxPZ0JnejFZRzI5MjBncUVxQVR1ek1lRS02X3NvUExPYVZuMFVkb2d4ajBMc1Q3enEyQkoyQW1lV0hmYzR1X2NveGc0OUtYMmlaQ2Y1WEpSLWlUcy1UNGl6bUl1b09WRmJlbTcxTVdPc1VrQ3hUd1Fpa0hRdEVXNmRGeHlyNDBnQkRFdUlPdkwxMzFvMERidmk3aHVaVXA0OU4yTDFBTnRnNmlVQXVZU3c?oc=5) — BGNES
-  - [Global, Wall Street shares slip ahead of Federal Reserve minutes](https://news.google.com/rss/articles/CBMigwFBVV95cUxOX2ZFRTRnSWEybC1qbFg4bnlIa25fTmFJQTNLa2dobUlSRjBZay1JOTNJYVpCM2dMNE1QME9QLUxtNnNITzhoV2JScVZOV0RuMURhTk5UUVZoZjJ2NWJ3Z3d4TWJ5QjRFQkZzcHdUMWtwQzdhaTFzUm1Xby1ENVJUcG52OA?oc=5) — Reuters
-  - [Fundstrat’s Tom Lee says the Fed could be less hawkish than Wall Street thinks in 2027, boosting stocks](https://www.cnbc.com/2026/12/30/tom-lee-fed-outlook-sp-500-2027.html) — CNBC Top
-  - [Wall Street muted as investors await Fed minutes (SP500)](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNbHZMVVBUOWl3eDZsMnRpbEZ3dUY4TTRQdVRaS3VyTFp5TTNqTzZTRDNZanFoS05vTE9zVElMWUEwRU9kWmZuSzFSRmNnM1M5YlB4LXNSajFNUFp2U0tsd1R6ZVZKLWtsMEZ3Y19uVF9FRUliSFcyZVp5SFNSRXJfYksxemVJMHJf?oc=5) — Seeking Alpha
-
-## 2. The $8,500 Zombie Debt Trap Hitting Credit Cards
-**Score 41.7** · type: family_money · 5 outlets · newest 0.2h ago
-- **Hook:** A debt buyer sued a man for eight thousand dollars after fraud, exposing a growing trap for cardholders.
-- **Why viewers care:** Aggressive debt collection tactics and surging interest charges mean a single disputed charge can jeopardize a family's financial security.
-- **Format:** both · evergreen: True
-- **Verify first:** California court docket and ruling regarding Citibank and the debt buyer lawsuit; Federal Reserve data on the $22 billion increase in quarterly credit card debt; Legal guidelines determining bankruptcy eligibility thresholds for unsecured credit balances
-- ⚠️ **Care:** Do not provide specific legal advice concerning debt settlement or bankruptcy filing.
-  - [How to Pay Off Holiday Credit Card Debt Before Interest Eats Into Your Budget](https://news.google.com/rss/articles/CBMie0FVX3lxTE9RLU82M0R4bFJFODF5V01GX2V2MmlQWVFWX0I4Y3pWbWZiV2lSeGdfVDZsMUhtb0VjZkVpRWhja2ZpU2M2aDlsb3JNQTR5TlEyZzZIVUxwU01TZlFQNzJmbG9oTlBtdkJpdXpFRllIY3VyMHE5ODhFT3RVcw?oc=5) — AOL.com
-  - [A California Man Told Citibank in 2020 a Card in His Name Was Fraud. A Debt Buyer Sued Him for $8,552.26, and Judges Barred It From Collecting](https://news.google.com/rss/articles/CBMirAJBVV95cUxQaHhOcmpSSWRYZ05kTVpEd0Znd216VlkydGxnNmpWT2tQZWZGLUFqZDZHTW82WUItSWhyYS14QTBKTlluX25nN3RXMnZwaG5pVjNzTGl2cFpXay11cE5jRFBMYUNLcC03WTlJdW1HSVo3dmVkMHRvdHFVQnhCVWJkRVY1RXg4ZFJsS3BidWN0ZG1DdEtVbk1hVzUyQ0Fwdk5rckxCeXdIcGgyRDJaWFFVU1g3aHV6VlhXdzhwb00tdjA2SmpNckNETG54dVBGVERsaW4xZGhOMm9FZV83TXQzQS1UR1oxaXJMdkNxcHF2ZEkwOXphVUlHR0l5ZHIwQW9qSi02Uld1bmdTRG9JTGtCYTJhTUM3cUc0amJCS2tXbjREQ1phU3J2eGllVEY?oc=5) — NewsBreak: Local News & Alerts
-  - [$20,000 Credit Card Debt Qualifies for Bankruptcy Relief](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNSkVnZXptZWJ6cTZoMG4xVlpvTHRYNFhWWm9BM3NmcFM3c0hHNi1zb2VnVHdXTUdWcnc0Yi1pVDFuOU0zaE5OYXhzYVdSaG9JR3NpUEhLOWZ0TjNrV0RkdTdHSDdCZm5fY2VwZl9lYnVpaGJTaXRVVWsyVHVEMURLbkh4cEdSUXVMcUNMRGFTc2UxNHhBNHZqbmNvMGNMdTB0R1pRMTl1THE?oc=5) — JournalArta
-  - [Americans Added $22B in Credit Card Debt This Past Quarter: 3 Ways To Tackle the Balance in 2027](https://news.google.com/rss/articles/CBMigAFBVV95cUxQbHpkRS1iaXBJLTVjV093UUI1UnV2VVgtZ0kxWGNrdkdvd1FUNXlZY0dCNXQzSHFxNFNtV080eVNvZGhYX0NmcmJXbTZfRWNUYVhvdnBhbTZ5ZkdZXzFOdUVKSzV4bUZlbi1IdENTRWpkcjB0R252NjFpaHRfVjJDQg?oc=5) — AOL.com
-
-## 3. Is the Fed Planning Three More Rate Hikes?
-**Score 39.3** · type: markets · 10 outlets · newest 3.1h ago
-- **Hook:** Wall Street is quietly preparing for more interest rate hikes, and your retirement account might take the hit.
-- **Why viewers care:** Persistent interest rate increases raise borrowing costs on car loans and mortgages while reducing the value of bond holdings in retirement plans.
+## 1. The Fed’s Secret Minutes: Why Rates Are Going Back Up
+**Score 39.3** · type: markets · 10 outlets · newest 2.8h ago
+- **Hook:** Just when you thought interest rates were falling, the Fed’s private notes reveal a different plan.
+- **Why viewers care:** Higher interest rates mean your mortgage, credit card, and car loan payments will stay expensive for longer.
 - **Format:** long 12-18 min · evergreen: False
-- **Verify first:** Morgan Stanley research report predicting three Federal Reserve rate hikes in 2027; Federal Reserve data and publications regarding 401(k) portfolio exposure; U.S. Treasury bond auction results and yield movements
-- ⚠️ **Care:** Avoid giving speculative advice on how viewers should reallocate their retirement accounts.
-  - [Paul Krugman Says Markets See Trump as an 'Impotent Clown' Over His Federal Reserve Attacks](https://news.google.com/rss/articles/CBMigwFBVV95cUxPX2JSeGw4aGFpdW01Q0hfMUpWUUJjTWpteGYtVndnbjVfamdZbU8zY1d6YVJsSFZaTXg4NVdrY2pYVHV3RDVnVGk3ZTRGUDBKLWJSUzFRQ2UwV21fUUdzN1BIYUxwMHh3d0lkVEtVdVZHNFJNQTlja1pKZzQteUpQcGFHYw?oc=5) — International Business Times UK
-  - [Federal Reserve data reveals the 401(k) risk savers ignore](https://news.google.com/rss/articles/CBMijwFBVV95cUxNZXg1OHpydmhIZjAtcVpGaGtLb0s0WGgwRUZ4ODctVHFlZ2ZBUlRpYlJKMTZ3MS1JQ29ZektKTUtrN01VY1p3ekdILUd1VXppdl9aMmdJdWx1d0tkTDlaVkwtQjBVNWk5N05YWHBNRGlzVXQtZmdicXpfNXpTUzF0blpTZTFiVHFnMk85NnA4aw?oc=5) — TheStreet
-  - [Morgan Stanley Forecasts Three Federal Reserve Rate Increases in 2027 as Inflation Remains Above Target](https://news.google.com/rss/articles/CBMipgFBVV95cUxOSjhUekd5OGpzdFNfMGwtcUpVVG5RQWdRNExURzZqU25IZjNpNk1FZWcyb0VrTTFabE1YUHhjNUFOWFZTOTUxMlhRQlB3Rk1iREtRcnJ6Tm8wUmRUMmIzV2l0Qmo3VGRVdG5ERHhlOEk0X3VWY2JiN01maS1MMlNKaHBkY2F6ZVB4TXZ5NmN5eDlFeEJ3OElYVkc1VnNjdks5ckdCY2NB?oc=5) — Yahoo Finance
-  - [US Inflation Stays Hot: Why the Federal Reserve May Keep Interest Rates Higher for Longer](https://news.google.com/rss/articles/CBMixAFBVV95cUxOYUVxTnc5VlFFeWk3NzBUTEV4V0tyY2F0cEl3SnFReTV2bUhvNGZOVk5yUTN3cjFoWEtacE9mSDFvZ1FEb3p2R2VrN29DTGU5Ukctck00cldRQUJTcllaVnF0RUFlMklLamhWNlRUZ1NjUnpyWm1ITWdSYkhraVJOekliQ3E1T3FfQ0diVEhlY1h5bkF1T2FvYUxDSHJJTTBiaU9nQzJtVi1ibFM5SEJxZl9wNlJSOFctRjgzMGl1c21oR1Y5?oc=5) — kalkine.ca
+- **Verify first:** Exact percentage of Fed officials favoring hikes; The specific month the jumbo increases are projected for; Official Fed definition of 'gradual' in this context
+  - [Interest Rates in 2027: Fed Minutes Show Almost All Officials Expect More Hikes](https://news.google.com/rss/articles/CBMipwFBVV95cUxOdjcydElFeHgzR2VMdHAtN01jdlg5MUcycXdLNWQwTzR0bm9iZEJWQ09tdzM5VjYtSnd5RjlYemoxQWdpN1pzTmJHWVVaeTFtZjktalBxUk9zYjF4cVIwMldHbW1ia0JCOTBjWGdGOENBd0xBSFdpd1BFdjIzSW51M2VYMXdza2lnbnQtd3RYNnd1a2NHaTc5VnZ1VkFtemwwckpmaDVwSQ?oc=5) — FinanceFeeds
+  - [Fed Turns Hawkish on Inflation: Could Rising US Interest Rates Push Bitcoin Lower in 2027?](https://news.google.com/rss/articles/CBMixAFBVV95cUxOZWtKZ3lYM3VEYmFoM1ZkNklYd2RGTW1YWDVJUEJQUDJualdUWFI3bUJycm1VU2Jfc2tQbXBSZTQ5TDZvSGdYWXRhemFVcDFCdUFpdWYtTzdLaFJNVnpBN2JaUm9mR0VENU5fc2FEb1FEbVl2ZlhQZ0VuSlBRZkdZWV90dVkxeDE5ZXdkMHZkUFBiR0FSVnlwQ3V4MkFpbWxOM0luYURXNTNGX0pOLWxpYXhIQ2NWQUNtc0U5TUNQSU5KM19v?oc=5) — CryptoRank
+  - [Fed Officials Expect Gradual Rate Hikes In 2027, But Jumbo Increases Are Back On The Table](https://news.google.com/rss/articles/CBMiugFBVV95cUxNUGR3RWlPMndXcXpPRk9MY2Y1OXRvSnJwU3lUang5YkhNOC1rTWs3TTUtRUlpeldPMjZFUzF0SlIzdzVfNENvdTJaM1FnbzlqQXFRX0pqczl5dG40NHhZa0E2YlNXR21mRzBmQUJ1dkh4alpWOTlxSk5ON1Yzb0xONWd6elhEc1Voa3Y4Q2dGMmdKRmFsTWM2aUVNelBPSXhvb004bEZhV3hudE5hZ0tTWnFLdEotSDJXaHc?oc=5) — The Wealth Advisor
+  - [Morgan Stanley Analyzes FED Minutes! Expects Three Consecutive Interest Rate Hikes in 2027!](https://news.google.com/rss/articles/CBMiWEFVX3lxTFAzaDhXMkRDTXp5OHlkem9vVVFJRWdGbnhhNUdpaDNUMllPTnlPbDczYWFPUkRaWkhaSVpuaVJEMmU4eTRvY0xrZnIxMzY1SHNGaVdrQ0QyeG0?oc=5) — Cryptonews.net
 
-## 4. How a $1 Raise Pushed a Single Mom Into Bankruptcy
-**Score 34.8** · type: family_money · 3 outlets · newest 2.8h ago
-- **Hook:** A single mother took a one-dollar raise, instantly lost her child care assistance, and ended up bankrupt.
-- **Why viewers care:** Benefit cliffs can suddenly penalize working parents, leaving families with far less net income despite higher hourly pay.
-- **Format:** both · evergreen: True
-- **Verify first:** Minnesota child care assistance income eligibility thresholds; Bankruptcy court filing details for the Minnesota case referenced; Class action complaint details filed against Victoria's Secret card debt collectors
-- ⚠️ **Care:** Treat personal bankruptcy and family hardship with empathy without sensationalizing individual trauma.
-  - [Clover Power Reports Bankruptcy Lawsuit Claiming ฿3,580,139 in Debenture Debt, Filed 19 October 2026](https://news.google.com/rss/articles/CBMi4gFBVV95cUxPSS1wa255QUNXamV1b3BKNTE4UDJqSXFhamNyUkVZeEo5c3hiMG9FZGJiMldWVVJhelJJT29HMHJCTHRSWi1vaDJDenB1VUNBbGFrZVNCX3FqeTljTUtQTW5zRUNsanhtamFHSUd3VEgzZVVKZFVLTUlpTkNIWWs3MXBDUEdySXZoZWxScWgyU0M0OTV5ZDFtS2F4ODF5dXQ4TWJnazNlS3JaMUVmQ0t2akZXNEhKd3R2WXhZUDRibnVhSGhmX0V5TVVwQURzN09EMHVTRDFZN1FzRWp5aFBUd3Nn?oc=5) — TipRanks
-  - [A Minnesota Single Mom Got a $1 Raise and Lost Her Child Care Help. She Says She Drained Her Retirement, Racked Up Card Debt and Filed for Bankruptcy](https://news.google.com/rss/articles/CBMiekFVX3lxTE5FVWpDcnNOY1RVQ1FTT29Rbm9oUUN2RFdkNHViUXlvRGRYRFQ0Z2VzM3d6QU9LUTVleWlYVVlWOXl1TjZhNTNNZFdlMkRRQ2lDemdzZ2Zaekk0b09pR1U0QjFIV3d4c1doUFpmQzZxVC1KSWZiMEpQV0Z3?oc=5) — AOL.com
-  - [Class Action Lawsuit Claims Debt Collectors Misled Victoria’s Secret Cardholders](https://news.google.com/rss/articles/CBMi2gFBVV95cUxNMEQxdUY2RkJwV1J0eVd3LUxJdU83ejhrSEZGVmJHcU5ZWXUwUVhLN1pzSG1uVTl5Z2VfY2R3U0wwM2pwNXIwbkRqbGZLVEotam9obEZ5YXNtWjVSTGttUXhPU2o3U0Z3cXdzSTBVSGNXV3pVcUwxcVktQW9zQUNHdGNyRGVGX0JyTC1YNEc0OVhHaUhiNkdOOHNjZUY4N245Z0Y2R1oxQUd5cUMxSnZEMHJCNS1SZG9MMUpGa19NeHZieDV5dTNfN09kTFluZ1VGamtCNWhRczhDZw?oc=5) — Top Class Actions
-
-## 5. Why Warren Buffett's Favorite Candy Chain Is Closing
-**Score 34.8** · type: company_story · 5 outlets · newest 3.1h ago
-- **Hook:** Warren Buffett called See's Candies his dream investment, but historic store closures tell a brand new story.
-- **Why viewers care:** Retail closures highlight how shifting consumer foot traffic and commercial rents are disrupting beloved local businesses and jobs.
+## 2. Inflation Stalled: The Fed’s New Warning for 2027
+**Score 36.6** · type: markets · 12 outlets · newest 4.3h ago
+- **Hook:** The war on inflation has hit a wall, and the Federal Reserve is getting worried.
+- **Why viewers care:** If inflation stalls, the prices of groceries and gas won't see the relief many families were counting on.
 - **Format:** short · evergreen: False
-- **Verify first:** Specific addresses and official closure notices for the three Northern California See's Candies locations; Berkshire Hathaway financial disclosures regarding See's Candies performance; Accuracy of headline claiming store closures occurred following a billionaire's death
-- ⚠️ **Care:** Headline mentions a billionaire's death; verify facts carefully to avoid spreading false personal rumors.
-  - [Warren Buffett’s Candy Store See’s Closes 3 Northern California Locations Following Billionaire’s Death](https://news.google.com/rss/articles/CBMif0FVX3lxTFBjekNXUE9lMVdxMEYxOUZkNXc5a0paR1lCeDdIeWtKU1g3RkpWOFVVUk1lTnYwOGxQTlVBUDdRc3RzaUZIc3ZNVXFuU0pRMFo1RDN4eVB6cF9lM0pVN0JGanRBMlJtNXluSERxcndpeVZmQ0N0YWxYUmZJZVlxV1U?oc=5) — AOL.com
-  - [If the Stock Market Crashes in 2027, Here's the 1 Move Warren Buffett Would Encourage Investors to Make](https://news.google.com/rss/articles/CBMikwJBVV95cUxNbVh5bDdwejZaUnZxeGhuVnlUeF82ZmxpY0s2RUExREcxR3NtVE9lTS1NTHV1cjRCcG5nZnlOSk5mRFVXcTZNSWRfbnlJalNfWkRuYlk2T3RZUmNKVzJ3YVlpX0trd1lqSGViRWxvenNvV3BoTjQxY25QNTQ3Z1F2QmQtaFdFRlhpWWRpdzVzQTZveVNyUy14OEo1MU1fMnMyUTVuQk8zdXFPd0psQTNESy1vVktJMU5SOWNJQ05rcUZuTkZsS3ZnZFBLSFFoVUY5dkE2UHdCdmdMeGs0NmlBUDRXbGNSQTF2RnJpRFFOUXZSc0Z0VjdiWjBsTzEyVW5TczFfOUY2UXN0eEl0cEtfZEF0dw?oc=5) — The Globe and Mail
-  - [Warren Buffett candy store closes after 45 years](https://news.google.com/rss/articles/CBMiowFBVV95cUxPcldCSHFWTzkyUkNQeEh5U1ZPZVRvemJHRkdOdHJYTGNYR2E5Y0x1N1o2YU9HTjd1M3pNLVB6NXJ1ai1aQXB0bExPYUZLa3RXbjloY0RIS1I4OWk2UGtqcnNJUWZPT1p0bFZxdGNILVFCdFdLb3pDYmk5WEtlcHZsaVY2WDg4MzlfVWgwaU12cGVqY25pM1NodjFjazlsWVVZeV9B?oc=5) — TheStreet
-  - [See’s Candies Closes Three California Stores, Including 45-Year Staple](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNblJPTnFrNUQ4Rm1lX1YyR3FBeHdmYnBxdDdMSUpCMHI3QTJHbXJud1dTU091cjExNFBWRVlNaDlQWUhZOWpaVzVsVE5uenRPcU9fY3pkdU92bVQ1dlJyd2h5YVJLUFBEUzBxVlJUSlVnV2J3MzN2T0ZqY3NKb2ozeDA0emdwWXVTRlE0?oc=5) — gadget.qoo10.co.id
+- **Verify first:** Specific sectors where inflation progress stalled; Projected 2027 interest rate peak; Current CPI vs Fed target mentioned in minutes
+  - [Federal Reserve Minutes Signal More Rate Hikes as Inflation Progress Stalls](https://news.google.com/rss/articles/CBMioAFBVV95cUxOalhnNWwzN3RxSkotdFFlX3Zpb0dGZ25MQ0dpa2tNLXJtdHJpcGZUQWk4R0UyLTVOSHRDdm10cV82aTJrTlR1WUlCMmJhN1ZpZ2lBMDNITXRKQ0VTbXNNUVo3YnF0NGRTdkN1WEt4NkFaWkhIWHRRY0hSbG1pTncyR1NFRndNVURKWkRxMWZYMU1HNV96OUhTdm92dGFSck9C?oc=5) — the deep dive
+  - [Federal Reserve Minutes Signal Further Interest Rate Hikes in 2027 as Inflation Progress Stalls](https://news.google.com/rss/articles/CBMi3AFBVV95cUxOaWZoSFhsMjhINDIzSUJqSl9kYk9peXJGM0lmTmZpYWJEdlpLNTA1dWxuZ0txVW1aQ2ZYcml2eUZISk5RZnNINDVuZi1rYmRqd3ZUcl9la0czZEtvemszYXNoZmR4dkg2ZDlLM2trTHRCekdLNUhyNF9VY1g4LTBNaWhoWlpETXMzZ1h3cHlyZkRoY1hJVklESm90R1d5amlhaHRxYllCd0JEU3VJR0wta1VKTzF1OGpQRWRlWTFHRkIwa1BjeldFa0VVUTF0SWFoS19NaDdXbWVSUXpK?oc=5) — Crowdfund Insider
+  - [Federal Reserve worries interest rates have stalled](https://news.google.com/rss/articles/CBMikwFBVV95cUxOUm4yT1pyLUk5Mk42S1JsbHVabVRpakFScUdVOFp1WWNiQm1acV9uRHA4RGpHWHRnbnltR0hDd1BsQUNVaXIzbGpxTmJkTWVaUmlrRXNWdVVYUGRLTzhqLVppTFlzUkh0cTdocno3RWFqdmRucnZyRldPcF9rRDF0T3dnU0kxX3Z3REJuS241SGVvMjA?oc=5) — WISH-TV
+  - [Federal Reserve Interest-Rate Outlook: What the World Economy Must Watch in 2027](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPSkw3MUl4SFl1TkwtRVNlWUFxNGQwVE82NjVFcjl2RzFscDBSTER2N0NMUldQZ1VUcDdjejl3YkV0QjNSczR2WEs2djBHS2IxbllRa1p0MVF4WF9sYzZmMm1Nd0Q0QlZUbzlqblhFV0w2U3loc1FhTUdmNFZwQnZFT21ySjNMbGtSMWFFbTd0MlYzWW1MQ0VCWGFHSmdtd2gxcjVyU3FQM0VBcEQzQXlwWURwS1Z2a0Q4?oc=5) — kalkine.ca
 
-## 6. The Starter Home Freeze: Why First Buyers Are Stuck
-**Score 33.5** · type: prices · 5 outlets · newest 5.7h ago
-- **Hook:** Billionaires are breaking mansion records while the starter home market completely stalls for everyday families trying to buy.
-- **Why viewers care:** A paralyzed starter home market leaves first-time buyers stuck paying higher rents without building long-term home equity.
-- **Format:** long 12-18 min · evergreen: False
-- **Verify first:** Texas real estate sales volume and median price change data; National housing association reports on starter home sales volume; Luxury real estate transaction records compared to overall housing market velocity
-  - [Starter Home Market Cools as Sales Decline, Price Growth Stalls](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNM1cyaUFHbk8xY0lMWVpTOHRIYlBKM0MzTElNbXNSQWRYRDY1QW1OcDdnX1ZncUk4U25xZ25RYTRUNVFNVXRDNU8zamNYblBtREZneGpBamQ0NWU3dGxpSW1DeXZHQjg0N0lGdkhZWFZaSERzdDRPc0J6VThjR1diTDFtc2tFMW5heG9yTEZuUzhia2IzeUdTbXFEYzBBRmNKb3pXbEJnNTJ6TEdaN01Rc3FjeDRWVmJNc2NyMU0wdS0?oc=5) — TradingView
-  - [Billionaires Set New Price Records for Mansions as Overall Home Sales Slow](https://news.google.com/rss/articles/CBMihAFBVV95cUxOWnM2N0dnWU5TZ3ZHcWpMdWdRVEJ3Mm8zeWJtODR2SFNaM0xhMlFuVE8xeVNocG9maDFIYXFHdm1kenVtYk1SUURzTnJKcm5YSkhFZ0tOLUZMbWN6TldJeTIwdXkzUnhuTC1qR3E3TzlidkZySXpyazFoNTB3MThwN0FVQUw?oc=5) — Bloomberg
-  - [Mortgage Rates Rise as Texas Home Prices Decline](https://news.google.com/rss/articles/CBMicEFVX3lxTFB5LXVQZlpkLUdYVnVTMjM1a2tnMXA4WlJUVXRfdlVZRlJOYi1xTU1zQXBNbXloVFc4aWxTczhBY1hENzV1aWRLa21nR1VNLS1rMVNPaVY0ZU9LVVFGVU80M1g4MWRPTUh1VFF0WFBid1M?oc=5) — BeritaJejaring.co.id
-  - [Mortgage Rates Rise as Texas Home Sales Decline](https://news.google.com/rss/articles/CBMib0FVX3lxTE41YnZkckM2MFRyRzVfZF9nc2lqQ2E3SW9CV2tXd2pybFF4VmlFU2tYd3dxamxvUGdyRWZoSW5iNDVwSzlGYTZFTkFSTXd5a1AxdnZLMzJ1akw4Y21iZ0RrdG56ZnB1M0VPR2Fza2lNWQ?oc=5) — Limapagi
-
-## 7. Why Pharrell's Billionaire Boys Club Is Closing Down
-**Score 31.6** · type: company_story · 5 outlets · newest 0.7h ago
-- **Hook:** Pharrell Williams’ iconic clothing brand is shutting down its two biggest flagship stores just one week apart.
-- **Why viewers care:** The rapid shuttering of high-profile retail flagships shows the intense strain rising rents and cooling discretionary spending place on retail sectors.
-- **Format:** short · evergreen: False
-- **Verify first:** Official company announcement from Billionaire Boys Club regarding NYC and Miami closures; Closing dates and lease agreements for both flagship properties; Sole Desire liquidation filings and operational closure announcements
-  - [Pharrell’s Billionaire Boys Club To Close Both U.S. Flagship Stores](https://news.google.com/rss/articles/CBMimAFBVV95cUxPTnlEcndIUnVnS0g4cU5aNk5tR0tsUG1iSmllOWVoVkJvQmJpRU5kT0NhMnBoclpzSXN5ODBuWngtZzhLTmY0UlBGWDBSNlBRbjBxTHE2dnRKNUtiNWw2ZV9WMExBV1hTZ0xaZDROdnRzcmdENkdfRW9kYzE0Q3BtdE5XRTNsOFg1ZjhDMXZ1RXVlenhQaXlSLQ?oc=5) — AllHipHop
-  - [Pharrell's Billionaire Boys Club Ends Its US Flagship Era as Both New York and Miami Stores Close Just Seven Days Apart](https://news.google.com/rss/articles/CBMikgFBVV95cUxQMzZTRjdoRmVsak9abzNKUUx1YXJrOUtXTmlYVHhYNjhCeWtTcUNZOE5CMHpKVGNCWDN6U3FQQ3loY21pdGxCMVFEZy1UWEFibFhDWC1FeWdRWWROVlh0Sjd5aWpaaTR3cExJTlBkdm5Wci15ZWUtWUZiVFRic1E2SjB6MkZwb2l3MlBzNHlNRlcwZw?oc=5) — Fashion Times UK
-  - [Billionaire Boys Club Is Shutting Down Its New York City and Miami Flagships](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPUUItUk1qRzg5Vzh4NjFPRGJiUThpVzV4QnNORlgzbEc0b0tGMkJocVJYODZsM1FhLW9ZNXNJMURoQnU5akpva1Ywd0dDVGNwaVp4cWxmRU0yaUN6NF9OWVpKR1lldzlySXJDSkVLNENVT0N3MENHTXpaTlFZUC1BZEtURkM5cV9GR1ZoOXBLeXo3QktvbkZlUUpoQlktaHNTOUJfeEY0d0RGUQ?oc=5) — Hypebeast
-  - [Pharrell Williams’ Billionaire Boys Club to Close Its Two U.S. Stand-alone Flagships in January](https://news.google.com/rss/articles/CBMitgFBVV95cUxPaWFwNTFLeXRUOHp3ejBTMy1QME5rT1hkcE11MGt6dFRoWGVnX1BtTVZYYlF3UGpzMTBXejdULTNia29qUVR1TkV4UDh0RjRnOVI2eHVSTUlqTnFjb2Z2S2tjN3o5b1VNc2FtX2duclpxdXdDN1VjanVfU3BieTB3a0cyZG5scUtIWTc2YXNYTXAzQkpHNkdSeGZJdTFGRDlqc1ZyVkNYZEVwQzFFWWEwdDg5a3YyQQ?oc=5) — WWD
-
-## 8. Daily Mortgage Rate Fluctuations in Late 2026
-**Score 30.9** · type: markets · 3 outlets · newest 2.6h ago
-- **Hook:** Mortgage rates shifted slightly across late December, but daily rate tracking often distracts buyers from long-term trends.
-- **Why viewers care:** Focusing on minor day-to-day rate changes can lead families into mistiming purchases rather than focusing on their overall household budget.
+## 3. The $750 Million Chip Gamble in Shanghai
+**Score 32.1** · type: company_story · 5 outlets · newest 4.2h ago
+- **Hook:** China is pouring billions into its own chips—and this $750 million IPO is the latest move.
+- **Why viewers care:** The tech war over semiconductors determines the price and availability of your next smartphone or laptop.
 - **Format:** skip · evergreen: False
-- **Verify first:** Freddie Mac Primary Mortgage Market Survey data for late December 2026; Texas Association of Realtors monthly median price tracking; Adjustable-rate mortgage share and rate spreads versus 30-year fixed loans
-  - [Mortgage rates today, December 30, 2026: Key points to know for home buyers in New Year](https://news.google.com/rss/articles/CBMi6AFBVV95cUxQTXJuWXpsMWlKaUdPbDF1WmpmNzAwTlRrRnpRdWRPVW52UUxsbldjWG5OX19CeTRBM1FhNUtWR0E0SXNnYjNOQ3Q4VTAwM3hqMlFmeThXSURJQWpoVGo0ZVVmZzZicUtLakEtLVkwQVBxUHhIbmVxX1JvSVoweWI4X1c2ZVN6aE8zYnBTdXFiN1QzMXdSOHZjTU5Mb21iZHpkTXBRbmhDVTBtd1dieWFJZFhNaUI1OWNJT2dYbHhxTzdVNU5BN3lwUXd1V3J0ZGYtTDZhcTM4VG56NEJJSG5XSjlGM09obC1N0gHuAUFVX3lxTE4tVFFEQ3dHYnJqalUyUVpob3lqWWVtampYTHVha1NudXFHOURQcVhBRnZGU3VYbUp0dWQzeVRId0FiRTRDZnJJbDU1UUVST3phZ0JOMnJqbFI5dHhfQlZtcmpCeXJJMlp2THg3dVhxMkpxUndSVzh1YjdsdGRZZldCZER0dUI5SXpKUFFPNllzQjlKb2xBQ0xYeUhReDh2dUZ5QTZReEp4UXNRZlZ2dDRvVTBtcGVhQTJIdm9EMTY5dTdJR0xxcDJHWmIzY2w0S2NLUWdRNWJ4SzhlRWh0QjdBZUJYdks0U3gtWk40ZXc?oc=5) — The Economic Times
-  - [Today’s Mortgage Rates, December 30: Purchase Rates Ease as Adjustable Rate Drops](https://news.google.com/rss/articles/CBMijAFBVV95cUxPSjJERktqMjRLSjQ1NEJySDlqam1lTjlEZ2JFOHltTE41NTBTclVsQWlpUnZlUnU4VVJnVjJocU1UVHh0V3loU0hRUkdoNDh1MHVmckUwUWIyRTVlNzREb1o1b2w0eU5Jc0djNWdlQzdPdVlfSUZ6Y2lpVTliT1RTUUFMTFBFREpnQmg1Rw?oc=5) — Norada Real Estate Investments
-  - [Mortgage Rates Rise on December 29 as Texas Prices Fall](https://news.google.com/rss/articles/CBMiZkFVX3lxTFA3dFpLcjRha1dPRWl0eVVTM3JtRE1PbE1jblB2MjVmMmpjTzFubWhxM044c0VXNUpxanFPWGdkM29ldTdMQUdub2hrQWVFLTRTc2lheERGMjNSUkRNUUxJQ051YVNWdw?oc=5) — Peradaban.id
+- **Verify first:** Chipone's current market share in display chips; The specific tech used in their latest chip design; Shanghai STAR market listing requirements
+  - [Chipone IPO: $750M Shanghai STAR Market Filing](https://news.google.com/rss/articles/CBMikgFBVV95cUxNbXAzcWQ1ejBhdVkzdzU1c1FFWGhCa1pOTmtFcXZkajRpQnZOTkluY3hyMHduRnU1WTlEWElNTHR4Sm56UVVZNFluclNKcHVGTm91TklrWml4TWo4OVVLUEZXSGY2VFVnS3VrMTc3eVZzQlBKSmNTWjgtODQyS1VYUzg2T1pBUGhyNWJ1Y21CaHJHZw?oc=5) — shattered.io
+  - [Chinese display chip designer Chipone seeks $750 million in Shanghai IPO By Reuters](https://news.google.com/rss/articles/CBMixwFBVV95cUxNanpmN2Q1SzZ5YUJ6dno1cmVIbzRlVWNZaFZleWJHenNFN2FuMXU0cG5GeFF4T3laX2Q2UUs5YzlOUzV4QXBZOWd2bWRXWHh5eV9JTmgtVExqTW0zY2pDWTByM01iNHVhLVpZRHc1UTFEYTFqalZBaDlZN3IwLThiQWp4NjVrQWNaQnM4MFZtM09xNjVvaHBxaTdsamZXSDZqNF9YbzA0emV5aHIxTC1GOFV1Y0R2dlBsNDkwbUxuQWxtTDY5UC1r?oc=5) — Investing.com
+  - [Display chip designer Chipone files for 5 billion yuan Shanghai IPO](https://news.google.com/rss/articles/CBMikgFBVV95cUxQTV9LbjRKbldLSmJfWGNFMHZRTV9kYmdfX0ViamdWWHY3aTlvdXczS3EwQnZTZEVjNzEtODRVdGNkSExtcnRJdjFMclBtOHFTSWVic0ZwX0VjM1c3ZWZ1TXdZQXlRUWpMbTk1VHk3dUhtaDhZenJUY1NqV0NnOW9ON2ZNRHFGMUVINDVUZmdyeHlQdw?oc=5) — MLQ.ai
+  - [Chinese display chip designer Chipone seeks $750 million in Shanghai IPO](https://news.google.com/rss/articles/CBMieEFVX3lxTE50Sjg3Z1Z0UFZCcDFPdU8zNzAtZjVOdEtCR1djbjloVUljNEwweDhIeVpKZ20tbWtQNmFOY0lnWWpQbGtGbk1wVVdVbEZmTFhYSGxOVThvUG8yRVdhZFpnNnpUVm1tRDBoM1FFX3NZeERwLTB6WnRyTQ?oc=5) — Charlotte Observer
 
-## 9. The 100% IPO Trap: Hong Kong Chip Stock Turmoil
-**Score 30.9** · type: company_story · 8 outlets · newest 10.3h ago
-- **Hook:** Chinese chip stocks doubled on day one in Hong Kong, but expiring lock-ups triggered sudden forty percent crashes.
-- **Why viewers care:** Everyday investors who buy into initial public offering hype risk severe losses when corporate insiders cash out their restricted shares.
+## 4. The Global Housing Split: Luxury vs. Reality
+**Score 31.9** · type: billionaire · 5 outlets · newest 0.9h ago
+- **Hook:** From St. Louis to India, the housing market is splitting into two very different worlds.
+- **Why viewers care:** Understanding global real estate trends helps you spot if your local neighborhood is in a bubble.
 - **Format:** short · evergreen: True
-- **Verify first:** Hong Kong Stock Exchange listing prospectuses and first-day trading data for CVA and XTX; Capital raised and debut percentage gain for Centronica; Details and share price movements of the three Hong Kong tech companies facing expired lock-ups
-- ⚠️ **Care:** Do not provide recommendations regarding foreign securities or volatile international microcap stocks.
-  - [We Doctor to take new shot at Hong Kong IPO](https://news.google.com/rss/articles/CBMie0FVX3lxTFBOd290SkhhQW5KeTBVM0JidFEyVkpjTXZEMGx0ZDA5N2FxNFlEMkNvemVFeXFya1dEU0dEWnJPckxGUEFyaFFycG15OTFGLUN0UXl1Ym04SFNxeXp1aWFxckEtVUtjU1lZaHltcHJnelhjZFljSnFibnloNA?oc=5) — Bamboo Works
-  - [Hong Kong IPO fundraising tops HK$410b in 2026, ranking second globally by proceeds](https://news.google.com/rss/articles/CBMiYkFVX3lxTE5qalZaaTk0UUxUNFJ3RmNuaXJYWVN6SkFSV1paNllkTzBfWGtCeHc3UmxSd19MandEejZISFlzUXlsdU5QWExER2h2eTdieUdCOVRPQ1p4NXhxZHM5ZDJPbU9n?oc=5) — Global Times
-  - [YOUIBOT announces postponement of Hong Kong IPO](https://news.google.com/rss/articles/CBMirAFBVV95cUxOZFBhNmVTMnY0Uk5RSHJCdGdkbDVtX1NoWWRST3dwUUg3c1dtdGhQWFB5N3paMkhzdEVudEhMN1A5enBVMkhkWkF2Y2hUUVRpUmdhTE80VkJyZ3I3WHJDRlVIdnZkYzE2R0pHa1V4WGtHSW5hQVBTbExSRUJBSDBZd1Y4NkRlY2xhOHdiY1RERUs4aEhXbzUwcnA0MWtTN3kzejhiNjNqLWpxRDd0?oc=5) — Gasgoo
-  - [Hong Kong Tech Stocks Tumble as Year-Old IPO Lockups Expire](https://news.google.com/rss/articles/CBMirwFBVV95cUxOY1E0T1BvdzFXQkRUVTFnYmwxZFJ1MlpjYlVYeHh4elJtX3dCbTdLUnBMTTdGcklkdENUSmZ0eVRSYkdyZTBidnAtbHdqV1N4V3loWEJPODlPRGl3VDFHRlZGU3hkSHBZVkVpdmVzUDVSQXVsRFJuWDZzeEFsNGpCS3ZSeUJ0ajJWYVdYSlp1UElBSHpBd20tMXFuZFl2N19IS1czZVBVcEVqU0I3VUd3?oc=5) — Bloomberg
+- **Verify first:** Average square meter price in Akureyri; St. Louis median home price forecast for 2027; Definition of 'branded residences' in the Indian market
+  - [Akureyri Real Estate Prices | ISK 605,642 Per Square Metre for Multifamily Housing](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNcTBvbzRTUXlJMUs3RFdCZFNNRHhDcTI1LVUtRG90RWVKeGpZbUtPeFAzS2k2VHkxb3ZGTWZGZ01GRk52V2RxdW52ekZYekVTdVJxT01XYWxDblFydG05S3FkVzFfbkhjdDhQUWwyYzJZSkIxRUtNQl9LNGtmTnM5YWNrRWlLMjZqd0NkdjV2WExVNVFCQm1weGhnZElCelEyWWZvek93TXU1c05mUmVNbWpTU2I3VW41c3ducVZrNGY1ay1zNVU5ag?oc=5) — stupidDOPE
+  - [Housing Trends 2027: Key Changes Set to Transform India’s Residential Real Estate Market](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQaHpBTW9WSFAyMGJ3UFMwTVgtUENvODlTMWxId1FhQUMyeDBaRlU1QWZUQ2l5LW5zcE9qRUNqeEs4RHp1al90M0RDVkNxQ2NQMEVmSlhfM3AxNUh1Y2hLUnduVUVOR2JrcHdCVXc4RnVoLXNsMHJLNG1qNHVHMHFaNUtxVWhQQXM4T21rU1g4amNlM1RGd1Nfa1NJWGtnZGdLdXhqT2F3bk5jT0U?oc=5) — The CSR Journal
+  - [Gurugram Real Estate: 5 key trends that defined the housing market in 2026](https://news.google.com/rss/articles/CBMivAFBVV95cUxNNm1VdlV2c3lILUdORGpDLUhmX1dIT0lUQ2liYi1vdlRDT1RKb1FudmdiWnhuUkZLNkJSMy1yeGRXZGlKN0Jhdk5LTVN2UWxscUwzQzlCMFF6SHlaT1l3S3g2LVh4MFRzNnBqZmVMeXg4Rjc0eHFna2tlWDZrN1hXWms0MmVkQmRfTFctOW4zU0stV0xuNUk3eFFvNmhXTmFDczJ5T2FTQm5jdl9lWmt0X3dzZzM0b05WOXQ3Ng?oc=5) — Zee Business
+  - [How’s the Real Estate Market Looking for 2027 in Saint Louis?](https://news.google.com/rss/articles/CBMijAFBVV95cUxOTnNwbDNEQmw0RmJCVkFtVmdxWjRHNF9oTDFTVm9ZdUNRdXczYTE3dTVlbDVaUnNjLWtNVDhBQ1A2NWdqM0Vack1zSXVIUElCUFlxOVJya09fd1NNQzdycWt3VTk5eFJJblFLNWZfOW43UENjNGZwZEZIR0VLWkE0MjVKRnFKeml6U0FZcQ?oc=5) — TechBullion
 
-## 10. Inside J&J’s $5.5 Billion Baby Powder Settlement
-**Score 30.8** · type: billionaire · 5 outlets · newest 2.8h ago
-- **Hook:** Johnson and Johnson is moving forward with a five-point-five billion dollar settlement over its talc products.
-- **Why viewers care:** Mass tort settlements determine whether affected consumers receive fair financial compensation for medical harms caused by household goods.
-- **Format:** both · evergreen: False
-- **Verify first:** Johnson & Johnson SEC filings regarding the $5.5 billion settlement structure; Federal court documents and claimant voting results on the proposed talc agreement; Specific compensation allocation formulas designated for individual claimants
-- ⚠️ **Care:** Handle personal injury and cancer allegations strictly from legal documents without medical claims.
-  - [$5.5 Billion Johnson & Johnson Talc Settlement (2026)](https://news.google.com/rss/articles/CBMikgFBVV95cUxNMVpvdjQzRGstLVBibnJwbE5vMkpKRElHV1pKQU9VRDhDNkl5M1BYV3VIdldHWnVLM0pZVWlQRUFPb29NeFZ5bS1hdmJmMGRkcGhZbXdYc0JGLTE4cU5NZG50M01jS0dvQXlLNVVtdTF0cHc5UUhFc29hTGhvSlYtUEhfdTVRX2ZyNHN6aE5lQ2FOUQ?oc=5) — Sokolove Law
-  - [Johnson & Johnson Moves Ahead With $5.5 Billion Talc Cancer Settlement](https://news.google.com/rss/articles/CBMikwFBVV95cUxPck1KOGxESlpjZEdfMDVvSkFxdGlwOHZpVnhfVzNzeGxMc2JndVppWndVMmdnd0JwWDVmWXlPdkNwNE5scTZveTRvYnVBLWw0N29LRFg3NnVuRE1KYnFDMDVOTjAtSmNXUk10aTJ0cldfYkZSSnVzOF9feWJZdmdxQ2lfeWNnVGNZUTZLM3ZIajQwckk?oc=5) — Law Commentary
-  - [J&J Advances Its $5.5 Billion Settlement Over Talc Lawsuits | The Wall Street Journal - newspaper](https://news.google.com/rss/articles/CBMivwFBVV95cUxNRHR0a3l3cnhUUW8zUUhCZ1hHckowamdlNmFMa291UmRObWRzM3QyUE42b3JGSFFFdzJRZ0hiSWZ0UU1BLTlWV1VwaXE5TVIxbTlWa2pGQ2Q1NkY3eERHeHB0cUliYy00N2VSdzBGc0FwcFdZWVFCNHdkNThoUmdZbWVKbnB2OUxVQUhFRThxc0p6SUwyTnVXZkZrZDFnTlRGUy0yQnhjMzUxQzA5U0dJcnhITHU1NmN4d0JNRDRzMA?oc=5) — Magzter
-  - [Johnson & Johnson Baby Powder Settlement Reaches $5.5 Billion](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPUGdSa1hEbHMzOWx5MHg5SlVsX3JkemFETXFDa0NILXR4UlNJci1iWnVLUzdhNVdHcGp5dGVoYmQ5Zno3VEFkWW1jbU5CRVZoNDBVUzFxdUJldkdvemxCSE10RktfU1NBT0QtRFE5ZG8tcVlDOUZVWnpBQm9YMzE5d0xhakZpUmFYeXNxYmhzRHI4M2xyd2R4VUFGaXV6UEhaUjFGQWExQTdRM3hEMHFhRDdjOU1sY05ZN3Nn?oc=5) — Forbes
-
-## 11. Why Elon Musk Paid 0.002% in Social Security Taxes
-**Score 29.5** · type: billionaire · 4 outlets · newest 8.2h ago
-- **Hook:** A U.S. senator revealed Elon Musk paid just zero-point-zero-zero-two percent in Social Security taxes. Follow the money.
-- **Why viewers care:** It explains why regular workers pay Social Security taxes on almost every dollar they earn, while billionaire wealth largely avoids payroll taxes.
-- **Format:** both · evergreen: True
-- **Verify first:** Congressional record or official statement from Senator Patty Murray regarding the tax figure; Social Security Administration statutory wage cap limits; Manchester United ownership structure and reported £2 billion stadium financing plans
-- ⚠️ **Care:** Maintain neutrality on tax policy debates; explain the statutory tax code without partisan bias.
-  - [The massive project is being taken on by the world's first trillionaire, Elon Musk 👀](https://news.google.com/rss/articles/CBMi5gFBVV95cUxQQzdaOTh3cFhVQzctcWp1Q2RUdmxuTFZta2RDZ25JNm1ScmVnOHFIMzgxWUZhWW9qRkNIUUs3X0F0dDU5RTVCUkpxVHVudnhwOEdva2hFbEpOUzF0by1BaFpENEp5eGJBQUN0c3REMjBzVWNKeUsySldRX2JPNnJRcWxqcHRjVU1DYVVqQXlzU3BsQk5EWG1nTjZXYnd5WUFJN0tub2daR0x0RVlxX2NIS280UUxlZC1iVHFkTDNOVGNFVERycGcxZWJnNFA4WWZkRS1uaEJTNVN5YkRaU0pMWjU3dWlZdw?oc=5) — Facebook
-  - [Why Does Elon Musk Pay Just 0.002% in Social Security Taxes? Sen. Patty Murray Slams World’s Richest Person, Says It’s ‘Not a Fair System’](https://news.google.com/rss/articles/CBMimwJBVV95cUxOeGxJTWR1SXM1aU9qRjJnTXotWjZkM2FONkY5WnhTUVZ1TWE1LTMtZGtnZEZsaExqVng5c1pQNUtVcGVmWjBMNzRvZGltZXZ5VFhfU0RnYm05cFlXYUxpOEMzcUM0U3RTMkRGNm9PYmE5OHQ4R1pPbE1qeXhPV1Z6TnI3Q2htSEp2Z201djhERXhjWlB5bEk1Q3NDckZQTng4a2Z5Mlh3N0VPaWNkajA2cEE0dV9USloyMEh6LXJHMXlqWnd4MFc5QXV2Yzg5UU9vY0hEcm9pX3d0Z2c4VVByb0dPN0ZBdHpqdUlpV1FuY2x1WUZUZG1mamVzVXhFQVpyQmIybGRYVDVjaWI1aS04OENFdmhUYjFxRjBN?oc=5) — TradingView
-  - [Why Does Elon Musk Pay Just 0.002% in Social Security Taxes? Sen. Patty Murray Slams World’s Richest Pers](https://news.google.com/rss/articles/CBMikAJBVV95cUxPQU1LWmJabGl6OEdJLXRvN0FGM3Nha0I0YWZPMTM3WWJhQ0xWT1hCTXNtdE15TlctVkc1eUU0RnNUZjJLd2s5RVRHWUFaOWwyVmpvS2txTUxoYjctRnlOSVFXQVdnV0JpbVhqTUhpUUt3U0VFWTlBZHV2UHhwU0ttTHlPQnNjYXExa3JKN3BhZ1NoXzRVQzhabGNQVjczb2t6bHFPSTFxdnFpeHZDemxZbllUM2N4aFFnemlrQjdtNVQzZ3ZWUXI1NGJNbWZHODF2czlrUXp3RTBFcllJbFpVN19jd3ViX1pSSmQ2Vkk1YllVdnFEZThaakEySDg5NmNzMkU4Z2xOc2dNc3JPdllDbQ?oc=5) — Benzinga
-  - [Elon Musk tipped as potential Manchester United investor amid £2 billion stadium plans](https://news.google.com/rss/articles/CBMitwFBVV95cUxQZ3JBZEhUcy1EODlqOWQ0SEpwTE5nMVZWYlk3RkxRZW9BLVNtM3habzEwNDRGZGZtNlZjeWtrb0RIcHFsWDNTN2JzMklET1NOcmRKMktPYUZaU3ppTmx3cFVzWVgtWTVsR2Q0dW1zSjUtcjRqcTN4NmkxeWJSYWtMQWZyYkoxZktjbEFxTlJCWE92NzZwbnlwWk94d0Z6NU9PSGhQTEIwUDV5T19jblZpc1AxWVZkSW8?oc=5) — Newswav
-
-## 12. UK Pension and Tax Rule Changes: Who Pays £280 More?
-**Score 28.8** · type: billionaire · 2 outlets · newest 8.1h ago
-- **Hook:** New UK tax changes could cost families nearly three hundred pounds a year, but who is really responsible?
-- **Why viewers care:** Shifts in inheritance taxes and pension rules alter how much hard-earned wealth middle-class families can pass on to their children.
+## 5. Why Pharrell is Closing His Billionaire Boys Club Stores
+**Score 31.9** · type: company_story · 6 outlets · newest 9.4h ago
+- **Hook:** Even celebrity status couldn't save these flagship stores from closing their doors this January.
+- **Why viewers care:** It is a warning sign that high-end retail is struggling with changing consumer spending habits.
 - **Format:** short · evergreen: False
-- **Verify first:** Source and economic model behind the £280 annual household cost estimate; UK Treasury policy papers regarding proposed 2027 pension and inheritance tax rules; Official authority and statements of Greater Manchester Mayor Andy Burnham versus central UK government
-- ⚠️ **Care:** Clarify governance roles accurately, as local UK mayors do not legislate national inheritance or pension tax rules.
-  - [Andy Burnham's failure to tackle cost-of-living 'will cost families £280 a year'](https://news.google.com/rss/articles/CBMilgFBVV95cUxOYmFYem5uOW1fV1VncVdHNlpyUVdNOVN0SnNBd0VmMzhvSEE4WEU0M3pvQ0FGU3JyRllBUlVyTmo3UmNJYTVZQ2txdnpqcEVqRF94N0luSkVGbHlfQlNUNzF2Y3J2MnNIZGYwZVZtMW9Wem13LUg4RVNwVnhmemxjcVNmd2NlOHpKRGh1TGFHZXVhZGQtMFE?oc=5) — GB News
-  - [Inheritance and pension tax rule change for UK in 2027 confirmed by Andy Burnham's government](https://news.google.com/rss/articles/CBMigwFBVV95cUxPMEVLR2FWenV4SG1rZE9LZVVBLXNqak9nZ3NkSlRwRndyeHN2S1U5S29xUGRwbzFSSmVrMkx4UzJoVWFjNlpXWUk5ai1TSnNsWXpPc2k4MVpDUXAwNGxsVXQtMU5WSTB4TGd6QkNadXYtU29ZclZvUURISXdhY2NOTV9Hb9IBiAFBVV95cUxPLXlmUFNPZUxadWhxV25abk0ya3lRVnF4a21UZGZ4MUhka2lnd205LUxkeGtIMmFudzhDSVpqSWtvQzh4TFRieU9GdFNFQS0zT3FYbzJ3d191a2dXdEItQXZaUEEtVTdsLThndkRVZnZvMGptUHF6VTlDQ3BFdkcxTjgtOWdvV3Fw?oc=5) — The Mirror
+- **Verify first:** Exact closing dates for NYC and Miami locations; Current ownership structure of Billionaire Boys Club; Number of remaining international locations
+  - [Billionaire Boys Club: Pharrell Williams to Close Two Flagship Stores in the United States](https://news.google.com/rss/articles/CBMitwFBVV95cUxPdGF3QjdtNFhjTXNubHRmSW0xbFhrNmo2aHNGWFplMkdiUENHYV9RLVUxNTFxVGtEMzB3blZsVmtwWlJ4ZUFHZzRoLW1LWThzQTdaa2tUMlIwWUJtVl9vMHdUYkFBUDV4YlBSdEQ3T0Qyd2diYnNHcFdxU1N5R3FzbFpiQU8tNk5RcGdEbVowUk11LUdhTC1qVVVaNUJHam05dTB3Z2pRY0xQbllyNnJTNHR6WGxpX1k?oc=5) — Luxus Plus
+  - [Billionaire Boys Club Closing NYC, Miami Stores in January](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOT3Bqb2tIampYelFLY01aR0I1RjVTRnk2cjhjMEs1aU1hd19VUkFHWjhmbFd6N3RBLUNMbzdpRmdXdnJXMk9rUnoxMGpJX3BObXRzNnp2UWVFRVY5dk5IaEVIU1RFYUJKeEFpY012Sm9neWhnOUZaMTVmdkxpMTNFVElsSXoxaU43UTIzN0NNaC1HRXVYbzgzdFdNTGU0OEtaZVlCeWZiS0g?oc=5) — Hoodline
+  - [Pharrell’s Billionaire Boys Club Shutting Down Both U.S. Flagship Stores](https://news.google.com/rss/articles/CBMisgFBVV95cUxPNjI1WG5Qc2NIWlBpXzhGSUJNbko5Y3RZdW1ETm54WFBDRnplSndZOFBVTG9VYUR6aGNhTm5kNHVqLUxVWnI4QUF0cmpiN3pVOFZTYjdKbjZsZlNLajNhc1hmUGExMjZIVjlWMTRHZC0tS195S3FWQ21na0ZpLTBfRWpORmhhdVJ0OThkRmxPbG5ub2tQWEVMZFhEZmhMYUdyNUJUVzRCbmE1c2xCUkZUeVV3?oc=5) — The Hip Hop Democrat
+  - [Pharrell’s Billionaire Boys Club To Close Both U.S. Flagship Stores](https://news.google.com/rss/articles/CBMimAFBVV95cUxPTnlEcndIUnVnS0g4cU5aNk5tR0tsUG1iSmllOWVoVkJvQmJpRU5kT0NhMnBoclpzSXN5ODBuWngtZzhLTmY0UlBGWDBSNlBRbjBxTHE2dnRKNUtiNWw2ZV9WMExBV1hTZ0xaZDROdnRzcmdENkdfRW9kYzE0Q3BtdE5XRTNsOFg1ZjhDMXZ1RXVlenhQaXlSLQ?oc=5) — AllHipHop
+
+## 6. The Hong Kong Tech Crash: Where Did the Money Go?
+**Score 30.1** · type: company_story · 7 outlets · newest 5.8h ago
+- **Hook:** Tech stocks in Hong Kong are tumbling as investors rush for the exits—here is why.
+- **Why viewers care:** Many retirement funds are exposed to these international markets without you even knowing it.
+- **Format:** skip · evergreen: False
+- **Verify first:** Glorysoft's IPO subscription rate; Hang Seng Tech Index percentage drop; Expiration dates of major IPO lockups
+  - [XTX Hong Kong IPO Leads Dual Chip Stock Surge](https://news.google.com/rss/articles/CBMigAFBVV95cUxPUFNXbUlpcENJWWFRWFVUVUNlLW1IUFluRE1Wc0tzV1pYb2lRVE90VjNLLUtLUnZnNmFwSkJvSXpsa1ZjSHo0eHhvdFlDS2U5SWRVaGdPTFBUY3dRQ3h6aXRyRzhVNXc3V2IxcjdHcG1ETTVrUHFhbDczWXZqaVBvbw?oc=5) — remio
+  - [Semiconductor software maker Glorysoft launches $67 million Hong Kong IPO](https://news.google.com/rss/articles/CBMiogFBVV95cUxNdFJkMzZHYUxpTThKLWhSbXlLZEdNLWZCeS1vLTZXM1dVc2JyQ0ZaRldua1drclhhMGJTVjkzN0tVMTk1UmVkRjNpbVhHd1ZXNEVKcVFBaFVKZ2lmWlcwNmkxWUU3ZEpZNG0zZjFEVm5Ga1hHalNEY1VJbnBpRVlFcmllVUVhTndkYVpXTXI3al9pQ0poQWZIaW01QVBXazdxaFE?oc=5) — Bamboo Works
+  - [Hong Kong IPO Proceeds Rose 57 Percent Through November](https://news.google.com/rss/articles/CBMikgFBVV95cUxNTFlfT281N0xoNExCQ0VyeTFpSnE1VVExSC1UMHp2ZkpGUnZyS0xDbDduNzFzVEgyWjNKazNNNWRIa3otTjdZQ1U3VEVHWlcySHVCTVJKYVB3TnFwbko2bmFhc1ljVUQxQ2wyRkxFcjlvbVlIU2JRUnBud0oxd3plOFhSdmRmN3g3eGRaX252RGh6dw?oc=5) — CEOWORLD magazine
+  - [Hong Kong’s IPO Market Had Another Banner Year. A Repeat in 2027 Looks Harder](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOOVJuQ3BYUGpTTUVDOTB5bkxDSkF5VjhsMjNCazFNS1FWeDNKaHBTTnI2UVFtbVQ0TXB5dlVjYVowQUxXN0lSeFFTcDlYLS1YUzZpemwtdmd3eEdTM1FUbFcxWndCSnIwTjBma3paNWhsRVRScEZ3UGQ5b09SOGFjVUZoQWd3VnpUd3M0eE03U19maUZYYmhGdWNWRWJNUlp2eGlhbTd6SEh1OE85VUVLVUJjcEhDblZPRHRR?oc=5) — WSJ
+
+## 7. J&J’s $5.5 Billion Receipt: The Cost of the Talc Scandal
+**Score 29.6** · type: billionaire · 4 outlets · newest 13.5h ago
+- **Hook:** Johnson & Johnson is finally paying out billions, but the legal battle is far from over.
+- **Why viewers care:** Corporate settlements affect the safety standards of products in your bathroom and your stock portfolio.
+- **Format:** both · evergreen: False
+- **Verify first:** Total number of plaintiffs who signed the settlement; The 2027 payment schedule details; Status of the Mead Johnson infant formula claims
+- ⚠️ **Care:** Sensitive medical topics (cancer claims); must stick to financial settlement facts.
+  - [Johnson & Johnson to Make $3 Billion Payment in 2027 Under $5.5 Billion Talc Settlement](https://news.google.com/rss/articles/CBMirgFBVV95cUxOWmhsaE5tS1doZ3N4RF9xUXZJN1FyWHkxTVBZOXV5N0tyQy1NczlPNS16ZklNQ2dtSlVoVlNPQ0xUVmJzZUo0WDA4SnFEMklUZWRZUll3dWdnb1hZZEU3anFVNXEwNzBfWWx1aWhPdTVydDd4SDZhYkJqM3BWSWpVeHlYZTZuSC1Sd1BpSnNGYllNNDhINjNkTG5KN1hnWmNDSTd1UDZnZE1jTzhBbUE?oc=5) — inkl
+  - [Mead Johnson Agrees to $425 Million Settlement of 15,000 Infant Formula Claims](https://news.google.com/rss/articles/CBMigwFBVV95cUxQSFg3bHlobFJzcW9oUmlud2hXSlBBdjFkSnF3WjVZN0dHY0ZMUnJKc3o4NnZRZmNzYUZsRFBPUnZHVHBfTEZQMTlUWDBQc21DYTl3QUp2ZmN5YkFVNnRIb254cEVPNEhBREkzTE0zZmJDWGdkcGQ3ckF0ZGN2R3ZrT0c4TQ?oc=5) — Medtruth
+  - [Johnson & Johnson Moves Ahead With $5.5 Billion Talc Cancer Settlement](https://news.google.com/rss/articles/CBMigAFBVV95cUxPVFdsM29QMlJma0s2Q29iWldxU3YtWXpuc1ZLc0RrZ3RZQmp1VkpvSHRSQk82Y1JzWmVwY19MVmp2T3ZBVTNPVzlvZGdvRXNDLWlZWXhJVDlSdWIzSm1zamVMaEF5bjlzMDNVYmRZbVhEeXZEYllRbnlXUlNnREdMbA?oc=5) — Medtruth
+  - [J&J $5.5 Billion Talc Settlement Moves Forward as Nearly All Plaintiffs Sign On](https://news.google.com/rss/articles/CBMiogFBVV95cUxOLVdnN2d3VmhYWENQU2J3dUJUOTJNN0JBSkxjZ3dnVmpGV1hfWFVWWnIyWElVQXo0QjRpT2NwYkttOFFnX2N1dVA2UnROcjJIcUlFaElvSjE3TzlLTmxZYUJLQUNiRUpLNUI2SWpSYWpLNjk5SVoyX0VLcTE3X2dWYlpkZWwxZWJTMXQ2OEVuU0dtNi11cHJxYkpQak5hQkd2RWc?oc=5) — USA Herald
+
+## 8. The Frozen Market: Why Nobody is Selling Their Home
+**Score 28.2** · type: markets · 5 outlets · newest 2.0h ago
+- **Hook:** Millions of homeowners are locked into low rates, making the housing market impossible to enter.
+- **Why viewers care:** This 'lock-in' effect is why you can't find a house to buy even when prices are high.
+- **Format:** long 12-18 min · evergreen: True
+- **Verify first:** Current mortgage rates in Illinois, Washington, and Wisconsin; Percentage of US homeowners with rates under 4%; 2027 annuity rate comparison data
+  - [US Mortgage Rates Climb to 7.25%, Capping Tough Year for Home Buyers](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNcWktWlNlQnlkSEQ3V2tQMUFIOUREVzV2YW9FdjJCd1VMV0hvMG9MUWxicW5DdUllOUNtWTM1RmROc2VyRVRFZ1V3bEplMHQwejk2NjhjZWlnTHpLcklZX3dLVzJxMXJ1QngzWEhSdFBoXzdmSW5WYkRkZWhpeWZoSkROLU1jLTFkWWszU2U2eFZhOEdQcHJPQ3FzcEk0Z09rWTk1UXFuN1dGclczVDlXNVBJZmptYUM3?oc=5) — Bloomberg.com
+  - [Today's Mortgage Rates: December 31, 2026](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5rdmpsVUwtTnZNcjlIbUQ5a0oyZDlUSV9IV1ZYQy0yOHViOEttMVlsTXlfUVEwcXBibVcycFRJZTY2WEhfM2Voby0xbVpIVUtMZ05j?oc=5) — MONEY
+  - [Current Washington Mortgage And Refinance Rates](https://news.google.com/rss/articles/CBMidEFVX3lxTFBQZFhxUlprV3MyUldlWkR3WXVKRE95d1daYWhQVGNlSldfYkNWU1UxY2pXUnFDMXhDa3JrZnNwa0ZGeU5GTHlyZklRWG05enJXMDJ3dlBHR2RxZXlVWGN0ZVRvVWVkSVdTcnZ1NjFrRVVidUNq?oc=5) — Forbes
+  - [Current Wisconsin Mortgage And Refinance Rates](https://news.google.com/rss/articles/CBMic0FVX3lxTE9JRFNlbHRLaDFuV2hDWXBVUDJDUExHQ2JLemVEZ21nTm53N2t1OU8yYUVqaFQ2Y2JHSkQteno5c3ppbklpaTBfTUVsNUZJel8ydTlwNzlmaHpzMVE4cUVDQ3UtUng4cXdxOGdxd3JBQWdpajQ?oc=5) — Forbes
+
+## 9. The $30,000 Inheritance Mistake You’re Probably Making
+**Score 28.0** · type: family_money · 3 outlets · newest 6.0h ago
+- **Hook:** Giving your kids money early could actually cost them their student loan benefits.
+- **Why viewers care:** A simple mistake in how you pass down money can wipe out thousands in family wealth.
+- **Format:** both · evergreen: True
+- **Verify first:** Social Security COLA percentage for 2027; Student loan forgiveness eligibility rules regarding assets; Recommended emergency fund size for retirees in 2027
+- ⚠️ **Care:** Avoid giving specific tax or financial advice; frame as 'educational case study'.
+  - [The 2027 Social Security COLA Fell Below Early Forecasts - Here's How Much Less Retirees Could Get](https://news.google.com/rss/articles/CBMibEFVX3lxTE9pbHNPLU5lSGRhNF9xWXNfNTh4ZnB3czVDbi03a0F2Y2FSTlA1Y3NZZ1UxYl9CRExSLU1rTXE0VmtEMDFSUWg2d2plYUVpRzJ5LTR0RUNPeU5RRl9sdW9DN1dHT1F3VTFmdllNVA?oc=5) — FinanceBuzz
+  - [Emergency Funds for Retirees: How Much Cash Is Enough?](https://news.google.com/rss/articles/CBMiowFBVV95cUxQdURYc2ZwVVk4Z01obEhIb2dxZ0Jid3JpcDRjbXU5MlBXYnJ2dTQwNG9peUxodWp1S2l2UEJzdVBDQ3ZDLTlrYjhxUmYxRERFejVTUzdNNUpPOExFTU1uLTRmNVVMOHhKTWo5OV9wVE1maUQtMlYzd1QzSE0weDMzX1FaV0VmSGdkTDY0OE9USmVYZUNIVXg2UURFVGFCZ21lZHlz?oc=5) — kalkine.ca
+  - [An Early Inheritance Can Wipe Out $30,000 of Student Loans Today. Leave It Out of the Will and the Other Kids Get Shortchanged](https://news.google.com/rss/articles/CBMihAJBVV95cUxQdXBpNjFuZjg0eUJLeWNXUk1BbTFhNFZGNWNKWGRWZG9yWTZqUnI5aHdRcnJEMDJzUEFINnJ5dmdhWjFJcklNMHVPYWhWaUxJQW9tc3c5eGVWb3AwVUFhcTFtUlY3SThzY25La1pUazVRMnhMLThxT2l2Wm9MM3BGcm4wb0l5NHJNOVRnYWZYTWYzOUVxZkxTc0FQdTJudzFwMExrS1lGR3ljUjB6RlpyTWdqN0o1Nmp2ZnRPX2YxY0xvUEN6YmZWTk0xQTZEQTcwdlg5aXZOR2hxYzZob29VWWdvWmNkZnFHa2Zya1ZsZTdvaXVET09FYUFzbkxCeEhESzdjbQ?oc=5) — 24/7 Wall St.
+
+## 10. The $4 Billion Tech IPO That Just Vanished
+**Score 27.7** · type: company_story · 2 outlets · newest 4.6h ago
+- **Hook:** A massive tech IPO was just halted because the numbers didn't add up.
+- **Why viewers care:** It highlights the risks of investing in markets with less transparent financial reporting.
+- **Format:** skip · evergreen: False
+- **Verify first:** Reason for Changcun Holdings suspension; Laser X's target valuation in USD; STAR market financial disclosure rules
+  - [China's Changcun Holdings STAR Market IPO Review Suspended Over Expired Financial Data; Plans to Raise CNY 33 Billion](https://news.google.com/rss/articles/CBMidkFVX3lxTE1PZmNONHJ2OUlxTHpyWEJlOEpXQnZpM1ozS2F0WnAxQWwybU1VX1I3SUJiV2xueGJBZ3NsUmhvR2drVjdNcmpnM055VVlWaEFyS0UteHFTaTlQQkc0NUYtc2I0UXhEZmp0U29oWm5XVEZwcnZTQ2c?oc=5) — BigGo Finance
+  - [Laser X Targets 2.05 Billion Yuan Raise in Shanghai IPO](https://news.google.com/rss/articles/CBMirAFBVV95cUxQX09kX1BWSDkzZzFRaUlfek91VjhLTmtLYjBBTHJQSm11My14M2NjamJzODFzQ1hZNVdIckM5SllPUjVSOVJVTG1fZEVLWTVxcEhRbnQ3TVF2X282S2ZfeC1hUEZ5djFLUzRwWW0ySnE0cFpvMVljN1BGVnR4d2g2RkRGX1lQajByS3djOWFlX0ZKd2pSRTFvd2xTM1FzdEF4TFpEN2dqRmF4c2h1?oc=5) — marketscreener.com
+
+## 11. Inside the Billionaire Bunker: Where the 1% are Hiding
+**Score 27.4** · type: billionaire · 4 outlets · newest 7.3h ago
+- **Hook:** Mark Zuckerberg just spent $170 million on a compound—and he’s not the only one.
+- **Why viewers care:** Extreme luxury sales often signal where the ultra-wealthy think the economy is headed next.
+- **Format:** both · evergreen: True
+- **Verify first:** Sale price of the Zuckerberg 'Billionaire Bunker'; Case-Shiller National Home Price Index record level; Manhattan townhouse record sale price in 2026
+  - [2026’s Biggest U.S. Home Sales: From Zuckerberg’s $170M ‘Billionaires Bunker’ Estate to a Record Manhattan Townhouse](https://news.google.com/rss/articles/CBMi7gFBVV95cUxORW10aklDd1FHRDZrV3BrN1M4a0RYbVJoX2VtUnNVbmlVcjhDc250Q1E3REJiTEZrLThSTzhMMll6N2h4Mk5PLW5hTElzYjgydXdKWjVWLXJ5M0x5OHRhekdYdTY0aHhFZEc1TTl2cklCemVpYmVQS25ENl9Wem1FeWlFcmdDdW9Vby1xSl9sTkJfZjdyMHJtWXNEc3dxNTNVNXE3VG4xaENpbFRFajlYbnJPa0FJbEktLV9pUFhvTlR3OGM2SmkycFlTSGRwUTJRRXVYbnJ1V2NycV9zNE9Od0daa3I1LXhpaktXWWJn0gHzAUFVX3lxTE5xM2lMU0ZvTWIxTmdjSjdodk4yM0lSWm1uMzczLXVtMEt6REhyWU1TVC15N21PMTc3dENXVG5OQ2otZXFvcEdvUVBhRzBNUHpLUkU3UENISmVSTXpzQk9oV2k0QTVLQ3FnZXNGa3BHV0ZCM3UwSlNNalZZMUZNWTZabjdxems5SWZEclpCSU93U1FYb2toNlhSSmx4bkFkS1NueFJRTFlGQkd0RC15djBiZGh5MWpsRDVLVHNvZ09uSGZ2ek9MNGtqZGZ2VVBBTTFycWFRZFFpemxQRElQLWtGWXo3TWxVZHc3anpROTVuM2VWWQ?oc=5) — Mansion Global
+  - [Ultra-Luxury Home Sales Surge in 2026](https://news.google.com/rss/articles/CBMikgFBVV95cUxONmwyR1lmdHBSWC10N01kN1RFWDBGeEZCTjkxVHVBUDM5S0xXalVMczhrMzROV1pwVkttaWRTQWFWZlhrY0o3Sl9rMVVOWE5vRkJvQ0p5SFZtQ3YtWXhkWV93ZGFjbENQWGJyUXI0eWNPVlhCNmVPQ3I5NUphX01DbnRWajgtVTlWRGkxYTJuaHVCQQ?oc=5) — Briefs Finance
+  - [Alexandria Real Estate Forecast 2027: Townhouse Prices to Rise, Condo Sales to Slow](https://news.google.com/rss/articles/CBMipgFBVV95cUxQb042Z1M2eDQ4OXF4TGFTSFdXb2hsTkMzSUNpTmxCU0FuRU5LdjRjejdxc2RGRW8zTE5WMmF3TUdWZ0UybXdYMFBnaXZfVkNZa1JEZ3ZSaEhFS0RoYjFDbjhsUndtZC1mcU5FME5SVU5wMmtmb1A3NDA0M0ppd210R193amNvcnBNMm16Z1d2TGc5OXpLeUxQcV9mNE5Gc2w4YUNuWmNR?oc=5) — Alexandria Living Magazine
+  - [Case-Shiller National Home Price Index Hits New Record High](https://news.google.com/rss/articles/CBMimAFBVV95cUxOaVJMTFlHelh3V0kyak1lOGNKcUpiS3RTcFViMDBhNHU3WkhkRllGcENMWS1tYlh0YXhscmdGRHN4bnlKS1dVR0FnTm1GMXJCczc5YzVMQjNpNmFnWkhGeTVwZ2dveXVBTHBaZXl2OEtYR3NkVEJkRXhTVVFJTUFObzJZR0RrMnAxc2lQM0d6RzNpTDJpWExBYw?oc=5) — MishTalk
+
+## 12. The Copper Tax: Why Your Next Reno Just Got Expensive
+**Score 26.9** · type: prices · 6 outlets · newest 6.5h ago
+- **Hook:** A new 15% tariff on copper just sent prices soaring, and it’s hitting your wallet next.
+- **Why viewers care:** Copper is in everything from your car to your plumbing; higher prices mean higher inflation for you.
+- **Format:** both · evergreen: False
+- **Verify first:** Official tariff percentage for 2027 and 2028; Intraday percentage jump in New York copper prices; Effective date of the refined copper import tariff
+- ⚠️ **Care:** Political sensitivity regarding tariff policies; maintain neutral 'follow the money' tone.
+  - [Trump Imposes 15% Tariff on Refined Copper Imports, Sets 30% Rate for 2028: 31 outlets compared](https://news.google.com/rss/articles/CBMi0wFBVV95cUxPak1zQmVKYmU0T2J2SE9hREh4V2JibldvZEhiYjVIaEd0Mk0tTjNuOVF1S1lRc1pQSGktRUcxQ1RfWmRoQnNMamRBY2dHZ2FPVnd6YzJVejhJTExhQmNxakd6RU0xZVdpRlNJcDQxVV9MT0Q1b0RDTDF5Szd6SzZEdjFsY1doQTFXeVBWR2tyaWFaOG5WZkU4Mks2aFhySU5TMlhwSk9saXBubzd4N0ZtZHdwNF9iXzFELWtLalZiTXpCSjNvemZGTGxlNXlKeExud2p3?oc=5) — NewsCord
+  - [US Imposes 15% Tariff on Refined Copper, Sending Prices and Mining Stocks Soaring](https://news.google.com/rss/articles/CBMisgFBVV95cUxQNkdTeUhxTkx4b1U2Nlo2RUxoSHVlUTdJMmgzdF9NRmxaVGdEdWh6cF9namhXbUFhT2FoVS1PdUdlUW5ienU2RkVtSzZIM1dGLXRmYlMtclFjUnVXZ0t3dEUyNEdvdXhvSDVleEpzdUVBeDZNUXpsUGE3NUc0OER5czNfMTQtenB6aHBPZFJzcnBRUlBaUlJ5Q3JySWRoQnZ0NXVIdUFydnN2d09pdUVyZlZR?oc=5) — NAI500
+  - [Copper Jumps After U.S. Imposes New Tariff](https://news.google.com/rss/articles/CBMinwFBVV95cUxNRHlzWElvc0l5TGJVazRlM2tYdHpQWEtGdUppNUFTWWVFMU1ibzlJd3REMVRsczhsYXgxaFlpX2psdExZc2pWR1gySmw1NzZzRXJEai1pR1BURy13VUJiUVAtMUxJN3JuVEpxUHI5eVdkdGI2NHJnT0Joa0FYMUNUOG1VYWZiOHV6RWJYSFNucWFZQnNxNjctUkhid2tjcWs?oc=5) — WSJ
+  - [Why Copper Prices Are Surging: Trump Sets 15% Tariff on Refined Imports](https://news.google.com/rss/articles/CBMipwFBVV95cUxNaS10eWNFNWFkNmloQUNjYU5hNkJSWnV4MGMzdkw4VGtyR0JZc3JSUUloOVFwSXdyMmhDRHl6cGY2OUFQaWZGbTBxTFNQUUdZekJHbDBDa2phdlFsNzBXeFQ2a255dU9DU2xPdGQ4M3loTUsyQW00bmRFMzFYSnloNlBXbEFwd0JEVGw3WjBJdE93Njg5Vi1JQ1pwZlFFaUU0UEtYTUVVOA?oc=5) — Around Prague
 
 ## Google Trends US right now
-next gen honda cr-v spy (1000+), nato (1000+), donald trump shield of the americas (2000+), eagles jalen hurts offseason future (200+), dune 3 official release news (500+), larry johnson ohio state (1000+), lily rose depp (1000+), toledo vs michigan (5000+), kate middleton ring stack change (2000+), briggs cherry (2000+)
+grayson allen (200+), trump reflecting pool (200+), grand theft auto vi likeness lawsuit (500+), spurs game today (200+), troy basketball (200+), fireworks for new years near me (1000+), naz reid (200+), hurricanes vs red wings (2000+), canadiens vs lightning (2000+), penguins vs senators (2000+)
