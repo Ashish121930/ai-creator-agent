@@ -1,382 +1,403 @@
 {
- "generated": "2026-12-31T19:00:39.828187+00:00",
+ "generated": "2027-01-01T19:02:02.845264+00:00",
  "stories": [
   {
    "rank": 1,
-   "score": 39.3,
+   "score": 43.5,
    "type": "markets",
    "outlets": [
-    "Benzinga",
-    "Bloomberg.com",
-    "CryptoRank",
-    "Cryptonews.net",
-    "FinanceFeeds",
-    "Nasdaq",
-    "The Defiant",
-    "The Wealth Advisor",
-    "Trefis",
-    "bloomingbit"
+    "24/7 Wall St.",
+    "AD HOC NEWS",
+    "BeInCrypto",
+    "Forbes",
+    "Sportico.com",
+    "The Guardian",
+    "www.thegazette.com"
    ],
    "trend": false,
    "headlines": [
     {
-     "title": "Interest Rates in 2027: Fed Minutes Show Almost All Officials Expect More Hikes",
-     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOdjcydElFeHgzR2VMdHAtN01jdlg5MUcycXdLNWQwTzR0bm9iZEJWQ09tdzM5VjYtSnd5RjlYemoxQWdpN1pzTmJHWVVaeTFtZjktalBxUk9zYjF4cVIwMldHbW1ia0JCOTBjWGdGOENBd0xBSFdpd1BFdjIzSW51M2VYMXdza2lnbnQtd3RYNnd1a2NHaTc5VnZ1VkFtemwwckpmaDVwSQ?oc=5",
-     "outlet": "FinanceFeeds",
-     "date": "2026-12-31T16:14:44+00:00"
+     "title": "He Sells $600,000 of Tech Stocks at 62 and Owes Zero Tax on the Sale. IPO Millionaires Are Paying Wall Street for a Break He Already Had in His 401(k)",
+     "link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxQSWlYalRtOVVWN3BfbXdqS2tzSlR2QmtUUXhGOGQwX01ENF9BNWxkeF9aT1BYLUtkXzBZNG1YMFlZTnFNd1FKV1FkeERsdXVidVpoU3NiZEJPbjFMZGRrSWNFTW5xYlMtT2dTQUxxeVNGZnNmRDdERlE5V255UFd0TGJOTVdoTExQZlUzY096V3FhNTZabV9ZdFZMV3ZJZEZQbnA4cTBfaGRQMFBLQnB0cHh1SWt0NDA0SEtPLWVFTmt5cUNEZG9SNk1mUGdIUnNIOUlGOE42V1dKcGc4MGlzQlVXeU9XV0ZPY0pkY1gycGwyNmpLeTNrbWF3SmFyREJscWkyUEhGUm4yTVVWNWxKVUNFUjU5cjN5c2tKLTg1b1Y3Zw?oc=5",
+     "outlet": "24/7 Wall St.",
+     "date": "2027-01-01T14:26:00+00:00"
     },
     {
-     "title": "Fed Turns Hawkish on Inflation: Could Rising US Interest Rates Push Bitcoin Lower in 2027?",
-     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOZWtKZ3lYM3VEYmFoM1ZkNklYd2RGTW1YWDVJUEJQUDJualdUWFI3bUJycm1VU2Jfc2tQbXBSZTQ5TDZvSGdYWXRhemFVcDFCdUFpdWYtTzdLaFJNVnpBN2JaUm9mR0VENU5fc2FEb1FEbVl2ZlhQZ0VuSlBRZkdZWV90dVkxeDE5ZXdkMHZkUFBiR0FSVnlwQ3V4MkFpbWxOM0luYURXNTNGX0pOLWxpYXhIQ2NWQUNtc0U5TUNQSU5KM19v?oc=5",
-     "outlet": "CryptoRank",
-     "date": "2026-12-31T15:07:36+00:00"
+     "title": "Vanguard All-World ETF: Year-End Oil Spike Lands on a Market Already Bruised by Tech and Rates",
+     "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPQmZZSkRaczZ1YmNUbGExdnp1Y1pockN3bnh6X2ptTXV5NWZROUdkZGZ0UUZMMXNQU1ZjRHU3U3QxTzM0UEltYlJPbS01cDZlSlBISVRMbVI4cDg3akpra2dYMEM1WGFXUlluejZhU3FoUkZBZi1hV0pDbXI4Ynhjc2JCYk9qajBwWHkyTElQUU1IYXRxMnppNWh5TWJZdHFJbXlGbnZjYno0bGJuaUk1ZjNJYnVyekcyaUZoN1AzQ2pReVRDNnBsUGFBZFFVcWM0TnpVWXZtM01iMDlqQWlNVHhGbjFxaG14UmE4VFpSSENUOXllVy1zWA?oc=5",
+     "outlet": "AD HOC NEWS",
+     "date": "2027-01-01T13:00:42+00:00"
     },
     {
-     "title": "Fed Officials Expect Gradual Rate Hikes In 2027, But Jumbo Increases Are Back On The Table",
-     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNUGR3RWlPMndXcXpPRk9MY2Y1OXRvSnJwU3lUang5YkhNOC1rTWs3TTUtRUlpeldPMjZFUzF0SlIzdzVfNENvdTJaM1FnbzlqQXFRX0pqczl5dG40NHhZa0E2YlNXR21mRzBmQUJ1dkh4alpWOTlxSk5ON1Yzb0xONWd6elhEc1Voa3Y4Q2dGMmdKRmFsTWM2aUVNelBPSXhvb004bEZhV3hudE5hZ0tTWnFLdEotSDJXaHc?oc=5",
-     "outlet": "The Wealth Advisor",
-     "date": "2026-12-31T14:08:16+00:00"
+     "title": "Sports Card Giant\u2019s IPO Hint Comes at Fraught Moment for Wall Street",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOS2FteDhlcG41LWZpX29XaVY3eC1nUGFVNkZfMGRkRXViaEtQUFV1RmlieWg4RlJmUTZORVk3dG9BRTN4dTlpQnR4T3doMnRySXM4V2J5cjhsSTZtSGVaV1hzd1NHeU56d2tibXlvQmZER1B0MFpLdXkxMEROM0VIV18yVUdDdmFaU3B2OWhYWTQ4WXl3SFd1dDNPcGR1OFNrNzlpRVQ0N1A?oc=5",
+     "outlet": "Sportico.com",
+     "date": "2027-01-01T12:04:09+00:00"
     },
     {
-     "title": "Morgan Stanley Analyzes FED Minutes! Expects Three Consecutive Interest Rate Hikes in 2027!",
-     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFAzaDhXMkRDTXp5OHlkem9vVVFJRWdGbnhhNUdpaDNUMllPTnlPbDczYWFPUkRaWkhaSVpuaVJEMmU4eTRvY0xrZnIxMzY1SHNGaVdrQ0QyeG0?oc=5",
-     "outlet": "Cryptonews.net",
-     "date": "2026-12-31T13:43:07+00:00"
+     "title": "Steady growth or rough landing? What City and Wall Street analysts are predicting for 2027",
+     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPMG5QRTcwRTZJVEZwZkRkcmJHWWVzWHRVS1VLRUhtR1FjYTJ4S0g5cjU5SU4xRXJib3BzSXg2YWJpWGV6QkhkTXdXVUdpZG9pR2ZyUWxaX1R0MDNBSm1mNzVmSXpiWXA2dWprYjczbkh2cHp2SnJrS3hXdlBFaGl1TW1Kdm5feE5UNE5PajJsT1VCRzFzYVA3d1d4YjlYeFRKNVFsTTY2dlVzZXN5a2o1YnQwNnJUakdnRndEQ2N0d0hDUQ?oc=5",
+     "outlet": "The Guardian",
+     "date": "2027-01-01T05:00:00+00:00"
     },
     {
-     "title": "How High Could Interest Rates Go In 2027?",
-     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQSWwwcVdTMXhPSlV0eWJ6QjVkWDk3bnNhZ2NRTmFIZ2dKWUFEcmx4REgwbmtZZ0x5WTRVUnpwdjBBakhTMDdSd2pRT3hfNG9MdG5hOV9LXy1pcVB2dncxdlVYSzN3eWtYbDVoN2h6M09QODBDRWlnU3FkODRDa25WSmdZMVdFQ05SaTFueFFVOTNxNmtOX2JyMzZhN1I0QUpVbFE?oc=5",
-     "outlet": "Trefis",
-     "date": "2026-12-31T09:22:01+00:00"
+     "title": "2,300 Top Earners Finish Paying 2027 Social Security Tax By Monday",
+     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQZGVtdTBfVlRlTGRXaFNfWUNzaWN0M2JvVmdHZmN4Yld2WG8xRlJCOGhOcTd3UWhTTjE4a3c5ZXZvZFhYZFVyd3MtendiVlhGTFYzMUUwTTdlTDgwY1Zvck56TXlfSG5jdDdvR3FqcEhTelNJQzFNMVRGSGtjWlMxeWhqeFgzdGJkZDZuMGFGcjVJQ0ZuMEpDSEZoYlk0S08weTY2YU8tN016NWtfSHdBclN0bGRSVnFpdDFnd3BwRkxndw?oc=5",
+     "outlet": "Forbes",
+     "date": "2027-01-01T03:44:39+00:00"
     },
     {
-     "title": "High Inflation, Interest Rates Add to EU Strain as Public Debt Rises",
-     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBWcXQ1aVE4cFZlSklQYkFrd1RWejBKMEhoZjB0WnJCWmkxcWZTMWlxdm9JOVdUaHlQb09rMm1ta0hBMndRdFNmQWc3ODEtWklsQ1hhbw?oc=5",
-     "outlet": "bloomingbit",
-     "date": "2026-12-31T07:24:05+00:00"
+     "title": "Dow down close to 1,600 points after Fed\u2019s interest rate hikes, Wall Street worries about AI trade, data centers",
+     "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPeHZzenE1N08zT0tibzlkRzE0TVd1WWFUMFFSZlhBLVZzdnMweXplUWNTWjhwXzNYNWFjVFB0aW9MVms4TFZMVzdRUVpMbk9XU0VreENKX2hQUVFta3BnemFISlppVlJFQzM1VTIwaGlqTzFtT2lpZ0lEcTRUNUhzdjdKMFZINnc5SDVJczBwYnpHazdaWXNZQl9pcnZHRV9zMnZmNllqREx1TDVWN2N3SzNzU1Z2bkxRck9pbWZvcXhzeTl6aWRyaEtqZmhrMFBMdmI4N3c1ZWthQnBRSEY0RjlObS1EMGpjWXJHTDZfbGUxbFZYSnRFZGhsTUEzMWNQTUdnU2h4VnVFSW8?oc=5",
+     "outlet": "www.thegazette.com",
+     "date": "2027-01-01T01:22:56+00:00"
     },
     {
-     "title": "Almost All Fed Officials See More Rate Hikes Ahead",
-     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPVE5NcG5qMnAyLXp5V2hSa25uNm5ROHZkcXdyMDl2R0szT2NWZVJ6dEx1VmRLZno5a1I1VmhDcllwdUxUNkhYZHBuZmpIMzV3SkFReHliSlc2WUR5M3JLNjJVQnRJZWFOTDcwZmpWaVdxMTdBMXg3WHRfN05VZnlDSFVxRkZVbUVCYkFhWVlfZlVCMGl3WkJVQVdiY0NidXc?oc=5",
-     "outlet": "Benzinga",
-     "date": "2026-12-31T06:10:20+00:00"
-    },
-    {
-     "title": "Fed Officials See Case for More Hikes, Minutes Show",
-     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPblNTck1yLVZNWmZxRkRYNnV1a25neHJuc0d5R3JwRHc3NEJJZkJNVHNNMm00NFB5NjhaaVdoR2JFd1g2MEJ3MVBULXlyb09YT09qaGR1UjF1aHBUeGhMWUkzX2kxbTZOQVFwQ3NodXo3MURWcVV3SUxyM28xNlNPRUFfQ2lXMnpvYWN2eWlR?oc=5",
-     "outlet": "The Defiant",
-     "date": "2026-12-31T03:08:42+00:00"
+     "title": "Wall Street Billionaire Sees 25x Upside for SpaceX Stock",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9PRXUyLXhKU29TM2gzLUpxck02VUpKNnNCZlpLWWZlbW9IT2x2T09mT0xrTlB4WVdBdFROT0pGd0thOGdTU1hmY190Q0tPeEFNS2hBZ09kZ3BqYTdFUkJlTWt2ekNsMHhH?oc=5",
+     "outlet": "BeInCrypto",
+     "date": "2026-12-31T19:42:31+00:00"
     }
    ],
    "angle": {
     "n": 1,
-    "case_title": "The Fed\u2019s Secret Minutes: Why Rates Are Going Back Up",
-    "hook": "Just when you thought interest rates were falling, the Fed\u2019s private notes reveal a different plan.",
-    "why_viewers_care": "Higher interest rates mean your mortgage, credit card, and car loan payments will stay expensive for longer.",
+    "case_title": "Why Elite Earners Finished Social Security by Monday",
+    "hook": "Ever wonder how top earners max out their annual Social Security tax in just days?",
+    "why_viewers_care": "It highlights how tax caps work for high earners while middle-class families pay contributions all year round.",
     "format": "long 12-18 min",
     "evergreen": false,
     "verify": [
-     "Exact percentage of Fed officials favoring hikes",
-     "The specific month the jumbo increases are projected for",
-     "Official Fed definition of 'gradual' in this context"
+     "Did top earners finish paying the 2027 Social Security tax by Monday?",
+     "What was the exact Dow drop after the Fed rate hikes?",
+     "Did someone sell $600,000 of tech stocks tax-free at age 62?"
     ],
     "risk": ""
    }
   },
   {
    "rank": 2,
-   "score": 36.6,
-   "type": "markets",
+   "score": 35.2,
+   "type": "billionaire",
    "outlets": [
-    "Crowdfund Insider",
-    "Forbes Middle East",
-    "Livemint",
-    "Mahomet Daily",
-    "Moomoo",
+    "Kotak Neo",
     "The Economic Times",
-    "The Hill",
-    "The New York Times",
-    "WISH-TV",
-    "WSJ",
-    "kalkine.ca",
-    "the deep dive"
+    "Univest",
+    "\ub9e4\uc77c\uacbd\uc81c"
    ],
    "trend": false,
    "headlines": [
     {
-     "title": "Federal Reserve Minutes Signal More Rate Hikes as Inflation Progress Stalls",
-     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOalhnNWwzN3RxSkotdFFlX3Zpb0dGZ25MQ0dpa2tNLXJtdHJpcGZUQWk4R0UyLTVOSHRDdm10cV82aTJrTlR1WUlCMmJhN1ZpZ2lBMDNITXRKQ0VTbXNNUVo3YnF0NGRTdkN1WEt4NkFaWkhIWHRRY0hSbG1pTncyR1NFRndNVURKWkRxMWZYMU1HNV96OUhTdm92dGFSck9C?oc=5",
-     "outlet": "the deep dive",
-     "date": "2026-12-31T14:41:17+00:00"
+     "title": "Ola Electric Mobility Share Falls 28% in 2026; Stock Trades Below IPO Price Ahead of January F&O Debut",
+     "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPNlJCbG15cnFWWDdqX3VBMTRLRG5JMnZMUWhpcGQ0THpwUjZ1TDNzVVNtYXVUT2E5TlFVSFR6RTJ4anlUTGYtbDdEU1VsMmlNZ1IwZ29ibDA1akVybFhpRnBFM3RRU3BqUVlZMnc4VHpKNFBNRlJuWUNhdFFIX2ZxZ3lHcUkxNGJsQ01jRklTbFZQc0txclJwS1I3Q1dyeC0tN1JydDRkVld3aWdSUGMyYWNUS0RJNDB4MDRFTXRMbWppMTRJSF9aaDRmejhTY2RqMjBWY0tuOE9YY09WWlB5Z3pWcUo?oc=5",
+     "outlet": "Kotak Neo",
+     "date": "2027-01-01T08:09:52+00:00"
     },
     {
-     "title": "Federal Reserve Minutes Signal Further Interest Rate Hikes in 2027 as Inflation Progress Stalls",
-     "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOaWZoSFhsMjhINDIzSUJqSl9kYk9peXJGM0lmTmZpYWJEdlpLNTA1dWxuZ0txVW1aQ2ZYcml2eUZISk5RZnNINDVuZi1rYmRqd3ZUcl9la0czZEtvemszYXNoZmR4dkg2ZDlLM2trTHRCekdLNUhyNF9VY1g4LTBNaWhoWlpETXMzZ1h3cHlyZkRoY1hJVklESm90R1d5amlhaHRxYllCd0JEU3VJR0wta1VKTzF1OGpQRWRlWTFHRkIwa1BjeldFa0VVUTF0SWFoS19NaDdXbWVSUXpK?oc=5",
-     "outlet": "Crowdfund Insider",
-     "date": "2026-12-31T13:51:12+00:00"
+     "title": "Ola Electric shares tumble 45% from June peak. Will F&O inclusion provide some relief?",
+     "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOV3hYWkZPcTl5eG5ncFVFYkRuZGJkdENlLTc1MlQ4ME9OSVpMVUdqekRwQmVSTnBwZ2NtTmZObWFvQ1E1d204eEFPZFQtcVBnd2Y3RFA0aTRzWDhFRy1iMUN0YTBURWYyTm50aEtWNk80UDAzOHVjYWdiZDVXWldnejZzOWxPSzhpNlBkcFB1Y1VzbkZyT0JUTEItS0I0UXBFYmQtWjRXZ212UlNoblM2ei01LTFSSk1BOG5JbUtLcjZMbEsyLWVPaHVRNXhMTE5yb1BjWWpMUEFnREtabDk0S0NtcmM3V0xKMGs1VNIB8gFBVV95cUxNcThvOFprVERNaEZWWGEybXBHTWZFYVJ3X1lTVXI0Y0lRNjNpd1FBQkNVd1hsTUlKR3JSUXU2Z3JjSFptM0NBV3pkWU9FNTZ1d1NnYmhocUM2ZW5ZV1U3X1pUdXdVVTM2WTVFaXB4d2NqbTJtN2hNXzlEZkpmU2tLbDZFNXp3VkRCa2tvNWROYjRmMlJ6RjdvZHJwWENZeG9hYUJQUXpWTE54Sk52Zmc3Nzg2dUMwM1ItbEhRZWktYVhBbHpTTDJNc0hXYlZRVm5WdUpjV0FSWC1yRE5FQkJ4VWlvTEs4VW1yVlQxRS1LMFcyUQ?oc=5",
+     "outlet": "The Economic Times",
+     "date": "2027-01-01T05:40:05+00:00"
     },
     {
-     "title": "Federal Reserve worries interest rates have stalled",
-     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOUm4yT1pyLUk5Mk42S1JsbHVabVRpakFScUdVOFp1WWNiQm1acV9uRHA4RGpHWHRnbnltR0hDd1BsQUNVaXIzbGpxTmJkTWVaUmlrRXNWdVVYUGRLTzhqLVppTFlzUkh0cTdocno3RWFqdmRucnZyRldPcF9rRDF0T3dnU0kxX3Z3REJuS241SGVvMjA?oc=5",
-     "outlet": "WISH-TV",
-     "date": "2026-12-31T13:05:00+00:00"
+     "title": "Cupid Share Price Crash: 48% Fall, Q3 Update, Valuation",
+     "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOWGh1VmpyQy12X09iMGJVam5HWkNJSWRmOU5WOGFrTE9HZndJVkYxc3BOYjk0cm95amJBa2RvWmJ4UWlYZGRyVmFGcEtpZk1ZRWI0MXg3ZlRNd2Z1WG1NTE5ZZWhwOUpERkJRNWxUYkY2dVNMWUppUnRlb1h4UmpERkZxQnJaZ2xacjl5N3BZZFRrM2FWbThxYXZPM3BBejVhekJ3cTNUanRJdWdJajhwdDRyUFRnYXpUR3JLLVNUTTU2LTlxdGhtMFFwbm1leFpGZlpwZEN5dUxiUQ?oc=5",
+     "outlet": "Univest",
+     "date": "2027-01-01T04:52:00+00:00"
     },
     {
-     "title": "Federal Reserve Interest-Rate Outlook: What the World Economy Must Watch in 2027",
-     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPSkw3MUl4SFl1TkwtRVNlWUFxNGQwVE82NjVFcjl2RzFscDBSTER2N0NMUldQZ1VUcDdjejl3YkV0QjNSczR2WEs2djBHS2IxbllRa1p0MVF4WF9sYzZmMm1Nd0Q0QlZUbzlqblhFV0w2U3loc1FhTUdmNFZwQnZFT21ySjNMbGtSMWFFbTd0MlYzWW1MQ0VCWGFHSmdtd2gxcjVyU3FQM0VBcEQzQXlwWURwS1Z2a0Q4?oc=5",
-     "outlet": "kalkine.ca",
-     "date": "2026-12-31T09:27:00+00:00"
-    },
-    {
-     "title": "Federal Reserve raises interest rates, citing persistent inflation",
-     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOd0xQaGtXYzhOMElNSjB5YU1kSjA4ak5hcmhhdEZuNzlqWDBmNTdtYXQ5TDZYal9WVXhBSkN4WlAtR0FvY3dFbHU4bDZma1dhZDMyWFlpQ2JMRFREQ1k2NlZTMUotZlRiMU1SWENsMFhqc1k3SE1DTFhneWp2NUJXaDR3aElxd2JJODhVNThTQnhCYmpoa1E?oc=5",
-     "outlet": "Mahomet Daily",
-     "date": "2026-12-31T05:06:22+00:00"
-    },
-    {
-     "title": "Fed Officials Said Progress on Taming Inflation Had \u2018Stalled\u2019",
-     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNdF9PSE56OWd3YWJFZzFWWUdrQXpKX3pvd1JzTFRqVnFfTGJ6c0RIZXhFYXJFeVdvMkVDWkU2bVhqNVk1eU9uMXFPSHF2QkV2dEkxaHFHaERYT0labV94bmMtbUUwUHg5TWRTdk8tWHBMTTRiOGlfX19pMTF3cFptU2VR?oc=5",
-     "outlet": "The New York Times",
-     "date": "2026-12-31T03:30:48+00:00"
-    },
-    {
-     "title": "US Federal Reserve December meeting minutes takeaways: Why policymakers believe more rate hikes may be needed in 2027?",
-     "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQem1YZ0RhR28yY00yZm93U0doZFZmY1FOcDZlbU82U3VlMmRPekw3b2h4RXc5QlotV2tNQ1A0NS1TSE5jSzVueDFGaU80UE10c2ZMdWszRm9TaXI0eGZSR2U5YThrNUxLOGd2b1REWmxvelJnLVRLTWR0WmhnX29lSVNaYnVEQTdGX29qRXR1bE5NYXBhdVg3bTJ5TGJCM0xON2dZQlJ2VmVBaF9xdnZTajMxTndPb2dvdGplb09jbER2dXdUbThxWTNyUE1KZWJwelRYZllSZlZwX3hnYWFlWXdoQXlhS1BhanI3ZUhlWWhmUTZnemgzLUN4VGHSAYICQVVfeXFMT3B0akdnY1g2ZDg2cEJhb01lT0FxSDR3YUk0UXE3MDFIT2dWNHRUS284eGFMOWQwUlFCa1pFejRWZnptbGRNQkJSeWFORndQY2JtLUIxb1FONmVZcTg0T0ppMzhManppM0hTVkRPMG1YdW0yT0R2b3VPSnVacjcxZFJpVUN0dzI0VGNxQ0RVQWE2cXNMeVFCTHRYRkhLbW1vRnhpX21XUXd0VnlUTURkRjBFWENaaDI1eElTb2Y5d2RVMzdEU3owTVRYMkl3QTRMUi1aSml6UXpxcGxEUDdRRjhGSHdDZ1lCbldvRFVxaEVfbzZGTEM4cVZYc3lxcklmaFdn?oc=5",
-     "outlet": "Livemint",
-     "date": "2026-12-31T01:49:31+00:00"
-    },
-    {
-     "title": "The Federal Reserve hints at rate hikes in 2027; the U.S. dollar hits a 22-month high, while gold falls to a five-week low.",
-     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOVU5lX1JwTVNYc05zdTUyd0haWmtWZ3FaVWlOZXFfXy1VZFNpUmd4dXBERHRPWHVrZ1dSVDgxa0dndnUyLU9CZ1BwcE84UHgxNEdzMFNVa284ekJrUHFONzN0dWFJamtIcm1WTzJpbVdobHU2SHc5RDRSaXFwblNJaE9KOFVUUGx1OUtrSl95eWN3d2xER3phWlE0Yw?oc=5",
-     "outlet": "Moomoo",
-     "date": "2026-12-31T01:38:27+00:00"
+     "title": "Share Count Falls, but Ownership Percentage Holds Steady; Will the Business Succession Deduction Remain? [Barun Inheritance and Business Succession Report]",
+     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9YV2Y4aGN5MkdnZlVyZ3hoLTFKRzRtcFNWZmo5UjF0YmlRSllkbUhoTEdQQ1puVlRLQlRLUEhHaV9palYteEFnSHpMRGZuZjY0LXc?oc=5",
+     "outlet": "\ub9e4\uc77c\uacbd\uc81c",
+     "date": "2026-12-31T22:00:00+00:00"
     }
    ],
    "angle": {
     "n": 2,
-    "case_title": "Inflation Stalled: The Fed\u2019s New Warning for 2027",
-    "hook": "The war on inflation has hit a wall, and the Federal Reserve is getting worried.",
-    "why_viewers_care": "If inflation stalls, the prices of groceries and gas won't see the relief many families were counting on.",
+    "case_title": "The 48% Cupid Crash and Ola's Market Drop",
+    "hook": "Two high-profile stocks just suffered massive drops. Where did the money actually go?",
+    "why_viewers_care": "Sudden drops in popular stocks can wipe out retirement portfolios if you don't watch your exposure.",
     "format": "short",
     "evergreen": false,
     "verify": [
-     "Specific sectors where inflation progress stalled",
-     "Projected 2027 interest rate peak",
-     "Current CPI vs Fed target mentioned in minutes"
+     "Did Cupid share price fall by 48%?",
+     "Did Ola Electric Mobility shares fall 28% in 2026?",
+     "What are the details of the Barun Inheritance and Business Succession Report?"
     ],
     "risk": ""
    }
   },
   {
    "rank": 3,
-   "score": 32.1,
-   "type": "company_story",
+   "score": 33.1,
+   "type": "markets",
    "outlets": [
-    "Charlotte Observer",
-    "Global Banking & Finance Review",
-    "Investing.com",
-    "MLQ.ai",
-    "shattered.io"
+    "FinanceBuzz",
+    "JournalArta",
+    "MenaFN",
+    "TOKENPOST",
+    "Tekedia",
+    "The Dark Side Of The Boom",
+    "immigration-analytics.com"
    ],
    "trend": false,
    "headlines": [
     {
-     "title": "Chipone IPO: $750M Shanghai STAR Market Filing",
-     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNbXAzcWQ1ejBhdVkzdzU1c1FFWGhCa1pOTmtFcXZkajRpQnZOTkluY3hyMHduRnU1WTlEWElNTHR4Sm56UVVZNFluclNKcHVGTm91TklrWml4TWo4OVVLUEZXSGY2VFVnS3VrMTc3eVZzQlBKSmNTWjgtODQyS1VYUzg2T1pBUGhyNWJ1Y21CaHJHZw?oc=5",
-     "outlet": "shattered.io",
-     "date": "2026-12-31T14:50:44+00:00"
+     "title": "Citigroup and Goldman Sachs Forecast 2027 Fed Rate Cuts Despite 17 Officials Backing Hikes",
+     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNdWJNS1M1RmZvWlVSMU5oQmI2VHNXS19vai1Dd0dNMmIwYmhia1lBWDYydHFpZ2VzajZsa0JhbVluTlhHd1o4WGFfNjMwN0NWYkQ1QjJqZmtuZ2hqbGVoWUxobE5ZOUNkOWxzaktMNWJJbDVXYzNWT1kzeU4yT25nMU9LNnZzSzZEdkJfa3ROWHdOTWhld0IwTWJITDM3VHNqRlEzWFZMbHpWeWNGdy05ZVA1Vmo1c2xvY2JTRDRMR1NKMGU4T29WMw?oc=5",
+     "outlet": "JournalArta",
+     "date": "2027-01-01T18:45:21+00:00"
     },
     {
-     "title": "Chinese display chip designer Chipone seeks $750 million in Shanghai IPO By Reuters",
-     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNanpmN2Q1SzZ5YUJ6dno1cmVIbzRlVWNZaFZleWJHenNFN2FuMXU0cG5GeFF4T3laX2Q2UUs5YzlOUzV4QXBZOWd2bWRXWHh5eV9JTmgtVExqTW0zY2pDWTByM01iNHVhLVpZRHc1UTFEYTFqalZBaDlZN3IwLThiQWp4NjVrQWNaQnM4MFZtM09xNjVvaHBxaTdsamZXSDZqNF9YbzA0emV5aHIxTC1GOFV1Y0R2dlBsNDkwbUxuQWxtTDY5UC1r?oc=5",
-     "outlet": "Investing.com",
-     "date": "2026-12-31T12:34:42+00:00"
+     "title": "Fed Minutes Show Broad Support for Further Interest Rate Hikes",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE03NWFGb2xMM1FpdXJobUxnN0g3cVh5RlpPVGJxNG9ESXY4d09DNEVQNDVWZEpYNTNiLWowR3BwZ0FJdFFyTEllUFRZNzhTeGpaeU5oOUtJaVRqZzQ?oc=5",
+     "outlet": "TOKENPOST",
+     "date": "2027-01-01T14:09:01+00:00"
     },
     {
-     "title": "Display chip designer Chipone files for 5 billion yuan Shanghai IPO",
-     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQTV9LbjRKbldLSmJfWGNFMHZRTV9kYmdfX0ViamdWWHY3aTlvdXczS3EwQnZTZEVjNzEtODRVdGNkSExtcnRJdjFMclBtOHFTSWVic0ZwX0VjM1c3ZWZ1TXdZQXlRUWpMbTk1VHk3dUhtaDhZenJUY1NqV0NnOW9ON2ZNRHFGMUVINDVUZmdyeHlQdw?oc=5",
-     "outlet": "MLQ.ai",
-     "date": "2026-12-31T10:35:52+00:00"
+     "title": "Europe Bent but Didn't Break: Goldman Sachs on the Fault Lines of 2027",
+     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOR0Fzdk80S0NQU2ZLeEs2RmFPNjdLeFNsS3g1UXVQR0c1TWVoQ1FEZDhYMm9OcHJFUzFWU0NpODgybTlVYjdxdS1IdDFyZU1mVGJYYnZkQzdvckYtX1h2TjRnYWZ4eS1XRFJHTUtJenhpQ2xFRkJTNElTU1FLOThWZTNGcUNmQQ?oc=5",
+     "outlet": "The Dark Side Of The Boom",
+     "date": "2027-01-01T11:30:38+00:00"
     },
     {
-     "title": "Chinese display chip designer Chipone seeks $750 million in Shanghai IPO",
-     "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE50Sjg3Z1Z0UFZCcDFPdU8zNzAtZjVOdEtCR1djbjloVUljNEwweDhIeVpKZ20tbWtQNmFOY0lnWWpQbGtGbk1wVVdVbEZmTFhYSGxOVThvUG8yRVdhZFpnNnpUVm1tRDBoM1FFX3NZeERwLTB6WnRyTQ?oc=5",
-     "outlet": "Charlotte Observer",
-     "date": "2026-12-31T10:22:07+00:00"
+     "title": "Fed Minutes Show Almost All Officials Expect More Rate Hikes in 2027",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQYkxZU1Y1MnpycGpkdDlVTkNGel80TWpRaGpnLVRWWnd1Yi1WYXNLWFFVMDMzczREaW5TRmJRbDJBOVFlZWwzamdtc1BPclMtVXJPVEs4ZjVDeTRadUhORXd5amFFRTRXdV9FTGprNG5aNnF3allOMGhHSURXYnBLM191VE14OU1hemJ6M2g3U2p3SkhIVXhNa1FjcDJfeDg?oc=5",
+     "outlet": "immigration-analytics.com",
+     "date": "2027-01-01T10:56:34+00:00"
     },
     {
-     "title": "Chipone Seeks $750 Million in Shanghai STAR Market IPO Filing",
-     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQRU1vTHRndGMzbFU4NWdKNHZjVVlpWE9DOGVwYXNZVFhqNmNUdjBPOWNSQWdHZnowUklOMDduZUVydGdhN28wNTdTMjhIYmMxbWwzSEd4UHJtNHpySmR5aWc5SmMzTWZjTHVrbHlvZUVyd2NueW1raHFIRnNFTkxSMmgyLTdIZ0p5Q2I4NWhXeDFhQVVZSk9RUDNkZDI?oc=5",
-     "outlet": "Global Banking & Finance Review",
-     "date": "2026-12-31T10:16:43+00:00"
+     "title": "Fed December 30 Minutes Could Mean Bigger Rate Hikes in 2027 - Here\u2019s What It Means for Retirees",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1HTmpKR1pBTWRPdXJQWkU5VnRDS19IbUMza2lrSlVDMExMNUJsN0ZVRktCVGplZ0ozM0J4a3RUWEw0MWkzaFgtbFhYUDNXMHZnc3hTUXNpTm9aNlJ4a1NOby1MTGxCM2RSZm00QQ?oc=5",
+     "outlet": "FinanceBuzz",
+     "date": "2027-01-01T10:35:00+00:00"
+    },
+    {
+     "title": "Wall Street Economists Predict Federal Reserve Interest Rate Cuts In 2027 Despite Officials Expecting Hikes",
+     "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQT2xYMWVic2VMTmtNMlJkaUU1cmU4NDRGcWFSSlpoVXc0bkZJTndpZ0ZVT2xFQUxPa1E3ZmVPQmljME1zemFZLXI2V3hnZkp2bENrVXgtVG1uc2Zid3BsSlJBVnBfdnNqdzdYaEpjSWRCR0NJaXZGYkF1U2s0ckJyOVNLSjFILXhtUnpCWG9Fcjk3SmtZeXJRUjBjaWhQSk1ydjZ3YW8wU0lIalJ5QTdTSUdwWkFOeDBjSWZOR2R5MmVRRmlFQmdiRFJtNS1PVUpqTGRz?oc=5",
+     "outlet": "MenaFN",
+     "date": "2027-01-01T09:15:16+00:00"
+    },
+    {
+     "title": "U.S. Fed Minutes Reveal Strong Support for Further Interest Rate Hikes as Inflation Concerns Persist",
+     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQbU8xOGlhdXRjbTR2aUVQRzhuekdlYl85NzBCaUw4LVI3dXZZTWdRY0EtSEdQYjY2dVVvTHVTNWlFNERnUVhpQmhGeGhZYzIxUUJUSlZaRW11YnZqQ3Z6b2I0S2xEa2xWT3RCWTkwNkFIZ2lHbWxuRGk0RmN4dEZKWV9xOFVKUklsbWpNenFWSDU2ZFhzbWg1d0d4c1RwZ3UyLWRicFlmRjBhSjBVeHFLVjJxTEpPRkxkdkZLdkFzcU55Zw?oc=5",
+     "outlet": "Tekedia",
+     "date": "2027-01-01T08:16:34+00:00"
     }
    ],
    "angle": {
     "n": 3,
-    "case_title": "The $750 Million Chip Gamble in Shanghai",
-    "hook": "China is pouring billions into its own chips\u2014and this $750 million IPO is the latest move.",
-    "why_viewers_care": "The tech war over semiconductors determines the price and availability of your next smartphone or laptop.",
-    "format": "skip",
+    "case_title": "Fed Rate Hike Clashes: Who Is Right?",
+    "hook": "Wall Street banks are predicting rate cuts while Fed officials keep pushing hikes. Someone is wrong.",
+    "why_viewers_care": "Conflicting interest rate predictions directly impact your mortgage rates and savings account yields.",
+    "format": "long 12-18 min",
     "evergreen": false,
     "verify": [
-     "Chipone's current market share in display chips",
-     "The specific tech used in their latest chip design",
-     "Shanghai STAR market listing requirements"
+     "Are Citigroup and Goldman Sachs forecasting 2027 Fed rate cuts?",
+     "Did 17 officials back rate hikes?",
+     "What did the Fed December minutes state about 2027?"
     ],
     "risk": ""
    }
   },
   {
    "rank": 4,
-   "score": 31.9,
-   "type": "billionaire",
+   "score": 31.3,
+   "type": "prices",
    "outlets": [
-    "Hindustan Times",
-    "TechBullion",
-    "The CSR Journal",
-    "Zee Business",
+    "Demokratis.co.id",
+    "Garowe Online",
+    "International Business Times, Singapore Edition",
+    "Longbridge",
+    "NewsCord",
+    "Tekedia",
+    "WSJ",
     "stupidDOPE"
    ],
    "trend": false,
    "headlines": [
     {
-     "title": "Akureyri Real Estate Prices | ISK 605,642 Per Square Metre for Multifamily Housing",
-     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNcTBvbzRTUXlJMUs3RFdCZFNNRHhDcTI1LVUtRG90RWVKeGpZbUtPeFAzS2k2VHkxb3ZGTWZGZ01GRk52V2RxdW52ekZYekVTdVJxT01XYWxDblFydG05S3FkVzFfbkhjdDhQUWwyYzJZSkIxRUtNQl9LNGtmTnM5YWNrRWlLMjZqd0NkdjV2WExVNVFCQm1weGhnZElCelEyWWZvek93TXU1c05mUmVNbWpTU2I3VW41c3ducVZrNGY1ay1zNVU5ag?oc=5",
+     "title": "Trump Imposes 15 Percent Copper Tariff as Prices Surge",
+     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5iUnE3d0V2Y3lTYk80ZDA3SVR0OUZaTEkweVB3NWIwZ18yXzdfem1xNnZnajgtYnBLT09obTJNVGIwbHVwaERxZFFvVVhqR3JfamNtb3dwV0xtYVpORFZET29Yd1I?oc=5",
+     "outlet": "Demokratis.co.id",
+     "date": "2027-01-01T13:55:42+00:00"
+    },
+    {
+     "title": "Copper Starts 2027 With U.S. Tariff as New York Prices Settle 10% Higher After Sharp Rally",
+     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOd1BPMF9JYms1a09DTWhubWdyVXAtMjZrTHZBZzVvVHJzaHZrTE9KQnZJQ0Z0b25aUHJ2MHo1ejlQWjlwWUFBWlNwXzdQbXJSbTBaVTMxTWhPMW1EVDdZME5VRTVaUUdCNjBEWVhjSnM1dVl4VnBFQXcyaklKZ0NYN19KN0ZoRG5OVjdxSDJlUTRVd3FHWWViX3RWMkJuTUJWR01OVHdGQlBhWWFBbWlJUndtbFVGdUVvSVBsM0JpRWE3MkV4WDIzT1pYYUpzQkZxTmc?oc=5",
+     "outlet": "Garowe Online",
+     "date": "2027-01-01T13:37:31+00:00"
+    },
+    {
+     "title": "Exeter House Prices in 2027: The Average That Fell 2.5 Percent to About $381,000 in a Year",
+     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1Gb1IwODVKeWV3c1RtVWxsNFdfYzYtT205aS1QVmRxeElMam9zdzR1Ry1TYnc3UmFMQlVBVU5uYm1vamd6Y2xLRE1LZlZVemVxTkctTFhDUUJYdWJNMS0xS1huR0xUS2I1NzQ0V1ppRWw0ZXZUVkNkTUJEcnhjdw?oc=5",
      "outlet": "stupidDOPE",
-     "date": "2026-12-31T18:09:21+00:00"
+     "date": "2027-01-01T11:48:20+00:00"
     },
     {
-     "title": "Housing Trends 2027: Key Changes Set to Transform India\u2019s Residential Real Estate Market",
-     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQaHpBTW9WSFAyMGJ3UFMwTVgtUENvODlTMWxId1FhQUMyeDBaRlU1QWZUQ2l5LW5zcE9qRUNqeEs4RHp1al90M0RDVkNxQ2NQMEVmSlhfM3AxNUh1Y2hLUnduVUVOR2JrcHdCVXc4RnVoLXNsMHJLNG1qNHVHMHFaNUtxVWhQQXM4T21rU1g4amNlM1RGd1Nfa1NJWGtnZGdLdXhqT2F3bk5jT0U?oc=5",
-     "outlet": "The CSR Journal",
-     "date": "2026-12-31T12:24:57+00:00"
+     "title": "US Copper Prices Surge 12% After Trump Announces 15% Tariff on Refined Copper Imports",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNckpUUkpsWkpVVzZ0amI2Y0xoZUZ0WE5SM3ZuN0ctMUdmV3dlemdKUVVjTzhXRlpFVW0tTXdvVTRQNzlxZVE0Y3NOZXgwRWN4MFNVMmJHTmxFd2VkYkgwcGI0UFZIMC01UlN1UHR4RzhTaUZRdUhoOGlMUzF5V25ydjNOOWR0VExtbHFTMmJ6Q1N0Y0dwd3VsdVRNTl9pdHU5VlF5TmVIN2RXaUU4?oc=5",
+     "outlet": "Tekedia",
+     "date": "2027-01-01T08:22:47+00:00"
     },
     {
-     "title": "Gurugram Real Estate: 5 key trends that defined the housing market in 2026",
-     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNNm1VdlV2c3lILUdORGpDLUhmX1dIT0lUQ2liYi1vdlRDT1RKb1FudmdiWnhuUkZLNkJSMy1yeGRXZGlKN0Jhdk5LTVN2UWxscUwzQzlCMFF6SHlaT1l3S3g2LVh4MFRzNnBqZmVMeXg4Rjc0eHFna2tlWDZrN1hXWms0MmVkQmRfTFctOW4zU0stV0xuNUk3eFFvNmhXTmFDczJ5T2FTQm5jdl9lWmt0X3dzZzM0b05WOXQ3Ng?oc=5",
-     "outlet": "Zee Business",
-     "date": "2026-12-31T11:49:10+00:00"
+     "title": "Copper Prices Jump 11% After Trump Announces New 15% Tariff on Refined Imports",
+     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQTko2RmdxUmh2UWhJM0RTak1EdGMzaFd3Z1d0ZzMyME1sWm9YdzFCN3lES3ZGMDJQVi16bzlIQURDNk9xVDF3R2xOV1JOOFpLMTJvOFQtRUlIN3VfOWw1MTJPZkh1SU5ZZGZHaGtJa0Z1bUNRaDkxRzVjQndVMVJMSmZiTkxqTUZMQTBQQzhNUXJWT0JTY3h5UUE2RHhheWQ5NE9vRQ?oc=5",
+     "outlet": "International Business Times, Singapore Edition",
+     "date": "2027-01-01T04:43:56+00:00"
     },
     {
-     "title": "How\u2019s the Real Estate Market Looking for 2027 in Saint Louis?",
-     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOTnNwbDNEQmw0RmJCVkFtVmdxWjRHNF9oTDFTVm9ZdUNRdXczYTE3dTVlbDVaUnNjLWtNVDhBQ1A2NWdqM0Vack1zSXVIUElCUFlxOVJya09fd1NNQzdycWt3VTk5eFJJblFLNWZfOW43UENjNGZwZEZIR0VLWkE0MjVKRnFKeml6U0FZcQ?oc=5",
-     "outlet": "TechBullion",
-     "date": "2026-12-31T07:46:18+00:00"
+     "title": "U.S. Imposes Tariffs on Copper Imports; Copper Prices Surge Over 5% to 13%",
+     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4yb0lTNzBDQzhTdk1GX2cyTDJIaDViS1Z6SHgyQjRUZ01KNktJaWJiYkhTWDNXNllScDl4Vy0xUVNGRGk0bzdlSTdwWm44V3g0UXc?oc=5",
+     "outlet": "Longbridge",
+     "date": "2026-12-31T23:24:02+00:00"
     },
     {
-     "title": "Year-ender 2026: From Taj to Lamborghini, branded residences redefine India's luxury housing market; will the trend sustain in 2027? | Real Estate News",
-     "link": "https://news.google.com/rss/articles/CBMimgJBVV95cUxQZ2Vob2hXczAyUTVsdW5iSTNRanVScE1kRmowVy1VNnQ2c3EwaW9UQ3lfd1V3RU9PY18tb2pSakF2eEttOGlMSWtod1JzQWRmUm9aWXhxOU5jSTk1Z01oTUQzUjhfdnY1QnFDRkZLekZOek1QdTdsWXZNQUo5eVpkX3U2SVp1dnBmVWpILWZFSEdydnBiQngxMEhSN2VLZVk2amNMQ1pRZEpXcXBGbldzb0EyQXNmcUNtOFhndWkyXy0yOXVpcnU4akZEcWFpb3ZlaGxMcjd1SGYtdGZnc0k4RUJ3Q1ZFUm5pbkg1MEVENmVvN0ZaUGdWUVZoZFMwU3JZN1Q3ZmN5dnd5VlNzSUVZUVp0djg1VzZMTnfSAZ8CQVVfeXFMTlBTeURTZlVKX3Bzc08zODJrRzJtUUxLQkJCbTdNM0tBX2R4MUdXQkdBTVRxdEhvejgzSFh1RklVRmF1SGNZOGhDcjI4WWdjV2FWVE9UaGZEcC1FQXM4SGFpX25jSzNhVW9zN0FONzJRdlMyOGYyczR2dFVVNkU4eG9Ic0xpQVZtNWRCb0FPZ0dac2ZxaWM4X1NlWnp6Zjc3VlNrRVpsdWZoTlhjVkw3eXd3NUVVM19hZVRnM1VGV0ZETFJ0c2dZQ005N3A1ZTBQa3R0amZmNlJzM1UyWlhXM3kxa1VYTnZlVG8zUC1LUks4ZzVkT0FWb0xxRjctWnlQX203SkExcldKUHpTSGoyOXBFS3dRUUNkTUFCckx6UHM?oc=5",
-     "outlet": "Hindustan Times",
-     "date": "2026-12-31T04:26:55+00:00"
+     "title": "Copper Jumps After U.S. Imposes New Tariff",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNRHlzWElvc0l5TGJVazRlM2tYdHpQWEtGdUppNUFTWWVFMU1ibzlJd3REMVRsczhsYXgxaFlpX2psdExZc2pWR1gySmw1NzZzRXJEai1pR1BURy13VUJiUVAtMUxJN3JuVEpxUHI5eVdkdGI2NHJnT0Joa0FYMUNUOG1VYWZiOHV6RWJYSFNucWFZQnNxNjctUkhid2tjcWs?oc=5",
+     "outlet": "WSJ",
+     "date": "2026-12-31T20:02:00+00:00"
+    },
+    {
+     "title": "Trump Imposes 15% Tariff on Refined Copper Imports: 40 outlets compared",
+     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPZ0h5S0Zzd1NLdnF4MklaYjFncnN5NUVkWXpLU0V5a0lHOUd5MFNPZVE0alZxby15Sk5tbU9YVVM4T202anp5VUFpaHh5Z1dUejFYNVlSaGtrUWRyNDVMS1J6TUYtQ0N2dkUzUTM0cGM2ZkFPeXk3a21KNjVqWTRZamFBT0stREd6anZzWUxKbERON0ZuYlNRVVp0YlQzaWoxZlVFRXlB?oc=5",
+     "outlet": "NewsCord",
+     "date": "2026-12-31T19:37:34+00:00"
     }
    ],
    "angle": {
     "n": 4,
-    "case_title": "The Global Housing Split: Luxury vs. Reality",
-    "hook": "From St. Louis to India, the housing market is splitting into two very different worlds.",
-    "why_viewers_care": "Understanding global real estate trends helps you spot if your local neighborhood is in a bubble.",
+    "case_title": "Copper Prices Spike 11% After New Tariff",
+    "hook": "A brand new tariff just sent industrial metal prices soaring overnight. Follow the supply chain.",
+    "why_viewers_care": "Higher copper prices eventually drive up the cost of electronics, plumbing, and home construction.",
     "format": "short",
-    "evergreen": true,
+    "evergreen": false,
     "verify": [
-     "Average square meter price in Akureyri",
-     "St. Louis median home price forecast for 2027",
-     "Definition of 'branded residences' in the Indian market"
+     "Did the U.S. impose a 15% tariff on refined copper imports?",
+     "Did copper prices jump 11% after the announcement?",
+     "Did Exeter average house prices fall 2.5% to $381,000?"
     ],
     "risk": ""
    }
   },
   {
    "rank": 5,
-   "score": 31.9,
-   "type": "company_story",
+   "score": 30.5,
+   "type": "billionaire",
    "outlets": [
-    "AllHipHop",
-    "Hoodline",
-    "Hypebeast",
-    "Luxus Plus",
-    "The Hip Hop Democrat",
-    "WWD"
+    "24/7 Wall St.",
+    "NewsBreak: Local News & Alerts",
+    "cwibc.co.id",
+    "upday News"
    ],
    "trend": false,
    "headlines": [
     {
-     "title": "Billionaire Boys Club: Pharrell Williams to Close Two Flagship Stores in the United States",
-     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPdGF3QjdtNFhjTXNubHRmSW0xbFhrNmo2aHNGWFplMkdiUENHYV9RLVUxNTFxVGtEMzB3blZsVmtwWlJ4ZUFHZzRoLW1LWThzQTdaa2tUMlIwWUJtVl9vMHdUYkFBUDV4YlBSdEQ3T0Qyd2diYnNHcFdxU1N5R3FzbFpiQU8tNk5RcGdEbVowUk11LUdhTC1qVVVaNUJHam05dTB3Z2pRY0xQbllyNnJTNHR6WGxpX1k?oc=5",
-     "outlet": "Luxus Plus",
-     "date": "2026-12-31T09:37:10+00:00"
+     "title": "Lodi, New Jersey Woman Inherited a Home With $354,078.80 in Back Taxes and Penalties and Lost Title to the Borough, Then Appeals Judges Vacated the Foreclosure Over a Missing Sale Notice",
+     "link": "https://news.google.com/rss/articles/CBMi6AJBVV95cUxQWTlNUXRIWGNBUjdoTUpLcUJwSVk5Um1Ua2tRekF1UkZTS3ViY1d6akltT0tSTmhXWGl1QkJnZTNaM2ZUbEJkbGZlRVFjeEJxSmloN2xmSm9lOGhnRUdTYzZjN0FEWmFoTXFrdG1BLVVfNnVFRmlwMHJvV01uNl85SnJQVUFvdHRMX3ZqbThoYllJdlBaVHQ0ZTBmbmdvX21aRUNPaExxakJrdFNfWWtQNzJvdjZFMnlpNElZWEVXMG5ibEZOZUNmS3l1eXdDSTdwTzVqay1WZ003OVNPb3hpcXdKWkZFSjJyenl4dk9KQmYydjlMSXRla2o3MnZNa1JoOHlyZlUtQTVMci1GU2M4ODZHaGRzZTNLWWJIWUtpSHZFV3VTbEV6WTVENnB1RFVHdzRKcGY2U2FZQ2VLSENfaEZvUHZDbUozRm41d3B5cm81eGVoT3NJNFN5X1lOdnRNN3NleFlNdXA?oc=5",
+     "outlet": "NewsBreak: Local News & Alerts",
+     "date": "2027-01-01T17:14:51+00:00"
     },
     {
-     "title": "Billionaire Boys Club Closing NYC, Miami Stores in January",
-     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOT3Bqb2tIampYelFLY01aR0I1RjVTRnk2cjhjMEs1aU1hd19VUkFHWjhmbFd6N3RBLUNMbzdpRmdXdnJXMk9rUnoxMGpJX3BObXRzNnp2UWVFRVY5dk5IaEVIU1RFYUJKeEFpY012Sm9neWhnOUZaMTVmdkxpMTNFVElsSXoxaU43UTIzN0NNaC1HRXVYbzgzdFdNTGU0OEtaZVlCeWZiS0g?oc=5",
-     "outlet": "Hoodline",
-     "date": "2026-12-30T21:23:30+00:00"
+     "title": "Virginia Appeals Court Upholds Daughter's Lost Inheritance",
+     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1EOUMxb2lEUHQzbWdqcmd5THk4VkhjcXBVV0N1QkQ5SDBORmlRalZoeThoaElnOUs2M1p5V1pOYnpzTlhUNEl4RW96c1o4YXdUSHp4QVE3aDNodF9CRlRHblJ4RGNYdw?oc=5",
+     "outlet": "cwibc.co.id",
+     "date": "2026-12-31T15:03:23+00:00"
     },
     {
-     "title": "Pharrell\u2019s Billionaire Boys Club Shutting Down Both U.S. Flagship Stores",
-     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPNjI1WG5Qc2NIWlBpXzhGSUJNbko5Y3RZdW1ETm54WFBDRnplSndZOFBVTG9VYUR6aGNhTm5kNHVqLUxVWnI4QUF0cmpiN3pVOFZTYjdKbjZsZlNLajNhc1hmUGExMjZIVjlWMTRHZC0tS195S3FWQ21na0ZpLTBfRWpORmhhdVJ0OThkRmxPbG5ub2tQWEVMZFhEZmhMYUdyNUJUVzRCbmE1c2xCUkZUeVV3?oc=5",
-     "outlet": "The Hip Hop Democrat",
-     "date": "2026-12-30T19:23:51+00:00"
+     "title": "Over $50,000 in Card Debt Gone: Single Woman, 42, Buys Her Own Home",
+     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPN0NOanFDUUFJSnNEV2hENWlvcDM4SFdHNzR2dVUwU2FzdV9sc2YyXzhPbEVDT09aZTVhQzlPTUxfVUZ1OTB1SEJuY0ZFdnlSQ0ZLbURSRUx5VHl5OHlWeTNDZlVTc0VLYVBnYV8xVHotZ0Z2WWd1d2FmeTZvQWxZUHlHS1lobElRRWRCTFl2MnJBLW9ZTzlqOWhGV1pyZGI1T0Fn?oc=5",
+     "outlet": "upday News",
+     "date": "2026-12-31T10:10:00+00:00"
     },
     {
-     "title": "Pharrell\u2019s Billionaire Boys Club To Close Both U.S. Flagship Stores",
-     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPTnlEcndIUnVnS0g4cU5aNk5tR0tsUG1iSmllOWVoVkJvQmJpRU5kT0NhMnBoclpzSXN5ODBuWngtZzhLTmY0UlBGWDBSNlBRbjBxTHE2dnRKNUtiNWw2ZV9WMExBV1hTZ0xaZDROdnRzcmdENkdfRW9kYzE0Q3BtdE5XRTNsOFg1ZjhDMXZ1RXVlenhQaXlSLQ?oc=5",
-     "outlet": "AllHipHop",
-     "date": "2026-12-30T18:00:48+00:00"
-    },
-    {
-     "title": "Billionaire Boys Club Is Shutting Down Its New York City and Miami Flagships",
-     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPUUItUk1qRzg5Vzh4NjFPRGJiUThpVzV4QnNORlgzbEc0b0tGMkJocVJYODZsM1FhLW9ZNXNJMURoQnU5akpva1Ywd0dDVGNwaVp4cWxmRU0yaUN6NF9OWVpKR1lldzlySXJDSkVLNENVT0N3MENHTXpaTlFZUC1BZEtURkM5cV9GR1ZoOXBLeXo3QktvbkZlUUpoQlktaHNTOUJfeEY0d0RGUQ?oc=5",
-     "outlet": "Hypebeast",
-     "date": "2026-12-30T06:47:21+00:00"
-    },
-    {
-     "title": "Pharrell Williams\u2019 Billionaire Boys Club to Close Its Two U.S. Stand-alone Flagships in January",
-     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPaWFwNTFLeXRUOHp3ejBTMy1QME5rT1hkcE11MGt6dFRoWGVnX1BtTVZYYlF3UGpzMTBXejdULTNia29qUVR1TkV4UDh0RjRnOVI2eHVSTUlqTnFjb2Z2S2tjN3o5b1VNc2FtX2duclpxdXdDN1VjanVfU3BieTB3a0cyZG5scUtIWTc2YXNYTXAzQkpHNkdSeGZJdTFGRDlqc1ZyVkNYZEVwQzFFWWEwdDg5a3YyQQ?oc=5",
-     "outlet": "WWD",
-     "date": "2026-12-29T20:50:21+00:00"
+     "title": "Only Child Challenged Her Father's Will in Court. Then Her Lawyer Delivered a $750 Check a Week Late, and She Lost Her Share of His Estate",
+     "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxOODU2Zmx1UUZKTWw1WjI2bWJJRFJVNG45VUdlMk81SlY4ZkZyak45b2t5SVhZNzctR0thZFNVNkNQcE14RWUyVWZ6SWxRWThfd0FmQ01YN0ZNTnhiY3hUSlZPRjNmNVIzT1pNaTByT2MxS29oWWgxWnhpS2w5enAyMi1HbE80c3l2UUtjUUU1Tm1NYkNGSXdQSUdpdW9kb2xlM0k0UEhtY011VGRxcWFTU0tMNHNwMzNmMW9CTlBNMnJjRHBaNWJsLXM1RlN2LTRZX05VNGo0MjFTczBjMW5PZ1lkWEZYcGcyY29HNWRlTks4RHE5VnVfTEJDQ3FCdk5uNWV5LTZFa0Z1bHJIYWkzRnQ1UQ?oc=5",
+     "outlet": "24/7 Wall St.",
+     "date": "2026-12-30T21:47:00+00:00"
     }
    ],
    "angle": {
     "n": 5,
-    "case_title": "Why Pharrell is Closing His Billionaire Boys Club Stores",
-    "hook": "Even celebrity status couldn't save these flagship stores from closing their doors this January.",
-    "why_viewers_care": "It is a warning sign that high-end retail is struggling with changing consumer spending habits.",
-    "format": "short",
-    "evergreen": false,
+    "case_title": "The $354K Tax Lien and Lost Inheritance",
+    "hook": "She inherited a home with massive back taxes, lost the title, then went to court to fight back.",
+    "why_viewers_care": "Inheriting property without checking back taxes or legal deadlines can cost you the entire estate.",
+    "format": "long 12-18 min",
+    "evergreen": true,
     "verify": [
-     "Exact closing dates for NYC and Miami locations",
-     "Current ownership structure of Billionaire Boys Club",
-     "Number of remaining international locations"
+     "Did a Lodi, New Jersey woman lose her inherited home to the borough over $354,078.80 in back taxes?",
+     "Did appeals judges vacate the foreclosure over a missing sale notice?",
+     "Did a lawyer's late $750 check cause a daughter to lose her estate share?"
     ],
     "risk": ""
    }
   },
   {
    "rank": 6,
-   "score": 30.1,
-   "type": "company_story",
+   "score": 30.4,
+   "type": "billionaire",
    "outlets": [
-    "Bamboo Works",
-    "Bloomberg",
-    "CEOWORLD magazine",
-    "Dealroom",
-    "Gasgoo",
-    "WSJ",
-    "remio"
+    "FinanceBuzz",
+    "immigration-analytics.com"
    ],
    "trend": false,
    "headlines": [
     {
-     "title": "XTX Hong Kong IPO Leads Dual Chip Stock Surge",
-     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPUFNXbUlpcENJWWFRWFVUVUNlLW1IUFluRE1Wc0tzV1pYb2lRVE90VjNLLUtLUnZnNmFwSkJvSXpsa1ZjSHo0eHhvdFlDS2U5SWRVaGdPTFBUY3dRQ3h6aXRyRzhVNXc3V2IxcjdHcG1ETTVrUHFhbDczWXZqaVBvbw?oc=5",
-     "outlet": "remio",
-     "date": "2026-12-31T13:11:18+00:00"
+     "title": "Social Security Withheld Nearly $3 Billion From Retirees' Checks in 2026 - Here's Why",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBrXzJsYjd2dzB3UVZ1NUhOVmRBc3BEUEZKandHbUVnTjh1X0tnQS1PNlZWMHFtNTk5Yi03Nkp0ZjFrTmZMZkRHNUFQQ1llSXNrV3A1UXk0aVhlekZXWDBHc0xxa2Q4SWM2dUo1V2hGTmVFTmlINWc?oc=5",
+     "outlet": "FinanceBuzz",
+     "date": "2027-01-01T12:33:00+00:00"
     },
     {
-     "title": "Semiconductor software maker Glorysoft launches $67 million Hong Kong IPO",
-     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNdFJkMzZHYUxpTThKLWhSbXlLZEdNLWZCeS1vLTZXM1dVc2JyQ0ZaRldua1drclhhMGJTVjkzN0tVMTk1UmVkRjNpbVhHd1ZXNEVKcVFBaFVKZ2lmWlcwNmkxWUU3ZEpZNG0zZjFEVm5Ga1hHalNEY1VJbnBpRVlFcmllVUVhTndkYVpXTXI3al9pQ0poQWZIaW01QVBXazdxaFE?oc=5",
-     "outlet": "Bamboo Works",
-     "date": "2026-12-31T04:51:31+00:00"
+     "title": "J&J Moves Ahead With $5.5 Billion Talc Settlement, First $3 Billion Due in Early 2027",
+     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQd1U5a0lScmJIaV9POFVnY0FuN2I2LVdIODg5TG1QWjRSTjU2UU5PUEdlQmU3azdZQktwaEhiWnp0STBSOU8zOE5mS012VHViak5tSUNKU2lRUmNTajJ4b0RYUDFvdmJkY1dRbk52RDREdkJfS2pnRnpzNGh1ZHZnajUzcFNQeGJFdFIwSUJMelhubVJ6cGdXQQ?oc=5",
+     "outlet": "immigration-analytics.com",
+     "date": "2027-01-01T08:36:18+00:00"
+    }
+   ],
+   "angle": {
+    "n": 6,
+    "case_title": "Inside J&J's $5.5B Settlement & Social Security",
+    "hook": "Billions of dollars are moving between massive corporate settlements and federal benefit accounts.",
+    "why_viewers_care": "Understanding large-scale legal settlements and Social Security adjustments helps you track government benefit reliability.",
+    "format": "short",
+    "evergreen": false,
+    "verify": [
+     "Is J&J moving ahead with a $5.5 billion talc settlement with $3 billion due in early 2027?",
+     "Did Social Security withhold nearly $3 billion from retirees' checks in 2026?",
+     "What was the stated reason for the Social Security withholdings?"
+    ],
+    "risk": ""
+   }
+  },
+  {
+   "rank": 7,
+   "score": 30.3,
+   "type": "company_story",
+   "outlets": [
+    "CEOWORLD magazine",
+    "Fortune",
+    "South China Morning Post",
+    "WSJ"
+   ],
+   "trend": false,
+   "headlines": [
+    {
+     "title": "Hong Kong expects more rate rises, higher cost of funding in 2027: analysts",
+     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNUDNmeTNuU2FfcXplUUs3U3pfcUY2RFhtOGFOdlFLNmRCUFhYY1VucEEwZjBCdUl6V1RGdXBpLUJvYkV0RGVfa3R3bDJ5MlRHMVI4Vm9wQW1XeEQ1QzVzcjN2N0RLM2tfS1dBT0VoUmxEcFNiRmJRQmU4c1d6eFRSMjI0Y1I1YWx0V1dfNlFqVVhKZERuT2FyZ2xkX2lDdFVPbmZta0pjQkRCUWJJWDVybEVsODRBb0g40gG4AUFVX3lxTE1QM2Z5M25TYV9xemVRSzdTel9xRjZEWG04YU52UUs2ZEJQWFhjVW5wQTBmMEJ1SXpXVEZ1cGktQm9iRXREZV9rdHdsMnkyVEcxUjhWb3BBbVd4RDVDNXNyM3Y3REsza19LV0FPRWhSbERwU2JGYlFCZThzV3p4VFIyMjRjUjVhbHRXV182UWpVWEpkRG5PYXJnbGRfaUN0VU9uZm1rSmNCREJRYklYNXJsRWw4NEFvSDg?oc=5",
+     "outlet": "South China Morning Post",
+     "date": "2027-01-01T06:30:09+00:00"
+    },
+    {
+     "title": "Hong Kong private jet hub rebounds to pre-COVID levels as IPO boom draws wealthy dealmakers",
+     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQTnQ5WnE0b2hFOFpxWjhVWVBRTElCYzJteTk1ZVNpUGV1UEttZU13RS1PU1FiN05FaVdiZUk0S2VydUVnUF8wSlBNR0M4Z2psQm5GdlYwR2VGdmZFZ2FwM3dSdTdvbjJfUUtNeVItb280dHJQcGtfbFB0LWswQUZRM3pFeGpqU29SWkt4eFBHMkU?oc=5",
+     "outlet": "Fortune",
+     "date": "2027-01-01T05:30:00+00:00"
+    },
+    {
+     "title": "What are the 5 Hong Kong IPOs highly anticipated in 2027?",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOTkxFTnFPSkt3SkpsMEhJUjdUS01MU0JPRWlLNEVUbnBNUlQyRm13VmtjUTNJTmlHbEhVTlo3aTJYeGd0Zi1uUFluMnRVZWZzODN1NW92QXZ3Z1NXTlNtaWRHaUUzZXZqSUxLWTBsRUFZdDdYVGVSaDVUdEF0NVZLSDZyREpHNDFWek5Vc01fN25ReDRwSEREQktNWE9mMmhpMWJ5cDBYcUFza2ZDOU5Ld9IBsAFBVV95cUxQcUc0QTBWN0VsWHhZTGtKZkx6WHlocC1wMFNFb3hRX3FlelVaZVY4NVhxdjhrU3ROeEVzQ2J3N3VLeWxILXRlSlFicjlIaUpmYXVxTTNLS1ZKLXl4R1RqOGhDS3BaWGQzeHNldTVGLWw3ck5fdl9WdUxoaTg0R3pzUEc5d3RsdFBacG9xUk5xd0dsS3ZsZVV4M1JETm9HazY2TTFWSmFlZzcybHJVUlNOSw?oc=5",
+     "outlet": "South China Morning Post",
+     "date": "2027-01-01T05:11:10+00:00"
     },
     {
      "title": "Hong Kong IPO Proceeds Rose 57 Percent Through November",
@@ -389,375 +410,271 @@
      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOOVJuQ3BYUGpTTUVDOTB5bkxDSkF5VjhsMjNCazFNS1FWeDNKaHBTTnI2UVFtbVQ0TXB5dlVjYVowQUxXN0lSeFFTcDlYLS1YUzZpemwtdmd3eEdTM1FUbFcxWndCSnIwTjBma3paNWhsRVRScEZ3UGQ5b09SOGFjVUZoQWd3VnpUd3M0eE03U19maUZYYmhGdWNWRWJNUlp2eGlhbTd6SEh1OE85VUVLVUJjcEhDblZPRHRR?oc=5",
      "outlet": "WSJ",
      "date": "2026-12-31T03:45:00+00:00"
-    },
-    {
-     "title": "Glorysoft opens $67M Hong Kong IPO with no cornerstone backers",
-     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOOW9oOWh5SzJnSmpjeTk4azdsV3BTSXRiOElMcHU5QUNaTV9qWXl5dEEydkk5U0lwbzA1ZmZFOG9VRUtmcWxQSm5seHllVkVNN19BaWdBY0JoeDB6ZkpiSlBmblc2Zm03NkZKQmJUWXJ5U0FkSzY2OTlyNHU1ckVCMTU2THlxYzdDbmFNaWFWVEZ2ZzRoTTdtc084RQ?oc=5",
-     "outlet": "Dealroom",
-     "date": "2026-12-31T02:13:31+00:00"
-    },
-    {
-     "title": "YOUIBOT announces postponement of Hong Kong IPO",
-     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOZFBhNmVTMnY0Uk5RSHJCdGdkbDVtX1NoWWRST3dwUUg3c1dtdGhQWFB5N3paMkhzdEVudEhMN1A5enBVMkhkWkF2Y2hUUVRpUmdhTE80VkJyZ3I3WHJDRlVIdnZkYzE2R0pHa1V4WGtHSW5hQVBTbExSRUJBSDBZd1Y4NkRlY2xhOHdiY1RERUs4aEhXbzUwcnA0MWtTN3kzejhiNjNqLWpxRDd0?oc=5",
-     "outlet": "Gasgoo",
-     "date": "2026-12-30T06:13:32+00:00"
-    },
-    {
-     "title": "Hong Kong Tech Stocks Tumble as Year-Old IPO Lockups Expire",
-     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOY1E0T1BvdzFXQkRUVTFnYmwxZFJ1MlpjYlVYeHh4elJtX3dCbTdLUnBMTTdGcklkdENUSmZ0eVRSYkdyZTBidnAtbHdqV1N4V3loWEJPODlPRGl3VDFHRlZGU3hkSHBZVkVpdmVzUDVSQXVsRFJuWDZzeEFsNGpCS3ZSeUJ0ajJWYVdYSlp1UElBSHpBd20tMXFuZFl2N19IS1czZVBVcEVqU0I3VUd3?oc=5",
-     "outlet": "Bloomberg",
-     "date": "2026-12-30T05:02:00+00:00"
     }
    ],
    "angle": {
-    "n": 6,
-    "case_title": "The Hong Kong Tech Crash: Where Did the Money Go?",
-    "hook": "Tech stocks in Hong Kong are tumbling as investors rush for the exits\u2014here is why.",
-    "why_viewers_care": "Many retirement funds are exposed to these international markets without you even knowing it.",
-    "format": "skip",
+    "n": 7,
+    "case_title": "Hong Kong's Private Jet Hub and IPO Boom",
+    "hook": "Private jet traffic is rebounding as a massive wave of IPO dealmakers returns to Hong Kong.",
+    "why_viewers_care": "Global liquidity shifts in major financial hubs signal where international smart money is flowing.",
+    "format": "short",
     "evergreen": false,
     "verify": [
-     "Glorysoft's IPO subscription rate",
-     "Hang Seng Tech Index percentage drop",
-     "Expiration dates of major IPO lockups"
+     "Did Hong Kong IPO proceeds rise 57 percent through November?",
+     "Has the Hong Kong private jet hub rebounded to pre-COVID levels?",
+     "What are the top anticipated Hong Kong IPOs?"
     ],
     "risk": ""
    }
   },
   {
-   "rank": 7,
-   "score": 29.6,
-   "type": "billionaire",
-   "outlets": [
-    "International Business Times Australia",
-    "Medtruth",
-    "USA Herald",
-    "inkl"
-   ],
-   "trend": false,
-   "headlines": [
-    {
-     "title": "Johnson & Johnson to Make $3 Billion Payment in 2027 Under $5.5 Billion Talc Settlement",
-     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOWmhsaE5tS1doZ3N4RF9xUXZJN1FyWHkxTVBZOXV5N0tyQy1NczlPNS16ZklNQ2dtSlVoVlNPQ0xUVmJzZUo0WDA4SnFEMklUZWRZUll3dWdnb1hZZEU3anFVNXEwNzBfWWx1aWhPdTVydDd4SDZhYkJqM3BWSWpVeHlYZTZuSC1Sd1BpSnNGYllNNDhINjNkTG5KN1hnWmNDSTd1UDZnZE1jTzhBbUE?oc=5",
-     "outlet": "inkl",
-     "date": "2026-12-31T05:30:13+00:00"
-    },
-    {
-     "title": "Mead Johnson Agrees to $425 Million Settlement of 15,000 Infant Formula Claims",
-     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQSFg3bHlobFJzcW9oUmlud2hXSlBBdjFkSnF3WjVZN0dHY0ZMUnJKc3o4NnZRZmNzYUZsRFBPUnZHVHBfTEZQMTlUWDBQc21DYTl3QUp2ZmN5YkFVNnRIb254cEVPNEhBREkzTE0zZmJDWGdkcGQ3ckF0ZGN2R3ZrT0c4TQ?oc=5",
-     "outlet": "Medtruth",
-     "date": "2026-12-31T03:07:46+00:00"
-    },
-    {
-     "title": "Johnson & Johnson Moves Ahead With $5.5 Billion Talc Cancer Settlement",
-     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPVFdsM29QMlJma0s2Q29iWldxU3YtWXpuc1ZLc0RrZ3RZQmp1VkpvSHRSQk82Y1JzWmVwY19MVmp2T3ZBVTNPVzlvZGdvRXNDLWlZWXhJVDlSdWIzSm1zamVMaEF5bjlzMDNVYmRZbVhEeXZEYllRbnlXUlNnREdMbA?oc=5",
-     "outlet": "Medtruth",
-     "date": "2026-12-31T02:43:24+00:00"
-    },
-    {
-     "title": "J&J $5.5 Billion Talc Settlement Moves Forward as Nearly All Plaintiffs Sign On",
-     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOLVdnN2d3VmhYWENQU2J3dUJUOTJNN0JBSkxjZ3dnVmpGV1hfWFVWWnIyWElVQXo0QjRpT2NwYkttOFFnX2N1dVA2UnROcjJIcUlFaElvSjE3TzlLTmxZYUJLQUNiRUpLNUI2SWpSYWpLNjk5SVoyX0VLcTE3X2dWYlpkZWwxZWJTMXQ2OEVuU0dtNi11cHJxYkpQak5hQkd2RWc?oc=5",
-     "outlet": "USA Herald",
-     "date": "2026-12-30T23:20:35+00:00"
-    },
-    {
-     "title": "Johnson & Johnson Stock Falls a Day After $5.5 Billion Talc Settlement Clears a Major Hurdle: What to Know",
-     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxONkdtemZBWEVpdzJnTmpzV0poSjBZSTJ1S2hPUFBpM3hRbEVTRF9aVEd1WkQzNkhhMFNiZ1ZTclpIS0Q3YV9wam9IdmtsbTRMNkpJMWRNMmV0d3kxeDBWWUpCd3F3aUpLQlBMeExvY1R3a3hBTjB4LU1pODJyVXhnTlQxTHY?oc=5",
-     "outlet": "International Business Times Australia",
-     "date": "2026-12-30T23:18:52+00:00"
-    }
-   ],
-   "angle": {
-    "n": 7,
-    "case_title": "J&J\u2019s $5.5 Billion Receipt: The Cost of the Talc Scandal",
-    "hook": "Johnson & Johnson is finally paying out billions, but the legal battle is far from over.",
-    "why_viewers_care": "Corporate settlements affect the safety standards of products in your bathroom and your stock portfolio.",
-    "format": "both",
-    "evergreen": false,
-    "verify": [
-     "Total number of plaintiffs who signed the settlement",
-     "The 2027 payment schedule details",
-     "Status of the Mead Johnson infant formula claims"
-    ],
-    "risk": "Sensitive medical topics (cancer claims); must stick to financial settlement facts."
-   }
-  },
-  {
    "rank": 8,
-   "score": 28.2,
-   "type": "markets",
+   "score": 30.1,
+   "type": "company_story",
    "outlets": [
-    "Bloomberg.com",
-    "Demokratis.co.id",
-    "Forbes",
-    "MONEY",
-    "kalkine.co.uk"
+    "Arise News",
+    "Around Prague",
+    "Bloomberg",
+    "UrduPoint",
+    "VOCO News",
+    "blue News"
    ],
    "trend": false,
    "headlines": [
     {
-     "title": "US Mortgage Rates Climb to 7.25%, Capping Tough Year for Home Buyers",
-     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNcWktWlNlQnlkSEQ3V2tQMUFIOUREVzV2YW9FdjJCd1VMV0hvMG9MUWxicW5DdUllOUNtWTM1RmROc2VyRVRFZ1V3bEplMHQwejk2NjhjZWlnTHpLcklZX3dLVzJxMXJ1QngzWEhSdFBoXzdmSW5WYkRkZWhpeWZoSkROLU1jLTFkWWszU2U2eFZhOEdQcHJPQ3FzcEk0Z09rWTk1UXFuN1dGclczVDlXNVBJZmptYUM3?oc=5",
-     "outlet": "Bloomberg.com",
-     "date": "2026-12-31T17:00:00+00:00"
+     "title": "Evergrande Group Suffers New Blow as Court Rules Key Unit Hengda Bankrupt",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPX21QQ2xhSmEwSG45VGxTUVRRaFdPbE96ZEx5cmQ0bkFEVkdGSTRzMnFveklENTZkZVpPdExMMWE4enpoaUQ1clVtcHZ2UE1PeGNydkVvNTRiQ0Y1b2VjOTMyQmxLNUVuMTRyLVhudHlwV1liZ2hWZHVSWE16SlRmUWZVZFdkZHU4NUhheXN2MkdZUGR0RzU4d0dwWGt1VTl0eHFZV3M3RDFJNjRBOHAxal9TMA?oc=5",
+     "outlet": "Around Prague",
+     "date": "2027-01-01T14:13:42+00:00"
     },
     {
-     "title": "Today's Mortgage Rates: December 31, 2026",
-     "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5rdmpsVUwtTnZNcjlIbUQ5a0oyZDlUSV9IV1ZYQy0yOHViOEttMVlsTXlfUVEwcXBibVcycFRJZTY2WEhfM2Voby0xbVpIVUtMZ05j?oc=5",
-     "outlet": "MONEY",
-     "date": "2026-12-31T12:22:00+00:00"
+     "title": "Evergrande\u2019s Main Property Subsidiary Declared Bankrupt In China",
+     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQVVJSODZ4el9KcHNic0xmeVhhWk1zOVZVMG9fbDBmdzhYc2wxc0U0cl8zbXBGNGxjeHlYbG1lUnc1UGNWZHR3elp3N25WRjkzZk5KenNaSU1MbkYtU21ranJoNjJwX3NxalhkMVJ5c0IxOVZrUmRtTUZFcHhFTExPZXNqVG1Gc1Y4bllDNUhB?oc=5",
+     "outlet": "Arise News",
+     "date": "2027-01-01T09:35:12+00:00"
     },
     {
-     "title": "Current Washington Mortgage And Refinance Rates",
-     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBQZFhxUlprV3MyUldlWkR3WXVKRE95d1daYWhQVGNlSldfYkNWU1UxY2pXUnFDMXhDa3JrZnNwa0ZGeU5GTHlyZklRWG05enJXMDJ3dlBHR2RxZXlVWGN0ZVRvVWVkSVdTcnZ1NjFrRVVidUNq?oc=5",
-     "outlet": "Forbes",
-     "date": "2026-12-31T10:42:59+00:00"
+     "title": "Chinese Court Declares Evergrande\u2019s Main Construction Company Bankrupt",
+     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQemU3ZmJjWWdDc3hENkxsQ2tiaGdGdUJUN0tqWW44MndhZEVTYUY0ODBYT1dpWHYya2pERlQwaFR1S1ZCXy1vTmtva0xsVE9HdDRXc3VFcUtLR2k1NXpEalA3MWVNMEo3R1NGaTF0WmlrUG4tVm5aX0lnUXZKVlAyeWZ6TXhGbXRKZThQQW40enQxdw?oc=5",
+     "outlet": "UrduPoint",
+     "date": "2027-01-01T08:09:20+00:00"
     },
     {
-     "title": "Current Wisconsin Mortgage And Refinance Rates",
-     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9JRFNlbHRLaDFuV2hDWXBVUDJDUExHQ2JLemVEZ21nTm53N2t1OU8yYUVqaFQ2Y2JHSkQteno5c3ppbklpaTBfTUVsNUZJel8ydTlwNzlmaHpzMVE4cUVDQ3UtUng4cXdxOGdxd3JBQWdpajQ?oc=5",
-     "outlet": "Forbes",
-     "date": "2026-12-31T10:42:00+00:00"
+     "title": "Court Declares Evergrande's Real Estate Subsidiary Bankrupt",
+     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPcHVXSDB4YlZVd2loT2hHNmFLcHN0S2JYZUQ1YklUd1hISF9tNVBzcmczQ2xPZ19jOFUtYUdwRUR4OGZnZWdTU0N2ZFRjWGJhOEtJM1FDR0UxZV92SjkxSkhDanVDbXZYZ3A2TkI5Qk1nMlJwQ3I1MXprSUdGLXFFZUFvNTVYdlpqSEJQQ0M5OGlILWpFVGwtaU1ZYUtHeUgyS1p3?oc=5",
+     "outlet": "blue News",
+     "date": "2027-01-01T06:02:11+00:00"
     },
     {
-     "title": "Low Mortgage Rates Keep US Housing Market Frozen in 2027",
-     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE43dEZaYkhtS3I2ZXUyT1NPN1l5cThUU1VrY2RIOUJDQUI0RENCUmViQjROeWRyQUhpX2ppNTI5cExXYUJFTEdEQ3dZSWZUVU5JR1Y0a1Voc2toY3c1NTYtTGRodE9ETURqSTZtX1hVUUtDdw?oc=5",
-     "outlet": "Demokratis.co.id",
-     "date": "2026-12-31T10:18:38+00:00"
+     "title": "Chinese Court Declares Evergrande\u2019s Main Onshore Unit Bankrupt",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOa1lHaV80VTRCd2hIaHNkVTQ1Q0RfbGZTbWw4WkFuTl9ueGVMQWVTd3BTRTNyNWxGampxWjFMNV92anBiWjcyNkNNeE5XRG82cmZBRHB4TVpIU3JQUFAyUTNHcnVDVThhTHBzRHRVbGZYSzFIeDMxT1ZmM2I0aldYNmRld0xIaHMzQWpZb3ZoRFByZTNSX1QwOVZfb0FoRUZncTNuUEE3dTZ6RzZ6Q1ppN3dpYw?oc=5",
+     "outlet": "Bloomberg",
+     "date": "2027-01-01T04:35:00+00:00"
     },
     {
-     "title": "Current Illinois Mortgage And Refinance Rates",
-     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1jMHZHMmhQWmpsX09VZm4wY0RQanFkTHJwYlBYdVBMSXZjUXFXdU9WaWFOSTNGRjFlUDhqMDFEekRiXzJrOEcxWi00N25jcFNKTWs2azZjMkt0T0o4bGJLV0d1aE1HWWFtRVdzcFE1M3lXZw?oc=5",
-     "outlet": "Forbes",
-     "date": "2026-12-31T10:17:00+00:00"
-    },
-    {
-     "title": "Annuity Rates and Retirement Income: What Buyers Should Compare in 2027",
-     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNeU5YX0dhZEwtWk5XUjB0U2tkN1g5LTJVV2VlUU52UHMxaFpFSU1CR0UwMlI5NVlVNlJOanpQNlRHTVZET3VkQmYtMDVzU2w2QV9pcmtVYkxNY0hHSENEb2IxWFRKeHpxLWJxT1RqdWdMc0tTSDZMaGxsOUdOaXNOVFpPV0pNTUpTLTZYZktnZVBLSE9nVm5XT1pGdng0ZHd2YmNaSzdSYWpIaVVtTDRaRE9RTTFaeXFWMXpzQlg3SQ?oc=5",
-     "outlet": "kalkine.co.uk",
-     "date": "2026-12-31T08:06:00+00:00"
+     "title": "Evergrande Property Declared Bankrupt by Court; Creditor Claims Reach 1.2 Trillion Yuan",
+     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFA0RE5IN1NSRk8yYklkVU9QYzhsZzA1emdWYVBsTFBEMVVoQ0Z6b043cmRid0xNWDBNOWxOa2k1S2FXNk9wd2wyVEVpZWFQdi01QVprdUlNb21PeHNMdExtX2ZDWS1FbUlQREZtYW1QYndGbnVOUUlYR1pXNA?oc=5",
+     "outlet": "VOCO News",
+     "date": "2027-01-01T02:22:41+00:00"
     }
    ],
    "angle": {
     "n": 8,
-    "case_title": "The Frozen Market: Why Nobody is Selling Their Home",
-    "hook": "Millions of homeowners are locked into low rates, making the housing market impossible to enter.",
-    "why_viewers_care": "This 'lock-in' effect is why you can't find a house to buy even when prices are high.",
+    "case_title": "China Court Declares Evergrande Unit Bankrupt",
+    "hook": "The giant dominoes keep falling as a court declares Evergrande's main onshore unit bankrupt.",
+    "why_viewers_care": "International debt defaults ripple through global markets and affect commodity demand worldwide.",
     "format": "long 12-18 min",
-    "evergreen": true,
+    "evergreen": false,
     "verify": [
-     "Current mortgage rates in Illinois, Washington, and Wisconsin",
-     "Percentage of US homeowners with rates under 4%",
-     "2027 annuity rate comparison data"
+     "Did a Chinese court declare Evergrande's main construction company and onshore unit bankrupt?",
+     "Is Hengda the key real estate subsidiary involved?",
+     "Did creditor claims reach 1.2 trillion yuan?"
     ],
     "risk": ""
    }
   },
   {
    "rank": 9,
-   "score": 28.0,
-   "type": "family_money",
+   "score": 29.9,
+   "type": "company_story",
    "outlets": [
-    "24/7 Wall St.",
-    "FinanceBuzz",
-    "kalkine.ca"
+    "Benzinga",
+    "Coinpaper"
    ],
    "trend": false,
    "headlines": [
     {
-     "title": "The 2027 Social Security COLA Fell Below Early Forecasts - Here's How Much Less Retirees Could Get",
-     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9pbHNPLU5lSGRhNF9xWXNfNTh4ZnB3czVDbi03a0F2Y2FSTlA1Y3NZZ1UxYl9CRExSLU1rTXE0VmtEMDFSUWg2d2plYUVpRzJ5LTR0RUNPeU5RRl9sdW9DN1dHT1F3VTFmdllNVA?oc=5",
-     "outlet": "FinanceBuzz",
-     "date": "2026-12-31T13:00:00+00:00"
+     "title": "EXCLUSIVE: OpenAI IPO in Late 2027? Top Analyst Sees $900 Billion Valuation for ChatGPT-Maker, Says Oracl",
+     "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPS0Zud3gxVDh2WnFwSEYzS2ZiS0ZldDdfZ1gtakxFdGY1Vm1mZEpjRUVndVlmRHA4YlFlbnNpOTJ1NFhrenJRUkcwYjM3ZHJ6aDVINjBhMUVuNElRUUdTRDhWY3lrQWhfaU9uQmsxVnJycXVIY3ByRkpRdm12ZmRVYVdubHIzcTllUE9MRDZvbThzRUhEYXBrNmdxdHVfTEtaWkZFVU1NRlQ2elJ1UnR0bmJFYVNwRmwzaFc3X3RHclFMSFZuOGFYZm50SG53UnBfeWlaMXIwWmNETWxiZERtTDhxY18zbmJ4SVdYbXZkRUtXTkxEWDV5RUl3VmdKdjVSMlpNS2VTeXEySi1o?oc=5",
+     "outlet": "Benzinga",
+     "date": "2027-01-01T18:45:07+00:00"
     },
     {
-     "title": "Emergency Funds for Retirees: How Much Cash Is Enough?",
-     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQdURYc2ZwVVk4Z01obEhIb2dxZ0Jid3JpcDRjbXU5MlBXYnJ2dTQwNG9peUxodWp1S2l2UEJzdVBDQ3ZDLTlrYjhxUmYxRERFejVTUzdNNUpPOExFTU1uLTRmNVVMOHhKTWo5OV9wVE1maUQtMlYzd1QzSE0weDMzX1FaV0VmSGdkTDY0OE9USmVYZUNIVXg2UURFVGFCZ21lZHlz?oc=5",
-     "outlet": "kalkine.ca",
-     "date": "2026-12-31T11:11:00+00:00"
-    },
-    {
-     "title": "An Early Inheritance Can Wipe Out $30,000 of Student Loans Today. Leave It Out of the Will and the Other Kids Get Shortchanged",
-     "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQdXBpNjFuZjg0eUJLeWNXUk1BbTFhNFZGNWNKWGRWZG9yWTZqUnI5aHdRcnJEMDJzUEFINnJ5dmdhWjFJcklNMHVPYWhWaUxJQW9tc3c5eGVWb3AwVUFhcTFtUlY3SThzY25La1pUazVRMnhMLThxT2l2Wm9MM3BGcm4wb0l5NHJNOVRnYWZYTWYzOUVxZkxTc0FQdTJudzFwMExrS1lGR3ljUjB6RlpyTWdqN0o1Nmp2ZnRPX2YxY0xvUEN6YmZWTk0xQTZEQTcwdlg5aXZOR2hxYzZob29VWWdvWmNkZnFHa2Zya1ZsZTdvaXVET09FYUFzbkxCeEhESzdjbQ?oc=5",
-     "outlet": "24/7 Wall St.",
-     "date": "2026-12-30T10:17:00+00:00"
+     "title": "OpenAI Faces a $90 Billion Compute Bill in 2027: Can Its IPO Cover the Cost?",
+     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQNy1TVHdDYUtMcVc1OERIZjliVzNQRXBuRmxScV91RWlscUZvNE95LUNqempCUHVZOXY2VjlTVHJIU05sY01nSlc5YmRUU29LMXlTblpYemVYZWlKZUNsZGVaTTJQZTRFbUpEUDRNd3drQWNBRDV6S29SSEg4dGdwR3BkVjl0ZW12X0tDb1l0S2VPVG5DNUMzc0gtOVZRZG55blNZZQ?oc=5",
+     "outlet": "Coinpaper",
+     "date": "2027-01-01T11:52:28+00:00"
     }
    ],
    "angle": {
     "n": 9,
-    "case_title": "The $30,000 Inheritance Mistake You\u2019re Probably Making",
-    "hook": "Giving your kids money early could actually cost them their student loan benefits.",
-    "why_viewers_care": "A simple mistake in how you pass down money can wipe out thousands in family wealth.",
-    "format": "both",
-    "evergreen": true,
+    "case_title": "OpenAI's $90B Compute Bill & Late 2027 IPO",
+    "hook": "ChatGPT's creator faces a staggering ninety-billion-dollar compute bill before a potential IPO.",
+    "why_viewers_care": "The massive capital requirements of artificial intelligence companies shape tech sector valuations in your portfolio.",
+    "format": "short",
+    "evergreen": false,
     "verify": [
-     "Social Security COLA percentage for 2027",
-     "Student loan forgiveness eligibility rules regarding assets",
-     "Recommended emergency fund size for retirees in 2027"
+     "Is an OpenAI IPO targeted for late 2027?",
+     "Does a top analyst estimate a $900 billion valuation?",
+     "Does OpenAI face a $90 billion compute bill in 2027?"
     ],
-    "risk": "Avoid giving specific tax or financial advice; frame as 'educational case study'."
+    "risk": ""
    }
   },
   {
    "rank": 10,
-   "score": 27.7,
-   "type": "company_story",
+   "score": 29.7,
+   "type": "billionaire",
    "outlets": [
-    "BigGo Finance",
-    "marketscreener.com"
+    "Outlook Money",
+    "kalkine.co.uk"
    ],
    "trend": false,
    "headlines": [
     {
-     "title": "China's Changcun Holdings STAR Market IPO Review Suspended Over Expired Financial Data; Plans to Raise CNY 33 Billion",
-     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1PZmNONHJ2OUlxTHpyWEJlOEpXQnZpM1ozS2F0WnAxQWwybU1VX1I3SUJiV2xueGJBZ3NsUmhvR2drVjdNcmpnM055VVlWaEFyS0UteHFTaTlQQkc0NUYtc2I0UXhEZmp0U29oWm5XVEZwcnZTQ2c?oc=5",
-     "outlet": "BigGo Finance",
-     "date": "2026-12-31T14:25:00+00:00"
+     "title": "SBI Pension Funds Appoints Pankaj Kandwal As MD And CEO",
+     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOOWcwMXVLdlhCYlcxY2NBTXZOSTVGbVdHSFUwbzNDcFdTR0lJNXdKd3l3cGtZRDdKR3hpcy1RcnphMTlaWEk4MXlod09SSm9zUWVkczdiTHVfa2NBcmtWeF9SUjN4NnF4cUhHYUVCdHVtTnMzTlZsbWZZRWZzX0ZjVmtxS0xfcWc5UktsYUNpZE52MDTSAaABQVVfeXFMTktUaEtGdWRkWEVOek55a2pyWUdfY3hHTzdoNGU5dF9NN29PQkhTclF6RjVMT1VFSEFaeklDUlZnWmwyS1ZVWlpibjFBeWk4cjZva1BubF80cFRkbk8yd3FCR2MwOFdDXzloazVCMW1kSG1ETl80VXhzLUdGcHdXZmhWbGpNNGVMVEhVNGEzNGRFOGdOcmVsRXJfb3pFVHhRMA?oc=5",
+     "outlet": "Outlook Money",
+     "date": "2027-01-01T06:45:07+00:00"
     },
     {
-     "title": "Laser X Targets 2.05 Billion Yuan Raise in Shanghai IPO",
-     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQX09kX1BWSDkzZzFRaUlfek91VjhLTmtLYjBBTHJQSm11My14M2NjamJzODFzQ1hZNVdIckM5SllPUjVSOVJVTG1fZEVLWTVxcEhRbnQ3TVF2X282S2ZfeC1hUEZ5djFLUzRwWW0ySnE0cFpvMVljN1BGVnR4d2g2RkRGX1lQajByS3djOWFlX0ZKd2pSRTFvd2xTM1FzdEF4TFpEN2dqRmF4c2h1?oc=5",
-     "outlet": "marketscreener.com",
-     "date": "2026-12-31T05:34:13+00:00"
+     "title": "Unused Pension Funds and Inheritance Tax: Major Estate Planning Change From 2027",
+     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOYVFYbTdLYWZ2SGlmUGVnamFhQU5tUDhRU3dBRXVfSm1TN3htR0FKYWhYRnc2eTh5bkxlWjZueTJ6bXJNUkpQekZtS3JKT2YzRzdNYkt5OWdyYkZoRlpWdzNTUG5iZGZweU8wdm9GSXJieGpQbGNiVWpGbE5iWHBabTZmMlFWYnpIczdXbndMU0hsdHVMTGVCWTFkREwzZ1owcU82OXMycHVGc2dQYzRRVzRhcWkxenNwUVFqMHZhUVlOZw?oc=5",
+     "outlet": "kalkine.co.uk",
+     "date": "2026-12-31T08:05:00+00:00"
     }
    ],
    "angle": {
     "n": 10,
-    "case_title": "The $4 Billion Tech IPO That Just Vanished",
-    "hook": "A massive tech IPO was just halted because the numbers didn't add up.",
-    "why_viewers_care": "It highlights the risks of investing in markets with less transparent financial reporting.",
-    "format": "skip",
+    "case_title": "Major 2027 Estate Planning & Pension Changes",
+    "hook": "New leadership at SBI Pension Funds coincides with major upcoming estate tax rule changes.",
+    "why_viewers_care": "Upcoming changes to pension funds and inheritance taxes directly impact how you pass wealth to your children.",
+    "format": "short",
     "evergreen": false,
     "verify": [
-     "Reason for Changcun Holdings suspension",
-     "Laser X's target valuation in USD",
-     "STAR market financial disclosure rules"
+     "Did SBI Pension Funds appoint Pankaj Kandwal as MD and CEO?",
+     "What are the specific estate planning changes regarding unused pension funds starting in 2027?",
+     "Are there new inheritance tax rules taking effect?"
     ],
     "risk": ""
    }
   },
   {
    "rank": 11,
-   "score": 27.4,
-   "type": "billionaire",
+   "score": 28.8,
+   "type": "family_money",
    "outlets": [
-    "Alexandria Living Magazine",
-    "Briefs Finance",
-    "Mansion Global",
-    "MishTalk"
+    "24/7 Wall St.",
+    "FinanceBuzz",
+    "Money Crashers"
    ],
    "trend": false,
    "headlines": [
     {
-     "title": "2026\u2019s Biggest U.S. Home Sales: From Zuckerberg\u2019s $170M \u2018Billionaires Bunker\u2019 Estate to a Record Manhattan Townhouse",
-     "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxORW10aklDd1FHRDZrV3BrN1M4a0RYbVJoX2VtUnNVbmlVcjhDc250Q1E3REJiTEZrLThSTzhMMll6N2h4Mk5PLW5hTElzYjgydXdKWjVWLXJ5M0x5OHRhekdYdTY0aHhFZEc1TTl2cklCemVpYmVQS25ENl9Wem1FeWlFcmdDdW9Vby1xSl9sTkJfZjdyMHJtWXNEc3dxNTNVNXE3VG4xaENpbFRFajlYbnJPa0FJbEktLV9pUFhvTlR3OGM2SmkycFlTSGRwUTJRRXVYbnJ1V2NycV9zNE9Od0daa3I1LXhpaktXWWJn0gHzAUFVX3lxTE5xM2lMU0ZvTWIxTmdjSjdodk4yM0lSWm1uMzczLXVtMEt6REhyWU1TVC15N21PMTc3dENXVG5OQ2otZXFvcEdvUVBhRzBNUHpLUkU3UENISmVSTXpzQk9oV2k0QTVLQ3FnZXNGa3BHV0ZCM3UwSlNNalZZMUZNWTZabjdxems5SWZEclpCSU93U1FYb2toNlhSSmx4bkFkS1NueFJRTFlGQkd0RC15djBiZGh5MWpsRDVLVHNvZ09uSGZ2ek9MNGtqZGZ2VVBBTTFycWFRZFFpemxQRElQLWtGWXo3TWxVZHc3anpROTVuM2VWWQ?oc=5",
-     "outlet": "Mansion Global",
-     "date": "2026-12-31T11:45:00+00:00"
+     "title": "A $1 Million IRA in Realty Income, a Fidelity Dividend Fund and Goldman's GPIQ, Plus Social Security, Pays About $7,570 a Month. After Federal Tax and Medicare, $6,660 Is Left",
+     "link": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxPVUtqaVVMWF9aRkxHTWRZSTdydGZIbjVEMnVCYk5PWDFub3hxQU1ac2xlTXJRbGhZV0hlWFVRWUVjYnBiN1RCMGRrTmZYX2lUNkVNWEtrTG5XX0MzS3J1RXNoN1I1emNRNkxNaFA4eVdJYjU0T2VHZlBDcjZEM0p1a19LWlpnNkR3ZDFMM2xUNFR1VUJVTmJNbk9hT0hPMlY5NEItT0ZqWEFzT3p0RDZyWmtyZ3U4bjdlWTBBQ0dYcUhzSzFLa05UYkVVRVlGVEdxbVkySmppYkk4cGFtek5hNnR0TE1rbTNqMTB6VV9yVG5ScG1aLXk3Qm14UDNQbHZ1RVFPVkxZWEs3WmxxRVZIRnpaMnk2ek8yQ0VBSS1KNUE5bGpJM0lqbUxSekliTnp6Q1JNc3pSRWxJVzQ?oc=5",
+     "outlet": "24/7 Wall St.",
+     "date": "2027-01-01T18:11:00+00:00"
     },
     {
-     "title": "Ultra-Luxury Home Sales Surge in 2026",
-     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxONmwyR1lmdHBSWC10N01kN1RFWDBGeEZCTjkxVHVBUDM5S0xXalVMczhrMzROV1pwVkttaWRTQWFWZlhrY0o3Sl9rMVVOWE5vRkJvQ0p5SFZtQ3YtWXhkWV93ZGFjbENQWGJyUXI0eWNPVlhCNmVPQ3I5NUphX01DbnRWajgtVTlWRGkxYTJuaHVCQQ?oc=5",
-     "outlet": "Briefs Finance",
-     "date": "2026-12-30T23:00:00+00:00"
+     "title": "$500,000 at 55 Could Grow to Nearly $1 Million by Retirement - Here's the Math",
+     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE53RXpkeFVZbDZpbkJVTkVuem91VG5xc2R0WVNLc2RTZWE1TDhFbVNNQlFTN1NXb2l1MEpBdmdKWjg1MDkySkdjZTFDck5jSE9VUW4wSXI4WHB4VlZabHl2RnY0VWpaZw?oc=5",
+     "outlet": "FinanceBuzz",
+     "date": "2027-01-01T15:00:00+00:00"
     },
     {
-     "title": "Alexandria Real Estate Forecast 2027: Townhouse Prices to Rise, Condo Sales to Slow",
-     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQb042Z1M2eDQ4OXF4TGFTSFdXb2hsTkMzSUNpTmxCU0FuRU5LdjRjejdxc2RGRW8zTE5WMmF3TUdWZ0UybXdYMFBnaXZfVkNZa1JEZ3ZSaEhFS0RoYjFDbjhsUndtZC1mcU5FME5SVU5wMmtmb1A3NDA0M0ppd210R193amNvcnBNMm16Z1d2TGc5OXpLeUxQcV9mNE5Gc2w4YUNuWmNR?oc=5",
-     "outlet": "Alexandria Living Magazine",
-     "date": "2026-12-30T20:29:41+00:00"
+     "title": "Where Does the Tax on Your Social Security Check Go? $57.8 Billion Went Back to Social Security Last Year, and $41.1 Billion Went to Medicare",
+     "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxOd29NVGFkLWdubzF4dWVGRzNzOFJvRzlKMTV4amtmR19PR3pQaU51UFZXYzFLSFI5eTRQdnBabU5URDFCRktXbEM4eGhmc1JraUI5bk15OG0tUW53M040d09LcFRhdVBvcnY4R2ctSGphOThhNWdhTXZGMFRVeUMtSExnS0hYcjFzZ0JMUWZOR2lLMVVxWWx6cVpuRnhEVzBiZVpyUXhkNl82azZGZnQ5NGE0RGtsYXRRZ0gybGNRZUtnUEtVSlpXa252OG8yc1pOcm45Yzl1Tk5DTlZtRGZMMlB2VGRrZHVOZFJSdlFLcEUzM01kMFVXajE2NTloRWVLd3N5M1BQMDJBWVB3LTNleE1yVWF2V2c?oc=5",
+     "outlet": "24/7 Wall St.",
+     "date": "2027-01-01T09:52:00+00:00"
     },
     {
-     "title": "Case-Shiller National Home Price Index Hits New Record High",
-     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOaVJMTFlHelh3V0kyak1lOGNKcUpiS3RTcFViMDBhNHU3WkhkRllGcENMWS1tYlh0YXhscmdGRHN4bnlKS1dVR0FnTm1GMXJCczc5YzVMQjNpNmFnWkhGeTVwZ2dveXVBTHBaZXl2OEtYR3NkVEJkRXhTVVFJTUFObzJZR0RrMnAxc2lQM0d6RzNpTDJpWExBYw?oc=5",
-     "outlet": "MishTalk",
-     "date": "2026-12-30T19:27:07+00:00"
+     "title": "Debt Ceiling Standoffs Could Delay Social Security & Federal Pay - Save a Month\u2019s Expenses",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5OcVI1d0FPSjExdmdZVmNXNzVPQkhMRmdaRG1KckdyQ01iOV9lNmFHTm5zb1hGMW5teG1Mczh0YzhNQTJ5TEZENzJrZDZ4Y3U2ZGJJVTBmaXRlS3NtRFYzWC1SSTdGN3JXLWc?oc=5",
+     "outlet": "Money Crashers",
+     "date": "2026-12-31T22:20:00+00:00"
+    },
+    {
+     "title": "A Married Couple Can Collect About $9,700 a Month in Dividends Without Owing Federal Tax in 2027. After One Spouse Dies, the Limit Falls to About $4,460",
+     "link": "https://news.google.com/rss/articles/CBMiowJBVV95cUxNQ2dRTzZyTkdjMnhMUXVqX3FtOVh2dW8yaW15WE13RXRoTXlnZXpXN2xoSDBjZlZLaE03U2Exdnc3RkV2N0ZlTmw5MzZ1NUZDUTh2bG51SFR6Ty1nWG9BZWc3R3BiRE1naG9GSDM1bHZkZkJxNnNWMUl4OVVzNFZCeW5EUW12SG1zZEJEUFphdDVVWTNqa2RqWW5WVWdmakgtV1FNdXlyRldLR2s1Ul9LRmhaaWpMV2NwN0FDZ1BCTERqYWg2MV9ZTUszeEJVZVFWR3pkbXZ1VDRWaWlrUDA0NVpNNWREbFR6N1Fja3pfZW5FazR0X3JKQjRTTWJ4RTFQRTRvaEhoa1NndXlDend2Um1ydmFvZEpfbFJ5eVNMR0U0Y2s?oc=5",
+     "outlet": "24/7 Wall St.",
+     "date": "2026-12-31T19:29:00+00:00"
+    },
+    {
+     "title": "For About 30 Years, He Picked Cans and Bottles Out of the Trash in Sweden and Read the Business Papers at the Library for Free. When He Died at 60, He Left $1.4 Million, Including 124 Gold Bars",
+     "link": "https://news.google.com/rss/articles/CBMi2wJBVV95cUxPcWl2emNmNlYtZHhhZVphbURodmxhS0tkblBJQ1FWNjJBRlo0cVdabFVCeUJCWFJUQmkwcUtWdXZxc012MmZmTFNibXZKeUhXZDRfSDVKekJOSzd6ZkYwZEJkQmxxNC1WMmo3aXYwOS1IVmw1VGlOWThuYVZDbGIxRXo4OWZPOGM5T1BMOS1mdS1HSlpLc282QURiSEY4dmkxUjZoNElkYmlJTGtlR25pSjc4X05fTERjTXNMTElzTGxTbFdYb0N2Y0x5YjZ5ZExJYmJBcThCOGJHb1VyR2hlWnlmYWRZU2o1LWJhYVE1M2s0NnpJTS1nVlc3dEhOeU56dWRIel9yTEpyaExwaTdFN2JvaHhLLVBfeWhCM01aci1fMUdEQUNnWXJlXzNJSDZoRDhKajFOMUhkZEtNRlF0TlVVaWtCZEFLYloyTjBPdERYVlNMZDNTYlQxQQ?oc=5",
+     "outlet": "24/7 Wall St.",
+     "date": "2026-12-31T17:49:00+00:00"
     }
    ],
    "angle": {
     "n": 11,
-    "case_title": "Inside the Billionaire Bunker: Where the 1% are Hiding",
-    "hook": "Mark Zuckerberg just spent $170 million on a compound\u2014and he\u2019s not the only one.",
-    "why_viewers_care": "Extreme luxury sales often signal where the ultra-wealthy think the economy is headed next.",
-    "format": "both",
+    "case_title": "The Trash Picker Who Left 124 Gold Bars",
+    "hook": "For 30 years he picked cans from the trash, read business papers, and quietly bought 124 gold bars.",
+    "why_viewers_care": "It's an extreme masterclass in frugal living, consistent saving, and hard asset accumulation.",
+    "format": "long 12-18 min",
     "evergreen": true,
     "verify": [
-     "Sale price of the Zuckerberg 'Billionaire Bunker'",
-     "Case-Shiller National Home Price Index record level",
-     "Manhattan townhouse record sale price in 2026"
+     "Did a man in Sweden pick cans and bottles for 30 years and leave $1.4 million including 124 gold bars?",
+     "Can a married couple collect about $9,700 a month in dividends without federal tax in 2027?",
+     "Does a $500,000 portfolio at age 55 project to nearly $1 million by retirement under standard math?"
     ],
     "risk": ""
    }
   },
   {
    "rank": 12,
-   "score": 26.9,
-   "type": "prices",
+   "score": 28.7,
+   "type": "company_story",
    "outlets": [
-    "Around Prague",
-    "BigGo Finance",
-    "Forbes Middle East",
-    "NAI500",
-    "NewsCord",
-    "WSJ"
+    "24/7 Wall St.",
+    "FinanceBuzz",
+    "NewsBreak: Local News & Alerts"
    ],
    "trend": false,
    "headlines": [
     {
-     "title": "Trump Imposes 15% Tariff on Refined Copper Imports, Sets 30% Rate for 2028: 31 outlets compared",
-     "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPak1zQmVKYmU0T2J2SE9hREh4V2JibldvZEhiYjVIaEd0Mk0tTjNuOVF1S1lRc1pQSGktRUcxQ1RfWmRoQnNMamRBY2dHZ2FPVnd6YzJVejhJTExhQmNxakd6RU0xZVdpRlNJcDQxVV9MT0Q1b0RDTDF5Szd6SzZEdjFsY1doQTFXeVBWR2tyaWFaOG5WZkU4Mks2aFhySU5TMlhwSk9saXBubzd4N0ZtZHdwNF9iXzFELWtLalZiTXpCSjNvemZGTGxlNXlKeExud2p3?oc=5",
-     "outlet": "NewsCord",
-     "date": "2026-12-31T12:32:05+00:00"
+     "title": "A Florida Sourdough Success Story Hit Bankruptcy, but Closing Isn\u2019t the Plan",
+     "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQcEFxM2dlbWtUUnVYMkN4T1JFTzcxZTRwUDN3ZzNLb3ViTE53SlptdzFvZ3lGcmxtNVVXMlozTTFvZDNCV1pSSWJMV3pfTDJfbnhQUGRJSHB5M0lZdFA4LWt3SXRJSXNVSnljSUljbmVVbUh2T2R1Rk5YakhfeDVJcGV3YVJ2a3duMi0tMVBZUmt1RXZwWkJsR3NmTTljN09Ualc3TGsyeW9JeWt2c0hNR0w2TFZZanZTTUZ3ZzVLbEpNVVRTY2lVR0IxY2JLVkV4V3RnUjBhSQ?oc=5",
+     "outlet": "NewsBreak: Local News & Alerts",
+     "date": "2027-01-01T12:57:28+00:00"
     },
     {
-     "title": "US Imposes 15% Tariff on Refined Copper, Sending Prices and Mining Stocks Soaring",
-     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQNkdTeUhxTkx4b1U2Nlo2RUxoSHVlUTdJMmgzdF9NRmxaVGdEdWh6cF9namhXbUFhT2FoVS1PdUdlUW5ienU2RkVtSzZIM1dGLXRmYlMtclFjUnVXZ0t3dEUyNEdvdXhvSDVleEpzdUVBeDZNUXpsUGE3NUc0OER5czNfMTQtenB6aHBPZFJzcnBRUlBaUlJ5Q3JySWRoQnZ0NXVIdUFydnN2d09pdUVyZlZR?oc=5",
-     "outlet": "NAI500",
-     "date": "2026-12-31T11:46:04+00:00"
+     "title": "Wendy's Is Closing 41 More Locations Due to Franchise Bankruptcy (Is Yours One?)",
+     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxORjByNWpEY1VMUDM0QW1UNU40aFpRX1lGalVNWWpUUUk1a1A0UkNKN0lyU1dsVUlvdkFKaUxEaFh2QWlSLVBqWHVjN2E5cmUtZGhWSFB5bDZWMTVCOFlZUjBwU2FEcHlFbGZhY21CZlljMUZBOHhuSUczWjM4TVdGamZWQzdnUQ?oc=5",
+     "outlet": "FinanceBuzz",
+     "date": "2027-01-01T09:41:44+00:00"
     },
     {
-     "title": "Copper Jumps After U.S. Imposes New Tariff",
-     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNRHlzWElvc0l5TGJVazRlM2tYdHpQWEtGdUppNUFTWWVFMU1ibzlJd3REMVRsczhsYXgxaFlpX2psdExZc2pWR1gySmw1NzZzRXJEai1pR1BURy13VUJiUVAtMUxJN3JuVEpxUHI5eVdkdGI2NHJnT0Joa0FYMUNUOG1VYWZiOHV6RWJYSFNucWFZQnNxNjctUkhid2tjcWs?oc=5",
-     "outlet": "WSJ",
-     "date": "2026-12-31T11:15:00+00:00"
-    },
-    {
-     "title": "Why Copper Prices Are Surging: Trump Sets 15% Tariff on Refined Imports",
-     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNaS10eWNFNWFkNmloQUNjYU5hNkJSWnV4MGMzdkw4VGtyR0JZc3JSUUloOVFwSXdyMmhDRHl6cGY2OUFQaWZGbTBxTFNQUUdZekJHbDBDa2phdlFsNzBXeFQ2a255dU9DU2xPdGQ4M3loTUsyQW00bmRFMzFYSnloNlBXbEFwd0JEVGw3WjBJdE93Njg5Vi1JQ1pwZlFFaUU0UEtYTUVVOA?oc=5",
-     "outlet": "Around Prague",
-     "date": "2026-12-31T10:46:18+00:00"
-    },
-    {
-     "title": "Copper Jumps Nearly 18% As Trump Imposes Import Tariff",
-     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPZGxaQ1JibnNtdDNFVllnYW4xVFlkOXF0SFZOVVU0eDB5NV9SNHJfcWNSWlFnUU5mR1VKeGhCSDBqRW1SVU5YeHhRSmhqcUQwZW85bExURE9KUVdkVW1NN0ZPQUhSaGtDcnVGRV9TaEROUFdYMjZtaDRETDdZSXNmY3oxdXp4Vlp5dXFWRWJROHowTmx1V1ZUTFB5OENTOURla2c?oc=5",
-     "outlet": "Forbes Middle East",
-     "date": "2026-12-31T06:05:04+00:00"
-    },
-    {
-     "title": "Trump Slaps 15% Tariff on Refined Copper, Sparking Global Price Rally and Supply Squeeze",
-     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5YVkRHRVdzMC1xVU9NVlhlZXV6cG91bm54dFYzUjJUWmpnZzVCOWhsVUZob2phSFJjZFBockoxdDAwOGpTbl9DYkxvaGpRSHZ1M3p4WnAtQUdQRklFUlY1N3Z1OTNMNDh4VWJCRlZPalNHOVdMbEE?oc=5",
-     "outlet": "BigGo Finance",
-     "date": "2026-12-31T06:05:00+00:00"
-    },
-    {
-     "title": "U.S. to Impose 15% Tariff on Refined Copper Starting January 1; New York Copper Prices Surge 18% Intraday",
-     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBheWU3RGNUM2pCNE5ZZTVGTFdVOXBsYjRkdDFOWUVxaVdjREpvRzBYN3diRXRIeEl3b1FIZU1aYTBPdWtwX2NhRXVoRTBMbjkwWm41MjNoc3ozbnNuRWNKQV9qLTluWjRNTUdUaTJON0hDWVkxZ3c?oc=5",
-     "outlet": "BigGo Finance",
-     "date": "2026-12-31T05:25:00+00:00"
+     "title": "Her Florida Insurance Bill Hit $7,000 a Year, and Hurricane Milton Cost Her Another $6,500. At 72, She's in Asheville, North Carolina",
+     "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOTDA3ZWVkb0lFVWZJRDJLVm5DQmxaa0JoVHJUTGQ5cTNpM01aZUIyZXdJaGlGSjU1MkRHelBJZ2hBZHVYbW5DUC1QMk9ac2tyNWpfSUZnRG9jT2xFY0IwNnJpZmdLSWctUmFkaG1jdkpvRlJWUFFhV1dpWXhNb2NIMkl3TGRwWTd0SEVFdnd2T05tV0ozTk05eUhIUDZQNlEySVd3S01XMXBWR3ZSQ1BhdUxiNGp3ODNKRXlvcnFUSkEyVml2ei1yeHhaamdwQm9tMFFrTlpqSl9nbjVLTGl0dFR6YWRDYV95bWpMOWdSajZDMHFiV3h3Y1k4Q2pNbThuYnBwcXJ3?oc=5",
+     "outlet": "24/7 Wall St.",
+     "date": "2026-12-31T20:14:00+00:00"
     }
    ],
    "angle": {
     "n": 12,
-    "case_title": "The Copper Tax: Why Your Next Reno Just Got Expensive",
-    "hook": "A new 15% tariff on copper just sent prices soaring, and it\u2019s hitting your wallet next.",
-    "why_viewers_care": "Copper is in everything from your car to your plumbing; higher prices mean higher inflation for you.",
-    "format": "both",
+    "case_title": "Wendy's Closures and Florida Insurance Crisis",
+    "hook": "A Florida sourdough bakery hits bankruptcy while homeowners face soaring insurance bills.",
+    "why_viewers_care": "Soaring property insurance and corporate franchise bankruptcies show the crushing weight of rising operational costs.",
+    "format": "short",
     "evergreen": false,
     "verify": [
-     "Official tariff percentage for 2027 and 2028",
-     "Intraday percentage jump in New York copper prices",
-     "Effective date of the refined copper import tariff"
+     "Is Wendy's closing 41 more locations due to franchise bankruptcy?",
+     "Did a Florida resident face a $7,000 annual insurance bill plus storm costs?",
+     "Did the Florida sourdough success story file for bankruptcy?"
     ],
-    "risk": "Political sensitivity regarding tariff policies; maintain neutral 'follow the money' tone."
+    "risk": ""
    }
   }
  ]
