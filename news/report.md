@@ -1,131 +1,142 @@
-# 🕵️ News Hunter — 2027-01-01 19:02 UTC
+# 🕵️ News Hunter — 2027-01-02 17:33 UTC
 
-1010 headlines from 494 outlets, grouped into 789 stories. Score = how many outlets carry it + freshness + fit for a Lex case. **Check every fact in the original source before scripting.**
+967 headlines from 486 outlets, grouped into 788 stories. Score = how many outlets carry it + freshness + fit for a Lex case. **Check every fact in the original source before scripting.**
 
-## 1. Why Elite Earners Finished Social Security by Monday
-**Score 43.5** · type: markets · 7 outlets · newest 4.6h ago
-- **Hook:** Ever wonder how top earners max out their annual Social Security tax in just days?
-- **Why viewers care:** It highlights how tax caps work for high earners while middle-class families pay contributions all year round.
+## 1. Why 7.25% Mortgages Are Freezing the Market
+**Score 43.8** · type: markets · 8 outlets · newest 4.0h ago
+- **Hook:** Mortgage rates just hit 7.25%, and buyers are officially walking away.
+- **Why viewers care:** Higher rates make monthly home payments hundreds of dollars more expensive, locking middle-class families out of buying or selling.
+- **Format:** short · evergreen: False
+- **Verify first:** Current average 30-year fixed mortgage rate according to Freddie Mac; Recent 10-year US Treasury yield movements; Gold price percentage drop and latest Fed rate probabilities
+  - [Today’s Mortgage Rates, January 2: Purchase Rates Climb While the Adjustable Rate Falls](https://news.google.com/rss/articles/CBMiigFBVV95cUxNRmhqUUNNdWgtcVVVTG9GNzF3WUFVVDlMYUhRS0FWeTdyX1hXS3FtSE9OeldBQm9xajdDQ3JQNld4em11RTEycjJRTk92c0xkRWVvLXdTUWYzRERiVXRMUDNRblpvd2tMYWlRdVdVMWFzS3BxWlRLUllrWkMteVVrSkVkUXRNRTB0VkE?oc=5) — Norada Real Estate Investments
+  - [Mortgage Rates Today, January 2, 2027: Fixed Refinance Rates Rise and Sit Well Above Last Week](https://news.google.com/rss/articles/CBMijAFBVV95cUxPSzQxQ2h6LW1SbXctSUFEalliTmVMak9mVmNTLW5iNUNCYkczeEY5V2VXdjY2VWhVeF94dHlDcUZFekloa1l3bkx6NzY5MFhFV19ORWtkaEpzbERuRkRYWFdBSklLVFpWNWtjSENoQWpNeVdobF8xN1FkQXZpRDRlekZRMG5wTW9vYnB6Tg?oc=5) — Norada Real Estate Investments
+  - [Compare Today's Mortgage Interest Rates](https://news.google.com/rss/articles/CBMiYEFVX3lxTE5mYUhVU09pZkpOYUR0TEl5M0xtRHZMS082M0Z3LVZrWWJ1NWdTZUlYc25kY1l6N3JtSmliYm52OEdDSy1yUWh0MUtIcWo4Vk1aZWphWmZyTHNMc2pKTnN3TA?oc=5) — NerdWallet
+  - [Gold Falls 1.4% As US Treasury Yields And Fed Rate Bets Rise](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQOVJPdXctTEhwcDM0eWdTQWJ3cE00bGx4RjJ5NDZmWThoOVNqVFRJQXNHSjdkMVJpR05ZUEdQOFc2T1Y1enhod1JuazJiaEtnTENVLUFUTWVUMW80bFZRTER5Z2RuTngtZG54MXZ3Smd2cTJCbTQ4c09RWDBHVVZsVTl0UGlhMHVBQU56aUJWc3RLbTd4VW9PV1gxNUxxQmozN3htQjFXUUd0dw?oc=5) — BW Businessworld
+
+## 2. The $180 Billion Collapse: Evergrande Bankrupt
+**Score 41.7** · type: billionaire · 4 outlets · newest 1.5h ago
+- **Hook:** A real estate giant with billions in debt was just declared fully bankrupt.
+- **Why viewers care:** Major global property insolvencies can hit international markets, pension investments, and overall economic stability.
+- **Format:** both · evergreen: False
+- **Verify first:** Exact court declaration date and jurisdiction for Evergrande Real Estate bankruptcy; Total validated liabilities converted from 240 trillion KRW to USD/RMB; Evergrande's current verified liquid cash reserves
+  - [He Goes Looking for a "Social Security Double Payment" at 67 as Searches Jump 1,000%. It's Only a Check That Came Early, So He Finds a Real 24% Raise Instead](https://news.google.com/rss/articles/CBMivAJBVV95cUxPWUFJY0lNZVgzcG9pWTg5SkZuSTlNaENva1V3Q3JBVExJLVZYZHpOVzZsWDN4UzZaNFI5RmVGdXhIbV9HOFA2a0RYclNLUWlhY2JyS1NjQ0JfNGlsSWpyZVV3R3l1REpCcjlfb1VDREpxcHVyb2doY0FMcThxRUtXNnNHeUtwanJqanI4bmVqR2dyUDZVYlNXRnZDYjAzWDRZa3FhSVFyNmtmdFVseG1DSl9fRVp6Yi14a3dYV0tKSnNuc1JjeW9RaXZ0emR5Zy1Ea3lDVDg3MFVRUXpCc0dyNXF4RUVIWThrN08wNTdqTXFZeExvY3J5aGtURzB4WkRXa0lhczUwZGpfSW5QdnNoR2J1Y0J3cjV5M3ZzdEY5WGJ0TlM3ZU1lYW5ZSlVfd1FCOGxEc3U4eGw1aXEt?oc=5) — 24/7 Wall St.
+  - [When Is Your January Social Security Check? Find Your Date, and What the Raise Really Adds](https://news.google.com/rss/articles/CBMie0FVX3lxTE1EOWNISjZ2T0NJUUhlMlBiZXN4V2RSbDA5XzluajNpalFvNFdOM2xnS2lIUFFqRTg5cWk3M0YxaXM0M05mQjNxdGxManVnU1NpeExUczM1Q1V0SnQzcUE5RUhjdGZEUVNuazMtalQxNjFwUkhuZWhLTVZndw?oc=5) — FinanceFeeds
+  - [China's Evergrande Real Estate Goes Bankrupt at Last... What About Its 240 Trillion Won in Liabilities?](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9WWXFINmVQTU1STGZNaXNMai0wWnNDU3gxRUg2TEFRb3c3V3VfUWNMNXFZb05VdFZBc2V3VWxWZG9nWEJWeVB6SFNpdWRVT1FUemJBS0pGekRNVzU0ODl2QUdsZGE?oc=5) — 아시아경제
+  - [China's Evergrande Real Estate Group Finally Goes Bankrupt; Owes 240 Trillion Won, Has Just 76.1 Billion Won in Cash and Cash Equivalents](https://news.google.com/rss/articles/CBMiT0FVX3lxTFBkS3cycHBTSUdvVGVVWEdoaDNsT0JBYlRlVGUtZFgzdW9CRUNYNTJPZ0tWOVVVSEJvQ0JrM041elNoNTBYbG1kajdVM2tDQ2s?oc=5) — 매일경제
+
+## 3. Evergrande Crash: Life Sentences and Billions Lost
+**Score 38.1** · type: company_story · 5 outlets · newest 10.3h ago
+- **Hook:** Court rulings, life sentences, and a $180 billion debt mountain just collapsed.
+- **Why viewers care:** Catastrophic corporate defaults ripple through global supply chains and retirement portfolios exposed to emerging markets.
 - **Format:** long 12-18 min · evergreen: False
-- **Verify first:** Did top earners finish paying the 2027 Social Security tax by Monday?; What was the exact Dow drop after the Fed rate hikes?; Did someone sell $600,000 of tech stocks tax-free at age 62?
+- **Verify first:** Confirmation of reported sentencing of Hui Ka Yan in Hong Kong or mainland media; Total creditor claim figures across Evergrande Real Estate subsidiaries; Country Garden payment halt status and debt amounts
+- ⚠️ **Care:** Ensure legal accusations and reported prison sentences match verified official court records.
+  - [Evergrande Real Estate Bankruptcy: 240 Trillion Won Tied Up, Country Garden Halts Payments](https://news.google.com/rss/articles/CBMiWEFVX3lxTE1lTWhaa25NS21VMFQzMWRSTTFJZkZrUmY2a0ZuNXRrb3ZfQnpkeUYtSzFCaUdQUVhVNDZMMVJiYzFpZEUxcVhNdUFOS2hUeVdZOE9CNDA5Zmw?oc=5) — 파이낸셜뉴스
+  - [Chinese Court Declares Evergrande Real Estate Unit Bankrupt](https://news.google.com/rss/articles/CBMiWEFVX3lxTFBIZllsVGNMT2xfMU1DZ1prYXJqMmRqTVFDUTlLWUZMVExod3hKLWZWSDM0dTFJemJVNEVicndYdTBvdWNLRGgydk12Wm9ZMFplcmdzTjlkNG8?oc=5) — TOKENPOST
+  - [Hui Ka Yan sentenced to life imprisonment, Evergrande Real Estate bankrupt, total creditor claims reach approximately 29.24 trillion yen — Hong Kong media](https://news.google.com/rss/articles/CBMibEFVX3lxTFBpeV9rVWQ3ZDVadEdKSHVNT01yc2cyc0hMZUxTMzBfb1ZqYUFBTEViTEFRQ0ZSc0k2SDMtay15Q1BGTVN6TENtTkFrajQ1QjN2WEZzVzVINDNodXBkUHplbExqRVZ4dkdiQ0JuQg?oc=5) — Record China
+  - [Chinese Court Declares Bankruptcy for Evergrande Real Estate with Liabilities Reaching 240 Trillion Won](https://news.google.com/rss/articles/CBMibkFVX3lxTE9HcXd1a0ZsZjNHWlVVZF9NVVpiUUhZNlZVMkZyd0lNcG5nbXVyVzZ0eWt5WnV5cjNDWU84NGluako5Y3luVE9oeEdNa0Q5Z0x5WWV5N3g5OTJ1eTdkNlBiNV96ZENVUktORmxZODVR?oc=5) — news.sbs.co.kr
+
+## 4. The 401(k) Land Trap That Cost a Retiree $173,000
+**Score 38.0** · type: family_money · 4 outlets · newest 22.6h ago
+- **Hook:** He pulled $600,000 from his retirement account for land, then the IRS called.
+- **Why viewers care:** A single mistaken withdrawal from a tax-advantaged retirement account can trigger a massive six-figure tax bill.
+- **Format:** both · evergreen: True
+- **Verify first:** IRS rules regarding early or lump-sum 401(k) withdrawals for real estate; Net unrealized appreciation (NUA) rules on company tech stock inside 401(k)s; Originating case details of the retiree farmland tax penalty
+- ⚠️ **Care:** Avoid giving personalized tax or financial advice; frame strictly as an educational case review.
+  - [Retiree Faces $173,000 Tax Bill on $600,000 Farmland Purchase](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5yWWVQVDZlWFhaZnlYS2o1SXlfZ3BTZnlReXYtVXRKYVJWd29FbG8zUlZVRTEyVWlBc2dObUhSNWVXQk12ZTd4RGM0VlBVN3JkUnIyeW9HWmp2ZkhQajdnV2xEMXN4VGc?oc=5) — cwibc.co.id
+  - [Retiree Faces $173000 Tax Bill on 401k Farmland Purchase](https://news.google.com/rss/articles/CBMiZkFVX3lxTFBJMXVheTl0ZEgxRlZmZUctZTRGN19tclFhdnY5bFdXSC1EMFdhX1NqY09kSGo1UEZUUEJ5ZHd6X1VDZ081RGZlS1NBT1ZuMEhtMGpmeTNSSVB5OFd5WTBJYXJINzFMQQ?oc=5) — Limapagi
   - [He Sells $600,000 of Tech Stocks at 62 and Owes Zero Tax on the Sale. IPO Millionaires Are Paying Wall Street for a Break He Already Had in His 401(k)](https://news.google.com/rss/articles/CBMiogJBVV95cUxQSWlYalRtOVVWN3BfbXdqS2tzSlR2QmtUUXhGOGQwX01ENF9BNWxkeF9aT1BYLUtkXzBZNG1YMFlZTnFNd1FKV1FkeERsdXVidVpoU3NiZEJPbjFMZGRrSWNFTW5xYlMtT2dTQUxxeVNGZnNmRDdERlE5V255UFd0TGJOTVdoTExQZlUzY096V3FhNTZabV9ZdFZMV3ZJZEZQbnA4cTBfaGRQMFBLQnB0cHh1SWt0NDA0SEtPLWVFTmt5cUNEZG9SNk1mUGdIUnNIOUlGOE42V1dKcGc4MGlzQlVXeU9XV0ZPY0pkY1gycGwyNmpLeTNrbWF3SmFyREJscWkyUEhGUm4yTVVWNWxKVUNFUjU5cjN5c2tKLTg1b1Y3Zw?oc=5) — 24/7 Wall St.
-  - [Vanguard All-World ETF: Year-End Oil Spike Lands on a Market Already Bruised by Tech and Rates](https://news.google.com/rss/articles/CBMi-AFBVV95cUxPQmZZSkRaczZ1YmNUbGExdnp1Y1pockN3bnh6X2ptTXV5NWZROUdkZGZ0UUZMMXNQU1ZjRHU3U3QxTzM0UEltYlJPbS01cDZlSlBISVRMbVI4cDg3akpra2dYMEM1WGFXUlluejZhU3FoUkZBZi1hV0pDbXI4Ynhjc2JCYk9qajBwWHkyTElQUU1IYXRxMnppNWh5TWJZdHFJbXlGbnZjYno0bGJuaUk1ZjNJYnVyekcyaUZoN1AzQ2pReVRDNnBsUGFBZFFVcWM0TnpVWXZtM01iMDlqQWlNVHhGbjFxaG14UmE4VFpSSENUOXllVy1zWA?oc=5) — AD HOC NEWS
-  - [Sports Card Giant’s IPO Hint Comes at Fraught Moment for Wall Street](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOS2FteDhlcG41LWZpX29XaVY3eC1nUGFVNkZfMGRkRXViaEtQUFV1RmlieWg4RlJmUTZORVk3dG9BRTN4dTlpQnR4T3doMnRySXM4V2J5cjhsSTZtSGVaV1hzd1NHeU56d2tibXlvQmZER1B0MFpLdXkxMEROM0VIV18yVUdDdmFaU3B2OWhYWTQ4WXl3SFd1dDNPcGR1OFNrNzlpRVQ0N1A?oc=5) — Sportico.com
-  - [Steady growth or rough landing? What City and Wall Street analysts are predicting for 2027](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPMG5QRTcwRTZJVEZwZkRkcmJHWWVzWHRVS1VLRUhtR1FjYTJ4S0g5cjU5SU4xRXJib3BzSXg2YWJpWGV6QkhkTXdXVUdpZG9pR2ZyUWxaX1R0MDNBSm1mNzVmSXpiWXA2dWprYjczbkh2cHp2SnJrS3hXdlBFaGl1TW1Kdm5feE5UNE5PajJsT1VCRzFzYVA3d1d4YjlYeFRKNVFsTTY2dlVzZXN5a2o1YnQwNnJUakdnRndEQ2N0d0hDUQ?oc=5) — The Guardian
-
-## 2. The 48% Cupid Crash and Ola's Market Drop
-**Score 35.2** · type: billionaire · 4 outlets · newest 10.9h ago
-- **Hook:** Two high-profile stocks just suffered massive drops. Where did the money actually go?
-- **Why viewers care:** Sudden drops in popular stocks can wipe out retirement portfolios if you don't watch your exposure.
-- **Format:** short · evergreen: False
-- **Verify first:** Did Cupid share price fall by 48%?; Did Ola Electric Mobility shares fall 28% in 2026?; What are the details of the Barun Inheritance and Business Succession Report?
-  - [Ola Electric Mobility Share Falls 28% in 2026; Stock Trades Below IPO Price Ahead of January F&O Debut](https://news.google.com/rss/articles/CBMi5AFBVV95cUxPNlJCbG15cnFWWDdqX3VBMTRLRG5JMnZMUWhpcGQ0THpwUjZ1TDNzVVNtYXVUT2E5TlFVSFR6RTJ4anlUTGYtbDdEU1VsMmlNZ1IwZ29ibDA1akVybFhpRnBFM3RRU3BqUVlZMnc4VHpKNFBNRlJuWUNhdFFIX2ZxZ3lHcUkxNGJsQ01jRklTbFZQc0txclJwS1I3Q1dyeC0tN1JydDRkVld3aWdSUGMyYWNUS0RJNDB4MDRFTXRMbWppMTRJSF9aaDRmejhTY2RqMjBWY0tuOE9YY09WWlB5Z3pWcUo?oc=5) — Kotak Neo
-  - [Ola Electric shares tumble 45% from June peak. Will F&O inclusion provide some relief?](https://news.google.com/rss/articles/CBMi7AFBVV95cUxOV3hYWkZPcTl5eG5ncFVFYkRuZGJkdENlLTc1MlQ4ME9OSVpMVUdqekRwQmVSTnBwZ2NtTmZObWFvQ1E1d204eEFPZFQtcVBnd2Y3RFA0aTRzWDhFRy1iMUN0YTBURWYyTm50aEtWNk80UDAzOHVjYWdiZDVXWldnejZzOWxPSzhpNlBkcFB1Y1VzbkZyT0JUTEItS0I0UXBFYmQtWjRXZ212UlNoblM2ei01LTFSSk1BOG5JbUtLcjZMbEsyLWVPaHVRNXhMTE5yb1BjWWpMUEFnREtabDk0S0NtcmM3V0xKMGs1VNIB8gFBVV95cUxNcThvOFprVERNaEZWWGEybXBHTWZFYVJ3X1lTVXI0Y0lRNjNpd1FBQkNVd1hsTUlKR3JSUXU2Z3JjSFptM0NBV3pkWU9FNTZ1d1NnYmhocUM2ZW5ZV1U3X1pUdXdVVTM2WTVFaXB4d2NqbTJtN2hNXzlEZkpmU2tLbDZFNXp3VkRCa2tvNWROYjRmMlJ6RjdvZHJwWENZeG9hYUJQUXpWTE54Sk52Zmc3Nzg2dUMwM1ItbEhRZWktYVhBbHpTTDJNc0hXYlZRVm5WdUpjV0FSWC1yRE5FQkJ4VWlvTEs4VW1yVlQxRS1LMFcyUQ?oc=5) — The Economic Times
-  - [Cupid Share Price Crash: 48% Fall, Q3 Update, Valuation](https://news.google.com/rss/articles/CBMi2gFBVV95cUxOWGh1VmpyQy12X09iMGJVam5HWkNJSWRmOU5WOGFrTE9HZndJVkYxc3BOYjk0cm95amJBa2RvWmJ4UWlYZGRyVmFGcEtpZk1ZRWI0MXg3ZlRNd2Z1WG1NTE5ZZWhwOUpERkJRNWxUYkY2dVNMWUppUnRlb1h4UmpERkZxQnJaZ2xacjl5N3BZZFRrM2FWbThxYXZPM3BBejVhekJ3cTNUanRJdWdJajhwdDRyUFRnYXpUR3JLLVNUTTU2LTlxdGhtMFFwbm1leFpGZlpwZEN5dUxiUQ?oc=5) — Univest
-  - [Share Count Falls, but Ownership Percentage Holds Steady; Will the Business Succession Deduction Remain? [Barun Inheritance and Business Succession Report]](https://news.google.com/rss/articles/CBMiUkFVX3lxTE9YV2Y4aGN5MkdnZlVyZ3hoLTFKRzRtcFNWZmo5UjF0YmlRSllkbUhoTEdQQ1puVlRLQlRLUEhHaV9palYteEFnSHpMRGZuZjY0LXc?oc=5) — 매일경제
-
-## 3. Fed Rate Hike Clashes: Who Is Right?
-**Score 33.1** · type: markets · 7 outlets · newest 0.3h ago
-- **Hook:** Wall Street banks are predicting rate cuts while Fed officials keep pushing hikes. Someone is wrong.
-- **Why viewers care:** Conflicting interest rate predictions directly impact your mortgage rates and savings account yields.
-- **Format:** long 12-18 min · evergreen: False
-- **Verify first:** Are Citigroup and Goldman Sachs forecasting 2027 Fed rate cuts?; Did 17 officials back rate hikes?; What did the Fed December minutes state about 2027?
-  - [Citigroup and Goldman Sachs Forecast 2027 Fed Rate Cuts Despite 17 Officials Backing Hikes](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNdWJNS1M1RmZvWlVSMU5oQmI2VHNXS19vai1Dd0dNMmIwYmhia1lBWDYydHFpZ2VzajZsa0JhbVluTlhHd1o4WGFfNjMwN0NWYkQ1QjJqZmtuZ2hqbGVoWUxobE5ZOUNkOWxzaktMNWJJbDVXYzNWT1kzeU4yT25nMU9LNnZzSzZEdkJfa3ROWHdOTWhld0IwTWJITDM3VHNqRlEzWFZMbHpWeWNGdy05ZVA1Vmo1c2xvY2JTRDRMR1NKMGU4T29WMw?oc=5) — JournalArta
-  - [Fed Minutes Show Broad Support for Further Interest Rate Hikes](https://news.google.com/rss/articles/CBMiW0FVX3lxTE03NWFGb2xMM1FpdXJobUxnN0g3cVh5RlpPVGJxNG9ESXY4d09DNEVQNDVWZEpYNTNiLWowR3BwZ0FJdFFyTEllUFRZNzhTeGpaeU5oOUtJaVRqZzQ?oc=5) — TOKENPOST
-  - [Europe Bent but Didn't Break: Goldman Sachs on the Fault Lines of 2027](https://news.google.com/rss/articles/CBMihgFBVV95cUxOR0Fzdk80S0NQU2ZLeEs2RmFPNjdLeFNsS3g1UXVQR0c1TWVoQ1FEZDhYMm9OcHJFUzFWU0NpODgybTlVYjdxdS1IdDFyZU1mVGJYYnZkQzdvckYtX1h2TjRnYWZ4eS1XRFJHTUtJenhpQ2xFRkJTNElTU1FLOThWZTNGcUNmQQ?oc=5) — The Dark Side Of The Boom
-  - [Fed Minutes Show Almost All Officials Expect More Rate Hikes in 2027](https://news.google.com/rss/articles/CBMinwFBVV95cUxQYkxZU1Y1MnpycGpkdDlVTkNGel80TWpRaGpnLVRWWnd1Yi1WYXNLWFFVMDMzczREaW5TRmJRbDJBOVFlZWwzamdtc1BPclMtVXJPVEs4ZjVDeTRadUhORXd5amFFRTRXdV9FTGprNG5aNnF3allOMGhHSURXYnBLM191VE14OU1hemJ6M2g3U2p3SkhIVXhNa1FjcDJfeDg?oc=5) — immigration-analytics.com
-
-## 4. Copper Prices Spike 11% After New Tariff
-**Score 31.3** · type: prices · 8 outlets · newest 5.1h ago
-- **Hook:** A brand new tariff just sent industrial metal prices soaring overnight. Follow the supply chain.
-- **Why viewers care:** Higher copper prices eventually drive up the cost of electronics, plumbing, and home construction.
-- **Format:** short · evergreen: False
-- **Verify first:** Did the U.S. impose a 15% tariff on refined copper imports?; Did copper prices jump 11% after the announcement?; Did Exeter average house prices fall 2.5% to $381,000?
-  - [Trump Imposes 15 Percent Copper Tariff as Prices Surge](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5iUnE3d0V2Y3lTYk80ZDA3SVR0OUZaTEkweVB3NWIwZ18yXzdfem1xNnZnajgtYnBLT09obTJNVGIwbHVwaERxZFFvVVhqR3JfamNtb3dwV0xtYVpORFZET29Yd1I?oc=5) — Demokratis.co.id
-  - [Copper Starts 2027 With U.S. Tariff as New York Prices Settle 10% Higher After Sharp Rally](https://news.google.com/rss/articles/CBMi0gFBVV95cUxOd1BPMF9JYms1a09DTWhubWdyVXAtMjZrTHZBZzVvVHJzaHZrTE9KQnZJQ0Z0b25aUHJ2MHo1ejlQWjlwWUFBWlNwXzdQbXJSbTBaVTMxTWhPMW1EVDdZME5VRTVaUUdCNjBEWVhjSnM1dVl4VnBFQXcyaklKZ0NYN19KN0ZoRG5OVjdxSDJlUTRVd3FHWWViX3RWMkJuTUJWR01OVHdGQlBhWWFBbWlJUndtbFVGdUVvSVBsM0JpRWE3MkV4WDIzT1pYYUpzQkZxTmc?oc=5) — Garowe Online
-  - [Exeter House Prices in 2027: The Average That Fell 2.5 Percent to About $381,000 in a Year](https://news.google.com/rss/articles/CBMifkFVX3lxTE1Gb1IwODVKeWV3c1RtVWxsNFdfYzYtT205aS1QVmRxeElMam9zdzR1Ry1TYnc3UmFMQlVBVU5uYm1vamd6Y2xLRE1LZlZVemVxTkctTFhDUUJYdWJNMS0xS1huR0xUS2I1NzQ0V1ppRWw0ZXZUVkNkTUJEcnhjdw?oc=5) — stupidDOPE
-  - [US Copper Prices Surge 12% After Trump Announces 15% Tariff on Refined Copper Imports](https://news.google.com/rss/articles/CBMirAFBVV95cUxNckpUUkpsWkpVVzZ0amI2Y0xoZUZ0WE5SM3ZuN0ctMUdmV3dlemdKUVVjTzhXRlpFVW0tTXdvVTRQNzlxZVE0Y3NOZXgwRWN4MFNVMmJHTmxFd2VkYkgwcGI0UFZIMC01UlN1UHR4RzhTaUZRdUhoOGlMUzF5V25ydjNOOWR0VExtbHFTMmJ6Q1N0Y0dwd3VsdVRNTl9pdHU5VlF5TmVIN2RXaUU4?oc=5) — Tekedia
-
-## 5. The $354K Tax Lien and Lost Inheritance
-**Score 30.5** · type: billionaire · 4 outlets · newest 1.8h ago
-- **Hook:** She inherited a home with massive back taxes, lost the title, then went to court to fight back.
-- **Why viewers care:** Inheriting property without checking back taxes or legal deadlines can cost you the entire estate.
-- **Format:** long 12-18 min · evergreen: True
-- **Verify first:** Did a Lodi, New Jersey woman lose her inherited home to the borough over $354,078.80 in back taxes?; Did appeals judges vacate the foreclosure over a missing sale notice?; Did a lawyer's late $750 check cause a daughter to lose her estate share?
-  - [Lodi, New Jersey Woman Inherited a Home With $354,078.80 in Back Taxes and Penalties and Lost Title to the Borough, Then Appeals Judges Vacated the Foreclosure Over a Missing Sale Notice](https://news.google.com/rss/articles/CBMi6AJBVV95cUxQWTlNUXRIWGNBUjdoTUpLcUJwSVk5Um1Ua2tRekF1UkZTS3ViY1d6akltT0tSTmhXWGl1QkJnZTNaM2ZUbEJkbGZlRVFjeEJxSmloN2xmSm9lOGhnRUdTYzZjN0FEWmFoTXFrdG1BLVVfNnVFRmlwMHJvV01uNl85SnJQVUFvdHRMX3ZqbThoYllJdlBaVHQ0ZTBmbmdvX21aRUNPaExxakJrdFNfWWtQNzJvdjZFMnlpNElZWEVXMG5ibEZOZUNmS3l1eXdDSTdwTzVqay1WZ003OVNPb3hpcXdKWkZFSjJyenl4dk9KQmYydjlMSXRla2o3MnZNa1JoOHlyZlUtQTVMci1GU2M4ODZHaGRzZTNLWWJIWUtpSHZFV3VTbEV6WTVENnB1RFVHdzRKcGY2U2FZQ2VLSENfaEZvUHZDbUozRm41d3B5cm81eGVoT3NJNFN5X1lOdnRNN3NleFlNdXA?oc=5) — NewsBreak: Local News & Alerts
-  - [Virginia Appeals Court Upholds Daughter's Lost Inheritance](https://news.google.com/rss/articles/CBMiZkFVX3lxTE1EOUMxb2lEUHQzbWdqcmd5THk4VkhjcXBVV0N1QkQ5SDBORmlRalZoeThoaElnOUs2M1p5V1pOYnpzTlhUNEl4RW96c1o4YXdUSHp4QVE3aDNodF9CRlRHblJ4RGNYdw?oc=5) — cwibc.co.id
-  - [Over $50,000 in Card Debt Gone: Single Woman, 42, Buys Her Own Home](https://news.google.com/rss/articles/CBMiowFBVV95cUxPN0NOanFDUUFJSnNEV2hENWlvcDM4SFdHNzR2dVUwU2FzdV9sc2YyXzhPbEVDT09aZTVhQzlPTUxfVUZ1OTB1SEJuY0ZFdnlSQ0ZLbURSRUx5VHl5OHlWeTNDZlVTc0VLYVBnYV8xVHotZ0Z2WWd1d2FmeTZvQWxZUHlHS1lobElRRWRCTFl2MnJBLW9ZTzlqOWhGV1pyZGI1T0Fn?oc=5) — upday News
-  - [Only Child Challenged Her Father's Will in Court. Then Her Lawyer Delivered a $750 Check a Week Late, and She Lost Her Share of His Estate](https://news.google.com/rss/articles/CBMikwJBVV95cUxOODU2Zmx1UUZKTWw1WjI2bWJJRFJVNG45VUdlMk81SlY4ZkZyak45b2t5SVhZNzctR0thZFNVNkNQcE14RWUyVWZ6SWxRWThfd0FmQ01YN0ZNTnhiY3hUSlZPRjNmNVIzT1pNaTByT2MxS29oWWgxWnhpS2w5enAyMi1HbE80c3l2UUtjUUU1Tm1NYkNGSXdQSUdpdW9kb2xlM0k0UEhtY011VGRxcWFTU0tMNHNwMzNmMW9CTlBNMnJjRHBaNWJsLXM1RlN2LTRZX05VNGo0MjFTczBjMW5PZ1lkWEZYcGcyY29HNWRlTks4RHE5VnVfTEJDQ3FCdk5uNWV5LTZFa0Z1bHJIYWkzRnQ1UQ?oc=5) — 24/7 Wall St.
-
-## 6. Inside J&J's $5.5B Settlement & Social Security
-**Score 30.4** · type: billionaire · 2 outlets · newest 6.5h ago
-- **Hook:** Billions of dollars are moving between massive corporate settlements and federal benefit accounts.
-- **Why viewers care:** Understanding large-scale legal settlements and Social Security adjustments helps you track government benefit reliability.
-- **Format:** short · evergreen: False
-- **Verify first:** Is J&J moving ahead with a $5.5 billion talc settlement with $3 billion due in early 2027?; Did Social Security withhold nearly $3 billion from retirees' checks in 2026?; What was the stated reason for the Social Security withholdings?
-  - [Social Security Withheld Nearly $3 Billion From Retirees' Checks in 2026 - Here's Why](https://news.google.com/rss/articles/CBMidkFVX3lxTFBrXzJsYjd2dzB3UVZ1NUhOVmRBc3BEUEZKandHbUVnTjh1X0tnQS1PNlZWMHFtNTk5Yi03Nkp0ZjFrTmZMZkRHNUFQQ1llSXNrV3A1UXk0aVhlekZXWDBHc0xxa2Q4SWM2dUo1V2hGTmVFTmlINWc?oc=5) — FinanceBuzz
-  - [J&J Moves Ahead With $5.5 Billion Talc Settlement, First $3 Billion Due in Early 2027](https://news.google.com/rss/articles/CBMimAFBVV95cUxQd1U5a0lScmJIaV9POFVnY0FuN2I2LVdIODg5TG1QWjRSTjU2UU5PUEdlQmU3azdZQktwaEhiWnp0STBSOU8zOE5mS012VHViak5tSUNKU2lRUmNTajJ4b0RYUDFvdmJkY1dRbk52RDREdkJfS2pnRnpzNGh1ZHZnajUzcFNQeGJFdFIwSUJMelhubVJ6cGdXQQ?oc=5) — immigration-analytics.com
-
-## 7. Hong Kong's Private Jet Hub and IPO Boom
-**Score 30.3** · type: company_story · 4 outlets · newest 12.5h ago
-- **Hook:** Private jet traffic is rebounding as a massive wave of IPO dealmakers returns to Hong Kong.
-- **Why viewers care:** Global liquidity shifts in major financial hubs signal where international smart money is flowing.
-- **Format:** short · evergreen: False
-- **Verify first:** Did Hong Kong IPO proceeds rise 57 percent through November?; Has the Hong Kong private jet hub rebounded to pre-COVID levels?; What are the top anticipated Hong Kong IPOs?
-  - [Hong Kong expects more rate rises, higher cost of funding in 2027: analysts](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNUDNmeTNuU2FfcXplUUs3U3pfcUY2RFhtOGFOdlFLNmRCUFhYY1VucEEwZjBCdUl6V1RGdXBpLUJvYkV0RGVfa3R3bDJ5MlRHMVI4Vm9wQW1XeEQ1QzVzcjN2N0RLM2tfS1dBT0VoUmxEcFNiRmJRQmU4c1d6eFRSMjI0Y1I1YWx0V1dfNlFqVVhKZERuT2FyZ2xkX2lDdFVPbmZta0pjQkRCUWJJWDVybEVsODRBb0g40gG4AUFVX3lxTE1QM2Z5M25TYV9xemVRSzdTel9xRjZEWG04YU52UUs2ZEJQWFhjVW5wQTBmMEJ1SXpXVEZ1cGktQm9iRXREZV9rdHdsMnkyVEcxUjhWb3BBbVd4RDVDNXNyM3Y3REsza19LV0FPRWhSbERwU2JGYlFCZThzV3p4VFIyMjRjUjVhbHRXV182UWpVWEpkRG5PYXJnbGRfaUN0VU9uZm1rSmNCREJRYklYNXJsRWw4NEFvSDg?oc=5) — South China Morning Post
-  - [Hong Kong private jet hub rebounds to pre-COVID levels as IPO boom draws wealthy dealmakers](https://news.google.com/rss/articles/CBMikAFBVV95cUxQTnQ5WnE0b2hFOFpxWjhVWVBRTElCYzJteTk1ZVNpUGV1UEttZU13RS1PU1FiN05FaVdiZUk0S2VydUVnUF8wSlBNR0M4Z2psQm5GdlYwR2VGdmZFZ2FwM3dSdTdvbjJfUUtNeVItb280dHJQcGtfbFB0LWswQUZRM3pFeGpqU29SWkt4eFBHMkU?oc=5) — Fortune
-  - [What are the 5 Hong Kong IPOs highly anticipated in 2027?](https://news.google.com/rss/articles/CBMisAFBVV95cUxOTkxFTnFPSkt3SkpsMEhJUjdUS01MU0JPRWlLNEVUbnBNUlQyRm13VmtjUTNJTmlHbEhVTlo3aTJYeGd0Zi1uUFluMnRVZWZzODN1NW92QXZ3Z1NXTlNtaWRHaUUzZXZqSUxLWTBsRUFZdDdYVGVSaDVUdEF0NVZLSDZyREpHNDFWek5Vc01fN25ReDRwSEREQktNWE9mMmhpMWJ5cDBYcUFza2ZDOU5Ld9IBsAFBVV95cUxQcUc0QTBWN0VsWHhZTGtKZkx6WHlocC1wMFNFb3hRX3FlelVaZVY4NVhxdjhrU3ROeEVzQ2J3N3VLeWxILXRlSlFicjlIaUpmYXVxTTNLS1ZKLXl4R1RqOGhDS3BaWGQzeHNldTVGLWw3ck5fdl9WdUxoaTg0R3pzUEc5d3RsdFBacG9xUk5xd0dsS3ZsZVV4M1JETm9HazY2TTFWSmFlZzcybHJVUlNOSw?oc=5) — South China Morning Post
-  - [Hong Kong IPO Proceeds Rose 57 Percent Through November](https://news.google.com/rss/articles/CBMikgFBVV95cUxNTFlfT281N0xoNExCQ0VyeTFpSnE1VVExSC1UMHp2ZkpGUnZyS0xDbDduNzFzVEgyWjNKazNNNWRIa3otTjdZQ1U3VEVHWlcySHVCTVJKYVB3TnFwbko2bmFhc1ljVUQxQ2wyRkxFcjlvbVlIU2JRUnBud0oxd3plOFhSdmRmN3g3eGRaX252RGh6dw?oc=5) — CEOWORLD magazine
-
-## 8. China Court Declares Evergrande Unit Bankrupt
-**Score 30.1** · type: company_story · 6 outlets · newest 4.8h ago
-- **Hook:** The giant dominoes keep falling as a court declares Evergrande's main onshore unit bankrupt.
-- **Why viewers care:** International debt defaults ripple through global markets and affect commodity demand worldwide.
-- **Format:** long 12-18 min · evergreen: False
-- **Verify first:** Did a Chinese court declare Evergrande's main construction company and onshore unit bankrupt?; Is Hengda the key real estate subsidiary involved?; Did creditor claims reach 1.2 trillion yuan?
-  - [Evergrande Group Suffers New Blow as Court Rules Key Unit Hengda Bankrupt](https://news.google.com/rss/articles/CBMiswFBVV95cUxPX21QQ2xhSmEwSG45VGxTUVRRaFdPbE96ZEx5cmQ0bkFEVkdGSTRzMnFveklENTZkZVpPdExMMWE4enpoaUQ1clVtcHZ2UE1PeGNydkVvNTRiQ0Y1b2VjOTMyQmxLNUVuMTRyLVhudHlwV1liZ2hWZHVSWE16SlRmUWZVZFdkZHU4NUhheXN2MkdZUGR0RzU4d0dwWGt1VTl0eHFZV3M3RDFJNjRBOHAxal9TMA?oc=5) — Around Prague
-  - [Evergrande’s Main Property Subsidiary Declared Bankrupt In China](https://news.google.com/rss/articles/CBMijgFBVV95cUxQVVJSODZ4el9KcHNic0xmeVhhWk1zOVZVMG9fbDBmdzhYc2wxc0U0cl8zbXBGNGxjeHlYbG1lUnc1UGNWZHR3elp3N25WRjkzZk5KenNaSU1MbkYtU21ranJoNjJwX3NxalhkMVJ5c0IxOVZrUmRtTUZFcHhFTExPZXNqVG1Gc1Y4bllDNUhB?oc=5) — Arise News
-  - [Chinese Court Declares Evergrande’s Main Construction Company Bankrupt](https://news.google.com/rss/articles/CBMikgFBVV95cUxQemU3ZmJjWWdDc3hENkxsQ2tiaGdGdUJUN0tqWW44MndhZEVTYUY0ODBYT1dpWHYya2pERlQwaFR1S1ZCXy1vTmtva0xsVE9HdDRXc3VFcUtLR2k1NXpEalA3MWVNMEo3R1NGaTF0WmlrUG4tVm5aX0lnUXZKVlAyeWZ6TXhGbXRKZThQQW40enQxdw?oc=5) — UrduPoint
-  - [Court Declares Evergrande's Real Estate Subsidiary Bankrupt](https://news.google.com/rss/articles/CBMiowFBVV95cUxPcHVXSDB4YlZVd2loT2hHNmFLcHN0S2JYZUQ1YklUd1hISF9tNVBzcmczQ2xPZ19jOFUtYUdwRUR4OGZnZWdTU0N2ZFRjWGJhOEtJM1FDR0UxZV92SjkxSkhDanVDbXZYZ3A2TkI5Qk1nMlJwQ3I1MXprSUdGLXFFZUFvNTVYdlpqSEJQQ0M5OGlILWpFVGwtaU1ZYUtHeUgyS1p3?oc=5) — blue News
-
-## 9. OpenAI's $90B Compute Bill & Late 2027 IPO
-**Score 29.9** · type: company_story · 2 outlets · newest 0.3h ago
-- **Hook:** ChatGPT's creator faces a staggering ninety-billion-dollar compute bill before a potential IPO.
-- **Why viewers care:** The massive capital requirements of artificial intelligence companies shape tech sector valuations in your portfolio.
-- **Format:** short · evergreen: False
-- **Verify first:** Is an OpenAI IPO targeted for late 2027?; Does a top analyst estimate a $900 billion valuation?; Does OpenAI face a $90 billion compute bill in 2027?
-  - [EXCLUSIVE: OpenAI IPO in Late 2027? Top Analyst Sees $900 Billion Valuation for ChatGPT-Maker, Says Oracl](https://news.google.com/rss/articles/CBMijAJBVV95cUxPS0Zud3gxVDh2WnFwSEYzS2ZiS0ZldDdfZ1gtakxFdGY1Vm1mZEpjRUVndVlmRHA4YlFlbnNpOTJ1NFhrenJRUkcwYjM3ZHJ6aDVINjBhMUVuNElRUUdTRDhWY3lrQWhfaU9uQmsxVnJycXVIY3ByRkpRdm12ZmRVYVdubHIzcTllUE9MRDZvbThzRUhEYXBrNmdxdHVfTEtaWkZFVU1NRlQ2elJ1UnR0bmJFYVNwRmwzaFc3X3RHclFMSFZuOGFYZm50SG53UnBfeWlaMXIwWmNETWxiZERtTDhxY18zbmJ4SVdYbXZkRUtXTkxEWDV5RUl3VmdKdjVSMlpNS2VTeXEySi1o?oc=5) — Benzinga
   - [OpenAI Faces a $90 Billion Compute Bill in 2027: Can Its IPO Cover the Cost?](https://news.google.com/rss/articles/CBMipAFBVV95cUxQNy1TVHdDYUtMcVc1OERIZjliVzNQRXBuRmxScV91RWlscUZvNE95LUNqempCUHVZOXY2VjlTVHJIU05sY01nSlc5YmRUU29LMXlTblpYemVYZWlKZUNsZGVaTTJQZTRFbUpEUDRNd3drQWNBRDV6S29SSEg4dGdwR3BkVjl0ZW12X0tDb1l0S2VPVG5DNUMzc0gtOVZRZG55blNZZQ?oc=5) — Coinpaper
 
-## 10. Major 2027 Estate Planning & Pension Changes
-**Score 29.7** · type: billionaire · 2 outlets · newest 12.3h ago
-- **Hook:** New leadership at SBI Pension Funds coincides with major upcoming estate tax rule changes.
-- **Why viewers care:** Upcoming changes to pension funds and inheritance taxes directly impact how you pass wealth to your children.
+## 5. Inflation Shocks and Fed Hikes: What's Next?
+**Score 37.3** · type: markets · 7 outlets · newest 3.1h ago
+- **Hook:** New inflation numbers just upended expectations, shaking rate forecasts and crypto.
+- **Why viewers care:** Unexpected interest rate moves directly affect household credit card rates, car loans, and daily grocery costs.
 - **Format:** short · evergreen: False
-- **Verify first:** Did SBI Pension Funds appoint Pankaj Kandwal as MD and CEO?; What are the specific estate planning changes regarding unused pension funds starting in 2027?; Are there new inheritance tax rules taking effect?
-  - [SBI Pension Funds Appoints Pankaj Kandwal As MD And CEO](https://news.google.com/rss/articles/CBMikwFBVV95cUxOOWcwMXVLdlhCYlcxY2NBTXZOSTVGbVdHSFUwbzNDcFdTR0lJNXdKd3l3cGtZRDdKR3hpcy1RcnphMTlaWEk4MXlod09SSm9zUWVkczdiTHVfa2NBcmtWeF9SUjN4NnF4cUhHYUVCdHVtTnMzTlZsbWZZRWZzX0ZjVmtxS0xfcWc5UktsYUNpZE52MDTSAaABQVVfeXFMTktUaEtGdWRkWEVOek55a2pyWUdfY3hHTzdoNGU5dF9NN29PQkhTclF6RjVMT1VFSEFaeklDUlZnWmwyS1ZVWlpibjFBeWk4cjZva1BubF80cFRkbk8yd3FCR2MwOFdDXzloazVCMW1kSG1ETl80VXhzLUdGcHdXZmhWbGpNNGVMVEhVNGEzNGRFOGdOcmVsRXJfb3pFVHhRMA?oc=5) — Outlook Money
-  - [Unused Pension Funds and Inheritance Tax: Major Estate Planning Change From 2027](https://news.google.com/rss/articles/CBMiwgFBVV95cUxOYVFYbTdLYWZ2SGlmUGVnamFhQU5tUDhRU3dBRXVfSm1TN3htR0FKYWhYRnc2eTh5bkxlWjZueTJ6bXJNUkpQekZtS3JKT2YzRzdNYkt5OWdyYkZoRlpWdzNTUG5iZGZweU8wdm9GSXJieGpQbGNiVWpGbE5iWHBabTZmMlFWYnpIczdXbndMU0hsdHVMTGVCWTFkREwzZ1owcU82OXMycHVGc2dQYzRRVzRhcWkxenNwUVFqMHZhUVlOZw?oc=5) — kalkine.co.uk
+- **Verify first:** Official Federal Reserve target rate decisions and recent press statements; Latest Bureau of Labor Statistics Consumer Price Index data release; Details regarding Social Security cost-of-living adjustments mentioned
+- ⚠️ **Care:** Maintain strict neutrality regarding political figures; rely entirely on official economic data.
+  - [President Donald Trump Just Called the Federal Reserve "Our Country's Most Dangerous Enemy" -- but He's Completely Missed the Mark on Inflation](https://news.google.com/rss/articles/CBMihAFBVV95cUxOQ1R3OHFHUkZPOU1UVmtDTkpXZ1JrV2l4ZHFiMTdCR182SlZBWDdqY0ZPaEhBbHdSQ0Qxenkwd3Z6RmJHVFhmTkkzbWp3LW5qM0hNdjFjbG1SaU9ackdKczZYY29sZjFWM09nRWZyN0xocWo1YW8xbjktR25FWG9LZGdaMlk?oc=5) — AOL.com
+  - [A New Inflation Report Signals Trouble for President Donald Trump's Economy and the AI-Driven Rally in 2027](https://news.google.com/rss/articles/CBMikwFBVV95cUxQMVpmMng1SUJUbU80OWt6VjdsRXhPaUFRX2xsNVoyTjllcUJack1LYWtDUWc5Uy02RHp2YmVBUHlOSzBYNHRIV2hzZWJvdFpzaHh2bnpLWGRmMVphajhxWE9pRnJUdWVHb21kV3ZBMEN0Vlh2NHRQRzVTckQzMHRERVNrV3hsVUhDVW5ETG90Sko4YjA?oc=5) — International Business Times UK
+  - [A Rare "Bonus" for Up to 35 Million Social Security Retirees Has Officially Arrived, Courtesy of President Donald Trump](https://news.google.com/rss/articles/CBMizwFBVV95cUxQdkx3Z2RfeE9yTjJDN3NSb2JjRHhFWG1hLWh0SmppNlM5ZXhfV1UzODFQWTg1LTZBTEFTSWNlbU1nTmxSdE1YY3FLUUt6eTdYNFpXZm1WZmNjLWhIR24tR3ExVElyX3JJQl8tWWVFTUk3U1dlRjJGc0MxSDRpbTh5d1B5UTRRV2VlcjdiZDA0dTF5Q2NlbldFQXFJOWNpSFRyZUFPV3d2WWg2Uml4Slg3c05aM3ljQVJ0ZW1zSUIxMnpURGJvLUtibmFxZV9RTzg?oc=5) — The Motley Fool
+  - [Federal Reserve raises interest rates for the 1st time since 2023 - ABC News](https://news.google.com/rss/articles/CBMipgFBVV95cUxOYktxZlJxRVNrdUZFRWViQjVMLUh3OGJwNGhrVFpJY2E5QTAyajNfcnFSb09rZUVkSnVMUHd4WkpsYktvZGczX05nRzVhSTdKNWtfU2hWb09IYnNQQ01tTlMwMV95YzJkbWVDMklwZ19XMC1RNmVsckpGS3FpNUpiRlUxZkVtNXk5NE5YRnpBSTI4eEhVOWxaUlBzZDlxb3p1ZVBFeHFR0gGrAUFVX3lxTFBrZzU3UXhjRlBBblFYNzJZZ3dINVFwMnpIOFQwRlJ1NmRTa3JNUGlkamJyS08wRjM5UlFuMkRJcHAtUEQxYjF3b2Yyc2E2V1hOOEhQRHRPckpidllEOHpLRG9VUTFxSUwyaE95SzNNZ0pkemQwQkNBYkZPbTBpN0ZMYTBWU25nT3FrUVNNal9Eb0lCNnJwZTVFUVVhM0dDRlMzQ1pQTF8xRTV6bw?oc=5) — Breaking News, Latest News and Videos
 
-## 11. The Trash Picker Who Left 124 Gold Bars
-**Score 28.8** · type: family_money · 3 outlets · newest 0.9h ago
-- **Hook:** For 30 years he picked cans from the trash, read business papers, and quietly bought 124 gold bars.
-- **Why viewers care:** It's an extreme masterclass in frugal living, consistent saving, and hard asset accumulation.
-- **Format:** long 12-18 min · evergreen: True
-- **Verify first:** Did a man in Sweden pick cans and bottles for 30 years and leave $1.4 million including 124 gold bars?; Can a married couple collect about $9,700 a month in dividends without federal tax in 2027?; Does a $500,000 portfolio at age 55 project to nearly $1 million by retirement under standard math?
-  - [A $1 Million IRA in Realty Income, a Fidelity Dividend Fund and Goldman's GPIQ, Plus Social Security, Pays About $7,570 a Month. After Federal Tax and Medicare, $6,660 Is Left](https://news.google.com/rss/articles/CBMiuwJBVV95cUxPVUtqaVVMWF9aRkxHTWRZSTdydGZIbjVEMnVCYk5PWDFub3hxQU1ac2xlTXJRbGhZV0hlWFVRWUVjYnBiN1RCMGRrTmZYX2lUNkVNWEtrTG5XX0MzS3J1RXNoN1I1emNRNkxNaFA4eVdJYjU0T2VHZlBDcjZEM0p1a19LWlpnNkR3ZDFMM2xUNFR1VUJVTmJNbk9hT0hPMlY5NEItT0ZqWEFzT3p0RDZyWmtyZ3U4bjdlWTBBQ0dYcUhzSzFLa05UYkVVRVlGVEdxbVkySmppYkk4cGFtek5hNnR0TE1rbTNqMTB6VV9yVG5ScG1aLXk3Qm14UDNQbHZ1RVFPVkxZWEs3WmxxRVZIRnpaMnk2ek8yQ0VBSS1KNUE5bGpJM0lqbUxSekliTnp6Q1JNc3pSRWxJVzQ?oc=5) — 24/7 Wall St.
-  - [$500,000 at 55 Could Grow to Nearly $1 Million by Retirement - Here's the Math](https://news.google.com/rss/articles/CBMiZkFVX3lxTE53RXpkeFVZbDZpbkJVTkVuem91VG5xc2R0WVNLc2RTZWE1TDhFbVNNQlFTN1NXb2l1MEpBdmdKWjg1MDkySkdjZTFDck5jSE9VUW4wSXI4WHB4VlZabHl2RnY0VWpaZw?oc=5) — FinanceBuzz
-  - [Where Does the Tax on Your Social Security Check Go? $57.8 Billion Went Back to Social Security Last Year, and $41.1 Billion Went to Medicare](https://news.google.com/rss/articles/CBMilwJBVV95cUxOd29NVGFkLWdubzF4dWVGRzNzOFJvRzlKMTV4amtmR19PR3pQaU51UFZXYzFLSFI5eTRQdnBabU5URDFCRktXbEM4eGhmc1JraUI5bk15OG0tUW53M040d09LcFRhdVBvcnY4R2ctSGphOThhNWdhTXZGMFRVeUMtSExnS0hYcjFzZ0JMUWZOR2lLMVVxWWx6cVpuRnhEVzBiZVpyUXhkNl82azZGZnQ5NGE0RGtsYXRRZ0gybGNRZUtnUEtVSlpXa252OG8yc1pOcm45Yzl1Tk5DTlZtRGZMMlB2VGRrZHVOZFJSdlFLcEUzM01kMFVXajE2NTloRWVLd3N5M1BQMDJBWVB3LTNleE1yVWF2V2c?oc=5) — 24/7 Wall St.
-  - [Debt Ceiling Standoffs Could Delay Social Security & Federal Pay - Save a Month’s Expenses](https://news.google.com/rss/articles/CBMiakFVX3lxTE5OcVI1d0FPSjExdmdZVmNXNzVPQkhMRmdaRG1KckdyQ01iOV9lNmFHTm5zb1hGMW5teG1Mczh0YzhNQTJ5TEZENzJrZDZ4Y3U2ZGJJVTBmaXRlS3NtRFYzWC1SSTdGN3JXLWc?oc=5) — Money Crashers
+## 6. The Chief Justice's $450,000 One-Page Will Mistake
+**Score 37.1** · type: billionaire · 3 outlets · newest 3.4h ago
+- **Hook:** The nation's top judge hand-typed his own will, costing his estate $450,000.
+- **Why viewers care:** Simple estate planning errors can wipe out hundreds of thousands of dollars intended for surviving family members.
+- **Format:** both · evergreen: True
+- **Verify first:** Identity of the US Chief Justice (Warren Burger) and estate records; Estimated estate tax bill versus total gross estate valuation ($1.8M); Key probate errors identified in Burger's self-drafted 1995 will
+  - [A Retired Chief Justice of the United States Wrote His Own One-Page Will on a Computer and Misspelled "Executors." It Never Mentioned Taxes, and the Bill on His $1.8 Million Estate Was Estimated at Over $450,000.](https://news.google.com/rss/articles/CBMi4AJBVV95cUxQNGI2N0FpT21MTE9YLUR4cHNxdnp5YkRYVlF3NjhLUmlpVDYwejJDNmpibk5RTGExOWhTaHMxMTNwaG1ZaVMwVEt5UFQxZzlMWjBNOFhheFVJWGxGSkVyZTlJS1EwTjBfaUQ3N01ZRzNJY2RmMzlDSVMyZnZtb2Zzc1oxUk5lUmJfaVZJWDNxbHdXeVVhRDNETDlLTGwtRE95OWYxdUIxeXM4c3hpTXR3V1RfZ2pmV25mV3pWVXBFZW1hWDd3RUtWM3NBSFlBcE5PZUlVbVNZT3ZRRmhGSmhadW95bl81OFJqWGFveGNmd201QWZJdTdkV0xuYkZJTkVaYmdFcUk3UVZzU0J6MEdQbEN2MG51bUlTb2ZTbVNvV1dxWEtnakRDMnV4M1NyV0huX2lRMFl5bThkUzFXemNMaVBOcEdSc0FKUG13Z2J2dk42T3AwTEhqeml6Zzc0U3l0?oc=5) — 24/7 Wall St.
+  - [Trump's customs tariffs on Canadian cars threaten the automotive industry in the United States and Canada](https://news.google.com/rss/articles/CBMi2AFBVV95cUxQSEtOaWktS2V6TC1SVnJ2NlJwN3pNTzVfYTh0THVOcTNZOXN6eWdjd0pmdlZzQUdoZV9oRzE3My0tdkNWNldYRzczR0lIODZIcXZvRExlY2JfdnBzMUk0SE0tSmtZLTNnaDJ2cXhLbVNUWTUtWXJodGNwNk90TjVzbTk4VVR6ZjQ2TGt5VzNWOXBIemU2NnlvbHhHSjRWOWRvaTQ0NTNicjJ1ekxIblU2TDhTeWdWaEx1ck94UlVPVnJQa2VJQzhWME5zSDVZUE03TEY1NXdISDI?oc=5) — arabcanadanews.ca
+  - [What's In A Name? A $500,000.00 Secured Claim, According To The United States Bankruptcy Court For The Eastern District Of Texas](https://news.google.com/rss/articles/CBMiuAJBVV95cUxPR3o2VlREaUxXb0JUVk0zNzR4MmNVVmoyZDE0aVg4aUVORzhqdHRkTUdzVFY2X1l3MzAtQnNFWjhQcmFtd0x6RTI2N1pnN2czWDlWaUVwS1c3Q0sxUjN5NXRtZDNEX3NyUWJiMVI5aF9YZXpwWFBUR1FTOXg0MjNld0pTN0pMbGV0MGpMQzFmVEFzX1NCeXlPVmpLQzJYUk5JUnlFczBIekx4dmkybFNyNDlBOFJ1SmVZWlZreE9Pelk1U1Uzck05YWxaYUVxTTZ2MHBzMzBsdGNfMndPcy1OM1VTQzNBVS1zeFF5cTJrbWswbVFSUVZuQjNaTTNCRVB6Mi1NOWZIaVpsdGp5THhwekRLQTUyWElyYUppaGU0T2lZXzZBbmJUdVdJQ29PWEsyV2hRVG83R3Y?oc=5) — Legal 500
 
-## 12. Wendy's Closures and Florida Insurance Crisis
-**Score 28.7** · type: company_story · 3 outlets · newest 6.1h ago
-- **Hook:** A Florida sourdough bakery hits bankruptcy while homeowners face soaring insurance bills.
-- **Why viewers care:** Soaring property insurance and corporate franchise bankruptcies show the crushing weight of rising operational costs.
+## 7. When Buying the Dip Fails: IPOs Down 60%
+**Score 36.7** · type: prices · 4 outlets · newest 0.6h ago
+- **Hook:** Celebrity gurus said buy the dip, but these high-flying assets plunged over 50%.
+- **Why viewers care:** Blindly following influencer advice to buy plunging assets can destroy a family's hard-earned savings.
+- **Format:** both · evergreen: False
+- **Verify first:** Bandhan Bank and Figma valuation and trading performance relative to IPOs; Public statements and transaction disclosures made by Robert Kiyosaki; Bitcoin price movements relative to the $40,000 benchmark
+- ⚠️ **Care:** Avoid defaming public figures; present documented public statements and filings objectively.
+  - [Figma Is 58% Below Its IPO Price at 4.9 Times Sales. Buy the Dip?](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOUHFnaUZGSFVkWDMzbnVkOFNZRy0tenhmcEtPWXk5SDNkb2tfek92bGJ2X0kxb3B1RzR1NXdrRFFqN2lrWUc2QmRGQ05FR3h2ZVo5bEJoMTBkUnhwZVlwZWFaQUVpMU1fdHBPd3U1M3Y3a0hoZUFJWUIzeUhDeV95cmxBQ2NKZFFJSkRKdEFpejhvdVlUbDJtSlZPR1JGNC1DLXNrTndqc2NTQQ?oc=5) — 24/7 Wall St.
+  - [Bitcoin Price Rebound Faces Headwinds as Risks Persist: Will it Crash Below $40k?](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPX3lHb3hPQjlTZXdZXy1tZU9sVVc3VmtycU5tODVxcE1vZFBvdzJYQ0kyLTdLQ1diQWhyV1hoV1hjVmhaYUtuV3F5OGl2Z2hHeld1MUtpQXFrMDdQLXkyckt6MUZKalRqdGlKQ3lWRGRLZm9nWWFyN09HdHp4cWUwZmxOYlFLdWlvVkJ1ay1jMUxocmpIZm11TWN5Yk1nU3JWeVVYM20wR05tYlpYa1lEc3VLRDFhOXNWYUhiMkd2UWQ0dHc?oc=5) — Benzinga
+  - [IndiGo (INDIGO): Seven Times Its IPO Price Despite Losses](https://news.google.com/rss/articles/CBMiZkFVX3lxTFA5bzBWTms4bTdkT0JaLTduZ1RNaDFic0pqaGExNFRQbl8yYWk5NnY0S18tYk1qV0F1VkgyNUtJcEpQWkNuLThxRHc5NG5oaHk0S0dDcGMyb1JnTEJYcjllb0FpajFoUQ?oc=5) — FourWeekMBA
+  - [Bandhan Bank (BANDHANBNK): 61% Below Its ₹375 IPO Price](https://news.google.com/rss/articles/CBMiW0FVX3lxTE84UFYzX2k1WUgtNUQ0VjNwOGdfVVBJdDJSXzJSTjl2WFRFUERMQ2RtMEJ2dmNFT1hydWdYM1VJTk9sYXhjdTJZTzE0NlZHdy1MOWV5bVlKc3I4VUk?oc=5) — FourWeekMBA
+
+## 8. Nvidia at the Crossroads: Huge Valuations Ahead?
+**Score 32.4** · type: company_story · 3 outlets · newest 4.7h ago
+- **Hook:** Can a $10,000 bet on the world's biggest chipmaker still make you rich?
+- **Why viewers care:** Millions of everyday index fund investors rely heavily on mega-cap tech stocks driving their pensions.
 - **Format:** short · evergreen: False
-- **Verify first:** Is Wendy's closing 41 more locations due to franchise bankruptcy?; Did a Florida resident face a $7,000 annual insurance bill plus storm costs?; Did the Florida sourdough success story file for bankruptcy?
-  - [A Florida Sourdough Success Story Hit Bankruptcy, but Closing Isn’t the Plan](https://news.google.com/rss/articles/CBMi1wFBVV95cUxQcEFxM2dlbWtUUnVYMkN4T1JFTzcxZTRwUDN3ZzNLb3ViTE53SlptdzFvZ3lGcmxtNVVXMlozTTFvZDNCV1pSSWJMV3pfTDJfbnhQUGRJSHB5M0lZdFA4LWt3SXRJSXNVSnljSUljbmVVbUh2T2R1Rk5YakhfeDVJcGV3YVJ2a3duMi0tMVBZUmt1RXZwWkJsR3NmTTljN09Ualc3TGsyeW9JeWt2c0hNR0w2TFZZanZTTUZ3ZzVLbEpNVVRTY2lVR0IxY2JLVkV4V3RnUjBhSQ?oc=5) — NewsBreak: Local News & Alerts
-  - [Wendy's Is Closing 41 More Locations Due to Franchise Bankruptcy (Is Yours One?)](https://news.google.com/rss/articles/CBMihgFBVV95cUxORjByNWpEY1VMUDM0QW1UNU40aFpRX1lGalVNWWpUUUk1a1A0UkNKN0lyU1dsVUlvdkFKaUxEaFh2QWlSLVBqWHVjN2E5cmUtZGhWSFB5bDZWMTVCOFlZUjBwU2FEcHlFbGZhY21CZlljMUZBOHhuSUczWjM4TVdGamZWQzdnUQ?oc=5) — FinanceBuzz
-  - [Her Florida Insurance Bill Hit $7,000 a Year, and Hurricane Milton Cost Her Another $6,500. At 72, She's in Asheville, North Carolina](https://news.google.com/rss/articles/CBMihgJBVV95cUxOTDA3ZWVkb0lFVWZJRDJLVm5DQmxaa0JoVHJUTGQ5cTNpM01aZUIyZXdJaGlGSjU1MkRHelBJZ2hBZHVYbW5DUC1QMk9ac2tyNWpfSUZnRG9jT2xFY0IwNnJpZmdLSWctUmFkaG1jdkpvRlJWUFFhV1dpWXhNb2NIMkl3TGRwWTd0SEVFdnd2T05tV0ozTk05eUhIUDZQNlEySVd3S01XMXBWR3ZSQ1BhdUxiNGp3ODNKRXlvcnFUSkEyVml2ei1yeHhaamdwQm9tMFFrTlpqSl9nbjVLTGl0dFR6YWRDYV95bWpMOWdSajZDMHFiV3h3Y1k4Q2pNbThuYnBwcXJ3?oc=5) — 24/7 Wall St.
+- **Verify first:** Nvidia's historical split-adjusted returns and consensus revenue targets; Analyst sources behind leadership change and 2027 market predictions; CDSL IPO split history and current verified share price
+- ⚠️ **Care:** Do not frame speculative stock price predictions as guaranteed investment guidance.
+  - [Prediction: A $10,000 Investment in Nvidia Made Now Will Be Worth This Much by the End of 2027 in a Best-Case Scenario](https://news.google.com/rss/articles/CBMivwFBVV95cUxPWTJmbWtwY3FyNlpCT3QxMVVRempDNFJ3LTY4UVp4enp3ZE90aVZTOUxJdHhnWXNXaVA5NkU0SEJCY2xSNGtYR1FVcEpybFkzcFBtSTdDendKc3FKZF9zTnZfREVHUHlDaFY1RmlVZnZjaEJKUjBqZ2dxTkVkdnc0N0x1SUxwRXpOOExNaXk4OVJwZjdXTncxYnA0Xy1hZkJRNGQyMlpzcjZ4Y0FMMjMwRFZRUE8xQWc1eFNCYnI5VQ?oc=5) — Nasdaq
+  - [CDSL IPO Price ₹149: One Share Is Two Now, Worth ₹2,683](https://news.google.com/rss/articles/CBMia0FVX3lxTE5ZZ21tcWVPWWYxUm5zbTIwZjRBaHlXZ0xvek5TcTZadW9TMTZEd1JoQy1RdHktc1BybXNaOXhCTW4yTjJGWHhsTXV0WE0yRDA0OVZJejVCWjM3U0tzMG83M1JHeGNteHR0WTYw?oc=5) — FourWeekMBA
+  - [Prediction: Jensen Huang Will Be Out as Nvidia's CEO Again By the End of 2027](https://news.google.com/rss/articles/CBMi8gFBVV95cUxPNmZJby1ySkNoRDkzYUJzNG9nckNZaGk0dmVaNFdzdGU0UHVSaTFYT0FNdWVrZVZTb3BiVnBjbWlWR3VEZ2NPOWJodEE0RHoxYlF5UUM0TEE2blRsYm5jck1zM3hZUENYYkk2QUMyNHNJNGs3RjBvTW5jVjFEMHptNHBOaUxxdWF5RDRQOVV0VVN2TGF1dTNXSklkT2s2aUhVMmVOZTlhOU53MThfV3kyZG0tYnBkcFhWbVhCcHFEWmZaaUYyN0pYdDVSbEtCa3k1OVZCUWRPTWw1N2ZtRWJ5OFhmR0h5cHNnaDJxd193aDczQQ?oc=5) — The Globe and Mail
+
+## 9. Wall Street Unlocks $3.2B While Stocks Tumble
+**Score 32.0** · type: billionaire · 3 outlets · newest 7.3h ago
+- **Hook:** As markets logged their worst day in years, top CEOs unlocked $3.2 billion.
+- **Why viewers care:** The divide between executive payouts and broader market drops highlights how corporate compensation behaves during market stress.
+- **Format:** short · evergreen: False
+- **Verify first:** SEC Form 4 filings for Jamie Dimon's stock awards; Total executive compensation package values cited across major Wall Street banks; Trading day data on oil prices and tariff-driven market declines
+  - [JPMorgan billionaire Jamie Dimon among Wall Street bosses unlocking $3.2 billion stock awards](https://news.google.com/rss/articles/CBMi0gFBVV95cUxNVWVwaTl0bHFJaGkzbHlTWEo4ZHZUWVVQR0hQeTBNYkU5MHNyRDdwbW9NLWJZUW96TmlMbkFEWFJLY1VJdk5lOHNxRGFTSUZET2ZkR0lBclEyM3pNbjZrdVZQNTJfWGJ3dW9DZnViejZsc2xNbV85UHJDcFBFWXdGUVJGNlg4ZkM0R3habVlndFpwWXBGUEZPdFhzX3JwaG1OOXB5OTVRb2pNaWZMRDB0RUluVmt6WnV5WVF1YkhpSWpMUlZiSHhMZzdxYXlsVW9PV2c?oc=5) — Billionaires.Africa
+  - [US Stocks Log Worst Final Trading Day in Over a Decade as $81 Oil and 15% Copper Tariff Hit Wall Street](https://news.google.com/rss/articles/CBMijAFBVV95cUxPNVZoaGJ3SlhiUjlpRnBMUHVJM0VfalFTUGJzbXVUNktrUUFDNWp6Zno2Rk1jOXJrSDg4MW5FRTM2dVFCekFtQ0VqaW5Vc0pUMEIzS0NCUFBxLVBBdDJiREloS01TOWJ5MFdmbUNDUXVfdWxNTTUtazBpMlJZT3V3ZDZRS0xQZjE0b3owMg?oc=5) — International Business Times UK
+  - [Sports Card Giant’s IPO Hint Comes at Fraught Moment for Wall Street](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOS2FteDhlcG41LWZpX29XaVY3eC1nUGFVNkZfMGRkRXViaEtQUFV1RmlieWg4RlJmUTZORVk3dG9BRTN4dTlpQnR4T3doMnRySXM4V2J5cjhsSTZtSGVaV1hzd1NHeU56d2tibXlvQmZER1B0MFpLdXkxMEROM0VIV18yVUdDdmFaU3B2OWhYWTQ4WXl3SFd1dDNPcGR1OFNrNzlpRVQ0N1A?oc=5) — Sportico.com
+
+## 10. Wall Street Banks Battle Over Rate Cut Timelines
+**Score 30.1** · type: markets · 4 outlets · newest 7.1h ago
+- **Hook:** Goldman and Citi say rate cuts are coming, but Fed officials aren't so sure.
+- **Why viewers care:** When the Fed cuts rates, high-yield savings accounts pay less, but borrowing costs for mortgages slowly ease.
+- **Format:** short · evergreen: False
+- **Verify first:** Goldman Sachs and Citigroup macro research reports on Fed policy projections; Federal Reserve Dot Plot projections regarding rate hikes versus cuts; BlockFi bankruptcy progression and final settlement records
+- ⚠️ **Care:** Check bankruptcy dates as BlockFi proceedings date back several years; avoid presenting old bankruptcy news as breaking.
+  - [Goldman Sachs Still Says Buy Robinhood Despite a Major Crypto Warning for Retirement Portfolios](https://news.google.com/rss/articles/CBMifEFVX3lxTE1ZUmVodkZZNmNLRWtUU1pnb2NLNDNYQkZSTElWRDB3ZmJkSHZfUTY2Z1U0aHNDdVZPWVZ1RzhWWUtoQ1pmdE5LcC1PTC1DdloyNkhwWVJRUzYzZXkzTWgwU2Rrc2dzZWRBSDdTTTFHUTExd3hMZDZsemZ4UVg?oc=5) — FinanceBuzz
+  - [Crypto Lender BlockFi Filing for Bankruptcy and Conducting Major Layoffs as FTX Contagion Claims Another: Source](https://news.google.com/rss/articles/CBMiUkFVX3lxTE9ibEhiOU9PNDVOTzEtaHNXd3RQSXRIelBhQk8xelN5SlZ6ZFFVeWNjaHFpZ1ZXNE96RmhkRV9tbnZPeXcwT21za0E2TTgzVzRFUVE?oc=5) — Decrypt
+  - [Citigroup and Goldman Sachs Forecast 2027 Fed Rate Cuts Despite 17 Officials Backing Hikes](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNdWJNS1M1RmZvWlVSMU5oQmI2VHNXS19vai1Dd0dNMmIwYmhia1lBWDYydHFpZ2VzajZsa0JhbVluTlhHd1o4WGFfNjMwN0NWYkQ1QjJqZmtuZ2hqbGVoWUxobE5ZOUNkOWxzaktMNWJJbDVXYzNWT1kzeU4yT25nMU9LNnZzSzZEdkJfa3ROWHdOTWhld0IwTWJITDM3VHNqRlEzWFZMbHpWeWNGdy05ZVA1Vmo1c2xvY2JTRDRMR1NKMGU4T29WMw?oc=5) — JournalArta
+  - [IPO Stock Of The Week: Tea Purist Chagee Eyes Buy Point Despite Market Weakness](https://news.google.com/rss/articles/CBMiqgFBVV95cUxONFFCTUhfbEZYNGJteGl0alhCN0RqTEFBdmlBamlfanByX0pjbmpNUzNaeXFIWlJTTjdFd2oxem1jVEN6Vm12Sk5DTWJ3NFVSQzQ1RHhMblpFTEVkMTFoQmx6VTcxOU90a0ZNVjNJNGhBc0FqaExkRzFLMlU3Ymk5NzBjNnZEd1FBYlpoZm9hMEFKNnVvdHRLTFNXcFl6cVZ3T2RQMXJwLWc4QQ?oc=5) — Investor's Business Daily
+
+## 11. Evergrande Bankruptcy: Only 0.03% Left for Claims
+**Score 29.0** · type: company_story · 4 outlets · newest 5.7h ago
+- **Hook:** A real estate giant collapsed owing billions, and creditors might get 0.03%.
+- **Why viewers care:** Near-zero recovery rates show how quickly capital can vanish when heavily leveraged companies unravel.
+- **Format:** long 12-18 min · evergreen: False
+- **Verify first:** Liquidator reports on Evergrande's remaining cash (380 million RMB); Total approved creditor claims and projected percentage recovery rates; Scandinavian Enviro Systems corporate filings and bankruptcy status
+  - [Scandinavian Enviro Systems Declared Bankrupt](https://news.google.com/rss/articles/CBMirAFBVV95cUxOalhHbmJRUmF0MkZOSXB5NjY2LUlZdXlVWHFHYUh4T1ZnUUFMc2hOYnZxd3p6QkdCMl8xWlBfZVlpSm9faUVzN1ZTMWtvelRhQjJNZW1nZXhianlvMG5ZNFVoZ1U0MHpaN3RjMlMzOGZTM1drb2RUSmFvRzhTd1RTYmxEQzJZa0xJUm11cE1IMHNFcnJkV2lONnBNOG0xQi1YMlpDcU9tSlExSkx0?oc=5) — Tyre & Rubber Recycling
+  - [China's Evergrande Real Estate Declared Bankrupt With Only 380 Million Yuan Left](https://news.google.com/rss/articles/CBMingFBVV95cUxNUFBOVW83Rm5WdkYwdk5fRjZQQlN6WE9MS0txWXJiQkE5dEU0dUx3TlZscFB3U2lrbEJtVVY2R2Q2OVpRMF81SFVGR1RrX0RaSV9Hb1NRekFmRDdxSGZWT0VBTk5ILWdfREJtUGJ6S2kwaHQ1X2pnSHlkWmlnTUxGZ1dCbTI0dkdTdXBKTUdUd3VIeDRKU0hCaHpjazhnZw?oc=5) — Seoul Economic Daily
+  - [Evergrande Real Estate Declared Bankrupt: 240 Trillion Won in Claims, Expected Recovery Just 0.03%](https://news.google.com/rss/articles/CBMidkFVX3lxTFA5MlFQTHJnUjJuX3JyWmhkTExIYjFRNGVwdXFUQVJEWVMtVzZ2Vkh1bWRfQmQ3VDFQSVh6UjFBdFQwZURnMTVPWXNQd19faE5fMTJ4dTItQlRkakVLZmFuWWxjSVpuQlZsRU9XT1F6emZqdW5aYlE?oc=5) — BigGo Finance
+  - [Evergrande Real Estate Declared Bankrupt as China Property Crisis Deepens](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQRzFVM2ZzR0xNbFhqQ2pCVmk0LWFoNmw1eEFqUnBsaWlsRWUzRGpsOUlfMFd5bWY2MjAtQjlKbVhnN21lZ2pkdUJPcWtBUVpOVGQ2VkpVRE93andYRVpRcnQyaUNhdEdramlHNkRIVEhRaFZCUkY4VDV1VGQzc3NNOTlMS3pIZXBn?oc=5) — 조선일보
+
+## 12. The $20M Will That Left Heath Ledger's Child Out
+**Score 27.5** · type: billionaire · 8 outlets · newest 11.7h ago
+- **Hook:** Heath Ledger wrote a will at 24, but forgot one crucial update after fatherhood.
+- **Why viewers care:** Failing to update a will after having children can legally disinherit them, creating messy family disputes.
+- **Format:** both · evergreen: True
+- **Verify first:** Date of Heath Ledger's executed will (2003) versus daughter's birth date; Probate court proceedings and subsequent gift agreements by Ledger's family; Applicable estate law provisions for after-born children in relevant jurisdictions
+- ⚠️ **Care:** Treat the deceased individual and surviving family members with respect; focus strictly on estate law lessons.
+  - [Heath Ledger’s 2003 Will Left Daughter Matilda Outside Original Estate Plan](https://news.google.com/rss/articles/CBMihAFBVV95cUxObFVTTE5oRnB3TnlKdFAyaUE3ZHE2WEYyRkZDZlhqb18zb18zTkNQallEWWtQNGk5VDRCeVFab0QzMkNiR0dhZVNWN1cxd3NDWjlwV2dUUGJwM0czbGVmQXFuLXJlaWt2LWVHUHhYWFBza3Z2ME90clBHN2taaHdfN1R2UFE?oc=5) — gadget.qoo10.co.id
+  - [Heath Ledger's 2003 Will Excluded Daughter Matilda From His Estate](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9MNVlpSXVCS3pPTkNqcldrWEdWNm44Q0tqTFFISEJnWnlyLXdLZXRvYUI3SDdUYmVFLUxDTDI4N1hJckpWblRGYkdodk1aQWZUSXZoRExsb2JuU0hJbTdlUHlnUFNHVFk?oc=5) — Peradaban.id
+  - [Heath Ledger's Unchanged Will Excluded Daughter From Estate](https://news.google.com/rss/articles/CBMiZEFVX3lxTE01b3pkTGk5bXREQ09XQW8tNm9KUEhQajdhdUJKRVA0OXZkdUFlbTIxTk8xbUdOYUZLVzI0QURuODNVdEZuS3RzVDZrSkR1MnRPNUUwLTBISklEZzBjN3RwSmpEblk?oc=5) — bsinews.id
+  - [Heath Ledger's Unchanged Will Excluded Daughter Matilda](https://news.google.com/rss/articles/CBMickFVX3lxTE1lTjg4TmpqSlJfRktNV2J5UDROaFBnaWJIMlJ6QTkweDRBSnFxYmcyRHlPNnl0Z2NXeXd0WDRvd1BxM1psRVZDc1JGcnZfYjJhTV9hMHdER25hcXJoVUdHLUdNYVRkMGVQYTFyWkxhckQwUQ?oc=5) — Limapagi
 
 ## Google Trends US right now
-al-nassr vs al hilal sfc standings (2000+), mcu r-rated film avengers doomsday (500+), generational tobacco ban (1000+), jensen huang nvidia stock donation (2000+), gary patterson (200+), victor evans iii (200+), tony diaz (500+), tony diaz iowa (200+), adria arjona (200+), panthers vs predators (5000+)
+syracuse basketball (2000+), indiana basketball (500+), when is super bowl 2027 (200+), uss paul hamilton (200+), canadiens vs panthers (20000+), kansas state vs baylor (200+), mcu slate after secret wars (200+), tommy devito mistake patriots broncos (200+), pitt basketball (200+), florian wirtz (200+)
